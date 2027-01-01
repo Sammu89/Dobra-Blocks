@@ -13,17 +13,17 @@ namespace DobraBlocks\ThemeRestAPI;
 use DobraBlocks\ThemeStorage;
 
 if ( ! defined( 'ABSPATH' ) ) {
-	exit; // Exit if accessed directly
+	exit; // Exit if accessed directly.
 }
 
 /**
  * Register REST API routes
  */
 function register_routes() {
-	// Base namespace for all routes
+	// Base namespace for all routes.
 	$namespace = 'dobra-blocks/v1';
 
-	// GET /themes/{blockType} - Get all themes
+	// GET /themes/{blockType} - Get all themes.
 	register_rest_route(
 		$namespace,
 		'/themes/(?P<blockType>accordion|tabs|toc)',
@@ -42,7 +42,7 @@ function register_routes() {
 		)
 	);
 
-	// POST /themes - Create new theme
+	// POST /themes - Create new theme.
 	register_rest_route(
 		$namespace,
 		'/themes',
@@ -71,7 +71,7 @@ function register_routes() {
 		)
 	);
 
-	// PUT/DELETE /themes/{blockType}/{name} - Update or Delete theme
+	// PUT/DELETE /themes/{blockType}/{name} - Update or Delete theme.
 	register_rest_route(
 		$namespace,
 		'/themes/(?P<blockType>accordion|tabs|toc)/(?P<name>[^/]+)',
@@ -103,7 +103,7 @@ function register_routes() {
 				'callback'            => __NAMESPACE__ . '\\delete_theme_handler',
 				'permission_callback' => __NAMESPACE__ . '\\check_permissions',
 				'args'                => array(
-					'blockType' => array(
+					'blockType'   => array(
 						'required'          => true,
 						'validate_callback' => function ( $param ) {
 							return in_array( $param, array( 'accordion', 'tabs', 'toc' ), true );
@@ -121,7 +121,7 @@ function register_routes() {
 		)
 	);
 
-	// GET /themes/{blockType}/{name}/usage - Number of places a change to the theme reaches
+	// GET /themes/{blockType}/{name}/usage - Number of places a change to the theme reaches.
 	register_rest_route(
 		$namespace,
 		'/themes/(?P<blockType>accordion|tabs|toc)/(?P<name>[^/]+)/usage',
@@ -138,7 +138,7 @@ function register_routes() {
 		)
 	);
 
-	// POST /themes/{blockType}/{name}/restore - Recover a deleted theme
+	// POST /themes/{blockType}/{name}/restore - Recover a deleted theme.
 	register_rest_route(
 		$namespace,
 		'/themes/(?P<blockType>accordion|tabs|toc)/(?P<name>[^/]+)/restore',
@@ -149,7 +149,7 @@ function register_routes() {
 		)
 	);
 
-	// POST /themes/import - Create a theme from a file
+	// POST /themes/import - Create a theme from a file.
 	register_rest_route(
 		$namespace,
 		'/themes/import',
@@ -163,7 +163,7 @@ function register_routes() {
 		)
 	);
 
-	// POST /hidden-themes/{blockType} - Take themes of the plugin out of the lists, or bring them back
+	// POST /hidden-themes/{blockType} - Take themes of the plugin out of the lists, or bring them back.
 	register_rest_route(
 		$namespace,
 		'/hidden-themes/(?P<blockType>accordion|tabs|toc)',
@@ -185,7 +185,7 @@ function register_routes() {
 		)
 	);
 
-	// GET /theme-screen - Everything the themes screen shows
+	// GET /theme-screen - Everything the themes screen shows.
 	register_rest_route(
 		$namespace,
 		'/theme-screen',
@@ -196,7 +196,7 @@ function register_routes() {
 		)
 	);
 
-	// POST /themes/{blockType}/{name}/rename - Rename theme
+	// POST /themes/{blockType}/{name}/rename - Rename theme.
 	register_rest_route(
 		$namespace,
 		'/themes/(?P<blockType>accordion|tabs|toc)/(?P<name>[^/]+)/rename',
@@ -378,7 +378,7 @@ function hide_themes_handler( $request ) {
 function get_usage_handler( $request ) {
 	$usage = ThemeStorage\get_usage( $request->get_param( 'blockType' ) )[ get_name( $request ) ] ?? array();
 	$pages = $usage['pages'] ?? array();
-	// The post being edited, which can have changes that are not saved yet
+	// The post being edited, which can have changes that are not saved yet.
 	unset( $pages[ $request->get_param( 'post' ) ] );
 	return rest_ensure_response(
 		array(
@@ -404,7 +404,7 @@ function get_screen_handler() {
 			$links = array();
 			foreach ( array_slice( $pages, 0, 50, true ) as $id => $title ) {
 				$links[] = array(
-					'title' => $title === '' ? __( '(no title)', 'dobra-blocks' ) : $title,
+					'title' => '' === $title ? __( '(no title)', 'dobra-blocks' ) : $title,
 					'link'  => (string) get_edit_post_link( $id, 'raw' ),
 				);
 			}

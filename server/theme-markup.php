@@ -35,19 +35,19 @@ function dobra_blocks_apply_theme_markup( $block_type, $attributes, $content ) {
 	$customized = (array) ( $attributes['customizations'] ?? array() );
 	$markup     = dobra_blocks_get_markup_values( $block_type, $customized + $theme['values'] );
 
-	// Saved values are what the HTML was drawn with
+	// Saved values are what the HTML was drawn with.
 	$icon_changed = false;
 	foreach ( dobra_blocks_get_markup_options( $block_type ) as $name => $option ) {
 		if ( isset( $option['icon'] ) ) {
-			$icon_changed = $icon_changed || $markup['icon'][ $option['icon'] ] != ( $attributes[ $name ] ?? $option['default'] ); // phpcs:ignore Universal.Operators.StrictComparisons -- key order does not matter.
+			$icon_changed = $icon_changed || ( $attributes[ $name ] ?? $option['default'] ) != $markup['icon'][ $option['icon'] ]; // phpcs:ignore Universal.Operators.StrictComparisons -- key order does not matter.
 		}
 	}
 
-	if ( $block_type === 'tabs' ) {
+	if ( 'tabs' === $block_type ) {
 		return dobra_blocks_theme_tabs_markup( $markup['values'], $markup['icon'], $icon_changed, $customized, $content );
 	}
 	$content = dobra_blocks_theme_title_markup( $block_type, $markup['values']['titleAlignment'], $markup['icon'], $icon_changed, $content );
-	return $block_type === 'toc' ? dobra_blocks_theme_toc_markup( $markup['values'], $markup['icon'], $content ) : $content;
+	return 'toc' === $block_type ? dobra_blocks_theme_toc_markup( $markup['values'], $markup['icon'], $content ) : $content;
 }
 
 /**
@@ -58,7 +58,7 @@ function dobra_blocks_apply_theme_markup( $block_type, $attributes, $content ) {
  */
 function dobra_blocks_get_markup_options( $block_type ) {
 	static $options = null;
-	if ( $options === null ) {
+	if ( null === $options ) {
 		$options = require DOBRA_BLOCKS_PLUGIN_DIR . 'server/css-defaults/theme-markup-generated.php';
 	}
 	return $options[ $block_type ];
@@ -103,23 +103,23 @@ function dobra_blocks_theme_title_markup( $prefix, $alignment, $icon, $icon_chan
 		return $content;
 	}
 	$position  = $icon['iconPosition'] ? $icon['iconPosition'] : 'right';
-	$is_button = $title['tag'] === 'button';
+	$is_button = 'button' === $title['tag'];
 	$inner     = substr( $content, $title['inner_start'], $title['inner_end'] - $title['inner_start'] );
 
 	$open = dobra_blocks_replace_class( $title['open'], 'title-align-', 'title-align-' . ( $alignment ? $alignment : 'left' ) );
 	if ( $is_button && $icon_changed ) {
 		$open = dobra_blocks_replace_class( $open, 'icon-', "icon-{$position}" );
-		// With a badge or a subtitle, the title is inside another element
+		// With a badge or a subtitle, the title is inside another element.
 		$text = dobra_blocks_find_element( $inner, "{$prefix}-title-body" ) ?? dobra_blocks_find_element( $inner, "{$prefix}-title-text" );
 		if ( $text ) {
 			$text_html = substr( $inner, $text['start'], $text['end'] - $text['start'] );
 			$icon_html = dobra_blocks_render_icon( $icon, $prefix );
-			if ( $position === 'box-left' || $position === 'box-right' ) {
-				$slot  = $icon_html === '' ? '' : "<span class=\"{$prefix}-icon-slot\">{$icon_html}</span>";
+			if ( 'box-left' === $position || 'box-right' === $position ) {
+				$slot  = '' === $icon_html ? '' : "<span class=\"{$prefix}-icon-slot\">{$icon_html}</span>";
 				$inner = "<div class=\"{$prefix}-title-text-wrapper\">{$text_html}</div>";
-				$inner = $position === 'box-left' ? $slot . $inner : $inner . $slot;
+				$inner = 'box-left' === $position ? $slot . $inner : $inner . $slot;
 			} else {
-				$inner = $position === 'left' ? $icon_html . $text_html : $text_html . $icon_html;
+				$inner = 'left' === $position ? $icon_html . $text_html : $text_html . $icon_html;
 				$inner = "<div class=\"{$prefix}-title-inline\">{$inner}</div>";
 			}
 		}
@@ -148,21 +148,21 @@ function dobra_blocks_theme_toc_markup( $values, $icon, $content ) {
 	$classes = dobra_blocks_swap_class(
 		$classes,
 		'toc-link-colors-',
-		$values['unifiedLinkColors'] === false ? 'toc-link-colors-per-level' : 'toc-link-colors-unified'
+		false === $values['unifiedLinkColors'] ? 'toc-link-colors-per-level' : 'toc-link-colors-unified'
 	);
 	$levels  = array_filter( array( $values['includeH1'], $values['includeH2'], $values['includeH3'], $values['includeH4'], $values['includeH5'], $values['includeH6'] ) );
 	$classes = dobra_blocks_swap_class( $classes, 'toc-no-headings-selected', $levels ? '' : 'toc-no-headings-selected' );
-	$classes = dobra_blocks_swap_class( $classes, 'toc-excludes-h6', $values['includeH6'] === false ? 'toc-excludes-h6' : '' );
+	$classes = dobra_blocks_swap_class( $classes, 'toc-excludes-h6', false === $values['includeH6'] ? 'toc-excludes-h6' : '' );
 	$html->set_attribute( 'class', $classes );
 
-	$html->set_attribute( 'data-show-icon', $icon['showIcon'] === false ? 'false' : 'true' );
+	$html->set_attribute( 'data-show-icon', false === $icon['showIcon'] ? 'false' : 'true' );
 	$html->set_attribute( 'data-icon-rotation', is_scalar( $icon['iconRotation'] ) ? (string) $icon['iconRotation'] : '' );
 
-	$is_fixed = $values['positionType'] === 'fixed';
-	$side     = $values['positionHorizontalSide'] === 'left' ? 'left' : 'right';
+	$is_fixed = 'fixed' === $values['positionType'];
+	$side     = 'left' === $values['positionHorizontalSide'] ? 'left' : 'right';
 	$style    = (string) $html->get_attribute( 'style' );
 	$style    = dobra_blocks_set_style( $style, $side, $is_fixed ? $values['positionHorizontalOffset'] : null );
-	$style    = dobra_blocks_set_style( $style, $side === 'left' ? 'right' : 'left', $is_fixed ? 'auto' : null );
+	$style    = dobra_blocks_set_style( $style, 'left' === $side ? 'right' : 'left', $is_fixed ? 'auto' : null );
 	$html->set_attribute( 'style', $style );
 
 	return $html->get_updated_html();
@@ -186,13 +186,13 @@ function dobra_blocks_theme_tabs_markup( $values, $icon, $icon_changed, $customi
 	$position = $icon['iconPosition'] ? $icon['iconPosition'] : 'right';
 	$html->set_attribute( 'data-icon-position', $position );
 
-	// A border that is switched off points at the one it falls back to
+	// A border that is switched off points at the one it falls back to.
 	$fallbacks = array();
 	foreach ( array( 'color', 'width', 'style' ) as $part ) {
-		$fallbacks[ "--tabs-button-active-content-border-{$part}" ] = $values['enableFocusBorder'] === false
-			? ( $part === 'color' ? 'var(--tabs-button-active-border-color)' : "var(--tabs-button-border-{$part})" )
+		$fallbacks[ "--tabs-button-active-content-border-{$part}" ] = false === $values['enableFocusBorder']
+			? ( 'color' === $part ? 'var(--tabs-button-active-border-color)' : "var(--tabs-button-border-{$part})" )
 			: null;
-		$fallbacks[ "--tabs-list-divider-border-{$part}" ]          = $values['enableTabsListContentBorder'] === false
+		$fallbacks[ "--tabs-list-divider-border-{$part}" ]          = false === $values['enableTabsListContentBorder']
 			? "var(--tabs-row-border-{$part})"
 			: null;
 	}
@@ -220,12 +220,12 @@ function dobra_blocks_theme_tabs_markup( $values, $icon, $icon_changed, $customi
 			break;
 		}
 		$inner = substr( $buttons, $button['inner_start'], $button['inner_end'] - $button['inner_start'] );
-		// Between the two places of this icon: the tab's own icon, title, badge and subtitle
+		// Between the two places of this icon: the tab's own icon, title, badge and subtitle.
 		$old = dobra_blocks_find_element( $inner, 'tab-icon-wrapper' );
 		if ( $old ) {
 			$inner = substr( $inner, 0, $old['start'] ) . substr( $inner, $old['end'] );
 		}
-		$inner = ( $position === 'left' ? $icon_html : '' ) . $inner . ( $position === 'right' ? $icon_html : '' );
+		$inner   = ( 'left' === $position ? $icon_html : '' ) . $inner . ( 'right' === $position ? $icon_html : '' );
 		$before  = substr( $buttons, 0, $button['inner_start'] ) . $inner;
 		$buttons = $before . substr( $buttons, $button['inner_end'] );
 		$offset  = strlen( $before );
@@ -241,7 +241,7 @@ function dobra_blocks_theme_tabs_markup( $values, $icon, $icon_changed, $customi
  * @return string Empty when there is no icon
  */
 function dobra_blocks_render_icon( $icon, $prefix ) {
-	if ( $icon['showIcon'] === false || empty( $icon['iconInactiveSource']['value'] ) ) {
+	if ( false === $icon['showIcon'] || empty( $icon['iconInactiveSource']['value'] ) ) {
 		return '';
 	}
 	$html = dobra_blocks_render_single_icon( $icon['iconInactiveSource'], 'inactive', $prefix );
@@ -264,26 +264,26 @@ function dobra_blocks_render_single_icon( $source, $state, $prefix ) {
 	$value = (string) $source['value'];
 	$kind  = $source['kind'] ?? '';
 
-	if ( $kind === 'char' ) {
+	if ( 'char' === $kind ) {
 		return "<span class=\"{$class} {$prefix}-icon-char\" aria-hidden=\"true\">" . esc_html( $value ) . '</span>';
 	}
-	if ( $kind === 'image' ) {
+	if ( 'image' === $kind ) {
 		return "<img class=\"{$class} {$prefix}-icon-image\" src=\"" . esc_url( $value ) . '" alt="" aria-hidden="true"/>';
 	}
-	if ( $kind !== 'library' || strpos( $value, ':' ) === false ) {
+	if ( 'library' !== $kind || strpos( $value, ':' ) === false ) {
 		return '';
 	}
 
 	list( $library, $name ) = explode( ':', $value, 2 );
-	if ( $library === 'dashicons' ) {
+	if ( 'dashicons' === $library ) {
 		$drawing = '<span class="dashicons dashicons-' . esc_attr( sanitize_html_class( $name ) ) . '"></span>';
-	} elseif ( $library === 'lucide' ) {
+	} elseif ( 'lucide' === $library ) {
 		static $lucide = null;
-		if ( $lucide === null ) {
+		if ( null === $lucide ) {
 			$lucide = require DOBRA_BLOCKS_PLUGIN_DIR . 'server/css-defaults/lucide-icons-generated.php';
 		}
 		$drawing = $lucide['icons'][ $lucide['aliases'][ $name ] ?? $name ] ?? '';
-		$drawing = $drawing === '' ? '' : $lucide['start'] . $drawing . '</svg>';
+		$drawing = '' === $drawing ? '' : $lucide['start'] . $drawing . '</svg>';
 	} else {
 		return '';
 	}
@@ -311,8 +311,8 @@ function dobra_blocks_find_element( $html, $class_name, $offset = 0 ) {
 	$depth       = 1;
 	while ( preg_match( "/<(\\/?){$tag}(?![a-z0-9-]){$rest}>/i", $html, $next, PREG_OFFSET_CAPTURE, $position ) ) {
 		$position = $next[0][1] + strlen( $next[0][0] );
-		$depth   += $next[1][0] === '/' ? -1 : 1;
-		if ( $depth === 0 ) {
+		$depth   += '/' === $next[1][0] ? -1 : 1;
+		if ( 0 === $depth ) {
 			return array(
 				'tag'         => $tag,
 				'open'        => $found[0][0],
@@ -357,10 +357,10 @@ function dobra_blocks_swap_class( $classes, $prefix, $new_class ) {
 	$kept = array_filter(
 		preg_split( '/\s+/', $classes ),
 		function ( $name ) use ( $prefix ) {
-			return $name !== '' && strpos( $name, $prefix ) !== 0;
+			return '' !== $name && strpos( $name, $prefix ) !== 0;
 		}
 	);
-	if ( $new_class !== '' ) {
+	if ( '' !== $new_class ) {
 		$kept[] = $new_class;
 	}
 	return implode( ' ', $kept );
@@ -377,8 +377,8 @@ function dobra_blocks_swap_class( $classes, $prefix, $new_class ) {
 function dobra_blocks_set_style( $style, $name, $value ) {
 	$style = preg_replace( '/(^|;)\s*' . preg_quote( $name, '/' ) . '\s*:[^;]*/', '$1', $style );
 	$style = trim( preg_replace( '/;(\s*;)+/', ';', $style ), "; \n" );
-	if ( $value === null || ! is_scalar( $value ) ) {
+	if ( null === $value || ! is_scalar( $value ) ) {
 		return $style;
 	}
-	return ( $style === '' ? '' : $style . ';' ) . $name . ':' . dobra_blocks_css_safe( $value );
+	return ( '' === $style ? '' : $style . ';' ) . $name . ':' . dobra_blocks_css_safe( $value );
 }

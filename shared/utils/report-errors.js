@@ -1,7 +1,7 @@
 /**
  * Errors of our own scripts in the dashboard, for the usage statistics
  *
- * Does nothing until an administrator allows the statistics (server/usage-statistics.php). Only
+ * Does nothing until an administrator allows the statistics (server/class-dobra-blocks-usage-statistics.php). Only
  * the kind of error, the script and the line leave the browser, never the message. The first
  * import of each script, to also see the errors of the others.
  *

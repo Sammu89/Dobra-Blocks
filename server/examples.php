@@ -17,7 +17,7 @@ if ( ! defined( 'ABSPATH' ) ) {
 	exit;
 }
 
-// Raise it when the example pages change enough to offer them again to sites that have older ones
+// Raise it when the example pages change enough to offer them again to sites that have older ones.
 define( 'DOBRA_BLOCKS_EXAMPLES_EDITION', 3 );
 
 /**
@@ -55,7 +55,7 @@ function dobra_blocks_get_example_samples() {
 	);
 	$swap  = array();
 	foreach ( $texts as $english => $translated ) {
-		// The same text can be in the HTML, in one of its attributes and in the data of the block
+		// The same text can be in the HTML, in one of its attributes and in the data of the block.
 		$swap[ ">{$english}<" ]    = '>' . esc_html( $translated ) . '<';
 		$swap[ "=\"{$english}\"" ] = '="' . esc_attr( $translated ) . '"';
 		$swap[ ":\"{$english}\"" ] = ':' . wp_json_encode( $translated, JSON_HEX_TAG | JSON_HEX_AMP );
@@ -115,7 +115,7 @@ function dobra_blocks_create_example_pages() {
 	}
 
 	// The content comes with the plugin, and the filters for people who may not write HTML
-	// would remove the variables and icons of the blocks
+	// would remove the variables and icons of the blocks.
 	$filtered = has_filter( 'content_save_pre', 'wp_filter_post_kses' );
 	if ( $filtered ) {
 		kses_remove_filters();
@@ -156,7 +156,7 @@ function dobra_blocks_create_examples_once() {
 	if ( wp_doing_ajax() || get_option( 'dobra_blocks_examples_created' ) || ! current_user_can( 'activate_plugins' ) ) {
 		return;
 	}
-	// add_option() fails when another request was faster, so the pages are never doubled
+	// add_option() fails when another request was faster, so the pages are never doubled.
 	if ( add_option( 'dobra_blocks_examples_created', DOBRA_BLOCKS_VERSION ) && dobra_blocks_create_example_pages() ) {
 		set_transient( 'dobra_blocks_examples_notice', get_current_user_id(), DAY_IN_SECONDS );
 	}
@@ -194,7 +194,7 @@ function dobra_blocks_example_links() {
 	$links  = array();
 	foreach ( $labels as $block_type => $label ) {
 		if ( isset( $pages[ $block_type ] ) ) {
-			$links[] = sprintf( '<a href="%s">%s</a>', esc_url( get_edit_post_link( $pages[ $block_type ] ) ), esc_html( $label ) );
+			$links[] = sprintf( '<a href="%s">%s</a>', esc_url( (string) get_edit_post_link( $pages[ $block_type ] ) ), esc_html( $label ) );
 		}
 	}
 	return implode( ' | ', $links );
@@ -213,7 +213,7 @@ function dobra_blocks_examples_notice() {
 		printf(
 			'<div class="notice notice-success is-dismissible"><p>%s %s</p></div>',
 			esc_html__( 'Dobra Blocks created draft pages with examples. Visitors cannot see them.', 'dobra-blocks' ),
-			$links // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped -- escaped above.
+			wp_kses_post( $links )
 		);
 	}
 }
@@ -226,7 +226,7 @@ function dobra_blocks_render_examples_settings() {
 	echo '<h2>' . esc_html__( 'Example pages', 'dobra-blocks' ) . '</h2>';
 	$links = dobra_blocks_example_links();
 	if ( $links ) {
-		echo '<p>' . $links . '</p>'; // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped -- escaped above.
+		echo '<p>' . wp_kses_post( $links ) . '</p>';
 	}
 	$pages = dobra_blocks_find_example_pages();
 	$older = count( array_filter( $pages, 'dobra_blocks_is_current_example' ) ) < count( $pages );

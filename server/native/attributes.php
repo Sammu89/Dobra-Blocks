@@ -18,7 +18,7 @@ const DOBRA_BLOCKS_NATIVE = array(
 	'core/tabs'      => 'tabs',
 );
 
-// The look of WordPress, for blocks with choices of ours but no theme
+// The look of WordPress, for blocks with choices of ours but no theme.
 const DOBRA_BLOCKS_PLAIN_THEME = 'dobra:plain';
 
 /**
@@ -40,7 +40,7 @@ function dobra_blocks_extend_native_blocks( $metadata ) {
 	$added = array(
 		'core/accordion'         => $root,
 		'core/tabs'              => $root,
-		// Differences of one item from the others
+		// Differences of one item from the others.
 		'core/accordion-item'    => array(
 			'attributes'  => array( 'dobraOptions' => array( 'type' => 'object' ) ),
 			'usesContext' => array( 'dobra-blocks/look', 'core/accordion-icon-position', 'core/accordion-show-icon' ),
@@ -62,11 +62,11 @@ function dobra_blocks_extend_native_blocks( $metadata ) {
 		),
 	);
 	if ( in_array( $metadata['name'] ?? '', array( 'dobra-blocks/accordion', 'dobra-blocks/accordion-group', 'dobra-blocks/tabs' ), true ) ) {
-		// Articles made before WordPress 7.1 keep them, but nobody adds more
+		// Articles made before WordPress 7.1 keep them, but nobody adds more.
 		$metadata['supports']['inserter'] = false;
 	}
 	foreach ( $added[ $metadata['name'] ?? '' ] ?? array() as $key => $values ) {
-		$metadata[ $key ] = $key === 'usesContext'
+		$metadata[ $key ] = 'usesContext' === $key
 			? array_values( array_unique( array_merge( $metadata[ $key ] ?? array(), $values ) ) )
 			: ( $metadata[ $key ] ?? array() ) + $values;
 	}

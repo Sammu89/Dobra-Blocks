@@ -130,7 +130,7 @@ class Dobra_Blocks_Usage_Statistics {
 	 * @return void
 	 */
 	public static function save_consent() {
-		if ( ! defined( 'DOBRA_BLOCKS_SETTINGS_PAGE' ) || ! isset( $_POST['option_page'] ) || $_POST['option_page'] !== DOBRA_BLOCKS_SETTINGS_PAGE ) {
+		if ( ! defined( 'DOBRA_BLOCKS_SETTINGS_PAGE' ) || ! isset( $_POST['option_page'] ) || DOBRA_BLOCKS_SETTINGS_PAGE !== $_POST['option_page'] ) {
 			return;
 		}
 		check_admin_referer( DOBRA_BLOCKS_SETTINGS_PAGE . '-options' );
@@ -146,7 +146,7 @@ class Dobra_Blocks_Usage_Statistics {
 	 * @return void
 	 */
 	public static function set_allowed( $allowed ) {
-		if ( $allowed === self::is_allowed() ) {
+		if ( self::is_allowed() === $allowed ) {
 			return;
 		}
 
@@ -303,8 +303,8 @@ class Dobra_Blocks_Usage_Statistics {
 	 * @return WP_REST_Response
 	 */
 	public static function record_script_error( $request ) {
-		// A tab left open during an update still has the older script
-		if ( self::is_allowed() && $request['version'] === DOBRA_BLOCKS_VERSION ) {
+		// A tab left open during an update still has the older script.
+		if ( self::is_allowed() && DOBRA_BLOCKS_VERSION === $request['version'] ) {
 			self::keep_error( $request['type'], $request['file'], $request['line'] );
 		}
 		return new WP_REST_Response( null, 204 );
@@ -319,7 +319,7 @@ class Dobra_Blocks_Usage_Statistics {
 	 * @return void
 	 */
 	public static function send_report() {
-		// The second is missing when WordPress is too old for the plugin
+		// The second is missing when WordPress is too old for the plugin.
 		if ( ! self::is_allowed() || ! function_exists( 'dobra_blocks_count_usage' ) ) {
 			return;
 		}
@@ -406,7 +406,7 @@ class Dobra_Blocks_Usage_Statistics {
 	 */
 	private static function post( $data ) {
 		$endpoint = self::get_endpoint();
-		if ( $endpoint === '' ) {
+		if ( '' === $endpoint ) {
 			return false;
 		}
 

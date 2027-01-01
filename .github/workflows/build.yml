@@ -1,22 +1,57 @@
-# Makes the zip to install in WordPress after every push to main.
-# The zip is at the bottom of the run, in the Actions tab. For a new version, it also goes in
-# a draft release: open Releases, check it and press Publish. A published release never changes.
-name: Zip to install
+# Checks the plugin and makes the zip to install in WordPress. What it checks, and how to do the
+# same on a computer, is in docs/checks.md.
+# The zip is at the bottom of the run, in the Actions tab. For a new version, a push to main also
+# puts it in a draft release, only when every check passed: open Releases, check it and press
+# Publish. A published release never changes.
+name: Checks and zip
 
 on:
   push:
     branches: [main]
+  pull_request:
   workflow_dispatch:
 
 permissions:
-  contents: write
+  contents: read
 
 concurrency:
-  group: zip
+  group: zip-${{ github.ref }}
   cancel-in-progress: true
 
 jobs:
+  php:
+    name: Coding standards and PHP versions
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+
+      # The oldest PHP the plugin accepts, so its syntax is checked with the real thing
+      - uses: shivammathur/setup-php@v2
+        with:
+          php-version: '7.4'
+          coverage: none
+          tools: composer, cs2pr
+
+      - id: composer
+        run: echo "dir=$(composer config cache-files-dir)" >> "$GITHUB_OUTPUT"
+
+      - uses: actions/cache@v6
+        with:
+          path: ${{ steps.composer.outputs.dir }}
+          key: composer-${{ hashFiles('composer.lock') }}
+          restore-keys: composer-
+
+      - run: composer install --no-interaction --no-progress
+
+      - name: PHP_CodeSniffer
+        run: composer lint -- --report-full --report-checkstyle="$RUNNER_TEMP/phpcs.xml"
+
+      - name: Show the results next to the code
+        if: always()
+        run: test ! -f "$RUNNER_TEMP/phpcs.xml" || cs2pr --graceful-warnings "$RUNNER_TEMP/phpcs.xml"
+
   zip:
+    name: Zip and Plugin Check
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v7
@@ -34,14 +69,39 @@ jobs:
       - name: Check that the generated files are up to date
         run: test -z "$(git status --porcelain)" || { git status --short; git diff --stat; exit 1; }
 
+      - name: Open the zip
+        run: unzip -q dist/dobra-blocks-*.zip -d "$RUNNER_TEMP/zip"
+
+      - name: Plugin Check
+        uses: WordPress/plugin-check-action@v1
+        with:
+          build-dir: ${{ runner.temp }}/zip/dobra-blocks
+
       - uses: actions/upload-artifact@v7
         with:
           path: dist/dobra-blocks-*.zip
           archive: false
           if-no-files-found: error
 
+  release:
+    name: Draft release
+    needs: [php, zip]
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v7
+
+      - uses: actions/download-artifact@v8
+        with:
+          pattern: dobra-blocks-*.zip
+          path: dist
+          merge-multiple: true
+          # Without this it opens the zip, because the zip is the artifact itself
+          skip-decompress: true
+
       - name: Put the zip in the draft release of this version
-        if: github.ref == 'refs/heads/main'
         env:
           GH_TOKEN: ${{ github.token }}
         run: |

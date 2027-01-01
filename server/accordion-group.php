@@ -44,7 +44,7 @@ function dobra_blocks_render_accordion_group( $attributes, $content ) {
 	if ( ! empty( $attributes['showToggleAll'] ) && empty( $attributes['oneAtATime'] ) ) {
 		$added .= dobra_blocks_render_group_toggle( $attributes );
 	}
-	if ( $added === '' ) {
+	if ( '' === $added ) {
 		return $content;
 	}
 	$opening = '/^\s*<div\b(?:[^>"\']++|"[^"]*+"|\'[^\']*+\')*+>/';
@@ -66,7 +66,7 @@ function dobra_blocks_render_accordion_group( $attributes, $content ) {
  */
 function dobra_blocks_render_group_search( $attributes ) {
 	$text = trim( (string) ( $attributes['searchPlaceholder'] ?? '' ) );
-	$text = $text === '' ? __( 'Search', 'dobra-blocks' ) : $text;
+	$text = '' === $text ? __( 'Search', 'dobra-blocks' ) : $text;
 	return sprintf(
 		'<div class="accordion-group-search"><input type="search" autocomplete="off" placeholder="%1$s" aria-label="%1$s"><p class="accordion-group-search-status" role="status" data-none="%2$s" data-one="%3$s" data-many="%4$s"></p></div>',
 		esc_attr( $text ),
@@ -86,7 +86,7 @@ function dobra_blocks_render_group_search( $attributes ) {
  */
 function dobra_blocks_render_group_toggle( $attributes ) {
 	$align     = in_array( $attributes['toggleAllAlign'], array( 'left', 'center' ), true ) ? $attributes['toggleAllAlign'] : 'right';
-	$is_button = $attributes['toggleAllStyle'] === 'button';
+	$is_button = 'button' === $attributes['toggleAllStyle'];
 	return sprintf(
 		'<div class="accordion-group-actions is-%1$s"><button type="button" class="accordion-group-toggle %2$s" data-open-text="%3$s" data-close-text="%4$s">%5$s</button></div>',
 		$align,

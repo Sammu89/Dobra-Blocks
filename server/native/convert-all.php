@@ -42,7 +42,7 @@ function dobra_blocks_find_older_articles() {
 function dobra_blocks_convert_articles() {
 	$end = time() + 15;
 	// The content is already in the site, and the filters for people who may not write HTML
-	// would remove the variables and icons of the blocks
+	// would remove the variables and icons of the blocks.
 	$filtered = has_filter( 'content_save_pre', 'wp_filter_post_kses' );
 	if ( $filtered ) {
 		kses_remove_filters();
@@ -57,7 +57,7 @@ function dobra_blocks_convert_articles() {
 			continue;
 		}
 		if ( wp_revisions_enabled( $post ) && ! wp_get_post_revisions( $post->ID, array( 'numberposts' => 1 ) ) ) {
-			// Articles made by other means can have no copy of what they are now
+			// Articles made by other means can have no copy of what they are now.
 			wp_save_post_revision( $post->ID );
 		}
 		$result = wp_update_post(
@@ -97,12 +97,12 @@ add_action( 'admin_post_dobra_blocks_convert', 'dobra_blocks_handle_convert_arti
 function dobra_blocks_render_convert_settings() {
 	$articles = dobra_blocks_find_older_articles();
 	$changed  = isset( $_GET['dobra-converted'] ) ? absint( $_GET['dobra-converted'] ) : null; // phpcs:ignore WordPress.Security.NonceVerification.Recommended -- only a number to show.
-	if ( ! $articles && $changed === null ) {
+	if ( ! $articles && null === $changed ) {
 		return;
 	}
 	?>
 	<h2 id="dobra-blocks-older"><?php esc_html_e( 'Older articles', 'dobra-blocks' ); ?></h2>
-	<?php if ( $changed !== null ) : ?>
+	<?php if ( null !== $changed ) : ?>
 		<div class="notice notice-success inline"><p>
 			<?php
 			/* translators: %d: Number of articles */
@@ -117,7 +117,7 @@ function dobra_blocks_render_convert_settings() {
 	?>
 	<p>
 		<?php
-		if ( $changed === 0 ) {
+		if ( 0 === $changed ) {
 			esc_html_e( 'These stay as they were: a group in them mixes themes or heading levels, which the accordion of WordPress cannot have. They keep working.', 'dobra-blocks' );
 		} else {
 			esc_html_e( 'These articles have the older accordions and tabs of this plugin. They keep working. Converting them to the blocks of WordPress keeps the text, themes, options and links, and the articles stay readable without this plugin. The earlier version of each article stays in its revisions.', 'dobra-blocks' );
@@ -126,7 +126,7 @@ function dobra_blocks_render_convert_settings() {
 	</p>
 	<ul class="ul-disc">
 		<?php foreach ( array_slice( $articles, 0, 50 ) as $post ) : ?>
-			<li><a href="<?php echo esc_url( (string) get_edit_post_link( $post ) ); ?>"><?php echo esc_html( $post->post_title === '' ? __( '(no title)', 'dobra-blocks' ) : $post->post_title ); ?></a></li>
+			<li><a href="<?php echo esc_url( (string) get_edit_post_link( $post ) ); ?>"><?php echo esc_html( '' === $post->post_title ? __( '(no title)', 'dobra-blocks' ) : $post->post_title ); ?></a></li>
 		<?php endforeach; ?>
 		<?php if ( count( $articles ) > 50 ) : ?>
 			<li>
@@ -137,7 +137,7 @@ function dobra_blocks_render_convert_settings() {
 			</li>
 		<?php endif; ?>
 	</ul>
-	<?php if ( $changed !== 0 ) : ?>
+	<?php if ( 0 !== $changed ) : ?>
 		<form action="<?php echo esc_url( admin_url( 'admin-post.php' ) ); ?>" method="post">
 			<input type="hidden" name="action" value="dobra_blocks_convert">
 			<?php

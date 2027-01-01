@@ -3,7 +3,7 @@
  * Settings > Dobra Blocks: everything that is for the whole site
  *
  * The parts of the screen come from the files that use them: auto-toc.php, examples.php,
- * usage-statistics.php and native/convert-all.php. Themes have their own screen (themes-screen.php).
+ * class-dobra-blocks-usage-statistics.php and native/convert-all.php. Themes have their own screen (themes-screen.php).
  *
  * @package DobraBlocks
  * @since 1.0.0

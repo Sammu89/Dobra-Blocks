@@ -13,7 +13,7 @@
 namespace DobraBlocks\ThemeStorage;
 
 if ( ! defined( 'ABSPATH' ) ) {
-	exit; // Exit if accessed directly
+	exit; // Exit if accessed directly.
 }
 
 // The ones for everyday use, restrained first. The others are the gallery of extreme looks.
@@ -93,7 +93,7 @@ function is_builtin( $id ) {
  */
 function get_builtin_themes( $block_type ) {
 	static $values = null;
-	if ( $values === null ) {
+	if ( null === $values ) {
 		$json   = file_get_contents( __DIR__ . '/builtin-themes.json' ); // phpcs:ignore WordPress.WP.AlternativeFunctions.file_get_contents_file_get_contents -- local file.
 		$values = json_decode( str_replace( '%images%', DOBRA_BLOCKS_PLUGIN_URL . 'images', $json ), true );
 	}
@@ -119,11 +119,11 @@ function get_listed_builtin_themes( $block_type ) {
 	$labels = get_builtin_labels();
 	$hidden = get_hidden_themes()[ $block_type ] ?? array();
 	if ( isset( $themes['dobra:plain'] ) && DOBRA_BLOCKS_EDITION === 'native' ) {
-		// A block without a theme has the look of WordPress: this one is never chosen by name
+		// A block without a theme has the look of WordPress: this one is never chosen by name.
 		$hidden[]                       = 'dobra:plain';
 		$themes['dobra:plain']['plain'] = true;
 	} else {
-		// A block of ours without a theme has the default look already
+		// A block of ours without a theme has the default look already.
 		unset( $themes['dobra:plain'], $themes['dobra:default'] );
 	}
 	foreach ( $themes as $id => $theme ) {

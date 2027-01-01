@@ -2,7 +2,7 @@
 /**
  * How the plugin is used on this site, for the usage statistics
  *
- * Only runs before a report is sent (usage-statistics.php), never for a visitor. Totals mean the
+ * Only runs before a report is sent (class-dobra-blocks-usage-statistics.php), never for a visitor. Totals mean the
  * same in both editions: an accordion or tabs of WordPress only count with something of ours.
  *
  * @package DobraBlocks
@@ -25,7 +25,7 @@ function dobra_blocks_count_usage() {
 		'toc'       => 0,
 	);
 	$found = array();
-	// Kept to add what the patterns of each page have, once every pattern is read
+	// Kept to add what the patterns of each page have, once every pattern is read.
 	$patterns = array();
 	$waiting  = array();
 	$count    = function ( $names, $is_page ) use ( &$pages, &$found ) {
@@ -38,8 +38,8 @@ function dobra_blocks_count_usage() {
 	$page_types = array_diff( get_post_types( array( 'public' => true ) ), array( 'attachment' ) );
 	foreach ( dobra_blocks_read_published( array_merge( $page_types, \DobraBlocks\ThemeStorage\SHARED_POST_TYPES ) ) as $post ) {
 		$usage = dobra_blocks_find_usage( parse_blocks( $post->post_content ) );
-		if ( $post->post_type === 'wp_block' ) {
-			// A pattern that no page shows is not in use
+		if ( 'wp_block' === $post->post_type ) {
+			// A pattern that no page shows is not in use.
 			$patterns[ (int) $post->ID ] = $usage;
 		} elseif ( $usage['patterns'] ) {
 			$waiting[] = array( $usage, in_array( $post->post_type, $page_types, true ) );
@@ -57,7 +57,7 @@ function dobra_blocks_count_usage() {
 		$queue = array_keys( $usage['patterns'] );
 		$seen  = array();
 		while ( $queue ) {
-			// Patterns can be inside patterns
+			// Patterns can be inside patterns.
 			$id = array_pop( $queue );
 			if ( ! isset( $seen[ $id ] ) && isset( $patterns[ $id ] ) ) {
 				$seen[ $id ] = true;
@@ -85,7 +85,7 @@ function dobra_blocks_count_usage() {
 			'toc_pages'       => $pages['toc'],
 			'custom_themes'   => $themes,
 		),
-		// The server takes 100 at most
+		// The server takes 100 at most.
 		'features' => array_slice( $features, 0, 100 ),
 	);
 }
@@ -128,7 +128,8 @@ function dobra_blocks_read_published( $post_types ) {
 			$last = (int) $row->ID;
 			yield $row;
 		}
-	} while ( count( $rows ) === 50 );
+		$found = count( $rows );
+	} while ( 50 === $found );
 }
 
 /**
@@ -146,7 +147,7 @@ function dobra_blocks_find_usage( $blocks ) {
 	foreach ( $blocks as $block ) {
 		$name  = (string) $block['blockName'];
 		$attrs = $block['attrs'];
-		if ( $name === 'core/block' && ! empty( $attrs['ref'] ) ) {
+		if ( 'core/block' === $name && ! empty( $attrs['ref'] ) ) {
 			$usage['patterns'][ (int) $attrs['ref'] ] = true;
 		} elseif ( strpos( $name, 'dobra-blocks/' ) === 0 ) {
 			$usage['names'] += dobra_blocks_name_own_usage( substr( $name, 13 ), $attrs );
@@ -175,10 +176,10 @@ function dobra_blocks_find_usage( $blocks ) {
  * @return true[]
  */
 function dobra_blocks_name_own_usage( $block, $attrs ) {
-	if ( $block === 'accordion-group' ) {
+	if ( 'accordion-group' === $block ) {
 		return dobra_blocks_name_group( $attrs, $attrs['oneAtATime'] ?? true );
 	}
-	if ( $block === 'tab-panel' ) {
+	if ( 'tab-panel' === $block ) {
 		return dobra_blocks_name_title( $attrs['subtitle'] ?? '', $attrs['badge'] ?? '', $attrs['icon'] ?? null );
 	}
 	if ( ! in_array( $block, \DobraBlocks\ThemeStorage\BLOCK_TYPES, true ) ) {
@@ -186,7 +187,7 @@ function dobra_blocks_name_own_usage( $block, $attrs ) {
 	}
 	$theme = dobra_blocks_get_block_theme( $block, $attrs );
 	$names = dobra_blocks_name_look( $block, $theme['name'] ?? '', dobra_blocks_get_backdrop_values( $block, $attrs ) + $attrs );
-	if ( $block === 'accordion' ) {
+	if ( 'accordion' === $block ) {
 		$names += dobra_blocks_name_title( $attrs['subtitle'] ?? '', $attrs['badge'] ?? '' );
 	}
 	if ( ! empty( $attrs['tocEdits'] ) ) {
@@ -210,13 +211,13 @@ function dobra_blocks_name_look( $block_type, $theme, $values ) {
 	$has_photo  = ( $values['backdrop'] ?? '' ) === 'photo';
 	return array_filter(
 		array(
-			$block_type                 => true,
-			$theme_name                 => $has_theme,
-			'tabs_vertical'             => $block_type === 'tabs' && ( $values['orientation'] ?? 'horizontal' ) !== 'horizontal',
-			'tabs_accordion_on_phones'  => ( $values['mobileLayout'] ?? '' ) === 'accordion',
-			'background_photo'          => $has_photo,
-			'background_blur'           => ( $has_photo && (float) ( $values['backdropBlur'] ?? 22 ) > 0 ) || (float) ( $values['glassBlur'] ?? 0 ) > 0,
-			'color_filter'              => ( $values['backdrop'] ?? 'none' ) !== 'none' && (float) ( $values['filterStrength'] ?? 45 ) > 0,
+			$block_type                => true,
+			$theme_name                => $has_theme,
+			'tabs_vertical'            => 'tabs' === $block_type && ( $values['orientation'] ?? 'horizontal' ) !== 'horizontal',
+			'tabs_accordion_on_phones' => ( $values['mobileLayout'] ?? '' ) === 'accordion',
+			'background_photo'         => $has_photo,
+			'background_blur'          => ( $has_photo && (float) ( $values['backdropBlur'] ?? 22 ) > 0 ) || (float) ( $values['glassBlur'] ?? 0 ) > 0,
+			'color_filter'             => ( $values['backdrop'] ?? 'none' ) !== 'none' && (float) ( $values['filterStrength'] ?? 45 ) > 0,
 		)
 	);
 }
@@ -249,8 +250,8 @@ function dobra_blocks_name_group( $values, $one_at_a_time ) {
 function dobra_blocks_name_title( $subtitle, $badge, $icon = null ) {
 	return array_filter(
 		array(
-			'subtitles'  => $subtitle !== '',
-			'badges'     => $badge !== '',
+			'subtitles'  => '' !== $subtitle,
+			'badges'     => '' !== $badge,
 			'tabs_icons' => ! empty( $icon['value'] ),
 		)
 	);

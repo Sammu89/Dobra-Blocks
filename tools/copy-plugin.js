@@ -1,6 +1,6 @@
 /**
  * Copies what the plugin is made of, after webpack, to the folder of the compiled plugin
- * (see layout.js), and removes the temporary build folder.
+ * (see layout.js), and removes the temporary build folder when the source is in a folder of its own.
  *
  * @package Dobra Blocks
  * @since 1.0.0
@@ -36,5 +36,7 @@ removeEmptyFolders( path.join( PLUGIN, 'blocks' ) );
 if ( REPO !== PLUGIN ) {
 	fs.copyFileSync( path.join( REPO, 'readme.txt' ), path.join( PLUGIN, 'readme.txt' ) );
 }
-fs.rmSync( path.join( SOURCE, 'build' ), { recursive: true, force: true } );
+if ( REPO !== SOURCE ) {
+	fs.rmSync( path.join( SOURCE, 'build' ), { recursive: true, force: true } );
+}
 console.log( `✅ Plugin: ${ PLUGIN }` );

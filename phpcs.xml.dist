@@ -1,0 +1,53 @@
+<?xml version="1.0"?>
+<ruleset xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" name="Dobra Blocks" xsi:noNamespaceSchemaLocation="https://raw.githubusercontent.com/PHPCSStandards/PHP_CodeSniffer/3.x/phpcs.xsd">
+	<description>WordPress Coding Standards and PHP compatibility for the PHP that goes in the plugin.</description>
+
+	<!-- Only what goes in the zip and is written by hand or by the build. Packages, tools and compiled files are never read. -->
+	<file>dobra-blocks.php</file>
+	<file>uninstall.php</file>
+	<file>server</file>
+
+	<arg name="basepath" value="."/>
+	<arg name="extensions" value="php"/>
+	<arg name="parallel" value="8"/>
+	<arg name="colors"/>
+	<arg value="ps"/>
+
+	<!-- Warnings are always listed, but only errors stop the checks. -->
+	<config name="ignore_warnings_on_exit" value="1"/>
+
+	<!-- "Requires PHP" and "Requires at least" of dobra-blocks.php. Change them together. -->
+	<config name="testVersion" value="7.4-"/>
+	<config name="minimum_wp_version" value="6.2"/>
+
+	<rule ref="Generic.PHP.Syntax"/>
+	<rule ref="PHPCompatibilityWP"/>
+	<rule ref="WordPress"/>
+
+	<rule ref="WordPress.WP.I18n">
+		<properties>
+			<property name="text_domain" type="array">
+				<element value="dobra-blocks"/>
+			</property>
+		</properties>
+	</rule>
+	<rule ref="WordPress.NamingConventions.PrefixAllGlobals">
+		<properties>
+			<property name="prefixes" type="array">
+				<element value="dobra_blocks"/>
+				<element value="DobraBlocks"/>
+			</property>
+		</properties>
+	</rule>
+
+	<!--
+		Lists of data that the build writes, one entry per line. Aligned, they would be larger and harder
+		to compare, and the next build would undo it. Every other rule applies to them.
+	-->
+	<rule ref="WordPress.Arrays.MultipleStatementAlignment.DoubleArrowNotAligned">
+		<exclude-pattern>*-generated\.php</exclude-pattern>
+	</rule>
+	<rule ref="WordPress.Arrays.ArrayDeclarationSpacing.AssociativeArrayFound">
+		<exclude-pattern>*-generated\.php</exclude-pattern>
+	</rule>
+</ruleset>

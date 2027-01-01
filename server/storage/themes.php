@@ -17,7 +17,7 @@
 namespace DobraBlocks\ThemeStorage;
 
 if ( ! defined( 'ABSPATH' ) ) {
-	exit; // Exit if accessed directly
+	exit; // Exit if accessed directly.
 }
 
 const BLOCK_TYPES  = array( 'accordion', 'tabs', 'toc' );
@@ -40,13 +40,13 @@ function get_option_name( $block_type ) {
  * @return bool|\WP_Error
  */
 function validate_theme_name( $name ) {
-	if ( $name === '' || $name === null ) {
+	if ( '' === $name || null === $name ) {
 		return new \WP_Error( 'invalid_name', __( 'Theme name cannot be empty', 'dobra-blocks' ) );
 	}
 	if ( mb_strlen( $name ) > 50 ) {
 		return new \WP_Error( 'invalid_name', __( 'Theme name cannot exceed 50 characters', 'dobra-blocks' ) );
 	}
-	// Letters (accents included), numbers, spaces, hyphens, underscores only
+	// Letters (accents included), numbers, spaces, hyphens, underscores only.
 	if ( ! preg_match( '/^[\p{L}\p{M}\p{N}\s\-_]+$/u', $name ) || dobra_blocks_theme_slug( $name ) === '' ) {
 		return new \WP_Error(
 			'invalid_name',
@@ -121,7 +121,7 @@ function validate_theme_values( $values ) {
 			if ( is_wp_error( $nested ) ) {
 				return $nested;
 			}
-		} elseif ( ! is_scalar( $value ) && $value !== null ) {
+		} elseif ( ! is_scalar( $value ) && null !== $value ) {
 			return new \WP_Error(
 				'invalid_value_type',
 				/* translators: %s: Attribute key */
@@ -282,7 +282,7 @@ function get_all_names( $name, $theme ) {
 function resolve_theme( $block_type, $name ) {
 	$themes = null;
 	// A replacement can be replaced later. The limit stops circles.
-	for ( $step = 0; $step < 20 && (string) $name !== ''; $step++ ) {
+	for ( $step = 0; $step < 20 && '' !== (string) $name; $step++ ) {
 		if ( is_builtin( $name ) ) {
 			return get_builtin_themes( $block_type )[ $name ] ?? null;
 		}
@@ -405,7 +405,7 @@ function create_block_theme( $block_type, $name, $values ) {
  * @return array|\WP_Error Updated theme
  */
 function update_block_theme( $block_type, $name, $values ) {
-	if ( (string) $name === '' || is_builtin( $name ) ) {
+	if ( '' === (string) $name || is_builtin( $name ) ) {
 		return read_only();
 	}
 	$error = first_error( validate_block_type( $block_type ), validate_theme_values( $values ) );
@@ -437,7 +437,7 @@ function update_block_theme( $block_type, $name, $values ) {
  * @return bool|\WP_Error
  */
 function delete_block_theme( $block_type, $name, $replacement = '' ) {
-	if ( (string) $name === '' || is_builtin( $name ) ) {
+	if ( '' === (string) $name || is_builtin( $name ) ) {
 		return read_only();
 	}
 	$error = first_error( validate_block_type( $block_type ) );
@@ -449,7 +449,7 @@ function delete_block_theme( $block_type, $name, $replacement = '' ) {
 		return not_found( $name );
 	}
 	$available = $themes + get_builtin_themes( $block_type );
-	if ( $replacement !== '' && ( $replacement === $name || ! isset( $available[ $replacement ] ) ) ) {
+	if ( '' !== $replacement && ( $replacement === $name || ! isset( $available[ $replacement ] ) ) ) {
 		return not_found( $replacement );
 	}
 
@@ -482,14 +482,14 @@ function restore_block_theme( $block_type, $name ) {
 		return not_found( $name );
 	}
 	$themes = get_block_themes( $block_type );
-	// It may have the name of a theme that came with a later version of the plugin
+	// It may have the name of a theme that came with a later version of the plugin.
 	if ( has_same_class( array_keys( $themes ), $name ) ) {
 		return duplicate( $name );
 	}
 
 	$theme = $deleted[ $name ];
 	unset( $theme['deleted'], $deleted[ $name ] );
-	// Old names another theme took meanwhile stay with it
+	// Old names another theme took meanwhile stay with it.
 	$theme['aliases'] = array_values(
 		array_filter(
 			$theme['aliases'] ?? array(),
@@ -514,7 +514,7 @@ function restore_block_theme( $block_type, $name ) {
  * @return array|\WP_Error Renamed theme
  */
 function rename_block_theme( $block_type, $old_name, $new_name ) {
-	if ( (string) $old_name === '' || is_builtin( $old_name ) ) {
+	if ( '' === (string) $old_name || is_builtin( $old_name ) ) {
 		return read_only();
 	}
 	$error = first_error( validate_block_type( $block_type ), validate_theme_name( $new_name ) );
@@ -533,7 +533,7 @@ function rename_block_theme( $block_type, $old_name, $new_name ) {
 		return $claimed;
 	}
 
-	// Published posts still carry the old name; keep it so they find the theme
+	// Published posts still carry the old name; keep it so they find the theme.
 	$theme            = $themes[ $old_name ];
 	$theme['name']    = $new_name;
 	$theme['aliases'] = array_values( array_diff( array_unique( get_all_names( $old_name, $theme ) ), array( $new_name ) ) );

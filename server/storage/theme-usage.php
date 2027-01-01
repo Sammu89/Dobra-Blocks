@@ -9,10 +9,10 @@
 namespace DobraBlocks\ThemeStorage;
 
 if ( ! defined( 'ABSPATH' ) ) {
-	exit; // Exit if accessed directly
+	exit; // Exit if accessed directly.
 }
 
-// Content that shows inside pages, and is not a page itself
+// Content that shows inside pages, and is not a page itself.
 const SHARED_POST_TYPES = array( 'wp_block', 'wp_template', 'wp_template_part' );
 
 /**
@@ -27,25 +27,29 @@ function find_names( $content ) {
 		'patterns' => array(),
 	);
 	$offset = 0;
-	while ( ( $start = strpos( $content, '<!-- wp:', $offset ) ) !== false ) { // phpcs:ignore WordPress.CodeAnalysis.AssignmentInCondition -- shorter than the alternatives.
+	while ( true ) {
+		$start = strpos( $content, '<!-- wp:', $offset );
+		if ( false === $start ) {
+			break;
+		}
 		$end = strpos( $content, '-->', $start );
-		if ( $end === false ) {
+		if ( false === $end ) {
 			break;
 		}
 		$offset  = $end;
 		$comment = substr( $content, $start + 8, $end - $start - 8 );
 		if ( preg_match( '/^(?:dobra-blocks|custom)\/(accordion|tabs|toc)\s/', $comment, $block ) ) {
-			// Only the name: reading all the options of every block would be slow
+			// Only the name: reading all the options of every block would be slow.
 			if ( preg_match( '/"currentTheme":("(?:[^"\\\\]|\\\\.)*")/', $comment, $theme ) ) {
 				$name = json_decode( $theme[1] );
-				if ( is_string( $name ) && $name !== '' ) {
+				if ( is_string( $name ) && '' !== $name ) {
 					$found['names'][ $block[1] ][ $name ] = true;
 				}
 			}
 		} elseif ( preg_match( '/^(accordion|tabs)\s/', $comment, $block ) ) {
-			// WordPress's own, with a theme of ours
+			// WordPress's own, with a theme of ours.
 			$name = preg_match( '/"dobraTheme":("(?:[^"\\\\]|\\\\.)*")/', $comment, $theme ) ? json_decode( $theme[1] ) : '';
-			if ( is_string( $name ) && $name !== '' ) {
+			if ( is_string( $name ) && '' !== $name ) {
 				$found['names'][ $block[1] ][ $name ] = true;
 			}
 		} elseif ( preg_match( '/^block\s.*"ref":(\d+)/', $comment, $pattern ) ) {
@@ -86,9 +90,10 @@ function scan_site() {
 				'title' => $row->post_title,
 			);
 		}
-	} while ( count( $rows ) === 200 );
+		$found = count( $rows );
+	} while ( 200 === $found );
 
-	// A page also shows what its patterns have, and patterns can be inside patterns
+	// A page also shows what its patterns have, and patterns can be inside patterns.
 	foreach ( $places as $id => $place ) {
 		$queue = array_keys( $place['patterns'] );
 		$seen  = array();
@@ -140,7 +145,7 @@ function get_usage( $block_type, $places = null ) {
 				'pages'  => array(),
 				'shared' => 0,
 			);
-			if ( $place['type'] === 'widget' || in_array( $place['type'], SHARED_POST_TYPES, true ) ) {
+			if ( 'widget' === $place['type'] || in_array( $place['type'], SHARED_POST_TYPES, true ) ) {
 				++$usage[ $theme ]['shared'];
 			} else {
 				$usage[ $theme ]['pages'][ $id ] = $place['title'];

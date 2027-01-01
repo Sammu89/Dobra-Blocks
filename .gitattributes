@@ -1,0 +1,14 @@
+# The archives GitHub makes have only the plugin, as in the zip of the release
+/* export-ignore
+/dobra-blocks.php -export-ignore
+/uninstall.php -export-ignore
+/LICENSE -export-ignore
+/languages -export-ignore
+/examples -export-ignore
+/images -export-ignore
+/server -export-ignore
+/build -export-ignore
+/blocks -export-ignore
+/readme.txt -export-ignore
+/blocks/**/*.js export-ignore
+/build/** linguist-generated

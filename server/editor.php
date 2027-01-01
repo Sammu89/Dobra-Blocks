@@ -74,7 +74,7 @@ function dobra_blocks_enqueue_editor_assets() {
 	if ( current_user_can( 'manage_options' ) ) {
 		$settings['settingsUrl'] = dobra_blocks_settings_url();
 	}
-	// The screen of the Font Library exists since WordPress 7.0
+	// The screen of the Font Library exists since WordPress 7.0.
 	if ( file_exists( ABSPATH . 'wp-admin/font-library.php' ) && current_user_can( 'edit_theme_options' ) ) {
 		$settings['fontsUrl'] = admin_url( 'font-library.php' );
 	}
@@ -85,7 +85,7 @@ function dobra_blocks_enqueue_editor_assets() {
 	);
 	wp_enqueue_style( 'dobra-blocks-editor' );
 
-	// Heavy, and drawing the blocks cannot wait for it: loaded with the page only when used
+	// Heavy, and drawing the blocks cannot wait for it: loaded with the page only when used.
 	if ( dobra_blocks_uses_lucide() ) {
 		wp_enqueue_script( 'dobra-blocks-lucide', $lucide_url, array(), null, true ); // phpcs:ignore WordPress.WP.EnqueuedResourceParameters.MissingVersion -- in the address
 	}

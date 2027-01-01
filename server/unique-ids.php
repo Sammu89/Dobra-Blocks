@@ -21,7 +21,7 @@ if ( ! defined( 'ABSPATH' ) ) {
  * @return string
  */
 function dobra_blocks_make_ids_unique( $content ) {
-	// Which article of the page has each id: a list of whole articles can repeat a pattern too
+	// Which article of the page has each id: a list of whole articles can repeat a pattern too.
 	static $owners = array();
 
 	if ( ! preg_match_all( '/\sdata-(accordion|tab|toc)-id="([^"]+)"/', $content, $blocks, PREG_SET_ORDER ) ) {
@@ -36,7 +36,7 @@ function dobra_blocks_make_ids_unique( $content ) {
 	$names   = array();
 	$count   = array();
 	foreach ( $blocks as list( , $type, $id ) ) {
-		$key           = "{$type} {$id}";
+		$key            = "{$type} {$id}";
 		$owners[ $key ] = $owners[ $key ] ?? $article;
 		$count[ $key ]  = ( $count[ $key ] ?? 0 ) + 1;
 		if ( $count[ $key ] > 1 || $owners[ $key ] !== $article ) {
@@ -49,7 +49,7 @@ function dobra_blocks_make_ids_unique( $content ) {
 		return $content;
 	}
 
-	// Each attribute appears once in each block: its second time is in the second one
+	// Each attribute appears once in each block: its second time is in the second one.
 	$seen = array();
 	return (string) preg_replace_callback(
 		'/(\s(?:id|aria-controls|aria-labelledby|data-(?:accordion|tab|toc)-id)=")([^"]+)"/',
@@ -65,5 +65,5 @@ function dobra_blocks_make_ids_unique( $content ) {
 		$content
 	);
 }
-// After the table of contents, which finds accordions and tabs by the ids of the editor
+// After the table of contents, which finds accordions and tabs by the ids of the editor.
 add_filter( 'the_content', 'dobra_blocks_make_ids_unique', 110 );

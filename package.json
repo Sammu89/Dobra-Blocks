@@ -27,7 +27,7 @@
   },
   "scripts": {
     "schema:build": "node tools/build.js && node tools/build-translations.js",
-    "make:pot": "wp i18n make-pot . languages/dobra-blocks.pot --slug=dobra-blocks --domain=dobra-blocks --exclude=build,dist,source-maps,tools,reports,docs,node_modules",
+    "make:pot": "wp i18n make-pot . languages/dobra-blocks.pot --slug=dobra-blocks --domain=dobra-blocks --exclude=build,dist,source-maps,tools,reports,docs,node_modules,vendor",
     "check:options": "node tools/check-options.js",
     "check:names": "eslint --no-eslintrc --no-inline-config -c tools/names.eslintrc.json blocks shared native",
     "prebuild": "node tools/build-readme.mjs && npm run schema:build && npm run check:names",

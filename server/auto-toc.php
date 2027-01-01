@@ -32,7 +32,7 @@ function dobra_blocks_clean_auto_toc( $value ) {
 		'min_headings' => min( 10, max( 1, (int) ( $value['min_headings'] ?? 3 ) ) ),
 		'position'     => in_array( $position, array( 'top', 'paragraph' ), true ) ? $position : 'heading',
 		'theme'        => sanitize_text_field( (string) ( $value['theme'] ?? '' ) ),
-		// Any text on one line, "<" included: it is escaped where it is printed
+		// Any text on one line, "<" included: it is escaped where it is printed.
 		'title'        => trim( (string) preg_replace( '/[\x00-\x20\x7F]+/', ' ', wp_check_invalid_utf8( (string) ( $value['title'] ?? '' ) ) ) ),
 		'collapsed'    => ! empty( $value['collapsed'] ),
 	);
@@ -55,7 +55,7 @@ function dobra_blocks_get_auto_toc() {
 function dobra_blocks_get_auto_toc_types() {
 	$types = array();
 	foreach ( get_post_types( array( 'public' => true ), 'objects' ) as $type ) {
-		if ( $type->name !== 'attachment' && post_type_supports( $type->name, 'editor' ) ) {
+		if ( 'attachment' !== $type->name && post_type_supports( $type->name, 'editor' ) ) {
 			$types[ $type->name ] = $type->labels->name;
 		}
 	}
@@ -75,7 +75,7 @@ add_action( 'admin_init', 'dobra_blocks_register_auto_toc_setting' );
  */
 function dobra_blocks_render_auto_toc_settings() {
 	$settings = dobra_blocks_get_auto_toc();
-	// Its current name, if it was renamed or replaced
+	// Its current name, if it was renamed or replaced.
 	$settings['theme'] = \DobraBlocks\ThemeStorage\resolve_theme( 'toc', $settings['theme'] )['name'] ?? '';
 
 	$positions = array(
@@ -173,7 +173,7 @@ function dobra_blocks_register_no_toc_meta() {
 		);
 	}
 }
-// After the post types of the theme and other plugins
+// After the post types of the theme and other plugins.
 add_action( 'init', 'dobra_blocks_register_no_toc_meta', 100 );
 
 /* ---------- Page ---------- */
@@ -199,7 +199,7 @@ function dobra_blocks_wants_auto_toc() {
  */
 function dobra_blocks_get_auto_toc_html() {
 	static $html = null;
-	if ( $html !== null ) {
+	if ( null !== $html ) {
 		return $html;
 	}
 	$settings = dobra_blocks_get_auto_toc();
@@ -208,11 +208,11 @@ function dobra_blocks_get_auto_toc_html() {
 		$html = '';
 		return $html;
 	}
-	$title = $settings['title'] === '' ? __( 'Table of Contents', 'dobra-blocks' ) : $settings['title'];
+	$title = '' === $settings['title'] ? __( 'Table of Contents', 'dobra-blocks' ) : $settings['title'];
 	$saved = str_replace( $sample['attrs']['tocId'], 'auto', $sample['innerContent'][0] );
 	$tags  = new WP_HTML_Tag_Processor( $saved );
 	$tags->next_tag( array( 'class_name' => 'dobra-toc' ) );
-	if ( $settings['theme'] !== '' ) {
+	if ( '' !== $settings['theme'] ) {
 		$tags->add_class( 'dobra-toc-theme-' . dobra_blocks_theme_slug( $settings['theme'] ) );
 	}
 	if ( $settings['collapsed'] ) {
@@ -269,7 +269,7 @@ function dobra_blocks_add_auto_toc( $content ) {
 	if ( ! $root->next_tag( array( 'class_name' => 'dobra-toc' ) ) ) {
 		return $content;
 	}
-	// The theme can leave some levels out
+	// The theme can leave some levels out.
 	list( , $headings ) = dobra_blocks_name_headings( $content );
 	$headings           = dobra_blocks_add_other_headings( $headings, $parts );
 	if ( count( dobra_blocks_get_toc_entries( $root, $headings ) ) < $settings['min_headings'] ) {
@@ -278,7 +278,7 @@ function dobra_blocks_add_auto_toc( $content ) {
 	$place = dobra_blocks_find_toc_place( $content, $settings['position'] );
 	return substr( $content, 0, $place ) . $html . substr( $content, $place );
 }
-// Just before dobra_blocks_complete_toc() writes the list
+// Just before dobra_blocks_complete_toc() writes the list.
 add_filter( 'the_content', 'dobra_blocks_add_auto_toc', 99 );
 
 /**
@@ -290,7 +290,7 @@ add_filter( 'the_content', 'dobra_blocks_add_auto_toc', 99 );
  * @return int
  */
 function dobra_blocks_find_toc_place( $content, $position ) {
-	if ( $position === 'top' ) {
+	if ( 'top' === $position ) {
 		return 0;
 	}
 	$void = array( 'area', 'base', 'br', 'col', 'embed', 'hr', 'img', 'input', 'link', 'meta', 'source', 'track', 'wbr' );
@@ -303,19 +303,19 @@ function dobra_blocks_find_toc_place( $content, $position ) {
 			continue;
 		}
 		$name = strtolower( $tag[3][0] );
-		if ( $tag[2][0] === '/' ) {
+		if ( '/' === $tag[2][0] ) {
 			$depth = max( 0, $depth - 1 );
-			if ( $depth === 0 && $name === 'p' && $position === 'paragraph' ) {
+			if ( 0 === $depth && 'p' === $name && 'paragraph' === $position ) {
 				return $tag[0][1] + strlen( $tag[0][0] );
 			}
 			continue;
 		}
-		if ( $depth === 0 ) {
+		if ( 0 === $depth ) {
 			$part = $tag[0][1];
 		}
-		if ( $heading === null && preg_match( '/^h[1-6]$/', $name ) ) {
+		if ( null === $heading && preg_match( '/^h[1-6]$/', $name ) ) {
 			$heading = $part;
-			if ( $position === 'heading' ) {
+			if ( 'heading' === $position ) {
 				break;
 			}
 		}

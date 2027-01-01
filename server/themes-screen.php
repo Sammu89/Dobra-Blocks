@@ -65,7 +65,7 @@ function dobra_blocks_enqueue_themes_screen() {
 			array(
 				'edition'      => DOBRA_BLOCKS_EDITION,
 				'previewUrl'   => add_query_arg( 'dobra_blocks_preview', wp_create_nonce( 'dobra_blocks_preview' ), home_url( '/' ) ),
-				// Empty without permission to send statistics
+				// Empty without permission to send statistics.
 				'reportErrors' => Dobra_Blocks_Usage_Statistics::is_allowed() ? DOBRA_BLOCKS_VERSION : '',
 			)
 		) . ';',
@@ -106,7 +106,7 @@ function dobra_blocks_show_preview() {
 	$block_type = isset( $_GET['block'] ) ? sanitize_key( $_GET['block'] ) : '';
 	$theme      = isset( $_GET['theme'] ) ? sanitize_text_field( wp_unslash( $_GET['theme'] ) ) : '';
 	// phpcs:enable
-	// Pages use the language of the site, and this one belongs to the themes screen
+	// Pages use the language of the site, and this one belongs to the themes screen.
 	switch_to_user_locale( get_current_user_id() );
 	$sample = dobra_blocks_get_example_samples()[ $block_type ] ?? '';
 	if ( ! current_user_can( 'edit_others_posts' ) || ! wp_verify_nonce( $nonce, 'dobra_blocks_preview' ) || ! $sample ) {
@@ -118,11 +118,11 @@ function dobra_blocks_show_preview() {
 		$sample = dobra_blocks_convert_content( $sample )['content'];
 	}
 	foreach ( parse_blocks( $sample ) as $block ) {
-		if ( $block['blockName'] === "core/{$block_type}" ) {
+		if ( "core/{$block_type}" === $block['blockName'] ) {
 			$block['attrs']['dobraTheme'] = $theme;
-		} elseif ( $theme !== '' && $block['blockName'] === "dobra-blocks/{$block_type}" ) {
+		} elseif ( '' !== $theme && "dobra-blocks/{$block_type}" === $block['blockName'] ) {
 			$block['attrs']['currentTheme'] = $theme;
-			// The class the block has when it is saved with the theme
+			// The class the block has when it is saved with the theme.
 			$class                    = "dobra-{$block_type}-theme-" . dobra_blocks_theme_slug( $theme );
 			$block['innerContent'][0] = preg_replace( '/class="/', "class=\"{$class} ", $block['innerContent'][0], 1 );
 		}

@@ -27,7 +27,7 @@ function dobra_blocks_get_bundled_translation( $locale, $extension ) {
 		'nl' => 'nl_NL',
 		'pt' => 'pt_PT',
 	);
-	if ( $locale !== 'pt_BR' ) {
+	if ( 'pt_BR' !== $locale ) {
 		$locale = $main[ strtok( $locale, '_' ) ] ?? $locale;
 	}
 	$file = DOBRA_BLOCKS_PLUGIN_DIR . "languages/dobra-blocks-{$locale}.{$extension}";
@@ -44,7 +44,7 @@ function dobra_blocks_get_bundled_translation( $locale, $extension ) {
  * @return string
  */
 function dobra_blocks_translation_file( $file, $domain ) {
-	if ( $domain !== 'dobra-blocks' || is_readable( $file ) ) {
+	if ( 'dobra-blocks' !== $domain || is_readable( $file ) ) {
 		return $file;
 	}
 	$locale  = substr( basename( $file, '.mo' ), strlen( 'dobra-blocks-' ) );
@@ -77,7 +77,7 @@ add_action( 'change_locale', 'dobra_blocks_load_textdomain' );
  * @return string|false
  */
 function dobra_blocks_script_translation_file( $file, $handle, $domain ) {
-	if ( $domain !== 'dobra-blocks' || ( $file && is_readable( $file ) ) ) {
+	if ( 'dobra-blocks' !== $domain || ( $file && is_readable( $file ) ) ) {
 		return $file;
 	}
 	$bundled = dobra_blocks_get_bundled_translation( determine_locale(), 'json' );
@@ -96,7 +96,7 @@ add_filter( 'load_script_translation_file', 'dobra_blocks_script_translation_fil
  * @return string
  */
 function dobra_blocks_translate_markup( $block_type, $content ) {
-	if ( $block_type === 'tabs' ) {
+	if ( 'tabs' === $block_type ) {
 		return str_replace(
 			array( 'aria-label="Scroll left"', 'aria-label="Scroll right"' ),
 			array(
@@ -106,7 +106,7 @@ function dobra_blocks_translate_markup( $block_type, $content ) {
 			$content
 		);
 	}
-	if ( $block_type !== 'toc' ) {
+	if ( 'toc' !== $block_type ) {
 		return $content;
 	}
 	$html = new WP_HTML_Tag_Processor( $content );

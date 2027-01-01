@@ -17,11 +17,11 @@ if ( ! defined( 'ABSPATH' ) ) {
 /**
  * A block, in the form parse_blocks() gives
  *
- * @param string  $name  Block name.
- * @param array   $attrs Attributes; the empty ones are left out.
- * @param array   $inner Blocks inside.
- * @param string  $open  HTML before them.
- * @param string  $close HTML after them.
+ * @param string $name  Block name.
+ * @param array  $attrs Attributes; the empty ones are left out.
+ * @param array  $inner Blocks inside.
+ * @param string $open  HTML before them.
+ * @param string $close HTML after them.
  * @return array
  */
 function dobra_blocks_make_block( $name, $attrs, $inner, $open, $close ) {
@@ -33,7 +33,7 @@ function dobra_blocks_make_block( $name, $attrs, $inner, $open, $close ) {
 		$content[] = null;
 	}
 	$content[] = $close;
-	// WordPress reads the name from the attribute too: without it, its tabs do not find their panels
+	// WordPress reads the name from the attribute too: without it, its tabs do not find their panels.
 	$html            = new WP_HTML_Tag_Processor( $open );
 	$attrs['anchor'] = $html->next_tag() ? $html->get_attribute( 'id' ) : null;
 	return array(
@@ -41,7 +41,7 @@ function dobra_blocks_make_block( $name, $attrs, $inner, $open, $close ) {
 		'attrs'        => array_filter(
 			$attrs,
 			function ( $value ) {
-				return $value !== null && $value !== '' && $value !== false && $value !== array();
+				return null !== $value && '' !== $value && false !== $value && array() !== $value;
 			}
 		),
 		'innerBlocks'  => $inner,
@@ -60,7 +60,7 @@ function dobra_blocks_make_block( $name, $attrs, $inner, $open, $close ) {
 function dobra_blocks_convert_options( $block_type, $attrs ) {
 	$custom  = is_array( $attrs['customizations'] ?? null ) ? $attrs['customizations'] : array();
 	$options = array();
-	// Without a theme, an older block can have its changes only as attributes
+	// Without a theme, an older block can have its changes only as attributes.
 	$has_own = ! empty( $attrs['currentTheme'] ) || $custom;
 	foreach ( dobra_blocks_native_list( 'defaults', $block_type ) as $name => $option ) {
 		if ( $option['themed'] && $has_own ) {
@@ -69,11 +69,11 @@ function dobra_blocks_convert_options( $block_type, $attrs ) {
 			$value = $attrs[ $name ] ?? null;
 			$value = $value === $option['default'] ? null : $value;
 		}
-		if ( $value !== null ) {
+		if ( null !== $value ) {
 			$options[ $name ] = $value;
 		}
 	}
-	// These are in the title, or in the block of WordPress
+	// These are in the title, or in the block of WordPress.
 	unset( $options['badge'], $options['subtitle'] );
 	return $options;
 }
@@ -123,7 +123,7 @@ function dobra_blocks_read_title( $block, $name, $class_name ) {
 function dobra_blocks_read_accordion_name( $block ) {
 	$html = new WP_HTML_Tag_Processor( $block['innerHTML'] );
 	$id   = $html->next_tag( array( 'class_name' => 'dobra-accordion' ) ) ? $html->get_attribute( 'id' ) : null;
-	return is_string( $id ) && $id !== '' ? $id : (string) ( $block['attrs']['accordionId'] ?? '' );
+	return is_string( $id ) && '' !== $id ? $id : (string) ( $block['attrs']['accordionId'] ?? '' );
 }
 
 /**
@@ -159,13 +159,13 @@ function dobra_blocks_convert_differences( $block, $base ) {
 	$own   = dobra_blocks_convert_options( 'accordion', $block['attrs'] );
 	$other = dobra_blocks_convert_options( 'accordion', $base['attrs'] );
 	$theme = dobra_blocks_find_theme( 'accordion', $block['attrs']['currentTheme'] ?? '' )['values'] ?? array();
-	// The level of the titles is the same in the whole accordion
+	// The level of the titles is the same in the whole accordion.
 	unset( $own['headingLevel'], $other['headingLevel'] );
 	$result = array();
 	foreach ( $own + $other as $name => $value ) {
 		$clean = $theme[ $name ] ?? dobra_blocks_native_list( 'defaults', 'accordion' )[ $name ]['default'];
 		$value = $own[ $name ] ?? $clean;
-		if ( $value !== ( $other[ $name ] ?? $clean ) ) {
+		if ( ( $other[ $name ] ?? $clean ) !== $value ) {
 			$result[ $name ] = $value;
 		}
 	}
@@ -175,15 +175,15 @@ function dobra_blocks_convert_differences( $block, $base ) {
 /**
  * Several of our accordions as one of WordPress
  *
- * @param array[] $list  Parsed dobra-blocks/accordion, all with the same theme.
- * @param array   $group Attributes of the group they were in.
+ * @param array[] $accordions Parsed dobra-blocks/accordion, all with the same theme.
+ * @param array   $group      Attributes of the group they were in.
  * @return array Parsed block.
  */
-function dobra_blocks_convert_accordions( $list, $group = array() ) {
-	// The look most of them have is the one of the whole; the others keep their differences
-	$looks   = array_map( 'dobra_blocks_get_accordion_look', $list );
+function dobra_blocks_convert_accordions( $accordions, $group = array() ) {
+	// The look most of them have is the one of the whole; the others keep their differences.
+	$looks   = array_map( 'dobra_blocks_get_accordion_look', $accordions );
 	$counts  = array_count_values( $looks );
-	$base    = $list[ array_search( array_search( max( $counts ), $counts, true ), $looks, true ) ];
+	$base    = $accordions[ array_search( array_search( max( $counts ), $counts, true ), $looks, true ) ];
 	$options = dobra_blocks_convert_options( 'accordion', $base['attrs'] );
 	$level   = (int) substr( $options['headingLevel'] ?? 'none', 1 );
 	unset( $options['headingLevel'] );
@@ -192,12 +192,12 @@ function dobra_blocks_convert_accordions( $list, $group = array() ) {
 		$level                   = 3;
 	}
 	$items = array();
-	foreach ( $list as $block ) {
+	foreach ( $accordions as $block ) {
 		$attrs   = $block['attrs'];
 		$is_open = ! empty( $attrs['initiallyOpen'] );
 		$title   = dobra_blocks_read_title( $block, 'title', 'accordion-title-text' );
 		$name    = dobra_blocks_read_accordion_name( $block );
-		$id      = $name === '' ? '' : ' id="' . esc_attr( $name ) . '"';
+		$id      = '' === $name ? '' : ' id="' . esc_attr( $name ) . '"';
 		$items[] = dobra_blocks_make_block(
 			'core/accordion-item',
 			array(
@@ -209,7 +209,7 @@ function dobra_blocks_convert_accordions( $list, $group = array() ) {
 				dobra_blocks_make_block(
 					'core/accordion-heading',
 					array(
-						'level'         => $level === 3 ? null : $level,
+						'level'         => 3 === $level ? null : $level,
 						'dobraSubtitle' => $attrs['subtitle'] ?? '',
 						'dobraBadge'    => $attrs['badge'] ?? '',
 					),
@@ -230,7 +230,7 @@ function dobra_blocks_convert_accordions( $list, $group = array() ) {
 		'core/accordion',
 		$look + array(
 			'autoclose'    => ! empty( $group['oneAtATime'] ),
-			'headingLevel' => $level === 3 ? null : $level,
+			'headingLevel' => 3 === $level ? null : $level,
 		),
 		$items,
 		"<div role=\"group\"{$id}" . dobra_blocks_make_class( array( 'wp-block-accordion', $look['className'] ) ) . '>',
@@ -270,7 +270,7 @@ function dobra_blocks_convert_tabs( $block ) {
 		$attrs    = $tab['attrs'];
 		$title    = $attrs['title'] ?? '';
 		$name     = ( $attrs['linkName'] ?? '' ) !== '' ? $attrs['linkName'] : $attrs['tabId'] ?? '';
-		$id       = $name === '' ? '' : ' id="' . esc_attr( $name ) . '"';
+		$id       = '' === $name ? '' : ' id="' . esc_attr( $name ) . '"';
 		$buttons .= "<button type=\"button\" role=\"tab\">{$title}</button>";
 		$panels[] = dobra_blocks_make_block(
 			'core/tab-panel',
@@ -295,7 +295,7 @@ function dobra_blocks_convert_tabs( $block ) {
 	$align = in_array( $align, array( 'left', 'right' ), true ) ? $align : '';
 	$html  = new WP_HTML_Tag_Processor( $block['innerHTML'] );
 	$id    = $html->next_tag() ? $html->get_attribute( 'id' ) : null;
-	$id    = is_string( $id ) && $id !== '' ? ' id="' . esc_attr( $id ) . '"' : '';
+	$id    = is_string( $id ) && '' !== $id ? ' id="' . esc_attr( $id ) . '"' : '';
 	return dobra_blocks_make_block(
 		'core/tabs',
 		$look + array( 'align' => $align ),
@@ -325,7 +325,7 @@ function dobra_blocks_convert_chunks( $chunks ) {
 			$result[] = dobra_blocks_convert_accordions( $run );
 			$run      = array();
 		}
-		if ( $space !== '' ) {
+		if ( '' !== $space ) {
 			$result[] = $space;
 			$space    = '';
 		}
@@ -340,7 +340,7 @@ function dobra_blocks_convert_chunks( $chunks ) {
 			}
 			continue;
 		}
-		if ( $chunk['blockName'] === 'dobra-blocks/accordion' ) {
+		if ( 'dobra-blocks/accordion' === $chunk['blockName'] ) {
 			if ( $run && dobra_blocks_get_accordion_look( $run[0] ) === dobra_blocks_get_accordion_look( $chunk ) ) {
 				$space = '';
 			} else {
@@ -351,9 +351,9 @@ function dobra_blocks_convert_chunks( $chunks ) {
 		}
 		$finish();
 		$converted = null;
-		if ( $chunk['blockName'] === 'dobra-blocks/accordion-group' ) {
+		if ( 'dobra-blocks/accordion-group' === $chunk['blockName'] ) {
 			$converted = dobra_blocks_convert_group( $chunk );
-		} elseif ( $chunk['blockName'] === 'dobra-blocks/tabs' ) {
+		} elseif ( 'dobra-blocks/tabs' === $chunk['blockName'] ) {
 			$converted = dobra_blocks_convert_tabs( $chunk );
 		}
 		$result[] = $converted ?? dobra_blocks_convert_parent( $chunk );
@@ -372,8 +372,8 @@ function dobra_blocks_convert_parent( $block ) {
 	if ( ! $block['innerBlocks'] || strpos( serialize_block( $block ), '<!-- wp:dobra-blocks/' ) === false ) {
 		return $block;
 	}
-	if ( $block['blockName'] === 'dobra-blocks/accordion-group' ) {
-		// The accordions of a group stay with it; what they have inside does not
+	if ( 'dobra-blocks/accordion-group' === $block['blockName'] ) {
+		// The accordions of a group stay with it; what they have inside does not.
 		$block['innerBlocks'] = array_map( 'dobra_blocks_convert_parent', $block['innerBlocks'] );
 		return $block;
 	}
@@ -415,7 +415,7 @@ function dobra_blocks_convert_inside( $block ) {
 function dobra_blocks_convert_content( $content ) {
 	$chunks = array_map(
 		function ( $block ) {
-			return $block['blockName'] === null ? $block['innerHTML'] : $block;
+			return null === $block['blockName'] ? $block['innerHTML'] : $block;
 		},
 		parse_blocks( $content )
 	);

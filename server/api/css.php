@@ -19,7 +19,7 @@
  * @since 1.0.0
  */
 
-// Exit if accessed directly
+// Exit if accessed directly.
 if ( ! defined( 'ABSPATH' ) ) {
 	exit;
 }
@@ -39,27 +39,27 @@ function dobra_blocks_get_used_themes_on_page() {
 		return array();
 	}
 
-	// Asked for more than once per page. Without our names there is nothing to look for
+	// Asked for more than once per page. Without our names there is nothing to look for.
 	static $found = array();
-	$key = md5( $post->post_content );
+	$key          = md5( $post->post_content );
 	if ( isset( $found[ $key ] ) || strpos( $post->post_content, 'dobra' ) === false ) {
 		return $found[ $key ] ?? array();
 	}
 
-	// Parse blocks from post content
+	// Parse blocks from post content.
 	$blocks = parse_blocks( $post->post_content );
 
-	// Track which themes are used for each block type
+	// Track which themes are used for each block type.
 	$used_themes = array(
 		'accordion' => array(),
 		'tabs'      => array(),
 		'toc'       => array(),
 	);
 
-	// Recursively process blocks and their inner blocks
+	// Recursively process blocks and their inner blocks.
 	$process_blocks = function ( $blocks_array ) use ( &$process_blocks, &$used_themes ) {
 		foreach ( $blocks_array as $block ) {
-			// Check if this is one of our blocks
+			// Check if this is one of our blocks.
 			$block_types_map = array(
 				'dobra-blocks/accordion' => 'accordion',
 				'dobra-blocks/tabs'      => 'tabs',
@@ -69,23 +69,23 @@ function dobra_blocks_get_used_themes_on_page() {
 			if ( DOBRA_BLOCKS_EDITION === 'native' && isset( DOBRA_BLOCKS_NATIVE[ $block['blockName'] ] ) && dobra_blocks_is_enhanced( $block ) ) {
 				$block_type                   = DOBRA_BLOCKS_NATIVE[ $block['blockName'] ];
 				$used_themes[ $block_type ][] = dobra_blocks_get_look( $block )['theme'];
-				// In the head, before an article that classic themes only draw after it
+				// In the head, before an article that classic themes only draw after it.
 				wp_enqueue_style( "dobra-blocks-{$block_type}" );
 			} elseif ( isset( $block_types_map[ $block['blockName'] ] ) ) {
 				$block_type = $block_types_map[ $block['blockName'] ];
 
-				// Check if block has a currentTheme attribute
+				// Check if block has a currentTheme attribute.
 				if ( isset( $block['attrs']['currentTheme'] ) && ! empty( $block['attrs']['currentTheme'] ) ) {
 					$theme_id = $block['attrs']['currentTheme'];
 
-					// Add to used themes if not already present
+					// Add to used themes if not already present.
 					if ( ! in_array( $theme_id, $used_themes[ $block_type ], true ) ) {
 						$used_themes[ $block_type ][] = $theme_id;
 					}
 				}
 			}
 
-			// Process inner blocks recursively
+			// Process inner blocks recursively.
 			if ( ! empty( $block['innerBlocks'] ) ) {
 				$process_blocks( $block['innerBlocks'] );
 			}
@@ -94,7 +94,7 @@ function dobra_blocks_get_used_themes_on_page() {
 
 	$process_blocks( $blocks );
 
-	// Filter out empty arrays
+	// Filter out empty arrays.
 	$found[ $key ] = array_filter( array_map( 'array_unique', $used_themes ) );
 	return $found[ $key ];
 }
@@ -106,7 +106,7 @@ function dobra_blocks_get_used_themes_on_page() {
  */
 function dobra_blocks_load_mappings_data() {
 	static $mappings = null;
-	if ( $mappings === null ) {
+	if ( null === $mappings ) {
 		$mappings = require DOBRA_BLOCKS_PLUGIN_DIR . 'server/css-defaults/css-mappings-generated.php';
 	}
 	return $mappings;
@@ -142,7 +142,7 @@ function dobra_blocks_get_attribute_mapping( $block_type, $attr_name ) {
  */
 function dobra_blocks_compress_box_value( $values, $unit = '' ) {
 	list( $top, $right, $bottom, $left ) = $values;
-	$add_unit = function ( $value ) use ( $unit ) {
+	$add_unit                            = function ( $value ) use ( $unit ) {
 		if ( $unit ) {
 			return "{$value}{$unit}";
 		}
@@ -168,7 +168,7 @@ function dobra_blocks_compress_box_value( $values, $unit = '' ) {
  * @return string Formatted CSS value
  */
 function dobra_blocks_format_shadow_value( $value ) {
-	if ( $value === null ) {
+	if ( null === $value ) {
 		return '0px';
 	}
 	if ( is_string( $value ) ) {
@@ -185,6 +185,12 @@ function dobra_blocks_format_shadow_value( $value ) {
 	return '0px';
 }
 
+/**
+ * CSS unit of a number written as text, such as "1.5rem"
+ *
+ * @param mixed $value Value.
+ * @return string Empty when it is not a number with a unit.
+ */
 function dobra_blocks_get_unit_from_string( $value ) {
 	if ( ! is_string( $value ) ) {
 		return '';
@@ -196,12 +202,19 @@ function dobra_blocks_get_unit_from_string( $value ) {
 	return '';
 }
 
+/**
+ * CSS unit of a value by side or by corner: its own, or the one of its first side that has one
+ *
+ * @param mixed  $value    Value.
+ * @param string $fallback Unit when none is found.
+ * @return string
+ */
 function dobra_blocks_infer_box_unit( $value, $fallback = '' ) {
 	if ( ! is_array( $value ) ) {
 		return $fallback;
 	}
 
-	if ( array_key_exists( 'unit', $value ) && $value['unit'] !== null && $value['unit'] !== '' ) {
+	if ( array_key_exists( 'unit', $value ) && null !== $value['unit'] && '' !== $value['unit'] ) {
 		return $value['unit'];
 	}
 
@@ -217,18 +230,18 @@ function dobra_blocks_infer_box_unit( $value, $fallback = '' ) {
 		$candidate = $value[ $key ];
 		if ( is_string( $candidate ) ) {
 			$unit = dobra_blocks_get_unit_from_string( $candidate );
-			if ( $unit !== '' ) {
+			if ( '' !== $unit ) {
 				return $unit;
 			}
 			continue;
 		}
 		if ( is_array( $candidate ) ) {
-			if ( array_key_exists( 'unit', $candidate ) && $candidate['unit'] !== null && $candidate['unit'] !== '' ) {
+			if ( array_key_exists( 'unit', $candidate ) && null !== $candidate['unit'] && '' !== $candidate['unit'] ) {
 				return $candidate['unit'];
 			}
 			if ( array_key_exists( 'value', $candidate ) && is_string( $candidate['value'] ) ) {
 				$unit = dobra_blocks_get_unit_from_string( $candidate['value'] );
-				if ( $unit !== '' ) {
+				if ( '' !== $unit ) {
 					return $unit;
 				}
 			}
@@ -289,7 +302,7 @@ function dobra_blocks_build_box_shadow( $shadows ) {
  * @return string|null Formatted CSS value or null if not mappable
  */
 function dobra_blocks_format_css_value( $value, $mapping ) {
-	if ( $value === null ) {
+	if ( null === $value ) {
 		return null;
 	}
 
@@ -301,12 +314,12 @@ function dobra_blocks_format_css_value( $value, $mapping ) {
 		return $mapping['valueMap'][ $key ] ?? null;
 	}
 
-	// Handle numeric objects that carry their own unit (e.g., { value, unit })
-	if ( is_array( $value ) && array_key_exists( 'value', $value ) && ! is_array( $value['value'] ) && $value['value'] !== null ) {
+	// Handle numeric objects that carry their own unit (e.g., { value, unit }).
+	if ( is_array( $value ) && array_key_exists( 'value', $value ) && ! is_array( $value['value'] ) && null !== $value['value'] ) {
 		if ( ! is_numeric( $value['value'] ) ) {
 			return $value['value'];
 		}
-		if ( array_key_exists( 'unit', $value ) && $value['unit'] !== null ) {
+		if ( array_key_exists( 'unit', $value ) && null !== $value['unit'] ) {
 			$value_unit = $value['unit'];
 		} else {
 			$value_unit = $unit ?? '';
@@ -314,21 +327,21 @@ function dobra_blocks_format_css_value( $value, $mapping ) {
 		return "{$value['value']}{$value_unit}";
 	}
 
-	// Handle object types (border radius, padding, colors, styles)
-	if ( $type === 'object' && is_array( $value ) ) {
-		// Handle responsive objects (tablet/mobile keys) - use base value if nested
+	// Handle object types (border radius, padding, colors, styles).
+	if ( 'object' === $type && is_array( $value ) ) {
+		// Handle responsive objects (tablet/mobile keys) - use base value if nested.
 		if ( ( array_key_exists( 'tablet', $value ) || array_key_exists( 'mobile', $value ) ) && isset( $value['value'] ) && is_array( $value['value'] ) ) {
 			return dobra_blocks_format_css_value( $value['value'], $mapping );
 		}
 
-		// Border radius format: topLeft topRight bottomRight bottomLeft
+		// Border radius format: topLeft topRight bottomRight bottomLeft.
 		if ( isset( $value['topLeft'] ) ) {
 			$radius_unit = dobra_blocks_infer_box_unit( $value, $mapping['defaultUnit'] ?? ( $mapping['unit'] ?? 'px' ) );
 			$values      = array( $value['topLeft'], $value['topRight'], $value['bottomRight'], $value['bottomLeft'] );
 			return dobra_blocks_compress_box_value( $values, $radius_unit );
 		}
 
-		// Directional properties (border-width, border-color, border-style, padding, margin)
+		// Directional properties (border-width, border-color, border-style, padding, margin).
 		if ( isset( $value['top'] ) || isset( $value['right'] ) || isset( $value['bottom'] ) || isset( $value['left'] ) ) {
 			$get_val = function ( $side ) use ( $value ) {
 				if ( isset( $value[ $side ] ) && is_array( $value[ $side ] ) && array_key_exists( 'value', $value[ $side ] ) ) {
@@ -341,7 +354,7 @@ function dobra_blocks_format_css_value( $value, $mapping ) {
 
 			$first_value = null;
 			foreach ( $values as $candidate ) {
-				if ( $candidate !== '' && $candidate !== null ) {
+				if ( '' !== $candidate && null !== $candidate ) {
 					$first_value = $candidate;
 					break;
 				}
@@ -358,12 +371,12 @@ function dobra_blocks_format_css_value( $value, $mapping ) {
 		return wp_json_encode( $value );
 	}
 
-	// Handle lists (box-shadow layers)
-	if ( is_array( $value ) && ( $type === 'array' || isset( $value[0] ) || empty( $value ) ) ) {
+	// Handle lists (box-shadow layers).
+	if ( is_array( $value ) && ( 'array' === $type || isset( $value[0] ) || empty( $value ) ) ) {
 		return dobra_blocks_build_box_shadow( $value );
 	}
 
-	// Handle numeric values with units
+	// Handle numeric values with units.
 	if ( $unit && is_numeric( $value ) ) {
 		return "{$value}{$unit}";
 	}
@@ -385,7 +398,7 @@ function dobra_blocks_format_css_value( $value, $mapping ) {
  */
 function dobra_blocks_get_css_variables( $block_type, $attr_name, $value ) {
 	$mapping = dobra_blocks_get_attribute_mapping( $block_type, $attr_name );
-	if ( $value === null || $value === '' || $mapping === null ) {
+	if ( null === $value || '' === $value || null === $mapping ) {
 		return array();
 	}
 
@@ -393,7 +406,7 @@ function dobra_blocks_get_css_variables( $block_type, $attr_name, $value ) {
 	$vars = array();
 	$add  = function ( $device_value, $suffix ) use ( &$vars, $name, $mapping ) {
 		$formatted = dobra_blocks_format_css_value( $device_value, $mapping );
-		if ( $formatted !== null ) {
+		if ( null !== $formatted ) {
 			$vars[ $name . $suffix ] = $formatted;
 		}
 		return $formatted;
@@ -405,7 +418,7 @@ function dobra_blocks_get_css_variables( $block_type, $attr_name, $value ) {
 		$base = $add( array_key_exists( 'value', $value ) ? $value['value'] : $value, '' );
 		if ( $has_tablet ) {
 			$add( $value['tablet'], '-tablet' );
-		} elseif ( $base !== null ) {
+		} elseif ( null !== $base ) {
 			$vars[ $name . '-tablet' ] = $base;
 		}
 		if ( $has_mobile ) {
@@ -413,11 +426,11 @@ function dobra_blocks_get_css_variables( $block_type, $attr_name, $value ) {
 		}
 	} else {
 		$formatted = dobra_blocks_format_css_value( $value, $mapping );
-		if ( $formatted === null ) {
+		if ( null === $formatted ) {
 			return array();
 		}
 		$add( $value, '' );
-		// Every device variable has its own default, so a single value must set all of them
+		// Every device variable has its own default, so a single value must set all of them.
 		if ( ! empty( $mapping['responsive'] ) ) {
 			$vars[ $name . '-tablet' ] = $formatted;
 			$vars[ $name . '-mobile' ] = $formatted;
@@ -446,7 +459,7 @@ function dobra_blocks_generate_theme_css_rules( $block_type, $theme_id, $values 
 
 	$safe_theme_id = dobra_blocks_theme_slug( $theme_id );
 
-	// Generate CSS class selector
+	// Generate CSS class selector.
 	$css = ".dobra-{$block_type}-theme-{$safe_theme_id} {\n";
 
 	foreach ( $values as $attr_name => $value ) {
@@ -472,7 +485,7 @@ function dobra_blocks_theme_slug( $name ) {
 	$name = preg_replace_callback(
 		'/[^\x00-\x7F]/u',
 		function ( $char ) {
-			// Code point from UTF-8 bytes (mbstring is optional in WordPress)
+			// Code point from UTF-8 bytes (mbstring is optional in WordPress).
 			$bytes = array_values( unpack( 'C*', $char[0] ) );
 			$code  = $bytes[0] & ( 0xFF >> ( count( $bytes ) + 1 ) );
 			foreach ( array_slice( $bytes, 1 ) as $byte ) {
@@ -503,9 +516,9 @@ function dobra_blocks_css_safe( $value ) {
  * @return array|null
  */
 function dobra_blocks_find_theme( $block_type, $theme_id ) {
-	// Every block of a page asks several times
+	// Every block of a page asks several times.
 	static $themes = array();
-	$key = get_current_blog_id() . " {$block_type} {$theme_id}";
+	$key           = get_current_blog_id() . " {$block_type} {$theme_id}";
 	if ( ! array_key_exists( $key, $themes ) ) {
 		$themes[ $key ] = \DobraBlocks\ThemeStorage\resolve_theme( $block_type, $theme_id );
 	}
@@ -543,7 +556,7 @@ function dobra_blocks_get_block_theme( $block_type, $attributes ) {
  */
 function dobra_blocks_apply_theme_behaviors( $block_type, $attributes, $content ) {
 	static $behaviors = null;
-	if ( $behaviors === null ) {
+	if ( null === $behaviors ) {
 		$behaviors = require DOBRA_BLOCKS_PLUGIN_DIR . 'server/css-defaults/behaviors-generated.php';
 	}
 
@@ -580,7 +593,7 @@ function dobra_blocks_apply_theme_behaviors( $block_type, $attributes, $content 
 	}
 	if ( $numbering ) {
 		$html->set_attribute( 'style', $style );
-		// The list repeats its numbering styles
+		// The list repeats its numbering styles.
 		if ( $html->next_tag( array( 'class_name' => 'toc-list' ) ) ) {
 			foreach ( $numbering as $data => $value ) {
 				$html->set_attribute( $data, $value );
@@ -652,8 +665,8 @@ function dobra_blocks_enqueue_theme_css() {
 	}
 
 	$css = dobra_blocks_flush_theme_queue();
-	if ( $css !== '' ) {
-		// A name of its own: other plugins and themes remove the styles of WordPress
+	if ( '' !== $css ) {
+		// A name of its own: other plugins and themes remove the styles of WordPress.
 		wp_register_style( 'dobra-blocks-theme-styles', false, array(), DOBRA_BLOCKS_VERSION );
 		wp_enqueue_style( 'dobra-blocks-theme-styles' );
 		wp_add_inline_style( 'dobra-blocks-theme-styles', $css );
@@ -666,7 +679,7 @@ add_action( 'wp_enqueue_scripts', 'dobra_blocks_enqueue_theme_css', 20 );
  */
 function dobra_blocks_print_late_theme_css() {
 	$css = dobra_blocks_flush_theme_queue();
-	if ( $css !== '' ) {
+	if ( '' !== $css ) {
 		echo "<style id=\"dobra-blocks-late-themes\">\n" . $css . "</style>\n"; // phpcs:ignore WordPress.Security.EscapeOutput -- values pass dobra_blocks_css_safe().
 	}
 }

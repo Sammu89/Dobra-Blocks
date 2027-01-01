@@ -13,10 +13,10 @@
 namespace DobraBlocks\ThemeStorage;
 
 if ( ! defined( 'ABSPATH' ) ) {
-	exit; // Exit if accessed directly
+	exit; // Exit if accessed directly.
 }
 
-// Fonts every device has, or something close to them
+// Fonts every device has, or something close to them.
 const COMMON_FONTS = array( 'inherit', 'serif', 'sans-serif', 'monospace', 'system-ui', '-apple-system', 'arial', 'helvetica', 'georgia', 'palatino linotype', 'palatino', 'times new roman', 'courier new', 'verdana', 'trebuchet ms', 'tahoma' );
 
 /**
@@ -54,14 +54,14 @@ function import_theme( $file ) {
 		}
 	}
 
-	// A photo stays on the site it came from. Patches of colour keep the text readable without it
+	// A photo stays on the site it came from. Patches of colour keep the text readable without it.
 	if ( ( $values['backdrop'] ?? '' ) === 'photo' && ! isset( $values['backdropImage'] ) ) {
 		$values['backdrop'] = 'patches';
 	}
 
 	$theme = create_block_theme( $block_type, $name, $values );
-	for ( $number = 2; is_wp_error( $theme ) && $number < 50; $number++ ) {
-		if ( ! in_array( $theme->get_error_code(), array( 'duplicate_theme', 'name_in_posts' ), true ) ) {
+	for ( $number = 2; $number < 50; $number++ ) {
+		if ( ! is_wp_error( $theme ) || ! in_array( $theme->get_error_code(), array( 'duplicate_theme', 'name_in_posts' ), true ) ) {
 			break;
 		}
 		$theme = create_block_theme( $block_type, mb_substr( $name, 0, 46 ) . " {$number}", $values );
@@ -90,7 +90,7 @@ function is_valid_value( $value, $option ) {
 		return is_valid_icon( $value );
 	}
 	if ( is_array( $value ) ) {
-		$is_list = $value === array_values( $value );
+		$is_list = array_values( $value ) === $value;
 		return in_array( $is_list ? 'array' : 'object', $types, true ) && is_valid_list( $value, $option );
 	}
 	if ( is_bool( $value ) ) {

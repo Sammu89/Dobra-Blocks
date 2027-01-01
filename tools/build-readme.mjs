@@ -43,6 +43,8 @@ for ( const locale of Object.keys( LANGUAGES ) ) {
 
 // GitHub: the same texts, plus what is in github.json. The plugin is installed from the zip, the
 // versions are a table, and each question opens with a click. The pictures are in docs/images.
+// hub2wp only lists the plugins that have "Stable tag" in README.md
+const stable = `Stable tag: ${ read( 'dobra-blocks.php' ).match( /^ \* Version: +(.+)$/m )[ 1 ] }`;
 const github = JSON.parse( read( 'readme', 'github.json' ) );
 const at = ( line ) => english.indexOf( line );
 const row = ( cells ) => `| ${ cells.join( ' | ' ) } |`;
@@ -79,6 +81,7 @@ function githubBody( locale ) {
 		'',
 		[ badge( 'WordPress', '6.2+' ), badge( 'PHP', '7.4+' ), badge( 'License', 'GPL v2+' ) ].join( ' ' ),
 		'',
+		...( locale === 'en' ? [ `<sub>${ stable }</sub>`, '' ] : [] ),
 		`**${ texts[ 0 ] }**`,
 		'',
 		`### ⬇ ${ download }`,

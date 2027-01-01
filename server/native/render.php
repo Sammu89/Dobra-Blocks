@@ -38,18 +38,18 @@ function dobra_blocks_drop_hidden_tabs( $block ) {
 	}
 
 	foreach ( $block['innerBlocks'] as &$part ) {
-		if ( $part['blockName'] === 'core/tab-panels' ) {
-			$part['innerBlocks'] = array_values( array_diff_key( $part['innerBlocks'], array_flip( $hidden ) ) );
-			$index               = -1;
+		if ( 'core/tab-panels' === $part['blockName'] ) {
+			$part['innerBlocks']  = array_values( array_diff_key( $part['innerBlocks'], array_flip( $hidden ) ) );
+			$index                = -1;
 			$part['innerContent'] = array_values(
 				array_filter(
 					$part['innerContent'],
 					function ( $chunk ) use ( &$index, $hidden ) {
-						return $chunk !== null || ! in_array( ++$index, $hidden, true );
+						return null !== $chunk || ! in_array( ++$index, $hidden, true );
 					}
 				)
 			);
-		} elseif ( $part['blockName'] === 'core/tab-list' ) {
+		} elseif ( 'core/tab-list' === $part['blockName'] ) {
 			$index                = -1;
 			$part['innerHTML']    = preg_replace_callback(
 				'/<button\b.*?<\/button>/s',
@@ -63,8 +63,8 @@ function dobra_blocks_drop_hidden_tabs( $block ) {
 	}
 	unset( $part );
 
-	$active  = $block['attrs']['activeTabIndex'] ?? 0;
-	$earlier = array_filter(
+	$active                           = $block['attrs']['activeTabIndex'] ?? 0;
+	$earlier                          = array_filter(
 		$hidden,
 		function ( $index ) use ( $active ) {
 			return $index < $active;
@@ -127,7 +127,7 @@ function dobra_blocks_remove_native_style( $html, $properties ) {
 	}
 	$pattern = '/^\s*(?:' . implode( '|', $properties ) . ')/';
 	$kept    = array_filter(
-		// Not at the semicolons of an address
+		// Not at the semicolons of an address.
 		preg_split( '/;(?![^(]*\))/', $style ),
 		function ( $declaration ) use ( $pattern ) {
 			return trim( $declaration ) !== '' && ! preg_match( $pattern, $declaration );
@@ -152,7 +152,7 @@ function dobra_blocks_get_custom_style( $block_type, $custom ) {
 	foreach ( $custom as $name => $value ) {
 		$vars += dobra_blocks_get_css_variables( $block_type, $name, $value );
 	}
-	$width = $custom[ $block_type === 'tabs' ? 'tabsWidth' : 'accordionWidth' ] ?? null;
+	$width = $custom[ 'tabs' === $block_type ? 'tabsWidth' : 'accordionWidth' ] ?? null;
 	$vars += dobra_blocks_get_width_variables( "--{$block_type}-width", $width ) + dobra_blocks_get_width_ratio( $width );
 	$css   = '';
 	foreach ( $vars as $name => $value ) {
@@ -170,12 +170,16 @@ function dobra_blocks_get_custom_style( $block_type, $custom ) {
  */
 function dobra_blocks_get_width_variables( $name, $width ) {
 	$vars = array();
-	foreach ( array( 'value' => '', 'tablet' => '-tablet', 'mobile' => '-mobile' ) as $screen => $suffix ) {
-		$value = is_array( $width ) ? $width[ $screen ] ?? null : ( $screen === 'value' ? $width : null );
+	foreach ( array(
+		'value'  => '',
+		'tablet' => '-tablet',
+		'mobile' => '-mobile',
+	) as $screen => $suffix ) {
+		$value = is_array( $width ) ? $width[ $screen ] ?? null : ( 'value' === $screen ? $width : null );
 		if ( is_array( $value ) ) {
 			$value = ( $value['value'] ?? '' ) . ( $value['unit'] ?? '' );
 		}
-		if ( is_scalar( $value ) && (string) $value !== '' ) {
+		if ( is_scalar( $value ) && '' !== (string) $value ) {
 			$vars[ $name . $suffix ] = dobra_blocks_css_safe( (string) $value );
 		}
 	}
@@ -243,9 +247,9 @@ function dobra_blocks_get_align_class( $align ) {
 function dobra_blocks_get_title_extras( $prefix, $attrs ) {
 	$extras = array();
 	foreach ( array( 'badge', 'subtitle' ) as $kind ) {
-		$text            = trim( (string) ( $attrs[ 'dobra' . ucfirst( $kind ) ] ?? '' ) );
-		// The space separates the texts for screen readers. Entities stay as they were saved
-		$extras[ $kind ] = $text === '' ? '' : " <span class=\"{$prefix}-{$kind}\">" . esc_html( html_entity_decode( $text, ENT_QUOTES, 'UTF-8' ) ) . '</span>';
+		$text = trim( (string) ( $attrs[ 'dobra' . ucfirst( $kind ) ] ?? '' ) );
+		// The space separates the texts for screen readers. Entities stay as they were saved.
+		$extras[ $kind ] = '' === $text ? '' : " <span class=\"{$prefix}-{$kind}\">" . esc_html( html_entity_decode( $text, ENT_QUOTES, 'UTF-8' ) ) . '</span>';
 	}
 	return $extras;
 }
@@ -272,7 +276,7 @@ function dobra_blocks_enhance_accordion_item( $content, $block, $instance ) {
 	$custom  = $own + $options + $look['custom'];
 	$is_open = ! empty( $block['attrs']['openByDefault'] );
 	foreach ( array( 'text', 'background' ) as $part ) {
-		// A colour chosen for one title is also its colour under the mouse
+		// A colour chosen for one title is also its colour under the mouse.
 		if ( isset( $own[ "title-color-{$part}" ] ) ) {
 			$custom[ "title-color-{$part}-hover" ] = $own[ "title-color-{$part}" ];
 		}
@@ -294,7 +298,7 @@ function dobra_blocks_enhance_accordion_item( $content, $block, $instance ) {
 	$html->set_attribute( 'data-dobra-device', 'global' );
 	dobra_blocks_set_behaviors( $html, 'accordion', $values );
 	$style = dobra_blocks_get_custom_style( 'accordion', $custom );
-	if ( $style !== '' ) {
+	if ( '' !== $style ) {
 		$html->set_attribute( 'style', $style . $html->get_attribute( 'style' ) );
 	}
 
@@ -382,7 +386,7 @@ function dobra_blocks_enhance_accordion( $content, $block ) {
 	if ( ! dobra_blocks_is_enhanced( $block ) || ! $html->next_tag( array( 'class_name' => 'wp-block-accordion' ) ) ) {
 		return $content;
 	}
-	$options = dobra_blocks_get_look( $block )['values'] + array(
+	$options               = dobra_blocks_get_look( $block )['values'] + array(
 		'showSearch'     => false,
 		'showToggleAll'  => false,
 		'toggleAllStyle' => 'link',
@@ -418,7 +422,7 @@ function dobra_blocks_enhance_tab_panel( $content, $block, $instance ) {
 	$html->add_class( 'tab-panel' );
 	$html->set_attribute( 'role', 'tabpanel' );
 	$html->set_attribute( 'tabindex', $is_active ? '0' : '-1' );
-	// Printed above the panel on paper
+	// Printed above the panel on paper.
 	$html->set_attribute( 'data-tab-title', html_entity_decode( wp_strip_all_tags( $block['attrs']['label'] ?? '' ), ENT_QUOTES, 'UTF-8' ) );
 	if ( $is_active ) {
 		$html->add_class( 'active' );
@@ -463,7 +467,7 @@ function dobra_blocks_enhance_tabs( $content, $block ) {
 
 	if ( $html->next_tag( array( 'class_name' => 'wp-block-tab-list' ) ) ) {
 		$html->add_class( 'tabs-list' );
-		$html->set_attribute( 'aria-orientation', $orientation === 'horizontal' ? 'horizontal' : 'vertical' );
+		$html->set_attribute( 'aria-orientation', 'horizontal' === $orientation ? 'horizontal' : 'vertical' );
 		$html->set_attribute( 'data-current-tab', (string) $active );
 		foreach ( array_keys( $panels ) as $index ) {
 			if ( ! $html->next_tag( 'button' ) ) {
@@ -481,10 +485,10 @@ function dobra_blocks_enhance_tabs( $content, $block ) {
 	}
 	if ( $html->next_tag( array( 'class_name' => 'wp-block-tab-panels' ) ) ) {
 		$html->add_class( 'tabs-panels' );
-		// Each panel draws them
+		// Each panel draws them.
 		dobra_blocks_remove_native_style( $html, array( 'color', 'background-color', 'border', 'box-shadow' ) );
 	}
-	$content = dobra_blocks_enhance_tab_list( $html->get_updated_html(), $panels, $values, $orientation === 'horizontal' );
+	$content = dobra_blocks_enhance_tab_list( $html->get_updated_html(), $panels, $values, 'horizontal' === $orientation );
 
 	$markup  = dobra_blocks_get_markup_values( 'tabs', $values );
 	$content = dobra_blocks_theme_tabs_markup( $markup['values'], $markup['icon'], true, $look['custom'], $content );
@@ -522,14 +526,14 @@ function dobra_blocks_enhance_tab_list( $content, $panels, $values, $is_horizont
 		$extras = dobra_blocks_get_title_extras( 'tab', $attrs );
 		$title  = trim( substr( $inner, $button['inner_start'], $button['inner_end'] - $button['inner_start'] ) );
 		/* translators: %d: Number of a tab without a title */
-		$title = '<span class="tab-title tab-button-text">' . ( $title === '' ? esc_html( sprintf( __( 'Tab %d', 'dobra-blocks' ), $index + 1 ) ) : $title ) . '</span>' . $extras['badge'];
+		$title = '<span class="tab-title tab-button-text">' . ( '' === $title ? esc_html( sprintf( __( 'Tab %d', 'dobra-blocks' ), $index + 1 ) ) : $title ) . '</span>' . $extras['badge'];
 		if ( is_array( $attrs['dobraIcon'] ?? null ) && ! empty( $attrs['dobraIcon']['value'] ) ) {
 			$title = '<span class="tab-own-icon-wrapper" aria-hidden="true">' . dobra_blocks_render_single_icon( $attrs['dobraIcon'], 'inactive', 'tab-own' ) . '</span>' . $title;
 		}
-		if ( $extras['subtitle'] !== '' ) {
+		if ( '' !== $extras['subtitle'] ) {
 			$title = "<span class=\"tab-body\">{$title}{$extras['subtitle']}</span>";
 		}
-		$class = $tag === 'span' ? '' : ' class="tab-heading"';
+		$class = 'span' === $tag ? '' : ' class="tab-heading"';
 		$html .= "<{$tag}{$class}>{$button['open']}{$title}</button></{$tag}>";
 	}
 

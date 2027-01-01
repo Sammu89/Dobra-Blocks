@@ -22,12 +22,13 @@ function dobra_blocks_uninstall_site() {
 	delete_transient( 'dobra_blocks_examples_notice' );
 	delete_option( 'dobra_blocks_usage_statistics' );
 	delete_option( 'dobra_blocks_plugin_errors' );
-	// Deactivating only stops it in one site of a network
+	// Deactivating only stops it in one site of a network.
 	wp_clear_scheduled_hook( 'dobra_blocks_send_usage_statistics' );
 
-	// Blurred copies of photos: made again when they are needed
+	// Blurred copies of photos: made again when they are needed.
 	$copies = wp_get_upload_dir()['basedir'] . '/dobra-blocks';
-	foreach ( glob( $copies . '/*.jpg' ) ?: array() as $file ) { // phpcs:ignore Universal.Operators.DisallowShortTernary.Found -- glob() can give false.
+	$files  = glob( $copies . '/*.jpg' );
+	foreach ( is_array( $files ) ? $files : array() as $file ) {
 		wp_delete_file( $file );
 	}
 	if ( is_dir( $copies ) ) {
@@ -48,9 +49,14 @@ function dobra_blocks_uninstall_site() {
 	}
 }
 
-// In a network, each site has its own themes and its own choice
+// In a network, each site has its own themes and its own choice.
 if ( is_multisite() ) {
-	foreach ( get_sites( array( 'fields' => 'ids', 'number' => 0 ) ) as $dobra_blocks_site ) {
+	foreach ( get_sites(
+		array(
+			'fields' => 'ids',
+			'number' => 0,
+		)
+	) as $dobra_blocks_site ) {
 		switch_to_blog( $dobra_blocks_site );
 		dobra_blocks_uninstall_site();
 		restore_current_blog();

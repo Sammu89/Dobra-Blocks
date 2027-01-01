@@ -20,7 +20,7 @@ if ( ! defined( 'ABSPATH' ) ) {
 	exit; // Exit if accessed directly.
 }
 
-// Define plugin constants
+// Define plugin constants.
 define( 'DOBRA_BLOCKS_VERSION', '1.0.0' );
 define( 'DOBRA_BLOCKS_PLUGIN_DIR', plugin_dir_path( __FILE__ ) );
 define( 'DOBRA_BLOCKS_PLUGIN_URL', plugin_dir_url( __FILE__ ) );
@@ -30,8 +30,8 @@ define( 'DOBRA_BLOCKS_PLUGIN_BASENAME', plugin_basename( __FILE__ ) );
 // ("native"); before, it brings its own blocks ("own"), with the same options and themes.
 define( 'DOBRA_BLOCKS_EDITION', version_compare( get_bloginfo( 'version' ), '7.1-alpha', '>=' ) ? 'native' : 'own' );
 
-// First of all, to also see the errors of the rest
-require_once DOBRA_BLOCKS_PLUGIN_DIR . 'server/usage-statistics.php';
+// First of all, to also see the errors of the rest.
+require_once DOBRA_BLOCKS_PLUGIN_DIR . 'server/class-dobra-blocks-usage-statistics.php';
 Dobra_Blocks_Usage_Statistics::init();
 
 /**
@@ -160,7 +160,7 @@ function dobra_blocks_missing_files_notice() {
  * Plugin activation hook
  */
 function dobra_blocks_activate() {
-	// Check WordPress version
+	// Check WordPress version.
 	if ( version_compare( get_bloginfo( 'version' ), '6.2', '<' ) ) {
 		deactivate_plugins( DOBRA_BLOCKS_PLUGIN_BASENAME );
 		wp_die(
@@ -186,7 +186,7 @@ register_deactivation_hook( __FILE__, array( 'Dobra_Blocks_Usage_Statistics', 'u
 function dobra_blocks_store_version() {
 	if ( get_option( 'dobra_blocks_version' ) !== DOBRA_BLOCKS_VERSION ) {
 		update_option( 'dobra_blocks_version', DOBRA_BLOCKS_VERSION );
-		// Every page reads these two. One that does not exist costs a query each time
+		// Every page reads these two. One that does not exist costs a query each time.
 		add_option( 'dobra_blocks_auto_toc', array() );
 		add_option( 'dobra_blocks_breakpoints', array() );
 	}

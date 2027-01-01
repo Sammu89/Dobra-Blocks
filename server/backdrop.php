@@ -14,7 +14,7 @@ if ( ! defined( 'ABSPATH' ) ) {
 	exit;
 }
 
-// Below this many pixels of blur, a small copy would look worse than the photo
+// Below this many pixels of blur, a small copy would look worse than the photo.
 const DOBRA_BLOCKS_MIN_BLUR = 6;
 
 /**
@@ -37,7 +37,7 @@ function dobra_blocks_prepare_backdrop( $block_type, $values, $content ) {
 		return $content;
 	}
 	$style = rtrim( trim( (string) $html->get_attribute( 'style' ) ), ';' );
-	$html->set_attribute( 'style', ( $style === '' ? '' : "{$style};" ) . "--{$block_type}-box-image:url({$copy})" );
+	$html->set_attribute( 'style', ( '' === $style ? '' : "{$style};" ) . "--{$block_type}-box-image:url({$copy})" );
 	$html->set_attribute( 'data-backdrop-ready', 'true' );
 	return $html->get_updated_html();
 }
@@ -68,7 +68,7 @@ function dobra_blocks_find_photo( $address ) {
 		DOBRA_BLOCKS_PLUGIN_URL . 'images' => DOBRA_BLOCKS_PLUGIN_DIR . 'images',
 	);
 	foreach ( $folders as $url => $folder ) {
-		// The site may have changed from http to https after the photo was chosen
+		// The site may have changed from http to https after the photo was chosen.
 		$start = preg_replace( '/^https?:/', '', untrailingslashit( $url ) ) . '/';
 		$plain = preg_replace( '/^https?:/', '', $address );
 		if ( strpos( $plain, $start ) !== 0 ) {
@@ -99,7 +99,7 @@ function dobra_blocks_get_blurred_photo( $address, $blur ) {
 	$name    = 'dobra-blocks/' . md5( $path . filemtime( $path ) ) . "-{$blur}.jpg";
 	$target  = "{$uploads['basedir']}/{$name}";
 	if ( ! file_exists( $target ) ) {
-		// One try a day for a photo the server cannot read
+		// One try a day for a photo the server cannot read.
 		$failed = 'dobra_blocks_blur_' . md5( $name );
 		if ( get_transient( $failed ) ) {
 			return null;
@@ -122,7 +122,7 @@ function dobra_blocks_get_blurred_photo( $address, $blur ) {
  */
 function dobra_blocks_blur_photo( $path, $target, $blur ) {
 	$size = wp_getimagesize( $path );
-	// Opening a photo takes about 5 bytes per pixel
+	// Opening a photo takes about 5 bytes per pixel.
 	if ( ! $size || ! function_exists( 'imagefilter' ) || $size[0] * $size[1] > 40000000 || ! wp_mkdir_p( dirname( $target ) ) ) {
 		return false;
 	}
@@ -131,7 +131,7 @@ function dobra_blocks_blur_photo( $path, $target, $blur ) {
 	if ( ! $photo ) {
 		return false;
 	}
-	// So small that a few passes of the only blur PHP has are enough, about 3 pixels of the copy
+	// So small that a few passes of the only blur PHP has are enough, about 3 pixels of the copy.
 	$width  = max( 24, min( 400, (int) round( 3 * 800 / $blur ) ) );
 	$height = max( 1, min( 4 * $width, (int) round( $width * $size[1] / $size[0] ) ) );
 	$small  = imagecreatetruecolor( $width, $height );
@@ -140,7 +140,7 @@ function dobra_blocks_blur_photo( $path, $target, $blur ) {
 	for ( $pass = 0; $pass < 12; $pass++ ) {
 		imagefilter( $small, IMG_FILTER_GAUSSIAN_BLUR );
 	}
-	// Under another name first: two visitors can arrive at once
+	// Under another name first: two visitors can arrive at once.
 	$draft = $target . '.' . wp_generate_password( 8, false ) . '.tmp';
 	$saved = imagejpeg( $small, $draft, 82 ) && rename( $draft, $target ); // phpcs:ignore WordPress.WP.AlternativeFunctions.rename_rename -- same folder.
 	if ( ! $saved ) {
@@ -170,7 +170,7 @@ function dobra_blocks_share_backdrop( $content ) {
 		return $content;
 	}
 	$html->set_bookmark( 'group' );
-	// Only its own accordions: one inside a panel is deeper
+	// Only its own accordions: one inside a panel is deeper.
 	while ( $html->next_tag( array( 'tag_closers' => 'visit' ) ) ) {
 		if ( $html->get_tag() !== 'DIV' ) {
 			continue;
@@ -185,7 +185,7 @@ function dobra_blocks_share_backdrop( $content ) {
 			continue;
 		}
 		$own = dobra_blocks_read_backdrop( $html );
-		if ( ! in_array( $own['data-backdrop'], array( 'photo', 'patches' ), true ) || $own['data-backdrop-place'] === 'panels' || ( $first !== null && $first !== dobra_blocks_ignore_title_color( $own ) ) ) {
+		if ( ! in_array( $own['data-backdrop'], array( 'photo', 'patches' ), true ) || 'panels' === $own['data-backdrop-place'] || ( null !== $first && dobra_blocks_ignore_title_color( $own ) !== $first ) ) {
 			return $content;
 		}
 		$look  = $look ?? $own;
@@ -197,12 +197,12 @@ function dobra_blocks_share_backdrop( $content ) {
 	$html->seek( 'group' );
 	$html->add_class( $look['class'] );
 	$style = trim( (string) $html->get_attribute( 'style' ) );
-	$style = $look['style'] . ( $style === '' ? '' : ";{$style}" );
-	if ( $style !== '' ) {
+	$style = $look['style'] . ( '' === $style ? '' : ";{$style}" );
+	if ( '' !== $style ) {
 		$html->set_attribute( 'style', $style );
 	}
 	foreach ( array( 'data-backdrop', 'data-backdrop-ready', 'data-text-place' ) as $name ) {
-		if ( $look[ $name ] !== null ) {
+		if ( null !== $look[ $name ] ) {
 			$html->set_attribute( $name, $look[ $name ] );
 		}
 	}
@@ -233,7 +233,7 @@ function dobra_blocks_read_backdrop( $html ) {
 	foreach ( array( 'data-backdrop', 'data-backdrop-ready', 'data-backdrop-place', 'data-text-place' ) as $name ) {
 		$look[ $name ] = $html->get_attribute( $name );
 	}
-	// Saved without the values that are the usual ones
+	// Saved without the values that are the usual ones.
 	$look['data-text-place'] = $look['data-text-place'] ?? 'front';
 	$look['class']           = preg_match( '/(?:^|\s)(dobra-accordion-theme-[\w-]+)/', (string) $html->get_attribute( 'class' ), $found ) ? $found[1] : '';
 	preg_match_all( '/--accordion-(?:box-(?:image|patch|blur|filter)|title-color|item-border-(?:top|bottom)-(?:left|right)-radius)[\w-]*\s*:(?:[^;(]|\([^()]*(?:\([^()]*\)[^()]*)*\))+/', (string) $html->get_attribute( 'style' ), $vars );

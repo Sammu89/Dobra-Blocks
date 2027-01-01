@@ -612,23 +612,23 @@ msgstr "Deze voorbeeldweergave is niet beschikbaar."
 msgid "%s min read"
 msgstr "%s min. leestijd"
 
-#: server/usage-statistics.php:391
+#: server/class-dobra-blocks-usage-statistics.php:391
 msgid "Send statistics about how the plugin works"
 msgstr "Statistieken over de werking van de plugin versturen"
 
-#: server/usage-statistics.php:392
+#: server/class-dobra-blocks-usage-statistics.php:392
 msgid "They show the author of the plugin how it is used and whether it has problems, and help to improve it."
 msgstr "Ze laten de auteur van de plugin zien hoe die wordt gebruikt en of er problemen zijn, en helpen om die te verbeteren."
 
-#: server/usage-statistics.php:393
+#: server/class-dobra-blocks-usage-statistics.php:393
 msgid "Sends the address of the site; the versions of the plugin, WordPress and PHP; how many published pages have accordions, tabs and tables of contents; how many themes were created; which functions and ready-made themes are in use; and the errors of the plugin (type, file, line, version and how many times)."
 msgstr "Verstuurt het adres van de site; de versies van de plugin, WordPress en PHP; hoeveel gepubliceerde pagina's accordeons, tabs en inhoudsopgaven hebben; hoeveel thema's zijn gemaakt; welke functies en kant-en-klare thema's in gebruik zijn; en de fouten van de plugin (soort, bestand, regel, versie en hoe vaak)."
 
-#: server/usage-statistics.php:395
+#: server/class-dobra-blocks-usage-statistics.php:395
 msgid "Does not send content, nor names, emails, passwords or activity of the people who use the site."
 msgstr "Verstuurt geen inhoud en geen namen, e-mailadressen, wachtwoorden of activiteit van de mensen die de site gebruiken."
 
-#: server/usage-statistics.php:396
+#: server/class-dobra-blocks-usage-statistics.php:396
 msgid "Privacy policy"
 msgstr "Privacybeleid"
 

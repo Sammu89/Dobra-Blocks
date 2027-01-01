@@ -22,15 +22,15 @@ if ( ! defined( 'ABSPATH' ) ) {
  * @return bool|WP_Error True if valid, WP_Error if invalid.
  */
 function dobra_blocks_verify_rest_nonce( $request ) {
-	// Skip GET requests (read-only operations)
+	// Skip GET requests (read-only operations).
 	if ( $request->get_method() === 'GET' ) {
 		return true;
 	}
 
-	// Get nonce from request header
+	// Get nonce from request header.
 	$nonce = $request->get_header( 'X-WP-Nonce' );
 
-	// Check if nonce exists
+	// Check if nonce exists.
 	if ( empty( $nonce ) ) {
 		return new WP_Error(
 			'missing_nonce',
@@ -39,7 +39,7 @@ function dobra_blocks_verify_rest_nonce( $request ) {
 		);
 	}
 
-	// Verify nonce
+	// Verify nonce.
 	if ( ! wp_verify_nonce( $nonce, 'wp_rest' ) ) {
 		return new WP_Error(
 			'invalid_nonce',
@@ -65,12 +65,12 @@ function dobra_blocks_verify_rest_nonce( $request ) {
 function dobra_blocks_rest_nonce_check( $result, $server, $request ) {
 	$route = $request->get_route();
 
-	// Only check our plugin's endpoints
+	// Only check our plugin's endpoints.
 	if ( strpos( $route, '/dobra-blocks/v1/' ) === false ) {
 		return $result;
 	}
 
-	// Verify nonce
+	// Verify nonce.
 	$nonce_check = dobra_blocks_verify_rest_nonce( $request );
 
 	if ( is_wp_error( $nonce_check ) ) {
@@ -98,9 +98,9 @@ function dobra_blocks_allow_color_functions( $allow, $css ) {
 	}
 	$rest = preg_replace( '/\b(?:rgb|hsl)a?\([\d\s.,%\/]*\)/i', '', $css );
 	$rest = preg_replace( '/\b(?:repeating-)?(?:linear|radial|conic)-gradient\([^()]*\)/i', '', $rest );
-	// A color or gradient of the site, with its value as a fallback
+	// A color or gradient of the site, with its value as a fallback.
 	$rest = preg_replace( '/\bvar\(\s*--wp--preset--[\w-]+\s*(?:,[^()]*)?\)/i', '', $rest );
-	// A photo behind the block: only an address of the web
+	// A photo behind the block: only an address of the web.
 	$rest = preg_replace( '%^(\s*--(?:accordion|tabs|toc)-box-image\s*:\s*)url\(https?://[^\s()\'"<>\\\\;]*\)$%i', '$1', $rest );
 	return ! preg_match( '%[\\\\(&=}]|/\*%', $rest );
 }
@@ -118,13 +118,13 @@ add_filter( 'safecss_filter_attr_allow_css', 'dobra_blocks_allow_color_functions
  * @return array
  */
 function dobra_blocks_allow_block_html( $tags, $context ) {
-	if ( $context !== 'post' || ! is_array( $tags ) ) {
+	if ( 'post' !== $context || ! is_array( $tags ) ) {
 		return $tags;
 	}
 	$needed = array(
 		'div'    => array( 'aria-orientation', 'hidden' ),
 		'nav'    => array( 'hidden' ),
-		'button' => array( 'aria-controls', 'aria-expanded', 'aria-selected', 'tabindex' ), // The first two are allowed only in recent versions
+		'button' => array( 'aria-controls', 'aria-expanded', 'aria-selected', 'tabindex' ), // The first two are allowed only in recent versions.
 		'svg'    => array( 'xmlns', 'width', 'height', 'viewbox', 'fill', 'stroke', 'stroke-width', 'stroke-linecap', 'stroke-linejoin', 'class', 'aria-hidden' ),
 	);
 	$shape  = array( 'd', 'points', 'x', 'y', 'x1', 'y1', 'x2', 'y2', 'cx', 'cy', 'r', 'rx', 'ry', 'width', 'height', 'fill' );

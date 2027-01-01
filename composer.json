@@ -1,0 +1,36 @@
+{
+  "name": "sammu89/dobra-blocks",
+  "description": "Tools that check the PHP of Dobra Blocks. Nothing here goes in the zip to install.",
+  "type": "wordpress-plugin",
+  "license": "GPL-2.0-or-later",
+  "require-dev": {
+    "phpcompatibility/phpcompatibility-wp": "^2.1",
+    "wp-coding-standards/wpcs": "^3.1"
+  },
+  "config": {
+    "allow-plugins": {
+      "dealerdirect/phpcodesniffer-composer-installer": true
+    },
+    "platform": {
+      "php": "7.4"
+    },
+    "process-timeout": 0,
+    "sort-packages": true
+  },
+  "scripts": {
+    "lint": "phpcs",
+    "lint:fix": "phpcbf",
+    "check:plugin": "node tools/plugin-check.mjs",
+    "check": [
+      "@lint",
+      "npm run build",
+      "@check:plugin"
+    ]
+  },
+  "scripts-descriptions": {
+    "lint": "Checks the PHP: coding standards, security, translations and PHP versions",
+    "lint:fix": "Corrects by itself what can be corrected without changing what the code does",
+    "check:plugin": "Runs Plugin Check on the zip made by npm run build. Needs Docker",
+    "check": "Everything GitHub checks: the PHP, the build and its zip"
+  }
+}

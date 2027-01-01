@@ -16,12 +16,12 @@ if ( ! defined( 'ABSPATH' ) ) {
 	exit;
 }
 
-// Words read per minute, and characters in languages written without spaces
+// Words read per minute, and characters in languages written without spaces.
 const DOBRA_BLOCKS_WORDS_PER_MINUTE      = 200;
 const DOBRA_BLOCKS_CHARACTERS_PER_MINUTE = 500;
 
 // Tags. Comments and elements whose contents are not HTML come first, to be skipped whole.
-// Groups of a tag: 2 closing slash, 3 name, 4 attributes
+// Groups of a tag: 2 closing slash, 3 name, 4 attributes.
 const DOBRA_BLOCKS_TAGS = '/<!--.*?-->|<(script|style|template|textarea|noscript|iframe)\b.*?<\/\1\s*>|<(\/?)([a-z][a-z0-9]*)\b((?:[^>"\']++|"[^"]*+"|\'[^\']*+\')*+)>/is';
 
 /**
@@ -36,11 +36,11 @@ function dobra_blocks_complete_toc( $content ) {
 		return $content;
 	}
 
-	// Several whole articles in one page can have equal headings
+	// Several whole articles in one page can have equal headings.
 	$is_only_article = is_singular() && get_the_ID() === get_queried_object_id();
 	$suffix          = $is_only_article || ! get_the_ID() ? '' : '-' . get_the_ID();
 
-	// Also without a table of contents in this part: the one in another part links to its headings
+	// Also without a table of contents in this part: the one in another part links to its headings.
 	list( $content, $headings ) = dobra_blocks_name_headings( $content, $suffix );
 	$headings                   = dobra_blocks_add_other_headings( $headings, $parts );
 	$minutes                    = null;
@@ -51,7 +51,7 @@ function dobra_blocks_complete_toc( $content ) {
 			return $content;
 		}
 		$html = substr( $content, $block['start'], $block['end'] - $block['start'] );
-		if ( strpos( $html, 'data-reading-time="true"' ) !== false && $minutes === null ) {
+		if ( strpos( $html, 'data-reading-time="true"' ) !== false && null === $minutes ) {
 			$minutes = dobra_blocks_get_reading_minutes( implode( ' ', array_merge( array( $content ), $parts ) ) );
 		}
 		$html    = dobra_blocks_write_toc( $html, $headings, $minutes );
@@ -59,7 +59,7 @@ function dobra_blocks_complete_toc( $content ) {
 		$offset  = $block['start'] + strlen( $html );
 	}
 }
-// After shortcodes, embeds and most plugins
+// After shortcodes, embeds and most plugins.
 add_filter( 'the_content', 'dobra_blocks_complete_toc', 100 );
 
 /**
@@ -98,7 +98,7 @@ function dobra_blocks_insert_patterns( $html, $depth = 0 ) {
 		function ( $found ) use ( $depth ) {
 			$ref     = json_decode( $found[1], true )['ref'] ?? 0;
 			$pattern = $ref && $depth < 5 ? get_post( (int) $ref ) : null;
-			return $pattern && $pattern->post_type === 'wp_block' && $pattern->post_status === 'publish' && $pattern->post_password === ''
+			return $pattern && 'wp_block' === $pattern->post_type && 'publish' === $pattern->post_status && '' === $pattern->post_password
 				? dobra_blocks_insert_patterns( $pattern->post_content, $depth + 1 )
 				: '';
 		},
@@ -118,10 +118,10 @@ function dobra_blocks_add_other_headings( $headings, $parts ) {
 	$after  = array();
 	$last   = 0;
 	foreach ( $parts as $number => $html ) {
-		// The part being shown is the number that is missing
+		// The part being shown is the number that is missing.
 		$is_after = $number !== $last + 1 || $after;
 		$last     = $number;
-		// WordPress does this to the text of the page, and the names come from it: "2x3" becomes "2×3"
+		// WordPress does this to the text of the page, and the names come from it: "2x3" becomes "2×3".
 		list( , $found ) = dobra_blocks_name_headings( has_filter( 'the_content', 'wptexturize' ) ? wptexturize( $html ) : $html );
 		if ( ! $found ) {
 			continue;
@@ -151,7 +151,7 @@ function dobra_blocks_make_anchor( $text, $taken, $suffix = '' ) {
 	$text = remove_accents( $text );
 	$text = function_exists( 'mb_strtolower' ) ? mb_strtolower( $text, 'UTF-8' ) : strtolower( $text );
 	$base = trim( (string) preg_replace( '/[^\p{L}\p{M}\p{N}]+/u', '-', $text ), '-' );
-	$base = ( $base === '' ? 'section' : $base ) . $suffix;
+	$base = ( '' === $base ? 'section' : $base ) . $suffix;
 	$name = $base;
 	for ( $number = 2; isset( $taken[ $name ] ); $number++ ) {
 		$name = "{$base}-{$number}";
@@ -187,7 +187,7 @@ function dobra_blocks_name_headings( $content, $suffix = '' ) {
 			continue;
 		}
 		$name       = strtolower( $tag[3][0] );
-		$is_closing = $tag[2][0] === '/';
+		$is_closing = '/' === $tag[2][0];
 		if ( $skipped_tag ) {
 			if ( $name === $skipped_tag ) {
 				$skipped_depth += $is_closing ? -1 : 1;
@@ -203,7 +203,7 @@ function dobra_blocks_name_headings( $content, $suffix = '' ) {
 			$inner = substr( $content, $open['inner_start'], $tag[0][1] - $open['inner_start'] );
 			$text  = dobra_blocks_get_heading_text( substr( $content, $open['start'], $tag[0][1] + strlen( $tag[0][0] ) - $open['start'] ) );
 			$id    = $open['id'];
-			if ( $id === '' && $text !== '' ) {
+			if ( '' === $id && '' !== $text ) {
 				$id           = dobra_blocks_make_anchor( $text, $taken, $suffix );
 				$taken[ $id ] = true;
 				$place        = $open['start'] + 1 + strlen( $open['name'] );
@@ -212,15 +212,15 @@ function dobra_blocks_name_headings( $content, $suffix = '' ) {
 			}
 			$key = $id;
 			if ( in_array( 'accordion-heading', $open['classes'], true ) ) {
-				$key = $accordion_id === '' ? $id : $accordion_id;
+				$key = '' === $accordion_id ? $id : $accordion_id;
 			} elseif ( in_array( 'tab-heading', $open['classes'], true ) ) {
 				$key = preg_match( '/\sid="tab-([^"]*)"/', $inner, $button ) ? $button[1] : '';
-				// A tab of WordPress: the anchor the person gave it, never an automatic one
-				if ( $key === '' ) {
+				// A tab of WordPress: the anchor the person gave it, never an automatic one.
+				if ( '' === $key ) {
 					$key = preg_match( '/\saria-controls="(?!tabs_\d+-tab-\d+")([^"]*)"/', $inner, $button ) ? $button[1] : $id;
 				}
 			}
-			if ( $text !== '' ) {
+			if ( '' !== $text ) {
 				$headings[] = array(
 					'level'   => (int) substr( $name, 1 ),
 					'text'    => $text,
@@ -305,12 +305,12 @@ function dobra_blocks_get_heading_text( $html ) {
 			continue;
 		}
 		$name       = strtolower( $tag[3][0] );
-		$is_closing = $tag[2][0] === '/';
+		$is_closing = '/' === $tag[2][0];
 		if ( $ignored ) {
 			$depth  += $name !== $ignored ? 0 : ( $is_closing ? -1 : 1 );
 			$ignored = $depth > 0 ? $ignored : null;
-		} elseif ( $name === 'br' ) {
-			$text .= ' '; // Two lines are two words
+		} elseif ( 'br' === $name ) {
+			$text .= ' '; // Two lines are two words.
 		} elseif (
 			! $is_closing
 			&& substr( $tag[4][0], -1 ) !== '/'
@@ -338,10 +338,10 @@ function dobra_blocks_get_heading_text( $html ) {
  */
 function dobra_blocks_is_ignored_in_heading( $name, $attributes ) {
 	$classes = preg_split( '/\s+/', dobra_blocks_read_attribute( $attributes, 'class' ) );
-	return $name === 'svg'
+	return 'svg' === $name
 		|| in_array( 'screen-reader-text', $classes, true )
 		|| dobra_blocks_read_attribute( $attributes, 'aria-hidden' ) === 'true'
-		// Without the values: "hidden" is also a common class
+		// Without the values: "hidden" is also a common class.
 		|| preg_match( '/\s(?:hidden|data-fn)(?=[\s=\/]|$)/i', preg_replace( '/"[^"]*"|\'[^\']*\'/', '""', $attributes ) );
 }
 
@@ -357,7 +357,7 @@ function dobra_blocks_get_reading_minutes( $content ) {
 		$content = substr( $content, 0, $toc['start'] ) . ' ' . substr( $content, $toc['end'] );
 		$toc     = dobra_blocks_find_element( $content, 'dobra-toc', $toc['start'] );
 	}
-	// Tags become spaces, or the words of two paragraphs would count as one
+	// Tags become spaces, or the words of two paragraphs would count as one.
 	$text       = preg_replace( '/<(script|style)\b.*?<\/\1\s*>|<[^>]*>/is', ' ', $content );
 	$text       = html_entity_decode( (string) $text, ENT_QUOTES, 'UTF-8' );
 	$characters = 0;
@@ -377,24 +377,24 @@ function dobra_blocks_get_reading_minutes( $content ) {
 function dobra_blocks_write_toc( $html, $headings, $minutes ) {
 	$empty_list = '/(<ul\b[^>]*\btoc-list\b[^>]*>)\s*(?=<\/ul>)/';
 	$root       = new WP_HTML_Tag_Processor( $html );
-	// Already written, for an article shown inside another one
+	// Already written, for an article shown inside another one.
 	if ( ! preg_match( $empty_list, $html ) || ! $root->next_tag( array( 'class_name' => 'dobra-toc' ) ) ) {
 		return $html;
 	}
 	$entries = dobra_blocks_get_toc_entries( $root, $headings );
-	// Saved hidden, so nothing shows where nobody can write the list, such as without the plugin
+	// Saved hidden, so nothing shows where nobody can write the list, such as without the plugin.
 	if ( count( $entries ) >= (int) $root->get_attribute( 'data-min-headings' ) ) {
 		$root->remove_attribute( 'hidden' );
 	}
 
 	$numbering = array();
 	for ( $level = 1; $level <= 6; $level++ ) {
-		$style                             = $root->get_attribute( "data-h{$level}-numbering" );
-		$numbering[ "h{$level}-numbering" ] = is_string( $style ) && $style !== '' ? $style : 'decimal';
+		$style                              = $root->get_attribute( "data-h{$level}-numbering" );
+		$numbering[ "h{$level}-numbering" ] = is_string( $style ) && '' !== $style ? $style : 'decimal';
 	}
 	$levels = array_column( $entries, 'level' );
 	$base   = $levels ? min( $levels ) : 1;
-	if ( $base === 1 && $numbering['h1-numbering'] === 'none' ) {
+	if ( 1 === $base && 'none' === $numbering['h1-numbering'] ) {
 		$base = 2;
 	}
 
@@ -419,7 +419,7 @@ function dobra_blocks_write_toc( $html, $headings, $minutes ) {
 			}
 			$ul->set_attribute( 'style', $style );
 			$ul->set_attribute( 'data-base-level', (string) $base );
-			// Tells the page script that the list is complete
+			// Tells the page script that the list is complete.
 			$ul->set_attribute( 'data-ready', 'true' );
 			return $ul->get_updated_html() . $list;
 		},
@@ -470,7 +470,7 @@ function dobra_blocks_add_reading_time( $html, $minutes ) {
 function dobra_blocks_get_toc_entries( $root, $headings ) {
 	$is_on     = function ( $name, $default_value = true ) use ( $root ) {
 		$value = $root->get_attribute( "data-include-{$name}" );
-		return $value === null ? $default_value : $value === 'true';
+		return null === $value ? $default_value : 'true' === $value;
 	};
 	$read_list = function ( $name ) use ( $root ) {
 		return array_map( 'trim', explode( ',', (string) $root->get_attribute( $name ) ) );
@@ -485,16 +485,16 @@ function dobra_blocks_get_toc_entries( $root, $headings ) {
 			function ( $heading ) use ( $is_on, $filter, $included, $excluded ) {
 				$classes = $heading['classes'];
 				if (
-					! $is_on( "h{$heading['level']}", $heading['level'] !== 1 )
+					! $is_on( "h{$heading['level']}", 1 !== $heading['level'] )
 					|| ( array_intersect( array( 'accordion-heading', 'wp-block-accordion-heading' ), $classes ) && ! $is_on( 'accordions' ) )
 					|| ( in_array( 'tab-heading', $classes, true ) && ! $is_on( 'tabs' ) )
 				) {
 					return false;
 				}
-				if ( $filter === 'Include by class' ) {
+				if ( 'Include by class' === $filter ) {
 					return (bool) array_intersect( $classes, $included );
 				}
-				return $filter !== 'Exclude by class' || ! array_intersect( $classes, $excluded );
+				return 'Exclude by class' !== $filter || ! array_intersect( $classes, $excluded );
 			}
 		)
 	);
@@ -515,7 +515,7 @@ function dobra_blocks_get_toc_entries( $root, $headings ) {
 		}
 		$hidden_level = PHP_INT_MAX;
 		$text         = $changes['texts'][ $heading['key'] ] ?? '';
-		if ( is_string( $text ) && $text !== '' ) {
+		if ( is_string( $text ) && '' !== $text ) {
 			$heading['text'] = $text;
 		}
 		$entries[] = $heading;
@@ -547,8 +547,8 @@ function dobra_blocks_sort_headings( $headings, $order ) {
 	$list = array_keys( $ranked );
 	foreach ( array_keys( $headings ) as $index ) {
 		if ( ! isset( $ranked[ $index ] ) ) {
-			// After the heading it follows in the article
-			$place = $index === 0 ? 0 : array_search( $index - 1, $list, true ) + 1;
+			// After the heading it follows in the article.
+			$place = 0 === $index ? 0 : array_search( $index - 1, $list, true ) + 1;
 			array_splice( $list, $place, 0, array( $index ) );
 		}
 	}
@@ -586,10 +586,10 @@ function dobra_blocks_render_toc_entries( $entries, $is_hierarchical, $indent ) 
 			$entry['level'],
 			$depth > 0 ? ' style="padding-left:' . esc_attr( "calc({$depth} * " . dobra_blocks_css_safe( $indent ) . ')' ) . '"' : '',
 			esc_attr( $entry['id'] ),
-			htmlspecialchars( $entry['text'], ENT_QUOTES, 'UTF-8' ), // esc_html() would leave "&amp;amp;" in a title as it is
+			htmlspecialchars( $entry['text'], ENT_QUOTES, 'UTF-8' ), // esc_html() would leave "&amp;amp;" in a title as it is.
 			esc_url( $url ),
-			// Only for the headings of this page: the page script follows them
-			$url === '' ? ' data-heading-id="' . esc_attr( $entry['id'] ) . '"' : ''
+			// Only for the headings of this page: the page script follows them.
+			'' === $url ? ' data-heading-id="' . esc_attr( $entry['id'] ) . '"' : ''
 		);
 	}
 	return $html;

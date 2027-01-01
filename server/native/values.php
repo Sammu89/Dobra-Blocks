@@ -15,16 +15,16 @@ if ( ! defined( 'ABSPATH' ) ) {
 /**
  * Generated lists: "options" WordPress sets, and "behaviors"
  *
- * @param string $list       options or behaviors.
+ * @param string $kind       options or behaviors.
  * @param string $block_type Block type.
  * @return array
  */
-function dobra_blocks_native_list( $list, $block_type ) {
+function dobra_blocks_native_list( $kind, $block_type ) {
 	static $lists = null;
-	if ( $lists === null ) {
+	if ( null === $lists ) {
 		$lists = require DOBRA_BLOCKS_PLUGIN_DIR . 'server/css-defaults/native-generated.php';
 	}
-	return $lists[ $list ][ $block_type ];
+	return $lists[ $kind ][ $block_type ];
 }
 
 /**
@@ -66,7 +66,7 @@ function dobra_blocks_native_value( $property, $attrs, $before = null ) {
 				?? dobra_blocks_native_css( $style['color']['background'] ?? null );
 		case 'background-image':
 			$url = $style['background']['backgroundImage']['url'] ?? '';
-			return is_string( $url ) && $url !== ''
+			return is_string( $url ) && '' !== $url
 				? 'url(' . preg_replace_callback(
 					'/[()\'"\\\\;\s]/',
 					function ( $letter ) {
@@ -80,7 +80,7 @@ function dobra_blocks_native_value( $property, $attrs, $before = null ) {
 		case 'font-size':
 			$size = $style['typography']['fontSize'] ?? null;
 			return $preset( 'font-size', 'fontSize' )
-				?? ( $size === null ? null : dobra_blocks_native_css( wp_get_typography_font_size_value( array( 'size' => $size ) ) ) );
+				?? ( null === $size ? null : dobra_blocks_native_css( wp_get_typography_font_size_value( array( 'size' => $size ) ) ) );
 		case 'font-weight':
 		case 'font-style':
 		case 'line-height':
@@ -92,8 +92,8 @@ function dobra_blocks_native_value( $property, $attrs, $before = null ) {
 		case 'border-width':
 		case 'border-style':
 			$part  = substr( $property, 7 );
-			$whole = ( $part === 'color' ? $preset( 'color', 'borderColor' ) : null ) ?? $style['border'][ $part ] ?? null;
-			if ( $whole !== null ) {
+			$whole = ( 'color' === $part ? $preset( 'color', 'borderColor' ) : null ) ?? $style['border'][ $part ] ?? null;
+			if ( null !== $whole ) {
 				return dobra_blocks_native_css( $whole );
 			}
 			$sides = array();
@@ -141,8 +141,8 @@ function dobra_blocks_fill_sides( $sides, $before, $names ) {
 	$filled = array();
 	foreach ( $names as $name ) {
 		$value = $sides[ $name ] ?? ( is_array( $before ) ? $before[ $name ] ?? 0 : $before ) ?? 0;
-		// The unit of an old value is the one of its option
-		$filled[ $name ] = is_numeric( $value ) && (float) $value !== 0.0 ? $value . ( $before['unit'] ?? 'px' ) : (string) $value;
+		// The unit of an old value is the one of its option.
+		$filled[ $name ] = is_numeric( $value ) && 0.0 !== (float) $value ? $value . ( $before['unit'] ?? 'px' ) : (string) $value;
 	}
 	return $filled;
 }
@@ -163,7 +163,7 @@ function dobra_blocks_read_native_options( $block_type, $native_name, $attrs, $b
 			continue;
 		}
 		$value = dobra_blocks_native_value( $native['property'], $attrs, $before[ $name ] ?? $native['default'] ?? null );
-		if ( $value !== null && $value !== '' ) {
+		if ( null !== $value && '' !== $value ) {
 			$values[ $name ] = $value;
 		}
 	}
@@ -199,7 +199,7 @@ function dobra_blocks_is_enhanced( $block ) {
 	if ( ! empty( $attrs['dobraTheme'] ) || ! empty( $attrs['dobraOptions'] ) ) {
 		return true;
 	}
-	$parts = $block['blockName'] === 'core/tabs'
+	$parts = 'core/tabs' === $block['blockName']
 		? dobra_blocks_find_child( $block, 'core/tab-panels' )['innerBlocks'] ?? array()
 		: array_filter(
 			array_map(
@@ -232,24 +232,24 @@ function dobra_blocks_is_enhanced( $block ) {
 function dobra_blocks_get_look( $block ) {
 	$block_type = DOBRA_BLOCKS_NATIVE[ $block['blockName'] ];
 	$attrs      = $block['attrs'];
-	$theme      = is_string( $attrs['dobraTheme'] ?? null ) && $attrs['dobraTheme'] !== '' ? $attrs['dobraTheme'] : DOBRA_BLOCKS_PLAIN_THEME;
+	$theme      = is_string( $attrs['dobraTheme'] ?? null ) && '' !== $attrs['dobraTheme'] ? $attrs['dobraTheme'] : DOBRA_BLOCKS_PLAIN_THEME;
 	if ( ! dobra_blocks_find_theme( $block_type, $theme ) ) {
-		// Deleted: the look of WordPress, as in the editor
+		// Deleted: the look of WordPress, as in the editor.
 		$theme = DOBRA_BLOCKS_PLAIN_THEME;
 	}
-	$is_plain   = $theme === DOBRA_BLOCKS_PLAIN_THEME;
-	$values     = dobra_blocks_find_theme( $block_type, $theme )['values'] ?? array();
-	$options    = is_array( $attrs['dobraOptions'] ?? null ) ? $attrs['dobraOptions'] : array();
+	$is_plain = DOBRA_BLOCKS_PLAIN_THEME === $theme;
+	$values   = dobra_blocks_find_theme( $block_type, $theme )['values'] ?? array();
+	$options  = is_array( $attrs['dobraOptions'] ?? null ) ? $attrs['dobraOptions'] : array();
 
 	$custom = array();
-	if ( $is_plain && $block_type === 'accordion' ) {
-		// The icon of WordPress has its own two settings; a theme decides otherwise
+	if ( $is_plain && 'accordion' === $block_type ) {
+		// The icon of WordPress has its own two settings; a theme decides otherwise.
 		$custom['title-icon-show']     = $attrs['showIcon'] ?? true;
 		$custom['title-icon-position'] = ( $attrs['iconPosition'] ?? 'right' ) === 'left' ? 'box-left' : 'box-right';
 	}
 	$custom = $options + $custom;
 
-	$parts = $block_type === 'tabs' ? array( 'core/tab-list', 'core/tab-panels' ) : array();
+	$parts = 'tabs' === $block_type ? array( 'core/tab-list', 'core/tab-panels' ) : array();
 	foreach ( array( null, ...$parts ) as $part ) {
 		$native = $part ? dobra_blocks_find_child( $block, $part ) : $block;
 		if ( $native ) {
@@ -257,7 +257,7 @@ function dobra_blocks_get_look( $block ) {
 		}
 	}
 	if ( isset( $custom['backdropImage'] ) && ! isset( $options['backdropImage'] ) && ! isset( $options['backdrop'] ) ) {
-		// Chosen in the sidebar of WordPress, which has no filter: it shows as it is
+		// Chosen in the sidebar of WordPress, which has no filter: it shows as it is.
 		$custom += array(
 			'backdrop'       => 'photo',
 			'backdropBlur'   => 0,

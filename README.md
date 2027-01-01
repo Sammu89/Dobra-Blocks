@@ -6,6 +6,8 @@
 
 ![WordPress 6.2+](https://img.shields.io/badge/WordPress-6.2%2B-2271b1) ![PHP 7.4+](https://img.shields.io/badge/PHP-7.4%2B-2271b1) ![License GPL v2+](https://img.shields.io/badge/License-GPL%20v2%2B-2271b1)
 
+<sub>Stable tag: 1.0.0</sub>
+
 **Accordion, tabs and table of contents for your pages. Choose a ready-made look, change the colors if you want, and reuse it across the site.**
 
 ### ⬇ [Download the plugin](https://github.com/Sammu89/dobra-blocks/releases/latest)
@@ -297,7 +299,7 @@ You can also [write to us here on GitHub](https://github.com/Sammu89/dobra-block
 
 ## For developers
 
-This repository has the source of the plugin. To install it, use the zip in [Releases](https://github.com/Sammu89/dobra-blocks/releases), not the "Code > Download ZIP" button, which has no compiled files.
+This repository has the source of the plugin and, in `build/`, its compiled scripts and styles. To install it, use the zip in [Releases](https://github.com/Sammu89/dobra-blocks/releases). The source archives of GitHub have the same plugin, without the source of the scripts: to change the plugin, clone the repository.
 
 ### Requirements
 
@@ -311,11 +313,15 @@ npm ci
 npm run build
 ```
 
-The compiled plugin is in `dist/dobra-blocks`, and the zip to install in `dist/dobra-blocks-VERSION.zip`. In WordPress, go to Plugins > Add New > Upload Plugin.
+The build updates `build/`, which goes in the commit. The compiled plugin is in `dist/dobra-blocks`, and the zip to install in `dist/dobra-blocks-VERSION.zip`. In WordPress, go to Plugins > Add New > Upload Plugin.
+
+### Checks
+
+`composer check` does what GitHub does on every push and pull request: WordPress Coding Standards, PHP 7.4 or later, the build, and Plugin Check on the zip. `composer lint` checks only the PHP. See [docs/checks.md](docs/checks.md).
 
 ### A new version
 
-Write the number in `dobra-blocks.php` (two places) and in `package.json`, and the page of the release in `docs/releases/VERSION.md`. After a push to `main`, GitHub prepares a draft release with that page and the zip.
+Write the number in `dobra-blocks.php` (two places) and in `package.json`, and the page of the release in `docs/releases/VERSION.md`. After a push to `main`, when every check passes, GitHub prepares a draft release with that page and the zip.
 
 ### Folders
 
@@ -328,6 +334,7 @@ Write the number in `dobra-blocks.php` (two places) and in `package.json`, and t
 | `styles/` | Sass |
 | `server/` | PHP |
 | `languages/` | Translations |
+| `build/` | Compiled scripts and styles. Never change them by hand. |
 | `tools/` | Build tools |
 | `readme/` | The texts of this page and of WordPress.org, in seven languages. Change them there and run `node tools/build-readme.mjs`. |
 | `docs/` | This page in other languages, the pages of the releases and the [privacy policy of the statistics](docs/statistics-privacy.md) |

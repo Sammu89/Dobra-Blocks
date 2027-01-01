@@ -16,7 +16,7 @@ if ( ! defined( 'ABSPATH' ) ) {
  * Register all blocks
  */
 function dobra_blocks_register_blocks() {
-	// Register Accordion Block
+	// Register Accordion Block.
 	register_block_type(
 		DOBRA_BLOCKS_PLUGIN_DIR . 'blocks/accordion',
 		array(
@@ -24,7 +24,7 @@ function dobra_blocks_register_blocks() {
 		)
 	);
 
-	// Register Tabs Block
+	// Register Tabs Block.
 	register_block_type(
 		DOBRA_BLOCKS_PLUGIN_DIR . 'blocks/tabs',
 		array(
@@ -32,7 +32,7 @@ function dobra_blocks_register_blocks() {
 		)
 	);
 
-	// Register TOC Block
+	// Register TOC Block.
 	register_block_type(
 		DOBRA_BLOCKS_PLUGIN_DIR . 'blocks/toc',
 		array(
@@ -103,7 +103,7 @@ function dobra_blocks_render_accordion_block( $attributes, $content ) {
  */
 function dobra_blocks_close_accordion( $content ) {
 	$html = new WP_HTML_Tag_Processor( $content );
-	// The first ones are its own; those of accordions inside it come later
+	// The first ones are its own; those of accordions inside it come later.
 	if ( $html->next_tag( array( 'class_name' => 'accordion-title' ) ) ) {
 		$html->set_attribute( 'aria-expanded', 'false' );
 	}

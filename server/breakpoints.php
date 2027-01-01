@@ -10,7 +10,7 @@ if ( ! defined( 'ABSPATH' ) ) {
 	exit;
 }
 
-// The ones of WordPress
+// The ones of WordPress.
 const DOBRA_BLOCKS_BREAKPOINTS = array(
 	'mobile' => 480,
 	'tablet' => 782,
@@ -38,7 +38,7 @@ function dobra_blocks_clean_breakpoints( $value ) {
 	$widths = array();
 	foreach ( DOBRA_BLOCKS_BREAKPOINTS as $device => $usual ) {
 		$widths[ $device ] = min( 10000, absint( is_array( $value ) ? $value[ $device ] ?? 0 : 0 ) );
-		if ( $widths[ $device ] === 0 ) {
+		if ( 0 === $widths[ $device ] ) {
 			$widths[ $device ] = $usual;
 		}
 	}
@@ -60,7 +60,7 @@ function dobra_blocks_print_breakpoints() {
 	$script = 'window.dobraBlocksSettings = ' . wp_json_encode( array( 'breakpoints' => $breakpoints ) ) . ';';
 	foreach ( array( 'accordion', 'tabs', 'toc' ) as $block_type ) {
 		$block = WP_Block_Type_Registry::get_instance()->get_registered( "dobra-blocks/{$block_type}" );
-		// The second name is for the blocks of WordPress (server/native/assets.php)
+		// The second name is for the blocks of WordPress (server/native/assets.php).
 		foreach ( array_merge( $block ? $block->view_script_handles : array(), array( "dobra-blocks-{$block_type}" ) ) as $handle ) {
 			wp_add_inline_script( $handle, $script, 'before' );
 		}
