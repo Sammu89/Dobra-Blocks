@@ -6,7 +6,7 @@
 
 ![WordPress 6.2+](https://img.shields.io/badge/WordPress-6.2%2B-2271b1) ![PHP 7.4+](https://img.shields.io/badge/PHP-7.4%2B-2271b1) ![License GPL v2+](https://img.shields.io/badge/License-GPL%20v2%2B-2271b1)
 
-<sub>Stable tag: 1.0.0</sub>
+<sub>Stable tag: 1.0.1</sub>
 
 **Accordion, tabs and table of contents for your pages. Choose a ready-made look, change the colors if you want, and reuse it across the site.**
 
@@ -69,7 +69,7 @@ The plugin is available in Brazilian Portuguese, Dutch, English, French, German,
 
 ### Install the plugin
 
-1. Open the [page of the latest version](https://github.com/Sammu89/dobra-blocks/releases/latest) and, under **Assets**, download the file **dobra-blocks-** followed by the version and **.zip**. Do not unzip it.
+1. Open the [page of the latest version](https://github.com/Sammu89/dobra-blocks/releases/latest) and, under **Assets**, download the file **dobra-blocks.zip**. Do not unzip it.
 2. Enter the administration area of your site.
 3. In the menu on the left, choose **Plugins > Add Plugin**, and click **Upload Plugin** at the top.
 4. Choose the file you downloaded and click **Install Now**.
@@ -317,11 +317,7 @@ The build updates `build/`, which goes in the commit. The compiled plugin is in 
 
 ### Checks
 
-`composer check` does what GitHub does on every push and pull request: WordPress Coding Standards, PHP 7.4 or later, the build, and Plugin Check on the zip. `composer lint` checks only the PHP. See [docs/checks.md](docs/checks.md).
-
-### A new version
-
-Run `npm version 1.2.3 --no-git-tag-version` and push to `main`. When every check passes, GitHub makes the tag and publishes the release with the zip. See [docs/checks.md](docs/checks.md#a-new-version).
+`composer check` runs the checks: WordPress Coding Standards, PHP 7.4 or later, the build, and Plugin Check on the zip. `composer lint` checks only the PHP. See [docs/checks.md](docs/checks.md).
 
 ### Folders
 

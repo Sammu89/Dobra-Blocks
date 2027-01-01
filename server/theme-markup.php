@@ -39,7 +39,7 @@ function dobra_blocks_apply_theme_markup( $block_type, $attributes, $content ) {
 	$icon_changed = false;
 	foreach ( dobra_blocks_get_markup_options( $block_type ) as $name => $option ) {
 		if ( isset( $option['icon'] ) ) {
-			$icon_changed = $icon_changed || ( $attributes[ $name ] ?? $option['default'] ) != $markup['icon'][ $option['icon'] ]; // phpcs:ignore Universal.Operators.StrictComparisons -- key order does not matter.
+			$icon_changed = $icon_changed || ( $attributes[ $name ] ?? $option['default'] ) != $markup['icon'][ $option['icon'] ]; // phpcs:ignore Universal.Operators.StrictComparisons.LooseNotEqual -- key order does not matter.
 		}
 	}
 

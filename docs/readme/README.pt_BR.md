@@ -67,7 +67,7 @@ O plugin está disponível em alemão, espanhol, francês, holandês, inglês, p
 
 ### Instalar o plugin
 
-1. Abra a [página da versão mais recente](https://github.com/Sammu89/dobra-blocks/releases/latest) e, em **Assets**, baixe o arquivo **dobra-blocks-** seguido da versão e de **.zip**. Não descompacte o arquivo.
+1. Abra a [página da versão mais recente](https://github.com/Sammu89/dobra-blocks/releases/latest) e, em **Assets**, baixe o arquivo **dobra-blocks.zip**. Não descompacte o arquivo.
 2. Entre no painel de administração do seu site.
 3. No menu da esquerda, escolha **Plugins > Adicionar plugin** e clique em **Enviar plugin**, no topo.
 4. Escolha o arquivo que você baixou e clique em **Instalar agora**.

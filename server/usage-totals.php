@@ -100,18 +100,17 @@ function dobra_blocks_count_usage() {
  */
 function dobra_blocks_read_published( $post_types ) {
 	global $wpdb;
-	$last  = 0;
-	$types = implode( ', ', array_fill( 0, count( $post_types ), '%s' ) );
+	$last = 0;
 	do {
-		// phpcs:disable WordPress.DB.DirectDatabaseQuery, WordPress.DB.PreparedSQL.InterpolatedNotPrepared, WordPress.DB.PreparedSQLPlaceholders -- no WordPress function searches several texts in all post types; $types only has placeholders.
+		// phpcs:ignore WordPress.DB.DirectDatabaseQuery.DirectQuery, WordPress.DB.DirectDatabaseQuery.NoCaching -- no WordPress function searches several texts in all post types.
 		$rows = $wpdb->get_results(
 			$wpdb->prepare(
 				"SELECT ID, post_type, post_content FROM {$wpdb->posts}
 				WHERE ID > %d
 				AND post_status = 'publish'
-				AND post_type IN ( {$types} )
+				AND post_type IN ( " . implode( ', ', array_fill( 0, count( $post_types ), '%s' ) ) . ' )
 				AND ( post_content LIKE CAST( %s AS BINARY ) OR post_content LIKE CAST( %s AS BINARY ) OR post_content LIKE CAST( %s AS BINARY ) )
-				ORDER BY ID LIMIT 50",
+				ORDER BY ID LIMIT 50',
 				array_merge(
 					array( $last ),
 					array_values( $post_types ),
@@ -123,7 +122,6 @@ function dobra_blocks_read_published( $post_types ) {
 				)
 			)
 		);
-		// phpcs:enable
 		foreach ( $rows as $row ) {
 			$last = (int) $row->ID;
 			yield $row;

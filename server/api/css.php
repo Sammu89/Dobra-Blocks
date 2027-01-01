@@ -680,7 +680,7 @@ add_action( 'wp_enqueue_scripts', 'dobra_blocks_enqueue_theme_css', 20 );
 function dobra_blocks_print_late_theme_css() {
 	$css = dobra_blocks_flush_theme_queue();
 	if ( '' !== $css ) {
-		echo "<style id=\"dobra-blocks-late-themes\">\n" . $css . "</style>\n"; // phpcs:ignore WordPress.Security.EscapeOutput -- values pass dobra_blocks_css_safe().
+		echo "<style id=\"dobra-blocks-late-themes\">\n" . $css . "</style>\n"; // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped -- values pass dobra_blocks_css_safe().
 	}
 }
 add_action( 'wp_footer', 'dobra_blocks_print_late_theme_css', 20 );

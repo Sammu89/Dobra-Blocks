@@ -98,18 +98,16 @@ add_filter( 'plugin_action_links_' . DOBRA_BLOCKS_PLUGIN_BASENAME, 'dobra_blocks
  * Page with one sample block, drawn as visitors see it: site styles, theme CSS and scripts
  */
 function dobra_blocks_show_preview() {
-	// phpcs:disable WordPress.Security.NonceVerification.Recommended -- verified here.
 	if ( ! isset( $_GET['dobra_blocks_preview'] ) ) {
 		return;
 	}
-	$nonce      = sanitize_text_field( wp_unslash( $_GET['dobra_blocks_preview'] ) );
+	$is_allowed = current_user_can( 'edit_others_posts' ) && wp_verify_nonce( sanitize_text_field( wp_unslash( $_GET['dobra_blocks_preview'] ) ), 'dobra_blocks_preview' );
 	$block_type = isset( $_GET['block'] ) ? sanitize_key( $_GET['block'] ) : '';
 	$theme      = isset( $_GET['theme'] ) ? sanitize_text_field( wp_unslash( $_GET['theme'] ) ) : '';
-	// phpcs:enable
 	// Pages use the language of the site, and this one belongs to the themes screen.
 	switch_to_user_locale( get_current_user_id() );
 	$sample = dobra_blocks_get_example_samples()[ $block_type ] ?? '';
-	if ( ! current_user_can( 'edit_others_posts' ) || ! wp_verify_nonce( $nonce, 'dobra_blocks_preview' ) || ! $sample ) {
+	if ( ! $is_allowed || ! $sample ) {
 		wp_die( esc_html__( 'This preview is not available.', 'dobra-blocks' ), '', array( 'response' => 403 ) );
 	}
 

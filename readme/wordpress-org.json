@@ -36,6 +36,9 @@
 		"",
 		"== Changelog ==",
 		"",
+		"= 1.0.1 =",
+		"* Small improvements in the code of the plugin. Your blocks, themes and pages stay as they are.",
+		"",
 		"= 1.0.0 =",
 		"* First version.",
 		""

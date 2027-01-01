@@ -18,11 +18,7 @@ The build updates `build/`, which goes in the commit. The compiled plugin is in 
 
 ### Checks
 
-`composer check` does what GitHub does on every push and pull request: WordPress Coding Standards, PHP 7.4 or later, the build, and Plugin Check on the zip. `composer lint` checks only the PHP. See [docs/checks.md](docs/checks.md).
-
-### A new version
-
-Run `npm version 1.2.3 --no-git-tag-version` and push to `main`. When every check passes, GitHub makes the tag and publishes the release with the zip. See [docs/checks.md](docs/checks.md#a-new-version).
+`composer check` runs the checks: WordPress Coding Standards, PHP 7.4 or later, the build, and Plugin Check on the zip. `composer lint` checks only the PHP. See [docs/checks.md](docs/checks.md).
 
 ### Folders
 

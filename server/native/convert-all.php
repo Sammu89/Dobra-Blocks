@@ -20,7 +20,7 @@ if ( ! defined( 'ABSPATH' ) ) {
  */
 function dobra_blocks_find_older_articles() {
 	global $wpdb;
-	// phpcs:ignore WordPress.DB.DirectDatabaseQuery -- no WordPress function searches several texts in all post types.
+	// phpcs:ignore WordPress.DB.DirectDatabaseQuery.DirectQuery, WordPress.DB.DirectDatabaseQuery.NoCaching -- no WordPress function searches several texts in all post types.
 	$ids = $wpdb->get_col(
 		$wpdb->prepare(
 			"SELECT ID FROM {$wpdb->posts}

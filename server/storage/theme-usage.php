@@ -69,7 +69,7 @@ function scan_site() {
 	$places = array();
 	$last   = 0;
 	do {
-		// phpcs:ignore WordPress.DB.DirectDatabaseQuery -- no WordPress function searches several texts in all post types.
+		// phpcs:ignore WordPress.DB.DirectDatabaseQuery.DirectQuery, WordPress.DB.DirectDatabaseQuery.NoCaching -- no WordPress function searches several texts in all post types.
 		$rows = $wpdb->get_results(
 			$wpdb->prepare(
 				"SELECT ID, post_type, post_title, post_content FROM {$wpdb->posts}

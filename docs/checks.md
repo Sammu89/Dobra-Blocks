@@ -1,6 +1,6 @@
 # Checks
 
-What checks the plugin, on GitHub and on a computer. Run the commands in the folder that has `composer.json`.
+What checks the plugin. Run the commands in the folder that has `composer.json`.
 
 | Check | What it looks for | Command |
 | --- | --- | --- |
@@ -30,35 +30,24 @@ The packages stay in `vendor/` and `node_modules/`. Neither goes in the zip, whi
 
 ## Read the results
 
-- **Error:** has to be corrected. The command fails, and so does GitHub.
+- **Error:** has to be corrected. The command fails.
 - **Warning:** is listed and does not stop anything. Read each one: correct it, or explain below why it stays. Today there are none.
 - PHP_CodeSniffer ends each line with the name of the rule when it runs as `composer lint -- -s`. Look it up in the [WordPress Coding Standards](https://developer.wordpress.org/coding-standards/wordpress-coding-standards/php/).
 - `composer lint -- server/settings.php` checks one file.
 - `composer check:plugin -- --include-experimental` adds the experimental checks of Plugin Check. Every option of `wp plugin check` works there.
 
-## On GitHub
-
-The workflow "Checks and zip" runs on every pull request, on every push to `main`, and by hand in Actions > Checks and zip > Run workflow.
-
-- **Coding standards and PHP versions** runs `composer lint` with PHP 7.4.
-- **Zip and Plugin Check** builds the plugin, stops if a generated file is not up to date, opens the zip and runs Plugin Check on what is inside. The zip is only kept when there are no errors.
-
-Results also show next to the code in the pull request.
+## New rules
 
 Plugin Check is always the newest version, as in WordPress.org, so a new rule can fail a commit that passed before. The rules of PHP_CodeSniffer only change with `composer update`.
 
 ## A new version
 
-1. Run `npm version 1.2.3 --no-git-tag-version`, with the new number. It writes the number in `package.json` and in `dobra-blocks.php`, and builds. Changing them by hand and running `npm run build` does the same, and the build stops if they differ.
-2. Say what changed under "Changelog", in `readme/wordpress-org.json`, and build again. For a longer text, write `docs/releases/1.2.3.md`, which is then the whole text of the release.
-3. Commit and push.
-
-GitHub does the rest on `main`. When every check passes and the version has no release yet, it makes the tag `v1.2.3` and publishes the release with its text and the zip. When a check fails, nothing is published: correct it and push again, with the same number. A push without a new number never makes a release, and a published release never changes.
+Every check passes before a version is published, and a published release never changes. The text of the release is its "Changelog" in `readme.txt`, or `docs/releases/1.2.3.md` when it exists.
 
 ## Before sending a version to WordPress.org
 
-1. Wait for the release on GitHub, or run `composer check`.
-2. Take the zip of the release. Install that zip on a site with the oldest WordPress accepted (6.2) and on one with the newest. Make a page with each block, save it, open it again and see it as a visitor.
+1. Run `composer check`.
+2. Take the zip made for WordPress.org, which has no updates from GitHub. Install that zip on a site with the oldest WordPress accepted (6.2) and on one with the newest. Make a page with each block, save it, open it again and see it as a visitor.
 3. Confirm that "Tested up to" in `readme.txt` is the newest WordPress.
 4. Send that same zip, and not another one made later.
 
@@ -76,7 +65,6 @@ The others are next to the line, each with its rule and its reason:
 | --- | --- |
 | `server/api/css.php`, late styles | CSS, not HTML: every value passes `dobra_blocks_css_safe()` |
 | `server/themes-screen.php`, preview | Draws blocks that come with the plugin, for people who can edit the posts of others |
-| `server/themes-screen.php`, reading the address | The nonce and the permission are verified a few lines below |
 | `server/native/convert-all.php`, reading the address | Only a number to show |
 | `server/native/convert-all.php`, `server/storage/theme-usage.php`, `server/usage-totals.php`, queries | No WordPress function searches several texts in all kinds of content. They are prepared, and run only in the dashboard or in the weekly report |
 | `server/examples.php`, search by field | Only in the settings screen and when the example pages are created |

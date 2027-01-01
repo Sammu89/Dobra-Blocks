@@ -67,7 +67,7 @@ L’extension est disponible en allemand, anglais, espagnol, français, néerlan
 
 ### Installer l’extension
 
-1. Ouvrez la [page de la dernière version](https://github.com/Sammu89/dobra-blocks/releases/latest) et, sous **Assets**, téléchargez le fichier **dobra-blocks-** suivi de la version et de **.zip**. Ne le décompressez pas.
+1. Ouvrez la [page de la dernière version](https://github.com/Sammu89/dobra-blocks/releases/latest) et, sous **Assets**, téléchargez le fichier **dobra-blocks.zip**. Ne le décompressez pas.
 2. Entrez dans l’administration de votre site.
 3. Dans le menu de gauche, choisissez **Extensions > Ajouter une extension**, puis cliquez sur **Téléverser une extension**, en haut.
 4. Choisissez le fichier téléchargé et cliquez sur **Installer maintenant**.

@@ -3,7 +3,8 @@
  * Plugin Name:       Dobra Blocks
  * Plugin URI:        https://github.com/Sammu89/dobra-blocks
  * Description:       Accordion, tabs and table of contents blocks, with themes you create and reuse across your site.
- * Version:           1.0.0
+ * Version:           1.0.1
+ * Update URI:           https://github.com/Sammu89/Dobra-Blocks
  * Requires at least: 6.2
  * Requires PHP:      7.4
  * Author:            Samuel Leça
@@ -21,7 +22,7 @@ if ( ! defined( 'ABSPATH' ) ) {
 }
 
 // Define plugin constants.
-define( 'DOBRA_BLOCKS_VERSION', '1.0.0' );
+define( 'DOBRA_BLOCKS_VERSION', '1.0.1' );
 define( 'DOBRA_BLOCKS_PLUGIN_DIR', plugin_dir_path( __FILE__ ) );
 define( 'DOBRA_BLOCKS_PLUGIN_URL', plugin_dir_url( __FILE__ ) );
 define( 'DOBRA_BLOCKS_PLUGIN_BASENAME', plugin_basename( __FILE__ ) );
@@ -192,3 +193,8 @@ function dobra_blocks_store_version() {
 	}
 }
 add_action( 'admin_init', 'dobra_blocks_store_version' );
+
+// Updates from GitHub. Not in the version of WordPress.org.
+if ( is_file( __DIR__ . '/github-updater/updater.php' ) ) {
+	require_once __DIR__ . '/github-updater/updater.php';
+}

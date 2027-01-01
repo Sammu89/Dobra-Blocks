@@ -67,7 +67,7 @@ Das Plugin gibt es auf brasilianischem Portugiesisch, Deutsch, Englisch, Franzö
 
 ### Das Plugin installieren
 
-1. Öffne die [Seite der neuesten Version](https://github.com/Sammu89/dobra-blocks/releases/latest) und lade unter **Assets** die Datei **dobra-blocks-** mit der Versionsnummer und **.zip** herunter. Entpacke sie nicht.
+1. Öffne die [Seite der neuesten Version](https://github.com/Sammu89/dobra-blocks/releases/latest) und lade unter **Assets** die Datei **dobra-blocks.zip** herunter. Entpacke sie nicht.
 2. Öffne den Verwaltungsbereich deiner Website.
 3. Wähle im Menü links **Plugins > Plugin hinzufügen** und klicke oben auf **Plugin hochladen**.
 4. Wähle die heruntergeladene Datei und klicke auf **Jetzt installieren**.

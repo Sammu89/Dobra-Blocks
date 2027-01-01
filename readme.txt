@@ -4,7 +4,7 @@ Tags: accordion, tabs, table of contents, faq, blocks
 Requires at least: 6.2
 Tested up to: 7.2
 Requires PHP: 7.4
-Stable tag: 1.0.0
+Stable tag: 1.0.1
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -207,6 +207,9 @@ Privacy policy: [github.com/Sammu89/dobra-blocks/blob/main/docs/statistics-priva
 6. On a phone: tabs as an accordion, and the table of contents as a bar at the top.
 
 == Changelog ==
+
+= 1.0.1 =
+* Small improvements in the code of the plugin. Your blocks, themes and pages stay as they are.
 
 = 1.0.0 =
 * First version.

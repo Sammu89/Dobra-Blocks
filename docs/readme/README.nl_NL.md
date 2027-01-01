@@ -67,7 +67,7 @@ De plugin is er in het Braziliaans-Portugees, Duits, Engels, Frans, Nederlands, 
 
 ### De plugin installeren
 
-1. Open de [pagina van de nieuwste versie](https://github.com/Sammu89/dobra-blocks/releases/latest) en download onder **Assets** het bestand **dobra-blocks-** met het versienummer en **.zip**. Pak het niet uit.
+1. Open de [pagina van de nieuwste versie](https://github.com/Sammu89/dobra-blocks/releases/latest) en download onder **Assets** het bestand **dobra-blocks.zip**. Pak het niet uit.
 2. Ga naar het beheer van je site.
 3. Kies in het menu links **Plugins > Plugin toevoegen** en klik bovenaan op **Plugin uploaden**.
 4. Kies het bestand dat je hebt gedownload en klik op **Nu installeren**.

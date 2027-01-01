@@ -1,14 +1,34 @@
-# The archives GitHub makes have only the plugin, as in the zip of the release
-/* export-ignore
-/dobra-blocks.php -export-ignore
-/uninstall.php -export-ignore
-/LICENSE -export-ignore
-/languages -export-ignore
-/examples -export-ignore
-/images -export-ignore
-/server -export-ignore
-/build -export-ignore
-/blocks -export-ignore
-/readme.txt -export-ignore
-/blocks/**/*.js export-ignore
 /build/** linguist-generated
+
+# The archives that GitHub makes have only the plugin, as in the zip of the release
+/* export-ignore
+/LICENSE -export-ignore
+/blocks -export-ignore
+/build -export-ignore
+/dobra-blocks.php -export-ignore
+/examples -export-ignore
+/github-updater -export-ignore
+/images -export-ignore
+/languages -export-ignore
+/readme.txt -export-ignore
+/server -export-ignore
+/uninstall.php -export-ignore
+/blocks/accordion-group/edit.js export-ignore
+/blocks/accordion-group/index.js export-ignore
+/blocks/accordion-group/save.js export-ignore
+/blocks/accordion/edit.js export-ignore
+/blocks/accordion/frontend.js export-ignore
+/blocks/accordion/index.js export-ignore
+/blocks/accordion/save.js export-ignore
+/blocks/index.js export-ignore
+/blocks/tabs/edit.js export-ignore
+/blocks/tabs/frontend.js export-ignore
+/blocks/tabs/index.js export-ignore
+/blocks/tabs/save.js export-ignore
+/blocks/tabs/tab-panel/edit.js export-ignore
+/blocks/tabs/tab-panel/index.js export-ignore
+/blocks/tabs/tab-panel/save.js export-ignore
+/blocks/toc/edit.js export-ignore
+/blocks/toc/frontend.js export-ignore
+/blocks/toc/index.js export-ignore
+/blocks/toc/save.js export-ignore
