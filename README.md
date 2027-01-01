@@ -321,7 +321,7 @@ The build updates `build/`, which goes in the commit. The compiled plugin is in 
 
 ### A new version
 
-Write the number in `dobra-blocks.php` (two places) and in `package.json`, and the page of the release in `docs/releases/VERSION.md`. After a push to `main`, when every check passes, GitHub prepares a draft release with that page and the zip.
+Run `npm version 1.2.3 --no-git-tag-version` and push to `main`. When every check passes, GitHub makes the tag and publishes the release with the zip. See [docs/checks.md](docs/checks.md#a-new-version).
 
 ### Folders
 

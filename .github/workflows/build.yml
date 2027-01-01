@@ -1,8 +1,8 @@
 # Checks the plugin and makes the zip to install in WordPress. What it checks, and how to do the
 # same on a computer, is in docs/checks.md.
-# The zip is at the bottom of the run, in the Actions tab. For a new version, a push to main also
-# puts it in a draft release, only when every check passed: open Releases, check it and press
-# Publish. A published release never changes.
+# The zip is at the bottom of the run, in the Actions tab. A push to main with a version that has no
+# release yet also publishes it, with the zip, only when every check passed. A published release
+# never changes.
 name: Checks and zip
 
 on:
@@ -16,7 +16,8 @@ permissions:
 
 concurrency:
   group: zip-${{ github.ref }}
-  cancel-in-progress: true
+  # On main one run waits for the other, so a release never stops in the middle
+  cancel-in-progress: ${{ github.event_name == 'pull_request' }}
 
 jobs:
   php:
@@ -84,16 +85,35 @@ jobs:
           if-no-files-found: error
 
   release:
-    name: Draft release
+    name: Release
     needs: [php, zip]
     if: github.ref == 'refs/heads/main'
     runs-on: ubuntu-latest
     permissions:
       contents: write
+    env:
+      GH_TOKEN: ${{ github.token }}
     steps:
       - uses: actions/checkout@v7
 
+      # The build already stopped if the number was not the same everywhere
+      - name: Is this version new?
+        id: version
+        run: |
+          version="$(node -p "require('./package.json').version")"
+          echo "$version" | grep -Eq '^[0-9]+\.[0-9]+\.[0-9]+$' || { echo "::error::$version is not like 1.2.3"; exit 1; }
+          state="$(gh release list --limit 1000 --json tagName,isDraft --jq ".[] | select(.tagName == \"v$version\") | .isDraft")"
+          echo "version=$version" >> "$GITHUB_OUTPUT"
+          if [ "$state" = "false" ]; then
+            echo "::notice::Version $version is already published and stays as it is. Change the number to release a new one."
+          else
+            echo "new=yes" >> "$GITHUB_OUTPUT"
+            # What a run that stopped in the middle left behind
+            [ -z "$state" ] || gh release delete "v$version" --yes
+          fi
+
       - uses: actions/download-artifact@v8
+        if: steps.version.outputs.new
         with:
           pattern: dobra-blocks-*.zip
           path: dist
@@ -101,17 +121,10 @@ jobs:
           # Without this it opens the zip, because the zip is the artifact itself
           skip-decompress: true
 
-      - name: Put the zip in the draft release of this version
+      - name: Publish the release
+        if: steps.version.outputs.new
         env:
-          GH_TOKEN: ${{ github.token }}
+          VERSION: ${{ steps.version.outputs.version }}
         run: |
-          cd dist
-          zip="$(ls dobra-blocks-*.zip)"
-          version="${zip#dobra-blocks-}"
-          tag="v${version%.zip}"
-          draft="$(gh release view "$tag" --json isDraft --jq .isDraft 2>/dev/null || echo none)"
-          case "$draft" in
-            none) gh release create "$tag" "$zip" --draft --target "$GITHUB_SHA" --title "Dobra Blocks ${tag#v}" --notes-file "../docs/releases/${tag#v}.md" ;;
-            true) gh release edit "$tag" --draft --target "$GITHUB_SHA" && gh release upload "$tag" "$zip" --clobber ;;
-            *) echo "Version ${tag#v} is already published, so its zip stays as it is. Change the version number to release a new one." ;;
-          esac
+          node tools/release-notes.mjs "$VERSION" > "$RUNNER_TEMP/notes.md"
+          gh release create "v$VERSION" "dist/dobra-blocks-$VERSION.zip" --target "$GITHUB_SHA" --title "Dobra Blocks $VERSION" --notes-file "$RUNNER_TEMP/notes.md"

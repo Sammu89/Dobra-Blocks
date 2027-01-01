@@ -34,6 +34,7 @@
     "build": "wp-scripts build",
     "postbuild": "node tools/finish-build.js && npm run check:options && node tools/copy-plugin.js && npm run zip",
     "zip": "node tools/make-zip.js",
+    "version": "node tools/set-version.js && npm run build",
     "prestart": "npm run schema:build",
     "start": "wp-scripts start",
     "find:error": "node tools/find-error.js",

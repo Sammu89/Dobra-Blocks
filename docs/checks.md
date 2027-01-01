@@ -43,17 +43,24 @@ The workflow "Checks and zip" runs on every pull request, on every push to `main
 - **Coding standards and PHP versions** runs `composer lint` with PHP 7.4.
 - **Zip and Plugin Check** builds the plugin, stops if a generated file is not up to date, opens the zip and runs Plugin Check on what is inside. The zip is only kept when there are no errors.
 
-Results also show next to the code in the pull request. Draft releases are only made from `main`, after both jobs pass.
+Results also show next to the code in the pull request.
 
 Plugin Check is always the newest version, as in WordPress.org, so a new rule can fail a commit that passed before. The rules of PHP_CodeSniffer only change with `composer update`.
 
+## A new version
+
+1. Run `npm version 1.2.3 --no-git-tag-version`, with the new number. It writes the number in `package.json` and in `dobra-blocks.php`, and builds. Changing them by hand and running `npm run build` does the same, and the build stops if they differ.
+2. Say what changed under "Changelog", in `readme/wordpress-org.json`, and build again. For a longer text, write `docs/releases/1.2.3.md`, which is then the whole text of the release.
+3. Commit and push.
+
+GitHub does the rest on `main`. When every check passes and the version has no release yet, it makes the tag `v1.2.3` and publishes the release with its text and the zip. When a check fails, nothing is published: correct it and push again, with the same number. A push without a new number never makes a release, and a published release never changes.
+
 ## Before sending a version to WordPress.org
 
-1. Write the new number in `dobra-blocks.php` (two places) and in `package.json`, and its page in `docs/releases/`.
-2. Run `composer check`.
-3. Install that zip on a site with the oldest WordPress accepted (6.2) and on one with the newest. Make a page with each block, save it, open it again and see it as a visitor.
-4. Confirm that "Tested up to" in `readme.txt` is the newest WordPress.
-5. Send that same zip, and not another one made later.
+1. Wait for the release on GitHub, or run `composer check`.
+2. Take the zip of the release. Install that zip on a site with the oldest WordPress accepted (6.2) and on one with the newest. Make a page with each block, save it, open it again and see it as a visitor.
+3. Confirm that "Tested up to" in `readme.txt` is the newest WordPress.
+4. Send that same zip, and not another one made later.
 
 Passing the checks does not mean WordPress.org accepts the plugin. People review it too, and they look at things no tool sees: whether the data sent is explained, whether the name is free, whether the code is clear.
 
