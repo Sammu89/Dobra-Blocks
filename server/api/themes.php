@@ -88,8 +88,7 @@ function register_routes() {
 						},
 					),
 					'name'      => array(
-						'required'          => true,
-						'sanitize_callback' => 'sanitize_text_field',
+						'required' => true,
 					),
 					'values'    => array(
 						'required'          => true,
@@ -111,8 +110,7 @@ function register_routes() {
 						},
 					),
 					'name'        => array(
-						'required'          => true,
-						'sanitize_callback' => 'sanitize_text_field',
+						'required' => true,
 					),
 					'replacement' => array(
 						'default'           => '',
@@ -214,8 +212,7 @@ function register_routes() {
 					},
 				),
 				'name'      => array(
-					'required'          => true,
-					'sanitize_callback' => 'sanitize_text_field',
+					'required' => true,
 				),
 				'newName'   => array(
 					'required'          => true,
@@ -268,11 +265,14 @@ function respond( $result ) {
 /**
  * Theme name in the address
  *
+ * With pretty permalinks it arrives still encoded ("My%20theme"). Cleaned only after decoding:
+ * sanitize_text_field() removes what is encoded, so it cannot be a sanitize_callback here.
+ *
  * @param \WP_REST_Request $request Request object.
  * @return string
  */
 function get_name( $request ) {
-	return urldecode( $request->get_param( 'name' ) );
+	return sanitize_text_field( urldecode( $request->get_param( 'name' ) ) );
 }
 
 /**
