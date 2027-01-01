@@ -2,6 +2,8 @@
 
 [English](../../README.md) · [Español](README.es_ES.md) · [Français](README.fr_FR.md) · [Deutsch](README.de_DE.md) · **Nederlands** · [Português do Brasil](README.pt_BR.md) · [Português de Portugal](README.pt_PT.md)
 
+![Dobra Blocks: accordeon, tabs en inhoudsopgave](../images/banner.png)
+
 ![WordPress 6.2+](https://img.shields.io/badge/WordPress-6.2%2B-2271b1) ![PHP 7.4+](https://img.shields.io/badge/PHP-7.4%2B-2271b1) ![License GPL v2+](https://img.shields.io/badge/License-GPL%20v2%2B-2271b1)
 
 **Accordeon, tabs en inhoudsopgave voor je pagina's. Kies een kant-en-klaar uiterlijk, pas de kleuren aan en gebruik het op de hele site.**
@@ -20,6 +22,8 @@ Dobra Blocks helpt je om lange teksten te ordenen, zodat bezoekers vinden wat ze
 * **Tabs:** een rij titels, zoals de tabbladen in een map. De bezoeker klikt er een aan en ziet alleen dat deel. Handig voor prijzen, openingstijden of details van een product.
 * **Inhoudsopgave:** een lijst met de koppen van je artikel, die vanzelf wordt gemaakt. De bezoeker klikt op een kop en gaat er meteen heen. Handig voor lange artikelen.
 
+![Een accordeon, tabs en een inhoudsopgave in dezelfde stijl, in groen en goud](../images/three-blocks.png)
+
 ### Alles wat hij kan
 
 * **Accordeon:** Eén tegelijk open of meerdere. Knop ‘Alles openen’. Zoekveld voor de bezoeker. Cijfers of letters voor de titels. Een icoon, een ondertitel en een klein label in elke titel.
@@ -27,6 +31,14 @@ Dobra Blocks helpt je om lange teksten te ordenen, zodat bezoekers vinden wat ze
 * **Inhoudsopgave:** Gemaakt van de koppen op de pagina, ook die in accordeons en tabs. Gaat mee met de bezoeker, laat zien waar die is, en toont de leestijd en de leesvoortgang. Kan vanzelf in al je artikelen verschijnen.
 * **Stijl:** Kant-en-klare thema's, en die van jezelf: bewaren, hergebruiken, exporteren en importeren. Kleuren, letters, randen, schaduwen, animaties, en een foto of glaseffect achter het blok.
 * **Links:** Elke accordeon en elke tab kan een eigen adres hebben, zodat je iemand er direct naartoe stuurt.
+
+| Accordeons | Tabs |
+| --- | --- |
+| ![Vier accordeons met heel verschillende stijlen: een poster, een brief, een stripboek en een computerterminal](../images/accordion-themes.png) | ![Vijf groepen tabs: een in een kolom met pictogrammen en kleine labels, de andere op een rij](../images/tabs-themes.png) |
+
+| Inhoudsopgaven | Een foto achter het blok |
+| --- | --- |
+| ![Drie inhoudsopgaven met verschillende kleuren, letters en nummers](../images/table-of-contents-themes.png) | ![Een accordeon over een wazige foto van een bloemenveld, met rechts de opties van de foto](../images/photo-background.png) |
 
 ### Waarom je het zou gebruiken
 
@@ -78,6 +90,12 @@ De plugin spreekt Engels, Spaans, Frans, Duits, Nederlands, Braziliaans-Portugee
 3. Kies onder **Thema** een stijl uit de lijst. De pagina laat hem meteen zien.
 4. Verander als je wilt de kleuren verderop. Je wijzigingen gelden alleen voor dat blok.
 5. Wil je dezelfde stijl op andere pagina's gebruiken, klik dan op **Opslaan als nieuw thema** en geef hem een naam.
+
+![De editor van WordPress: een accordeon op de pagina en rechts het paneel om het thema en de kleuren te kiezen](../images/editor.png)
+
+| Bewaar je eigen stijl | Al je thema's op één plek |
+| --- | --- |
+| ![Het venster dat de stijl van het blok opslaat als nieuw thema, met een veld voor de naam](../images/save-theme.png) | ![Het scherm Dobra-thema's, met een voorbeeld van elk thema en een schakelaar om het in de lijst te tonen of te verbergen](../images/theme-manager.png) |
 
 ## Veelgestelde vragen
 

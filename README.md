@@ -2,6 +2,8 @@
 
 **English** · [Español](docs/readme/README.es_ES.md) · [Français](docs/readme/README.fr_FR.md) · [Deutsch](docs/readme/README.de_DE.md) · [Nederlands](docs/readme/README.nl_NL.md) · [Português do Brasil](docs/readme/README.pt_BR.md) · [Português de Portugal](docs/readme/README.pt_PT.md)
 
+![Dobra Blocks: accordion, tabs and table of contents](docs/images/banner.png)
+
 ![WordPress 6.2+](https://img.shields.io/badge/WordPress-6.2%2B-2271b1) ![PHP 7.4+](https://img.shields.io/badge/PHP-7.4%2B-2271b1) ![License GPL v2+](https://img.shields.io/badge/License-GPL%20v2%2B-2271b1)
 
 **Accordion, tabs and table of contents for your pages. Choose a ready-made look, change the colors if you want, and reuse it across the site.**
@@ -20,6 +22,8 @@ Dobra Blocks helps you put long texts in order, so that visitors find what they 
 * **Tabs:** a row of titles, like the dividers in a folder. The visitor clicks one and sees only that part. Good for plans, opening hours or product details.
 * **Table of contents:** a list of the headings in your article, made for you. The visitor clicks a heading and goes straight to it. Good for long articles.
 
+![An accordion, tabs and a table of contents with the same look, in green and gold](docs/images/three-blocks.png)
+
 ### Everything it can do
 
 * **Accordion:** One open at a time or several. “Open all” button. Search box for the visitor. Numbers or letters before the titles. An icon, a subtitle and a small label in each title.
@@ -27,6 +31,14 @@ Dobra Blocks helps you put long texts in order, so that visitors find what they 
 * **Table of contents:** Made from the headings of the page, including the ones in accordions and tabs. Follows the visitor down the page, marks where they are, and shows the reading time and progress. Can appear by itself in all your articles.
 * **Looks:** Ready-made themes, and your own: save, reuse, export and import. Colors, letters, borders, shadows, animations, and a photo or glass effect behind the block.
 * **Links:** Each accordion and tab can have its own address, to send someone straight to it.
+
+| Accordions | Tabs |
+| --- | --- |
+| ![Four accordions with very different looks: a poster, a letter, a comic book and a computer terminal](docs/images/accordion-themes.png) | ![Five sets of tabs: one in a column with icons and small labels, the others in a row](docs/images/tabs-themes.png) |
+
+| Tables of contents | A photo behind the block |
+| --- | --- |
+| ![Three tables of contents with different colors, letters and numbers](docs/images/table-of-contents-themes.png) | ![An accordion over a blurred photo of a field of flowers, and the options of the photo on the right](docs/images/photo-background.png) |
 
 ### Why use it
 
@@ -78,6 +90,12 @@ The plugin speaks English, Spanish, French, German, Dutch, Brazilian Portuguese 
 3. Under **Theme**, choose a look from the list. The page shows it at once.
 4. If you like, change the colors below. Your changes are only in that block.
 5. To use the same look on other pages, click **Save as new theme** and give it a name.
+
+![The WordPress editor: an accordion on the page and, on the right, the panel to choose the theme and the colors](docs/images/editor.png)
+
+| Save your own look | All your themes in one place |
+| --- | --- |
+| ![The window that saves the look of the block as a new theme, with a box for the name](docs/images/save-theme.png) | ![The Dobra themes screen, with a preview of each theme and a switch to show it in the list or hide it](docs/images/theme-manager.png) |
 
 ## Frequently Asked Questions
 

@@ -2,6 +2,8 @@
 
 [English](../../README.md) · **Español** · [Français](README.fr_FR.md) · [Deutsch](README.de_DE.md) · [Nederlands](README.nl_NL.md) · [Português do Brasil](README.pt_BR.md) · [Português de Portugal](README.pt_PT.md)
 
+![Dobra Blocks: acordeón, pestañas y tabla de contenidos](../images/banner.png)
+
 ![WordPress 6.2+](https://img.shields.io/badge/WordPress-6.2%2B-2271b1) ![PHP 7.4+](https://img.shields.io/badge/PHP-7.4%2B-2271b1) ![License GPL v2+](https://img.shields.io/badge/License-GPL%20v2%2B-2271b1)
 
 **Acordeón, pestañas y tabla de contenidos para tus páginas. Elige un aspecto ya hecho, cambia los colores si quieres y úsalo en todo el sitio.**
@@ -20,6 +22,8 @@ Dobra Blocks te ayuda a ordenar textos largos, para que los visitantes encuentre
 * **Pestañas:** una fila de títulos, como los separadores de una carpeta. El visitante hace clic en una y ve solo esa parte. Buenas para tarifas, horarios o detalles de un producto.
 * **Tabla de contenidos:** una lista de los títulos de tu artículo, que se hace sola. El visitante hace clic en un título y va directo a él. Buena para artículos largos.
 
+![Un acordeón, unas pestañas y una tabla de contenidos con el mismo aspecto, en verde y dorado](../images/three-blocks.png)
+
 ### Todo lo que puede hacer
 
 * **Acordeón:** Uno abierto cada vez o varios. Botón “Abrir todos”. Caja de búsqueda para el visitante. Números o letras delante de los títulos. Un icono, un subtítulo y una pequeña etiqueta en cada título.
@@ -27,6 +31,14 @@ Dobra Blocks te ayuda a ordenar textos largos, para que los visitantes encuentre
 * **Tabla de contenidos:** Hecha con los títulos de la página, incluidos los que están en acordeones y pestañas. Acompaña al visitante por la página, marca dónde está y muestra el tiempo y el progreso de lectura. Puede aparecer sola en todos tus artículos.
 * **Aspecto:** Temas ya hechos, y los tuyos: guarda, reutiliza, exporta e importa. Colores, letras, bordes, sombras, animaciones, y una foto o un efecto de cristal detrás del bloque.
 * **Enlaces:** Cada acordeón y cada pestaña puede tener su propia dirección, para enviar a alguien directamente allí.
+
+| Acordeones | Pestañas |
+| --- | --- |
+| ![Cuatro acordeones con aspectos muy distintos: un cartel, una carta, un cómic y un terminal de ordenador](../images/accordion-themes.png) | ![Cinco grupos de pestañas: uno en columna con iconos y etiquetas pequeñas, los demás en fila](../images/tabs-themes.png) |
+
+| Tablas de contenidos | Una foto detrás del bloque |
+| --- | --- |
+| ![Tres tablas de contenidos con colores, letras y números distintos](../images/table-of-contents-themes.png) | ![Un acordeón sobre la foto desenfocada de un campo de flores, con las opciones de la foto a la derecha](../images/photo-background.png) |
 
 ### Por qué usarlo
 
@@ -78,6 +90,12 @@ El plugin habla inglés, español, francés, alemán, neerlandés, portugués de
 3. En **Tema**, elige un aspecto de la lista. La página lo muestra al momento.
 4. Si quieres, cambia los colores más abajo. Tus cambios quedan solo en ese bloque.
 5. Para usar el mismo aspecto en otras páginas, haz clic en **Guardar como tema nuevo** y ponle un nombre.
+
+![El editor de WordPress: un acordeón en la página y, a la derecha, el panel para elegir el tema y los colores](../images/editor.png)
+
+| Guarda tu propio aspecto | Todos tus temas en un solo lugar |
+| --- | --- |
+| ![La ventana que guarda el aspecto del bloque como tema nuevo, con un campo para el nombre](../images/save-theme.png) | ![La pantalla Temas de Dobra, con una vista previa de cada tema y un interruptor para mostrarlo en la lista u ocultarlo](../images/theme-manager.png) |
 
 ## Preguntas frecuentes
 

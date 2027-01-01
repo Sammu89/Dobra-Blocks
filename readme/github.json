@@ -58,7 +58,40 @@
 			"Choose the file you downloaded and click **Install Now**.",
 			"Click **Activate Plugin**."
 		],
-		"help": "You can also [write to us here on GitHub](https://github.com/Sammu89/dobra-blocks/issues)."
+		"help": "You can also [write to us here on GitHub](https://github.com/Sammu89/dobra-blocks/issues).",
+		"pictures": {
+			"banner": "Dobra Blocks: accordion, tabs and table of contents",
+			"blocks": "An accordion, tabs and a table of contents with the same look, in green and gold",
+			"looks": [
+				[
+					"Accordions",
+					"Four accordions with very different looks: a poster, a letter, a comic book and a computer terminal"
+				],
+				[
+					"Tabs",
+					"Five sets of tabs: one in a column with icons and small labels, the others in a row"
+				],
+				[
+					"Tables of contents",
+					"Three tables of contents with different colors, letters and numbers"
+				],
+				[
+					"A photo behind the block",
+					"An accordion over a blurred photo of a field of flowers, and the options of the photo on the right"
+				]
+			],
+			"editor": "The WordPress editor: an accordion on the page and, on the right, the panel to choose the theme and the colors",
+			"themes": [
+				[
+					"Save your own look",
+					"The window that saves the look of the block as a new theme, with a box for the name"
+				],
+				[
+					"All your themes in one place",
+					"The Dobra themes screen, with a preview of each theme and a switch to show it in the list or hide it"
+				]
+			]
+		}
 	},
 	"pt_PT": {
 		"download": "[Descarregar o plugin](https://github.com/Sammu89/dobra-blocks/releases/latest)",
@@ -119,7 +152,40 @@
 			"Escolha o ficheiro que descarregou e clique em **Instalar agora**.",
 			"Clique em **Ativar plugin**."
 		],
-		"help": "Também pode [escrever-nos aqui no GitHub](https://github.com/Sammu89/dobra-blocks/issues)."
+		"help": "Também pode [escrever-nos aqui no GitHub](https://github.com/Sammu89/dobra-blocks/issues).",
+		"pictures": {
+			"banner": "Dobra Blocks: acordeão, separadores e índice",
+			"blocks": "Um acordeão, separadores e um índice com o mesmo aspeto, em verde e dourado",
+			"looks": [
+				[
+					"Acordeões",
+					"Quatro acordeões com aspetos muito diferentes: um cartaz, uma carta, uma banda desenhada e um terminal de computador"
+				],
+				[
+					"Separadores",
+					"Cinco grupos de separadores: um em coluna com ícones e etiquetas pequenas, os outros em fila"
+				],
+				[
+					"Índices",
+					"Três índices com cores, letras e números diferentes"
+				],
+				[
+					"Uma fotografia por trás do bloco",
+					"Um acordeão sobre a fotografia desfocada de um campo de flores, com as opções da fotografia à direita"
+				]
+			],
+			"editor": "O editor do WordPress: um acordeão na página e, à direita, o painel para escolher o tema e as cores",
+			"themes": [
+				[
+					"Guarde o seu próprio aspeto",
+					"A janela que guarda o aspeto do bloco como tema novo, com um campo para o nome"
+				],
+				[
+					"Todos os seus temas num só sítio",
+					"O ecrã Temas Dobra, com uma pré-visualização de cada tema e um interruptor para o mostrar na lista ou esconder"
+				]
+			]
+		}
 	},
 	"pt_BR": {
 		"download": "[Baixar o plugin](https://github.com/Sammu89/dobra-blocks/releases/latest)",
@@ -180,7 +246,40 @@
 			"Escolha o arquivo que você baixou e clique em **Instalar agora**.",
 			"Clique em **Ativar plugin**."
 		],
-		"help": "Você também pode [escrever para nós aqui no GitHub](https://github.com/Sammu89/dobra-blocks/issues)."
+		"help": "Você também pode [escrever para nós aqui no GitHub](https://github.com/Sammu89/dobra-blocks/issues).",
+		"pictures": {
+			"banner": "Dobra Blocks: sanfona, abas e sumário",
+			"blocks": "Uma sanfona, abas e um sumário com o mesmo visual, em verde e dourado",
+			"looks": [
+				[
+					"Sanfonas",
+					"Quatro sanfonas com visuais bem diferentes: um cartaz, uma carta, uma história em quadrinhos e um terminal de computador"
+				],
+				[
+					"Abas",
+					"Cinco grupos de abas: um em coluna com ícones e etiquetas pequenas, os outros em linha"
+				],
+				[
+					"Sumários",
+					"Três sumários com cores, letras e números diferentes"
+				],
+				[
+					"Uma foto atrás do bloco",
+					"Uma sanfona sobre a foto desfocada de um campo de flores, com as opções da foto à direita"
+				]
+			],
+			"editor": "O editor do WordPress: uma sanfona na página e, à direita, o painel para escolher o tema e as cores",
+			"themes": [
+				[
+					"Salve o seu próprio visual",
+					"A janela que salva o visual do bloco como novo tema, com um campo para o nome"
+				],
+				[
+					"Todos os seus temas em um só lugar",
+					"A tela Temas Dobra, com uma prévia de cada tema e um botão para mostrá-lo na lista ou escondê-lo"
+				]
+			]
+		}
 	},
 	"es_ES": {
 		"download": "[Descargar el plugin](https://github.com/Sammu89/dobra-blocks/releases/latest)",
@@ -241,7 +340,40 @@
 			"Elige el archivo que descargaste y haz clic en **Instalar ahora**.",
 			"Haz clic en **Activar plugin**."
 		],
-		"help": "También puedes [escribirnos aquí en GitHub](https://github.com/Sammu89/dobra-blocks/issues)."
+		"help": "También puedes [escribirnos aquí en GitHub](https://github.com/Sammu89/dobra-blocks/issues).",
+		"pictures": {
+			"banner": "Dobra Blocks: acordeón, pestañas y tabla de contenidos",
+			"blocks": "Un acordeón, unas pestañas y una tabla de contenidos con el mismo aspecto, en verde y dorado",
+			"looks": [
+				[
+					"Acordeones",
+					"Cuatro acordeones con aspectos muy distintos: un cartel, una carta, un cómic y un terminal de ordenador"
+				],
+				[
+					"Pestañas",
+					"Cinco grupos de pestañas: uno en columna con iconos y etiquetas pequeñas, los demás en fila"
+				],
+				[
+					"Tablas de contenidos",
+					"Tres tablas de contenidos con colores, letras y números distintos"
+				],
+				[
+					"Una foto detrás del bloque",
+					"Un acordeón sobre la foto desenfocada de un campo de flores, con las opciones de la foto a la derecha"
+				]
+			],
+			"editor": "El editor de WordPress: un acordeón en la página y, a la derecha, el panel para elegir el tema y los colores",
+			"themes": [
+				[
+					"Guarda tu propio aspecto",
+					"La ventana que guarda el aspecto del bloque como tema nuevo, con un campo para el nombre"
+				],
+				[
+					"Todos tus temas en un solo lugar",
+					"La pantalla Temas de Dobra, con una vista previa de cada tema y un interruptor para mostrarlo en la lista u ocultarlo"
+				]
+			]
+		}
 	},
 	"fr_FR": {
 		"download": "[Télécharger l’extension](https://github.com/Sammu89/dobra-blocks/releases/latest)",
@@ -302,7 +434,40 @@
 			"Choisissez le fichier téléchargé et cliquez sur **Installer maintenant**.",
 			"Cliquez sur **Activer l’extension**."
 		],
-		"help": "Vous pouvez aussi [nous écrire ici, sur GitHub](https://github.com/Sammu89/dobra-blocks/issues)."
+		"help": "Vous pouvez aussi [nous écrire ici, sur GitHub](https://github.com/Sammu89/dobra-blocks/issues).",
+		"pictures": {
+			"banner": "Dobra Blocks : accordéon, onglets et table des matières",
+			"blocks": "Un accordéon, des onglets et une table des matières dans le même style, en vert et or",
+			"looks": [
+				[
+					"Accordéons",
+					"Quatre accordéons aux styles très différents : une affiche, une lettre, une bande dessinée et un terminal d’ordinateur"
+				],
+				[
+					"Onglets",
+					"Cinq groupes d’onglets : un en colonne avec des icônes et de petites étiquettes, les autres en ligne"
+				],
+				[
+					"Tables des matières",
+					"Trois tables des matières avec des couleurs, des lettres et des numéros différents"
+				],
+				[
+					"Une photo derrière le bloc",
+					"Un accordéon sur la photo floue d’un champ de fleurs, avec les options de la photo à droite"
+				]
+			],
+			"editor": "L’éditeur de WordPress : un accordéon dans la page et, à droite, le panneau pour choisir le thème et les couleurs",
+			"themes": [
+				[
+					"Enregistrez votre propre style",
+					"La fenêtre qui enregistre le style du bloc comme nouveau thème, avec un champ pour le nom"
+				],
+				[
+					"Tous vos thèmes au même endroit",
+					"L’écran Thèmes Dobra, avec un aperçu de chaque thème et un interrupteur pour l’afficher dans la liste ou le masquer"
+				]
+			]
+		}
 	},
 	"de_DE": {
 		"download": "[Plugin herunterladen](https://github.com/Sammu89/dobra-blocks/releases/latest)",
@@ -363,7 +528,40 @@
 			"Wähle die heruntergeladene Datei und klicke auf **Jetzt installieren**.",
 			"Klicke auf **Plugin aktivieren**."
 		],
-		"help": "Du kannst uns auch [hier auf GitHub schreiben](https://github.com/Sammu89/dobra-blocks/issues)."
+		"help": "Du kannst uns auch [hier auf GitHub schreiben](https://github.com/Sammu89/dobra-blocks/issues).",
+		"pictures": {
+			"banner": "Dobra Blocks: Akkordeon, Tabs und Inhaltsverzeichnis",
+			"blocks": "Ein Akkordeon, Tabs und ein Inhaltsverzeichnis im gleichen Aussehen, in Grün und Gold",
+			"looks": [
+				[
+					"Akkordeons",
+					"Vier Akkordeons mit sehr unterschiedlichem Aussehen: ein Plakat, ein Brief, ein Comic und ein Computer-Terminal"
+				],
+				[
+					"Tabs",
+					"Fünf Gruppen von Tabs: eine in einer Spalte mit Icons und kleinen Etiketten, die anderen in einer Reihe"
+				],
+				[
+					"Inhaltsverzeichnisse",
+					"Drei Inhaltsverzeichnisse mit verschiedenen Farben, Schriften und Nummern"
+				],
+				[
+					"Ein Foto hinter dem Block",
+					"Ein Akkordeon über dem unscharfen Foto eines Blumenfelds, rechts die Optionen für das Foto"
+				]
+			],
+			"editor": "Der Editor von WordPress: ein Akkordeon auf der Seite und rechts die Leiste, in der du Theme und Farben wählst",
+			"themes": [
+				[
+					"Speichere dein eigenes Aussehen",
+					"Das Fenster, das das Aussehen des Blocks als neues Theme speichert, mit einem Feld für den Namen"
+				],
+				[
+					"Alle deine Themes an einem Ort",
+					"Die Seite mit den Dobra-Themes, mit einer Vorschau jedes Themes und einem Schalter, um es in der Liste zu zeigen oder auszublenden"
+				]
+			]
+		}
 	},
 	"nl_NL": {
 		"download": "[De plugin downloaden](https://github.com/Sammu89/dobra-blocks/releases/latest)",
@@ -424,6 +622,39 @@
 			"Kies het bestand dat je hebt gedownload en klik op **Nu installeren**.",
 			"Klik op **Plugin activeren**."
 		],
-		"help": "Je kunt ons ook [hier op GitHub schrijven](https://github.com/Sammu89/dobra-blocks/issues)."
+		"help": "Je kunt ons ook [hier op GitHub schrijven](https://github.com/Sammu89/dobra-blocks/issues).",
+		"pictures": {
+			"banner": "Dobra Blocks: accordeon, tabs en inhoudsopgave",
+			"blocks": "Een accordeon, tabs en een inhoudsopgave in dezelfde stijl, in groen en goud",
+			"looks": [
+				[
+					"Accordeons",
+					"Vier accordeons met heel verschillende stijlen: een poster, een brief, een stripboek en een computerterminal"
+				],
+				[
+					"Tabs",
+					"Vijf groepen tabs: een in een kolom met pictogrammen en kleine labels, de andere op een rij"
+				],
+				[
+					"Inhoudsopgaven",
+					"Drie inhoudsopgaven met verschillende kleuren, letters en nummers"
+				],
+				[
+					"Een foto achter het blok",
+					"Een accordeon over een wazige foto van een bloemenveld, met rechts de opties van de foto"
+				]
+			],
+			"editor": "De editor van WordPress: een accordeon op de pagina en rechts het paneel om het thema en de kleuren te kiezen",
+			"themes": [
+				[
+					"Bewaar je eigen stijl",
+					"Het venster dat de stijl van het blok opslaat als nieuw thema, met een veld voor de naam"
+				],
+				[
+					"Al je thema's op één plek",
+					"Het scherm Dobra-thema's, met een voorbeeld van elk thema en een schakelaar om het in de lijst te tonen of te verbergen"
+				]
+			]
+		}
 	}
 }

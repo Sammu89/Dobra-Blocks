@@ -2,6 +2,8 @@
 
 [English](../../README.md) · [Español](README.es_ES.md) · [Français](README.fr_FR.md) · [Deutsch](README.de_DE.md) · [Nederlands](README.nl_NL.md) · [Português do Brasil](README.pt_BR.md) · **Português de Portugal**
 
+![Dobra Blocks: acordeão, separadores e índice](../images/banner.png)
+
 ![WordPress 6.2+](https://img.shields.io/badge/WordPress-6.2%2B-2271b1) ![PHP 7.4+](https://img.shields.io/badge/PHP-7.4%2B-2271b1) ![License GPL v2+](https://img.shields.io/badge/License-GPL%20v2%2B-2271b1)
 
 **Acordeão, separadores e índice para as suas páginas. Escolha um aspeto pronto, mude as cores se quiser e use-o em todo o site.**
@@ -20,6 +22,8 @@ O Dobra Blocks ajuda-o a arrumar textos compridos, para que os visitantes encont
 * **Separadores:** uma fila de títulos, como os separadores de um dossier. O visitante clica num e vê só essa parte. Bom para preços, horários ou características de um produto.
 * **Índice:** uma lista dos títulos do seu artigo, feita por si só. O visitante clica num título e vai direto para lá. Bom para artigos compridos.
 
+![Um acordeão, separadores e um índice com o mesmo aspeto, em verde e dourado](../images/three-blocks.png)
+
 ### Tudo o que consegue fazer
 
 * **Acordeão:** Um aberto de cada vez ou vários. Botão “Abrir todos”. Caixa de pesquisa para o visitante. Números ou letras antes dos títulos. Um ícone, um subtítulo e uma pequena etiqueta em cada título.
@@ -27,6 +31,14 @@ O Dobra Blocks ajuda-o a arrumar textos compridos, para que os visitantes encont
 * **Índice:** Feito com os títulos da página, incluindo os que estão em acordeões e separadores. Acompanha o visitante pela página, marca onde ele está e mostra o tempo e o progresso de leitura. Pode aparecer sozinho em todos os artigos.
 * **Aspeto:** Temas prontos, e os seus: guarde, reutilize, exporte e importe. Cores, letras, contornos, sombras, animações, e uma fotografia ou um efeito de vidro por trás do bloco.
 * **Ligações:** Cada acordeão e cada separador pode ter o seu próprio endereço, para enviar alguém diretamente para lá.
+
+| Acordeões | Separadores |
+| --- | --- |
+| ![Quatro acordeões com aspetos muito diferentes: um cartaz, uma carta, uma banda desenhada e um terminal de computador](../images/accordion-themes.png) | ![Cinco grupos de separadores: um em coluna com ícones e etiquetas pequenas, os outros em fila](../images/tabs-themes.png) |
+
+| Índices | Uma fotografia por trás do bloco |
+| --- | --- |
+| ![Três índices com cores, letras e números diferentes](../images/table-of-contents-themes.png) | ![Um acordeão sobre a fotografia desfocada de um campo de flores, com as opções da fotografia à direita](../images/photo-background.png) |
 
 ### Porquê usar
 
@@ -78,6 +90,12 @@ O plugin fala inglês, espanhol, francês, alemão, neerlandês, português do B
 3. Em **Tema**, escolha um aspeto da lista. A página mostra-o logo.
 4. Se quiser, mude as cores mais abaixo. As suas alterações ficam só nesse bloco.
 5. Para usar o mesmo aspeto noutras páginas, clique em **Guardar como tema novo** e dê-lhe um nome.
+
+![O editor do WordPress: um acordeão na página e, à direita, o painel para escolher o tema e as cores](../images/editor.png)
+
+| Guarde o seu próprio aspeto | Todos os seus temas num só sítio |
+| --- | --- |
+| ![A janela que guarda o aspeto do bloco como tema novo, com um campo para o nome](../images/save-theme.png) | ![O ecrã Temas Dobra, com uma pré-visualização de cada tema e um interruptor para o mostrar na lista ou esconder](../images/theme-manager.png) |
 
 ## Perguntas frequentes
 

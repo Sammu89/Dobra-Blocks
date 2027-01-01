@@ -2,6 +2,8 @@
 
 [English](../../README.md) · [Español](README.es_ES.md) · **Français** · [Deutsch](README.de_DE.md) · [Nederlands](README.nl_NL.md) · [Português do Brasil](README.pt_BR.md) · [Português de Portugal](README.pt_PT.md)
 
+![Dobra Blocks : accordéon, onglets et table des matières](../images/banner.png)
+
 ![WordPress 6.2+](https://img.shields.io/badge/WordPress-6.2%2B-2271b1) ![PHP 7.4+](https://img.shields.io/badge/PHP-7.4%2B-2271b1) ![License GPL v2+](https://img.shields.io/badge/License-GPL%20v2%2B-2271b1)
 
 **Accordéon, onglets et table des matières pour vos pages. Choisissez un style tout prêt, changez les couleurs et réutilisez-le sur tout le site.**
@@ -20,6 +22,8 @@ Dobra Blocks vous aide à ranger les textes longs, pour que les visiteurs trouve
 * **Onglets :** une rangée de titres, comme les intercalaires d’un classeur. Le visiteur clique sur l’un d’eux et ne voit que cette partie. Idéal pour des tarifs, des horaires ou les détails d’un produit.
 * **Table des matières :** une liste des titres de votre article, faite automatiquement. Le visiteur clique sur un titre et y va directement. Idéal pour les longs articles.
 
+![Un accordéon, des onglets et une table des matières dans le même style, en vert et or](../images/three-blocks.png)
+
 ### Tout ce qu’elle sait faire
 
 * **Accordéon:** Un seul ouvert à la fois ou plusieurs. Bouton « Tout ouvrir ». Champ de recherche pour le visiteur. Des numéros ou des lettres devant les titres. Une icône, un sous-titre et une petite étiquette dans chaque titre.
@@ -27,6 +31,14 @@ Dobra Blocks vous aide à ranger les textes longs, pour que les visiteurs trouve
 * **Table des matières:** Faite avec les titres de la page, y compris ceux des accordéons et des onglets. Elle suit le visiteur dans la page, marque où il en est, et montre le temps et la progression de lecture. Elle peut apparaître toute seule dans tous vos articles.
 * **Style:** Des thèmes tout prêts, et les vôtres : enregistrez, réutilisez, exportez et importez. Couleurs, lettres, bordures, ombres, animations, et une photo ou un effet de verre derrière le bloc.
 * **Liens:** Chaque accordéon et chaque onglet peut avoir sa propre adresse, pour y envoyer quelqu’un directement.
+
+| Accordéons | Onglets |
+| --- | --- |
+| ![Quatre accordéons aux styles très différents : une affiche, une lettre, une bande dessinée et un terminal d’ordinateur](../images/accordion-themes.png) | ![Cinq groupes d’onglets : un en colonne avec des icônes et de petites étiquettes, les autres en ligne](../images/tabs-themes.png) |
+
+| Tables des matières | Une photo derrière le bloc |
+| --- | --- |
+| ![Trois tables des matières avec des couleurs, des lettres et des numéros différents](../images/table-of-contents-themes.png) | ![Un accordéon sur la photo floue d’un champ de fleurs, avec les options de la photo à droite](../images/photo-background.png) |
 
 ### Pourquoi l’utiliser
 
@@ -78,6 +90,12 @@ L’extension parle anglais, espagnol, français, allemand, néerlandais, portug
 3. Sous **Thème**, choisissez un style dans la liste. La page le montre tout de suite.
 4. Si vous voulez, changez les couleurs plus bas. Vos modifications restent dans ce bloc seulement.
 5. Pour utiliser le même style sur d’autres pages, cliquez sur **Enregistrer comme nouveau thème** et donnez-lui un nom.
+
+![L’éditeur de WordPress : un accordéon dans la page et, à droite, le panneau pour choisir le thème et les couleurs](../images/editor.png)
+
+| Enregistrez votre propre style | Tous vos thèmes au même endroit |
+| --- | --- |
+| ![La fenêtre qui enregistre le style du bloc comme nouveau thème, avec un champ pour le nom](../images/save-theme.png) | ![L’écran Thèmes Dobra, avec un aperçu de chaque thème et un interrupteur pour l’afficher dans la liste ou le masquer](../images/theme-manager.png) |
 
 ## Questions fréquentes
 

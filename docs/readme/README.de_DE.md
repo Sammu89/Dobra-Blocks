@@ -2,6 +2,8 @@
 
 [English](../../README.md) · [Español](README.es_ES.md) · [Français](README.fr_FR.md) · **Deutsch** · [Nederlands](README.nl_NL.md) · [Português do Brasil](README.pt_BR.md) · [Português de Portugal](README.pt_PT.md)
 
+![Dobra Blocks: Akkordeon, Tabs und Inhaltsverzeichnis](../images/banner.png)
+
 ![WordPress 6.2+](https://img.shields.io/badge/WordPress-6.2%2B-2271b1) ![PHP 7.4+](https://img.shields.io/badge/PHP-7.4%2B-2271b1) ![License GPL v2+](https://img.shields.io/badge/License-GPL%20v2%2B-2271b1)
 
 **Akkordeon, Tabs und Inhaltsverzeichnis für deine Seiten. Wähle ein fertiges Aussehen, ändere die Farben und nutze es auf der ganzen Website.**
@@ -20,6 +22,8 @@ Dobra Blocks hilft dir, lange Texte zu ordnen, damit Besucher finden, was sie su
 * **Tabs:** eine Reihe von Titeln, wie die Trennblätter in einem Ordner. Der Besucher klickt auf einen und sieht nur diesen Teil. Gut für Preise, Öffnungszeiten oder Produktdetails.
 * **Inhaltsverzeichnis:** eine Liste der Überschriften deines Artikels, die von selbst entsteht. Der Besucher klickt auf eine Überschrift und kommt direkt dorthin. Gut für lange Artikel.
 
+![Ein Akkordeon, Tabs und ein Inhaltsverzeichnis im gleichen Aussehen, in Grün und Gold](../images/three-blocks.png)
+
 ### Alles, was es kann
 
 * **Akkordeon:** Immer nur eines offen oder mehrere. Schaltfläche „Alle öffnen“. Suchfeld für die Besucher. Zahlen oder Buchstaben vor den Titeln. Ein Icon, ein Untertitel und ein kleines Etikett in jedem Titel.
@@ -27,6 +31,14 @@ Dobra Blocks hilft dir, lange Texte zu ordnen, damit Besucher finden, was sie su
 * **Inhaltsverzeichnis:** Entsteht aus den Überschriften der Seite, auch aus denen in Akkordeons und Tabs. Begleitet die Besucher beim Scrollen, markiert, wo sie sind, und zeigt Lesezeit und Lesefortschritt. Kann von selbst in allen Artikeln erscheinen.
 * **Aussehen:** Fertige Themes und deine eigenen: speichern, wiederverwenden, exportieren und importieren. Farben, Schrift, Rahmen, Schatten, Animationen und ein Foto oder Glaseffekt hinter dem Block.
 * **Links:** Jedes Akkordeon und jeder Tab kann eine eigene Adresse haben, damit du jemanden direkt dorthin schicken kannst.
+
+| Akkordeons | Tabs |
+| --- | --- |
+| ![Vier Akkordeons mit sehr unterschiedlichem Aussehen: ein Plakat, ein Brief, ein Comic und ein Computer-Terminal](../images/accordion-themes.png) | ![Fünf Gruppen von Tabs: eine in einer Spalte mit Icons und kleinen Etiketten, die anderen in einer Reihe](../images/tabs-themes.png) |
+
+| Inhaltsverzeichnisse | Ein Foto hinter dem Block |
+| --- | --- |
+| ![Drei Inhaltsverzeichnisse mit verschiedenen Farben, Schriften und Nummern](../images/table-of-contents-themes.png) | ![Ein Akkordeon über dem unscharfen Foto eines Blumenfelds, rechts die Optionen für das Foto](../images/photo-background.png) |
 
 ### Warum du es nutzen solltest
 
@@ -78,6 +90,12 @@ Das Plugin spricht Englisch, Spanisch, Französisch, Deutsch, Niederländisch, b
 3. Wähle unter **Theme** ein Aussehen aus der Liste. Die Seite zeigt es sofort.
 4. Wenn du möchtest, ändere weiter unten die Farben. Deine Änderungen gelten nur für diesen Block.
 5. Um dasselbe Aussehen auf anderen Seiten zu nutzen, klicke auf **Als neues Theme speichern** und gib ihm einen Namen.
+
+![Der Editor von WordPress: ein Akkordeon auf der Seite und rechts die Leiste, in der du Theme und Farben wählst](../images/editor.png)
+
+| Speichere dein eigenes Aussehen | Alle deine Themes an einem Ort |
+| --- | --- |
+| ![Das Fenster, das das Aussehen des Blocks als neues Theme speichert, mit einem Feld für den Namen](../images/save-theme.png) | ![Die Seite mit den Dobra-Themes, mit einer Vorschau jedes Themes und einem Schalter, um es in der Liste zu zeigen oder auszublenden](../images/theme-manager.png) |
 
 ## Häufige Fragen
 

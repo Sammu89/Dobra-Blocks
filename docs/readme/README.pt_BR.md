@@ -2,6 +2,8 @@
 
 [English](../../README.md) · [Español](README.es_ES.md) · [Français](README.fr_FR.md) · [Deutsch](README.de_DE.md) · [Nederlands](README.nl_NL.md) · **Português do Brasil** · [Português de Portugal](README.pt_PT.md)
 
+![Dobra Blocks: sanfona, abas e sumário](../images/banner.png)
+
 ![WordPress 6.2+](https://img.shields.io/badge/WordPress-6.2%2B-2271b1) ![PHP 7.4+](https://img.shields.io/badge/PHP-7.4%2B-2271b1) ![License GPL v2+](https://img.shields.io/badge/License-GPL%20v2%2B-2271b1)
 
 **Sanfona, abas e sumário para as suas páginas. Escolha um visual pronto, mude as cores se quiser e use em todo o site.**
@@ -20,6 +22,8 @@ O Dobra Blocks ajuda você a organizar textos longos, para que os visitantes enc
 * **Abas:** uma fileira de títulos, como as divisórias de um fichário. O visitante clica em uma e vê só aquela parte. Boas para planos, horários ou detalhes de um produto.
 * **Sumário:** uma lista dos títulos do seu artigo, feita automaticamente. O visitante clica em um título e vai direto até ele. Bom para artigos longos.
 
+![Uma sanfona, abas e um sumário com o mesmo visual, em verde e dourado](../images/three-blocks.png)
+
 ### Tudo o que ele faz
 
 * **Sanfona:** Uma aberta de cada vez ou várias. Botão “Abrir todos”. Caixa de pesquisa para o visitante. Números ou letras antes dos títulos. Um ícone, um subtítulo e uma pequena etiqueta em cada título.
@@ -27,6 +31,14 @@ O Dobra Blocks ajuda você a organizar textos longos, para que os visitantes enc
 * **Sumário:** Feito com os títulos da página, incluindo os que estão em sanfonas e abas. Acompanha o visitante pela página, marca onde ele está e mostra o tempo e o progresso da leitura. Pode aparecer sozinho em todos os artigos.
 * **Visual:** Temas prontos, e os seus: salve, reutilize, exporte e importe. Cores, letras, bordas, sombras, animações, e uma foto ou um efeito de vidro atrás do bloco.
 * **Links:** Cada sanfona e cada aba pode ter o seu próprio endereço, para enviar alguém direto para lá.
+
+| Sanfonas | Abas |
+| --- | --- |
+| ![Quatro sanfonas com visuais bem diferentes: um cartaz, uma carta, uma história em quadrinhos e um terminal de computador](../images/accordion-themes.png) | ![Cinco grupos de abas: um em coluna com ícones e etiquetas pequenas, os outros em linha](../images/tabs-themes.png) |
+
+| Sumários | Uma foto atrás do bloco |
+| --- | --- |
+| ![Três sumários com cores, letras e números diferentes](../images/table-of-contents-themes.png) | ![Uma sanfona sobre a foto desfocada de um campo de flores, com as opções da foto à direita](../images/photo-background.png) |
 
 ### Por que usar
 
@@ -78,6 +90,12 @@ O plugin fala inglês, espanhol, francês, alemão, holandês, português do Bra
 3. Em **Tema**, escolha um visual da lista. A página mostra na hora.
 4. Se quiser, mude as cores mais abaixo. As suas alterações ficam só nesse bloco.
 5. Para usar o mesmo visual em outras páginas, clique em **Salvar como novo tema** e dê um nome a ele.
+
+![O editor do WordPress: uma sanfona na página e, à direita, o painel para escolher o tema e as cores](../images/editor.png)
+
+| Salve o seu próprio visual | Todos os seus temas em um só lugar |
+| --- | --- |
+| ![A janela que salva o visual do bloco como novo tema, com um campo para o nome](../images/save-theme.png) | ![A tela Temas Dobra, com uma prévia de cada tema e um botão para mostrá-lo na lista ou escondê-lo](../images/theme-manager.png) |
 
 ## Perguntas frequentes
 

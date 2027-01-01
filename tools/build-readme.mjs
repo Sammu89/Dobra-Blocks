@@ -41,7 +41,7 @@ for ( const locale of Object.keys( LANGUAGES ) ) {
 }
 
 // GitHub: the same texts, plus what is in github.json. The plugin is installed from the zip, the
-// versions are a table, and each question opens with a click.
+// versions are a table, and each question opens with a click. The pictures are in docs/images.
 const github = JSON.parse( read( 'readme', 'github.json' ) );
 const at = ( line ) => english.indexOf( line );
 const row = ( cells ) => `| ${ cells.join( ' | ' ) } |`;
@@ -49,7 +49,10 @@ const table = ( head, rows ) => [ row( head ), row( head.map( () => '---' ) ), .
 const anchor = ( title ) => `#${ title.toLowerCase().replace( /[^\p{L}\p{N} -]/gu, '' ).replace( / /g, '-' ) }`;
 const badge = ( name, value ) => `![${ name } ${ value }](https://img.shields.io/badge/${ name }-${ encodeURIComponent( value ) }-2271b1)`;
 function githubBody( locale ) {
-	const { download, features, versions, install, help } = github[ locale ];
+	const { download, features, versions, install, help, pictures } = github[ locale ];
+	const picture = ( file, alt ) => `![${ alt }](${ locale === 'en' ? 'docs' : '..' }/images/${ file }.png)`;
+	// Two pictures side by side, each under its title
+	const pair = ( files, texts ) => [ ...table( texts.map( ( [ title ] ) => title ), [ files.map( ( file, i ) => picture( file, texts[ i ][ 1 ] ) ) ] ), '' ];
 	const texts = lines( locale );
 	const why = at( '### Why use it' );
 	const which = at( '### Which versions of WordPress it works with' );
@@ -71,6 +74,8 @@ function githubBody( locale ) {
 	faq.push( ...( faq.at( -1 ) ? [ '' ] : [] ), help, '' );
 	close();
 	return [
+		picture( 'banner', pictures.banner ),
+		'',
 		[ badge( 'WordPress', '6.2+' ), badge( 'PHP', '7.4+' ), badge( 'License', 'GPL v2+' ) ].join( ' ' ),
 		'',
 		`**${ texts[ 0 ] }**`,
@@ -79,10 +84,14 @@ function githubBody( locale ) {
 		'',
 		links.map( ( text ) => `[${ text }](${ anchor( text ) })` ).join( ' · ' ),
 		...texts.slice( 1, why ),
+		picture( 'three-blocks', pictures.blocks ),
+		'',
 		`### ${ features.title }`,
 		'',
 		...features.rows.map( ( [ name, text ] ) => `* **${ name }:** ${ text }` ),
 		'',
+		...pair( [ 'accordion-themes', 'tabs-themes' ], pictures.looks.slice( 0, 2 ) ),
+		...pair( [ 'table-of-contents-themes', 'photo-background' ], pictures.looks.slice( 2 ) ),
 		...texts.slice( why, which + 2 ),
 		...table( versions.head, versions.rows ),
 		...texts.slice( list( which ), at( '### Languages' ) ),
@@ -91,6 +100,9 @@ function githubBody( locale ) {
 		...texts.slice( at( '### Languages' ), setup + 2 ),
 		...install.map( ( text, i ) => `${ i + 1 }. ${ text }` ),
 		...texts.slice( list( setup ), questions ),
+		picture( 'editor', pictures.editor ),
+		'',
+		...pair( [ 'save-theme', 'theme-manager' ], pictures.themes ),
 		...faq,
 	];
 }
