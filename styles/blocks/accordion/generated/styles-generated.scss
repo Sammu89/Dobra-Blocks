@@ -1,0 +1,321 @@
+/**
+ * AUTO-GENERATED - DO NOT EDIT
+ * Source: comprehensive schema for accordion
+ */
+
+:root,
+:where(.dobra-accordion) {
+  --accordion-animation-duration: 250ms;
+  --accordion-badge-background: #b3261e;
+  --accordion-badge-color: #ffffff;
+  --accordion-badge-font-size: 0.75em;
+  --accordion-badge-radius: 10px;
+  --accordion-box-blur: 22px;
+  --accordion-box-filter: #15100c;
+  --accordion-box-filter-strength: 45%;
+  --accordion-box-glass-blur: 0px;
+  --accordion-box-glass-strength: 100%;
+  --accordion-box-image: none;
+  --accordion-box-patch-1: #b5482f;
+  --accordion-box-patch-2: #2f5d62;
+  --accordion-box-text-blur: 5px;
+  --accordion-content-background: #ffffff;
+  --accordion-content-border-top-color: #dddddd;
+  --accordion-content-border-top-style: solid;
+  --accordion-content-border-top-width: 0px;
+  --accordion-content-color: #333333;
+  --accordion-content-font-family: inherit;
+  --accordion-content-font-size: 16px;
+  --accordion-content-font-style: normal;
+  --accordion-content-font-weight: 400;
+  --accordion-content-letter-spacing: normal;
+  --accordion-content-line-height: 1.5;
+  --accordion-content-text-decoration-line: none;
+  --accordion-content-text-transform: none;
+  --accordion-contentInner-padding-bottom: 16px;
+  --accordion-contentInner-padding-left: 16px;
+  --accordion-contentInner-padding-right: 16px;
+  --accordion-contentInner-padding-top: 16px;
+  --accordion-icon-animation-rotation: 180deg;
+  --accordion-icon-color: #333333;
+  --accordion-icon-color-is-open: #333333;
+  --accordion-icon-display: inline-grid;
+  --accordion-icon-initial-rotation: 0deg;
+  --accordion-icon-initial-rotation-is-open: 0deg;
+  --accordion-icon-max-size: 24px;
+  --accordion-icon-max-size-is-open: 24px;
+  --accordion-icon-offset-x: 0px;
+  --accordion-icon-offset-x-is-open: 0px;
+  --accordion-icon-offset-y: 0px;
+  --accordion-icon-offset-y-is-open: 0px;
+  --accordion-icon-size: 16px;
+  --accordion-icon-size-is-open: 16px;
+  --accordion-item-border-bottom-color: #dddddd;
+  --accordion-item-border-bottom-left-radius: 4px;
+  --accordion-item-border-bottom-right-radius: 4px;
+  --accordion-item-border-bottom-style: solid;
+  --accordion-item-border-bottom-width: 1px;
+  --accordion-item-border-left-color: #dddddd;
+  --accordion-item-border-left-style: solid;
+  --accordion-item-border-left-width: 1px;
+  --accordion-item-border-right-color: #dddddd;
+  --accordion-item-border-right-style: solid;
+  --accordion-item-border-right-width: 1px;
+  --accordion-item-border-top-color: #dddddd;
+  --accordion-item-border-top-left-radius: 4px;
+  --accordion-item-border-top-right-radius: 4px;
+  --accordion-item-border-top-style: solid;
+  --accordion-item-border-top-width: 1px;
+  --accordion-item-box-shadow: 0px 8px 24px 0px rgba(0,0,0,0.15);
+  --accordion-item-margin-bottom: 1em;
+  --accordion-item-margin-left: 0em;
+  --accordion-item-margin-right: 0em;
+  --accordion-item-margin-top: 1em;
+  --accordion-subtitle-color: inherit;
+  --accordion-subtitle-font-size: 0.8em;
+  --accordion-title-alignment: left;
+  --accordion-title-background: #f5f5f5;
+  --accordion-title-background-hover: #e8e8e8;
+  --accordion-title-color: #333333;
+  --accordion-title-color-hover: #000000;
+  --accordion-title-decoration-color: currentColor;
+  --accordion-title-decoration-style: solid;
+  --accordion-title-decoration-width: auto;
+  --accordion-title-font-family: inherit;
+  --accordion-title-font-size: 18px;
+  --accordion-title-font-style: normal;
+  --accordion-title-font-weight: 600;
+  --accordion-title-letter-spacing: normal;
+  --accordion-title-line-height: 1.4;
+  --accordion-title-offset-x: 0px;
+  --accordion-title-offset-y: 0px;
+  --accordion-title-padding-bottom: 12px;
+  --accordion-title-padding-left: 16px;
+  --accordion-title-padding-right: 16px;
+  --accordion-title-padding-top: 12px;
+  --accordion-title-text-decoration-line: none;
+  --accordion-title-text-transform: none;
+  --accordion-title-white-space: normal;
+  --accordion-width: 100%;
+}
+
+:where(.dobra-accordion) {
+  --accordion-content-font-size-tablet: initial;
+  --accordion-content-font-size-mobile: initial;
+  --accordion-contentInner-padding-bottom-tablet: initial;
+  --accordion-contentInner-padding-bottom-mobile: initial;
+  --accordion-contentInner-padding-left-tablet: initial;
+  --accordion-contentInner-padding-left-mobile: initial;
+  --accordion-contentInner-padding-right-tablet: initial;
+  --accordion-contentInner-padding-right-mobile: initial;
+  --accordion-contentInner-padding-top-tablet: initial;
+  --accordion-contentInner-padding-top-mobile: initial;
+  --accordion-icon-max-size-tablet: initial;
+  --accordion-icon-max-size-mobile: initial;
+  --accordion-icon-max-size-is-open-tablet: initial;
+  --accordion-icon-max-size-is-open-mobile: initial;
+  --accordion-icon-offset-x-tablet: initial;
+  --accordion-icon-offset-x-mobile: initial;
+  --accordion-icon-offset-x-is-open-tablet: initial;
+  --accordion-icon-offset-x-is-open-mobile: initial;
+  --accordion-icon-offset-y-tablet: initial;
+  --accordion-icon-offset-y-mobile: initial;
+  --accordion-icon-offset-y-is-open-tablet: initial;
+  --accordion-icon-offset-y-is-open-mobile: initial;
+  --accordion-icon-size-tablet: initial;
+  --accordion-icon-size-mobile: initial;
+  --accordion-icon-size-is-open-tablet: initial;
+  --accordion-icon-size-is-open-mobile: initial;
+  --accordion-item-margin-bottom-tablet: initial;
+  --accordion-item-margin-bottom-mobile: initial;
+  --accordion-item-margin-left-tablet: initial;
+  --accordion-item-margin-left-mobile: initial;
+  --accordion-item-margin-right-tablet: initial;
+  --accordion-item-margin-right-mobile: initial;
+  --accordion-item-margin-top-tablet: initial;
+  --accordion-item-margin-top-mobile: initial;
+  --accordion-title-font-size-tablet: initial;
+  --accordion-title-font-size-mobile: initial;
+  --accordion-title-offset-x-tablet: initial;
+  --accordion-title-offset-x-mobile: initial;
+  --accordion-title-offset-y-tablet: initial;
+  --accordion-title-offset-y-mobile: initial;
+  --accordion-title-padding-bottom-tablet: initial;
+  --accordion-title-padding-bottom-mobile: initial;
+  --accordion-title-padding-left-tablet: initial;
+  --accordion-title-padding-left-mobile: initial;
+  --accordion-title-padding-right-tablet: initial;
+  --accordion-title-padding-right-mobile: initial;
+  --accordion-title-padding-top-tablet: initial;
+  --accordion-title-padding-top-mobile: initial;
+  --accordion-width-tablet: initial;
+  --accordion-width-mobile: initial;
+}
+
+
+/* ========================================
+   DESKTOP
+   ======================================== */
+
+.accordion-badge {
+  color: var(--accordion-badge-color);
+  background-color: var(--accordion-badge-background);
+  font-size: var(--accordion-badge-font-size);
+  border-radius: var(--accordion-badge-radius);
+}
+
+.accordion-content {
+  border-top-width: var(--accordion-content-border-top-width);
+  border-top-color: var(--accordion-content-border-top-color);
+  border-top-style: var(--accordion-content-border-top-style);
+  color: var(--accordion-content-color);
+  background: var(--accordion-content-background);
+}
+
+.accordion-content-inner {
+  padding-top: var(--accordion-contentInner-padding-top);
+  padding-right: var(--accordion-contentInner-padding-right);
+  padding-bottom: var(--accordion-contentInner-padding-bottom);
+  padding-left: var(--accordion-contentInner-padding-left);
+  font-family: var(--accordion-content-font-family);
+  font-size: var(--accordion-content-font-size);
+  line-height: var(--accordion-content-line-height);
+  font-style: var(--accordion-content-font-style);
+  font-weight: var(--accordion-content-font-weight);
+  letter-spacing: var(--accordion-content-letter-spacing);
+  text-transform: var(--accordion-content-text-transform);
+  text-decoration-line: var(--accordion-content-text-decoration-line);
+}
+
+.dobra-accordion {
+  border-top-width: var(--accordion-item-border-top-width);
+  border-top-color: var(--accordion-item-border-top-color);
+  border-top-style: var(--accordion-item-border-top-style);
+  border-right-width: var(--accordion-item-border-right-width);
+  border-right-color: var(--accordion-item-border-right-color);
+  border-right-style: var(--accordion-item-border-right-style);
+  border-bottom-width: var(--accordion-item-border-bottom-width);
+  border-bottom-color: var(--accordion-item-border-bottom-color);
+  border-bottom-style: var(--accordion-item-border-bottom-style);
+  border-left-width: var(--accordion-item-border-left-width);
+  border-left-color: var(--accordion-item-border-left-color);
+  border-left-style: var(--accordion-item-border-left-style);
+  margin-top: var(--accordion-item-margin-top);
+  margin-right: var(--accordion-item-margin-right);
+  margin-bottom: var(--accordion-item-margin-bottom);
+  margin-left: var(--accordion-item-margin-left);
+  border-top-left-radius: var(--accordion-item-border-top-left-radius);
+  border-top-right-radius: var(--accordion-item-border-top-right-radius);
+  border-bottom-right-radius: var(--accordion-item-border-bottom-right-radius);
+  border-bottom-left-radius: var(--accordion-item-border-bottom-left-radius);
+  box-shadow: var(--accordion-item-box-shadow);
+  transition-duration: var(--accordion-animation-duration);
+  width: var(--accordion-width);
+}
+
+.accordion-subtitle {
+  color: var(--accordion-subtitle-color);
+  font-size: var(--accordion-subtitle-font-size);
+}
+
+.accordion-title {
+  padding-top: var(--accordion-title-padding-top);
+  padding-right: var(--accordion-title-padding-right);
+  padding-bottom: var(--accordion-title-padding-bottom);
+  padding-left: var(--accordion-title-padding-left);
+  color: var(--accordion-title-color);
+  background: var(--accordion-title-background);
+}
+
+.accordion-title-text {
+  font-family: var(--accordion-title-font-family);
+  font-size: var(--accordion-title-font-size);
+  font-style: var(--accordion-title-font-style);
+  white-space: var(--accordion-title-white-space);
+  font-weight: var(--accordion-title-font-weight);
+  text-decoration-color: var(--accordion-title-decoration-color);
+  text-decoration-style: var(--accordion-title-decoration-style);
+  text-decoration-thickness: var(--accordion-title-decoration-width);
+  letter-spacing: var(--accordion-title-letter-spacing);
+  text-transform: var(--accordion-title-text-transform);
+  text-decoration-line: var(--accordion-title-text-decoration-line);
+  line-height: var(--accordion-title-line-height);
+  left: var(--accordion-title-offset-x);
+  top: var(--accordion-title-offset-y);
+  text-align: var(--accordion-title-alignment);
+}
+
+/* hover state */
+.accordion-title:hover {
+  color: var(--accordion-title-color-hover);
+  background: var(--accordion-title-background-hover);
+}
+
+
+/* ========================================
+   TABLET
+   ======================================== */
+
+[data-dobra-device="tablet"] .accordion-content-inner {
+  padding-top: var(--accordion-contentInner-padding-top-tablet, var(--accordion-contentInner-padding-top));
+  padding-right: var(--accordion-contentInner-padding-right-tablet, var(--accordion-contentInner-padding-right));
+  padding-bottom: var(--accordion-contentInner-padding-bottom-tablet, var(--accordion-contentInner-padding-bottom));
+  padding-left: var(--accordion-contentInner-padding-left-tablet, var(--accordion-contentInner-padding-left));
+  font-size: var(--accordion-content-font-size-tablet, var(--accordion-content-font-size));
+}
+
+.dobra-accordion[data-dobra-device="tablet"] {
+  margin-top: var(--accordion-item-margin-top-tablet, var(--accordion-item-margin-top));
+  margin-right: var(--accordion-item-margin-right-tablet, var(--accordion-item-margin-right));
+  margin-bottom: var(--accordion-item-margin-bottom-tablet, var(--accordion-item-margin-bottom));
+  margin-left: var(--accordion-item-margin-left-tablet, var(--accordion-item-margin-left));
+  width: var(--accordion-width-tablet, var(--accordion-width));
+}
+
+[data-dobra-device="tablet"] .accordion-title {
+  padding-top: var(--accordion-title-padding-top-tablet, var(--accordion-title-padding-top));
+  padding-right: var(--accordion-title-padding-right-tablet, var(--accordion-title-padding-right));
+  padding-bottom: var(--accordion-title-padding-bottom-tablet, var(--accordion-title-padding-bottom));
+  padding-left: var(--accordion-title-padding-left-tablet, var(--accordion-title-padding-left));
+}
+
+[data-dobra-device="tablet"] .accordion-title-text {
+  font-size: var(--accordion-title-font-size-tablet, var(--accordion-title-font-size));
+  left: var(--accordion-title-offset-x-tablet, var(--accordion-title-offset-x));
+  top: var(--accordion-title-offset-y-tablet, var(--accordion-title-offset-y));
+}
+
+
+/* ========================================
+   MOBILE
+   ======================================== */
+
+[data-dobra-device="mobile"] .accordion-content-inner {
+  padding-top: var(--accordion-contentInner-padding-top-mobile, var(--accordion-contentInner-padding-top-tablet, var(--accordion-contentInner-padding-top)));
+  padding-right: var(--accordion-contentInner-padding-right-mobile, var(--accordion-contentInner-padding-right-tablet, var(--accordion-contentInner-padding-right)));
+  padding-bottom: var(--accordion-contentInner-padding-bottom-mobile, var(--accordion-contentInner-padding-bottom-tablet, var(--accordion-contentInner-padding-bottom)));
+  padding-left: var(--accordion-contentInner-padding-left-mobile, var(--accordion-contentInner-padding-left-tablet, var(--accordion-contentInner-padding-left)));
+  font-size: var(--accordion-content-font-size-mobile, var(--accordion-content-font-size-tablet, var(--accordion-content-font-size)));
+}
+
+.dobra-accordion[data-dobra-device="mobile"] {
+  margin-top: var(--accordion-item-margin-top-mobile, var(--accordion-item-margin-top-tablet, var(--accordion-item-margin-top)));
+  margin-right: var(--accordion-item-margin-right-mobile, var(--accordion-item-margin-right-tablet, var(--accordion-item-margin-right)));
+  margin-bottom: var(--accordion-item-margin-bottom-mobile, var(--accordion-item-margin-bottom-tablet, var(--accordion-item-margin-bottom)));
+  margin-left: var(--accordion-item-margin-left-mobile, var(--accordion-item-margin-left-tablet, var(--accordion-item-margin-left)));
+  width: var(--accordion-width-mobile, var(--accordion-width-tablet, var(--accordion-width)));
+}
+
+[data-dobra-device="mobile"] .accordion-title {
+  padding-top: var(--accordion-title-padding-top-mobile, var(--accordion-title-padding-top-tablet, var(--accordion-title-padding-top)));
+  padding-right: var(--accordion-title-padding-right-mobile, var(--accordion-title-padding-right-tablet, var(--accordion-title-padding-right)));
+  padding-bottom: var(--accordion-title-padding-bottom-mobile, var(--accordion-title-padding-bottom-tablet, var(--accordion-title-padding-bottom)));
+  padding-left: var(--accordion-title-padding-left-mobile, var(--accordion-title-padding-left-tablet, var(--accordion-title-padding-left)));
+}
+
+[data-dobra-device="mobile"] .accordion-title-text {
+  font-size: var(--accordion-title-font-size-mobile, var(--accordion-title-font-size-tablet, var(--accordion-title-font-size)));
+  left: var(--accordion-title-offset-x-mobile, var(--accordion-title-offset-x-tablet, var(--accordion-title-offset-x)));
+  top: var(--accordion-title-offset-y-mobile, var(--accordion-title-offset-y-tablet, var(--accordion-title-offset-y)));
+}
+

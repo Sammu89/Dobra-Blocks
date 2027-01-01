@@ -1,0 +1,362 @@
+/* Sidebar of the blocks: only what WordPress's own controls do not bring */
+
+.dobra-blocks-sidebar {
+	display: grid;
+	gap: 16px;
+	padding: 16px;
+	border-top: 1px solid #e0e0e0;
+}
+
+.theme-selector {
+	display: grid;
+	gap: 12px;
+
+	.theme-actions .components-button:not(.is-link) {
+		justify-content: center;
+		white-space: normal;
+	}
+
+	.theme-manage {
+		justify-self: start;
+	}
+}
+
+.dobra-blocks-modal {
+	max-width: 440px;
+}
+
+.dobra-blocks-modal__text {
+	margin: 0;
+}
+
+.dobra-blocks-hidden-options.components-notice {
+	margin: 0;
+
+	p {
+		margin: 0 0 8px;
+	}
+}
+
+.dobra-blocks-help {
+	margin: 0;
+	color: #757575;
+	font-size: 12px;
+}
+
+/* The panel around it already has a border, a margin and a title */
+.dobra-blocks-tools.components-tools-panel {
+	padding: 0;
+	border: 0;
+
+	> .components-tools-panel-header .components-heading {
+		visibility: hidden;
+	}
+
+	/* The menu sits in the title of the panel, next to its arrow */
+	> .components-tools-panel-header {
+		position: absolute;
+		top: 18px;
+		right: 44px;
+		z-index: 1;
+	}
+}
+
+.dobra-blocks-panel {
+	position: relative;
+}
+
+.dobra-blocks-option {
+	position: relative;
+	grid-column: 1 / -1;
+	min-width: 0;
+
+	&:empty {
+		display: none;
+	}
+}
+
+.components-tools-panel .dobra-blocks-section {
+	grid-column: 1 / -1;
+	margin: 8px 0 0;
+	font-size: 13px;
+	font-weight: 600;
+	line-height: 1.4;
+	text-transform: none;
+
+	/* The name of a list of colours looks like the ones of the other controls */
+	&:has(+ .dobra-blocks-colors) {
+		margin: 4px 0 -8px;
+		font-size: 11px;
+		font-weight: 500;
+		text-transform: uppercase;
+	}
+}
+
+/* A choice of the person that is not the one of the theme */
+.dobra-blocks-changed {
+	display: flex;
+	align-items: center;
+	justify-content: flex-end;
+	gap: 4px;
+	margin-top: 4px;
+	color: var(--wp-admin-theme-color, #3858e9);
+	font-size: 12px;
+	font-weight: 500;
+
+	.components-button.has-icon {
+		min-width: 24px;
+		width: 24px;
+		height: 24px;
+		padding: 0;
+		color: inherit;
+	}
+}
+
+/* Colours one after the other share their borders, as the ones of WordPress */
+.dobra-blocks-colors {
+	grid-column: 1 / -1;
+	min-width: 0;
+
+	.dobra-blocks-option {
+		border: 1px solid #ddd;
+
+		& + .dobra-blocks-option {
+			border-top: 0;
+		}
+
+		&:first-child {
+			border-radius: 2px 2px 0 0;
+		}
+
+		&:last-child {
+			border-radius: 0 0 2px 2px;
+		}
+
+		&:only-child {
+			border-radius: 2px;
+		}
+	}
+
+	.dobra-blocks-changed {
+		position: absolute;
+		top: 0;
+		right: 8px;
+		height: 100%;
+		margin: 0;
+		pointer-events: none;
+
+		.components-button {
+			pointer-events: auto;
+		}
+	}
+}
+
+.dobra-blocks-color {
+	display: block;
+	width: 100%;
+}
+
+.dobra-blocks-color__button.components-button {
+	width: 100%;
+	height: 40px;
+	padding: 0 12px;
+
+	&[aria-expanded="true"] {
+		background: #f0f0f0;
+		color: var(--wp-admin-theme-color, #3858e9);
+	}
+
+	.component-color-indicator {
+		flex-shrink: 0;
+	}
+}
+
+.dobra-blocks-color__name {
+	overflow: hidden;
+	text-overflow: ellipsis;
+	white-space: nowrap;
+}
+
+.dobra-blocks-color__picker {
+	min-width: 260px;
+}
+
+.dobra-blocks-field {
+	min-width: 0;
+	margin: 0;
+	padding: 0;
+	border: 0;
+}
+
+.dobra-blocks-field__header {
+	min-height: 24px;
+	margin-bottom: 4px;
+
+	legend,
+	.components-base-control__label {
+		margin: 0;
+	}
+}
+
+.dobra-blocks-screens {
+	display: flex;
+	flex-shrink: 0;
+}
+
+/* BoxControl has a header of its own, with the button that links the sides */
+.dobra-blocks-spacing {
+	position: relative;
+
+	.dobra-blocks-screens {
+		position: absolute;
+		top: 0;
+		right: 32px;
+		z-index: 1;
+	}
+}
+
+/* These controls repeat the name shown above them */
+.dobra-blocks-field .components-font-size-picker__header,
+.dobra-blocks-field .components-font-size-picker > legend {
+	display: none;
+}
+
+.dobra-blocks-icon__grid {
+	display: grid;
+	grid-template-columns: repeat(auto-fill, minmax(32px, 1fr));
+	gap: 2px;
+	max-height: 240px;
+	overflow-y: auto;
+
+	.components-button {
+		justify-content: center;
+		padding: 0;
+	}
+}
+
+.dobra-blocks-icon__image {
+	max-width: 100px;
+	max-height: 100px;
+}
+
+.dobra-blocks-shadow {
+	padding: 12px;
+	border: 1px solid #ddd;
+	border-radius: 2px;
+}
+
+.dobra-blocks-shadow__color {
+	gap: 8px;
+}
+
+.dobra-blocks-shadow__palette {
+	width: 260px;
+	padding: 8px;
+}
+
+/* Entries of the table of contents */
+.dobra-blocks-entries {
+	max-height: 420px;
+	margin: 12px 0;
+	overflow-y: auto;
+
+	> li {
+		margin: 0;
+		padding: 4px 0;
+		border-bottom: 1px solid #e0e0e0;
+	}
+
+	.is-hidden .dobra-blocks-entries__text {
+		color: #757575;
+		text-decoration: line-through;
+	}
+
+	.components-base-control {
+		padding: 4px 4px 8px;
+	}
+}
+
+.dobra-blocks-entries__text {
+	flex: 1;
+	min-width: 0;
+	overflow: hidden;
+	text-overflow: ellipsis;
+	white-space: nowrap;
+}
+
+/* Tabs of a tabs block */
+.dobra-blocks-tab {
+	padding: 4px 0;
+	border-bottom: 1px solid #e0e0e0;
+}
+
+.dobra-blocks-tab__title.components-button {
+	flex: 1;
+	min-width: 0;
+	overflow: hidden;
+	text-overflow: ellipsis;
+	white-space: nowrap;
+
+	&[aria-expanded="true"] {
+		font-weight: 600;
+	}
+}
+
+.dobra-blocks-tab__settings {
+	padding: 8px 0 12px;
+}
+
+.dobra-blocks-tab__icon {
+	display: inline-flex;
+	align-items: center;
+	font-size: 20px;
+	line-height: 1;
+
+	img,
+	svg {
+		width: 20px;
+		height: 20px;
+	}
+}
+
+/* The same row WordPress has for a colour or a background image */
+.dobra-blocks-icon-row {
+	width: 100%;
+	height: 40px;
+	padding: 0 10px;
+	border: 1px solid #ddd;
+	border-radius: 2px;
+
+	.dobra-blocks-icon-row__icon {
+		display: inline-flex;
+		align-items: center;
+		justify-content: center;
+		width: 20px;
+		height: 20px;
+		overflow: hidden;
+		font-size: 18px;
+		line-height: 1;
+
+		&:empty {
+			border: 1px solid #ddd;
+		}
+
+		img {
+			max-width: 100%;
+			max-height: 100%;
+		}
+	}
+}
+
+.dobra-blocks-icon-popover {
+	width: 260px;
+	padding: 8px;
+}
+
+.dobra-blocks-legibility.components-notice {
+	margin: 8px 0 0;
+
+	p {
+		margin: 0 0 8px;
+	}
+}

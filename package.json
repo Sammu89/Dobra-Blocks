@@ -1,0 +1,62 @@
+{
+  "name": "dobra-blocks",
+  "version": "1.0.0",
+  "description": "Advanced Gutenberg blocks: Accordion, Tabs, and Table of Contents with powerful theming system",
+  "author": "Samuel Leça",
+  "license": "GPL-2.0-or-later",
+  "keywords": [
+    "wordpress",
+    "gutenberg",
+    "blocks",
+    "accordion",
+    "tabs",
+    "table-of-contents"
+  ],
+  "homepage": "https://github.com/Sammu89/dobra-blocks",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Sammu89/dobra-blocks.git"
+  },
+  "bugs": {
+    "url": "https://github.com/Sammu89/dobra-blocks/issues"
+  },
+  "config": {
+    "repo": ".",
+    "plugin": "dist/dobra-blocks",
+    "zip": "dist"
+  },
+  "scripts": {
+    "schema:build": "node tools/build.js && node tools/build-translations.js",
+    "make:pot": "wp i18n make-pot . languages/dobra-blocks.pot --slug=dobra-blocks --domain=dobra-blocks --exclude=build,dist,source-maps,tools,reports,docs,node_modules",
+    "check:options": "node tools/check-options.js",
+    "check:names": "eslint --no-eslintrc --no-inline-config -c tools/names.eslintrc.json blocks shared native",
+    "prebuild": "node tools/build-readme.mjs && npm run schema:build && npm run check:names",
+    "build": "wp-scripts build",
+    "postbuild": "node tools/finish-build.js && npm run check:options && node tools/copy-plugin.js && npm run zip",
+    "zip": "node tools/make-zip.js",
+    "prestart": "npm run schema:build",
+    "start": "wp-scripts start",
+    "find:error": "node tools/find-error.js",
+    "lint:js": "wp-scripts lint-js",
+    "lint:css": "wp-scripts lint-style",
+    "format": "wp-scripts format",
+    "packages-update": "wp-scripts packages-update"
+  },
+  "devDependencies": {
+    "@wordpress/icons": "^11.4.0",
+    "@wordpress/scripts": "^27.0.0",
+    "adm-zip": "^0.5.16",
+    "baseline-browser-mapping": "^2.9.14",
+    "gettext-parser": "^1.4.0",
+    "jsdom": "^27.4.0",
+    "postcss-selector-parser": "^6.0.0",
+    "source-map": "^0.7.6"
+  },
+  "engines": {
+    "node": ">=18.0.0",
+    "npm": ">=8.0.0"
+  },
+  "dependencies": {
+    "lucide-react": "^0.562.0"
+  }
+}

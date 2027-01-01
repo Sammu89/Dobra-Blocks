@@ -1,0 +1,45 @@
+{
+	"extends": ["plugin:@wordpress/eslint-plugin/recommended"],
+	"env": {
+		"browser": true,
+		"es6": true,
+		"node": true
+	},
+	"parserOptions": {
+		"ecmaVersion": 2020,
+		"sourceType": "module",
+		"ecmaFeatures": {
+			"jsx": true
+		}
+	},
+	"rules": {
+		"no-console": "warn",
+		"no-unused-vars": [
+			"error",
+			{
+				"argsIgnorePattern": "^_",
+				"varsIgnorePattern": "^_"
+			}
+		],
+		"react-hooks/rules-of-hooks": "error",
+		"react-hooks/exhaustive-deps": "warn",
+		"@wordpress/i18n-text-domain": [
+			"error",
+			{
+				"allowedTextDomain": "dobra-blocks"
+			}
+		],
+		"import/no-unresolved": [
+			"error",
+			{
+				"ignore": ["^@shared", "^@blocks", "^@assets", "^@wordpress"]
+			}
+		],
+		"jsdoc/require-param-type": "off"
+	},
+	"settings": {
+		"react": {
+			"version": "detect"
+		}
+	}
+}

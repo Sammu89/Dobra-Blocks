@@ -1,0 +1,3174 @@
+msgid ""
+msgstr ""
+"Content-Transfer-Encoding: 8bit\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: pt_PT\n"
+"Language-Team: \n"
+"Last-Translator: \n"
+"MIME-Version: 1.0\n"
+"PO-Revision-Date: 2026-12-24T20:56:46+00:00\n"
+"POT-Creation-Date: 2026-12-24T18:28:12+00:00\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"Project-Id-Version: Dobra Blocks 1.0.0\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/dobra-blocks\n"
+"X-Domain: dobra-blocks\n"
+
+#. Plugin Name of the plugin
+#: dobra-blocks.php:3
+msgid "Dobra Blocks"
+msgstr "Dobra Blocks"
+
+#. Plugin URI of the plugin
+#: dobra-blocks.php:4
+msgid "https://github.com/Sammu89/dobra-blocks"
+msgstr "https://github.com/Sammu89/dobra-blocks"
+
+#. Description of the plugin
+#: dobra-blocks.php:5
+msgid "Accordion, tabs and table of contents blocks, with themes you create and reuse across your site."
+msgstr "Blocos de acordeão, separadores e índice, com temas que cria e reutiliza em todo o site."
+
+#. Author of the plugin
+#: dobra-blocks.php:9
+msgid "Samuel Leça"
+msgstr "Samuel Leça"
+
+#. Author URI of the plugin
+#: dobra-blocks.php:10
+msgid "https://github.com/Sammu89"
+msgstr "https://github.com/Sammu89"
+
+#. translators: %s: Required PHP version
+#: dobra-blocks.php:55
+#, php-format
+msgid "Dobra Blocks requires PHP %s or higher. Please upgrade PHP."
+msgstr "O Dobra Blocks precisa do PHP %s ou superior. Atualize o PHP."
+
+#. translators: %s: Required WordPress version
+#: dobra-blocks.php:82
+#: dobra-blocks.php:168
+#, php-format
+msgid "Dobra Blocks requires WordPress %s or higher. Please upgrade WordPress."
+msgstr "O Dobra Blocks precisa do WordPress %s ou superior. Atualize o WordPress."
+
+#. translators: %s: List of missing files
+#: dobra-blocks.php:150
+#, php-format
+msgid "Dobra Blocks is missing required files: %s"
+msgstr "Faltam ficheiros ao Dobra Blocks: %s"
+
+#: dobra-blocks.php:169
+msgid "Plugin Activation Error"
+msgstr "Erro ao ativar o plugin"
+
+#: server/accordion-group.php:69
+#: blocks/accordion-group/edit.js:82
+#: native/accordion.js:170
+msgid "Search"
+msgstr "Pesquisar"
+
+#: server/accordion-group.php:73
+msgid "No results"
+msgstr "Sem resultados"
+
+#. translators: %s: The number 1
+#: server/accordion-group.php:75
+#, php-format
+msgid "%s result"
+msgstr "%s resultado"
+
+#. translators: %s: Number of results
+#: server/accordion-group.php:77
+#, php-format
+msgid "%s results"
+msgstr "%s resultados"
+
+#: server/accordion-group.php:94
+#: server/accordion-group.php:96
+#: blocks/accordion-group/edit.js:94
+#: native/accordion.js:181
+msgid "Open all"
+msgstr "Abrir todos"
+
+#: server/accordion-group.php:95
+msgid "Close all"
+msgstr "Fechar todos"
+
+#: server/api/themes.php:407
+#: server/native/convert-all.php:129
+msgid "(no title)"
+msgstr "(sem título)"
+
+#: server/auto-toc.php:82
+msgid "Before the first heading"
+msgstr "Antes do primeiro título"
+
+#: server/auto-toc.php:83
+msgid "After the first paragraph"
+msgstr "Depois do primeiro parágrafo"
+
+#: server/auto-toc.php:84
+msgid "At the top"
+msgstr "No topo"
+
+#: server/auto-toc.php:86
+#: server/storage/themes.php:74
+#: shared/components/ThemeSelector.js:27
+#: shared/editor/colors.js:33
+#: shared/themes-screen/index.js:48
+msgid "Default"
+msgstr "Predefinido"
+
+#: server/auto-toc.php:93
+#: shared/editor/AutoToc.js:33
+msgid "Automatic table of contents"
+msgstr "Índice automático"
+
+#: server/auto-toc.php:94
+msgid "Shows a table of contents without adding the block to each article. Articles that already have the block are not changed."
+msgstr "Mostra um índice sem ter de acrescentar o bloco a cada artigo. Os artigos que já têm o bloco ficam como estão."
+
+#: server/auto-toc.php:97
+#: server/auto-toc.php:99
+msgid "Show in"
+msgstr "Mostrar em"
+
+#: server/auto-toc.php:103
+msgid "To leave out one article, open it in the editor and look for “Table of Contents” in its settings."
+msgstr "Para deixar um artigo de fora, abra-o no editor e procure “Índice” nas definições do artigo."
+
+#: server/auto-toc.php:107
+#: shared/config/labels-generated.js:258
+msgid "Minimum Number of Headings"
+msgstr "Número mínimo de títulos"
+
+#: server/auto-toc.php:110
+#: shared/config/labels-generated.js:405
+msgid "With fewer headings, visitors do not see the table of contents"
+msgstr "Com menos títulos, os visitantes não veem o índice"
+
+#: server/auto-toc.php:114
+msgid "Position"
+msgstr "Posição"
+
+#: server/auto-toc.php:115
+#: shared/components/ThemeSelector.js:227
+#: shared/editor/colors.js:32
+msgid "Theme"
+msgstr "Tema"
+
+#: server/auto-toc.php:118
+#: shared/config/labels-generated.js:384
+msgid "Title Text"
+msgstr "Texto do título"
+
+#: server/auto-toc.php:119
+#: server/auto-toc.php:211
+#: server/examples.php:191
+#: blocks/toc/edit.js:74
+#: blocks/toc/edit.js:408
+#: blocks/toc/edit.js:423
+#: shared/editor/AutoToc.js:30
+#: shared/themes-screen/index.js:462
+msgid "Table of Contents"
+msgstr "Índice"
+
+#: server/auto-toc.php:122
+#: shared/config/labels-generated.js:225
+msgid "Initially Collapsed"
+msgstr "Fechado ao início"
+
+#: server/auto-toc.php:123
+#: shared/config/labels-generated.js:349
+msgid "Start with TOC collapsed"
+msgstr "O índice começa fechado"
+
+#: server/auto-toc.php:149
+#: shared/components/ThemeSelector.js:277
+msgid "Manage themes"
+msgstr "Gerir temas"
+
+#: server/breakpoints.php:46
+msgid "The tablet width must be larger than the mobile width."
+msgstr "A largura do tablet tem de ser maior do que a do telemóvel."
+
+#: server/examples.php:43
+#: blocks/accordion-group/index.js:30
+#: blocks/accordion/index.js:22
+msgid "When do you open?"
+msgstr "Quando abrem?"
+
+#: server/examples.php:44
+#: blocks/accordion-group/index.js:34
+#: blocks/accordion/index.js:26
+msgid "From Monday to Friday, from 9 to 18."
+msgstr "De segunda a sexta, das 9h às 18h."
+
+#: server/examples.php:45
+#: blocks/tabs/index.js:30
+msgid "Before"
+msgstr "Antes"
+
+#: server/examples.php:46
+#: blocks/tabs/index.js:30
+msgid "Bring your documents."
+msgstr "Traga os seus documentos."
+
+#: server/examples.php:47
+#: blocks/tabs/index.js:31
+msgid "During"
+msgstr "Durante"
+
+#: server/examples.php:48
+#: blocks/tabs/index.js:31
+msgid "It takes half an hour."
+msgstr "Demora meia hora."
+
+#: server/examples.php:49
+#: blocks/tabs/index.js:32
+msgid "After"
+msgstr "Depois"
+
+#: server/examples.php:50
+#: blocks/tabs/index.js:32
+msgid "We send you the results."
+msgstr "Enviamos os resultados."
+
+#: server/examples.php:51
+msgid "On this page"
+msgstr "Nesta página"
+
+#: server/examples.php:52
+#: blocks/toc/edit.js:467
+msgid "Before the visit"
+msgstr "Antes da visita"
+
+#: server/examples.php:53
+#: blocks/toc/edit.js:468
+msgid "Documents"
+msgstr "Documentos"
+
+#: server/examples.php:54
+#: blocks/toc/edit.js:470
+msgid "On the day"
+msgstr "No dia"
+
+#: server/examples.php:172
+msgid "You are not allowed to create the example pages."
+msgstr "Não tem permissão para criar as páginas de exemplo."
+
+#: server/examples.php:189
+#: shared/config/labels-generated.js:10
+#: shared/themes-screen/index.js:460
+msgid "Accordion"
+msgstr "Acordeão"
+
+#: server/examples.php:190
+#: shared/config/labels-generated.js:366
+#: shared/themes-screen/index.js:461
+msgid "Tabs"
+msgstr "Separadores"
+
+#: server/examples.php:215
+msgid "Dobra Blocks created draft pages with examples. Visitors cannot see them."
+msgstr "O Dobra Blocks criou páginas de exemplo em rascunho. Os visitantes não as veem."
+
+#: server/examples.php:226
+msgid "Example pages"
+msgstr "Páginas de exemplo"
+
+#: server/examples.php:237
+msgid "Create the new example pages"
+msgstr "Criar as páginas de exemplo novas"
+
+#: server/examples.php:237
+msgid "Create the missing example pages"
+msgstr "Criar as páginas de exemplo em falta"
+
+#: server/examples.php:241
+msgid "This version has new examples. They are created as new drafts; the example pages you already have are not changed."
+msgstr "Esta versão tem exemplos novos. São criados como rascunhos novos; as páginas de exemplo que já tem não são alteradas."
+
+#: server/examples.php:243
+msgid "Draft pages with complex examples of each block. Visitors cannot see them."
+msgstr "Páginas em rascunho com exemplos complexos de cada bloco. Os visitantes não as veem."
+
+#: server/i18n.php:98
+#: server/native/render.php:540
+msgid "Scroll left"
+msgstr "Deslocar para a esquerda"
+
+#: server/i18n.php:99
+#: server/native/render.php:542
+msgid "Scroll right"
+msgstr "Deslocar para a direita"
+
+#: server/i18n.php:109
+#: server/toc-list.php:407
+#: blocks/toc/edit.js:524
+#: shared/editor/TocEntries.js:116
+msgid "No headings found."
+msgstr "Nenhum título encontrado."
+
+#. translators: %s: Heading. Name of the button that opens the headings below it.
+#: server/i18n.php:115
+#: blocks/toc/edit.js:597
+#, js-format,php-format
+msgid "Subheadings of “%s”"
+msgstr "Subtítulos de “%s”"
+
+#: server/native/convert-all.php:87
+msgid "You are not allowed to convert the articles."
+msgstr "Não tem permissão para converter os artigos."
+
+#: server/native/convert-all.php:104
+msgid "Older articles"
+msgstr "Artigos antigos"
+
+#. translators: %d: Number of articles
+#: server/native/convert-all.php:109
+#, php-format
+msgid "%d article converted."
+msgid_plural "%d articles converted."
+msgstr[0] "%d artigo convertido."
+msgstr[1] "%d artigos convertidos."
+
+#: server/native/convert-all.php:121
+msgid "These stay as they were: a group in them mixes themes or heading levels, which the accordion of WordPress cannot have. They keep working."
+msgstr "Estes ficam como estavam: têm um grupo que mistura temas ou níveis de título, o que o acordeão do WordPress não permite. Continuam a funcionar."
+
+#: server/native/convert-all.php:123
+msgid "These articles have the older accordions and tabs of this plugin. They keep working. Converting them to the blocks of WordPress keeps the text, themes, options and links, and the articles stay readable without this plugin. The earlier version of each article stays in its revisions."
+msgstr "Estes artigos têm os acordeões e separadores antigos deste plugin. Continuam a funcionar. Convertê-los para os blocos do WordPress mantém o texto, os temas, as opções e as ligações, e os artigos continuam legíveis sem este plugin. A versão anterior de cada artigo fica nas suas revisões."
+
+#. translators: %d: Number of articles
+#. translators: %d: Number of pages
+#: server/native/convert-all.php:135
+#: shared/themes-screen/index.js:79
+#, js-format,php-format
+msgid "and %d more"
+msgid_plural "and %d more"
+msgstr[0] "e mais %d"
+msgstr[1] "e mais %d"
+
+#: server/native/convert-all.php:145
+msgid "Convert all"
+msgstr "Converter todos"
+
+#. translators: %d: Number of a tab without a title
+#. translators: %d: Tab number
+#. translators: %d: Position of a tab
+#: server/native/render.php:525
+#: blocks/tabs/edit.js:53
+#: blocks/tabs/edit.js:180
+#: blocks/tabs/edit.js:342
+#: blocks/tabs/edit.js:404
+#: native/Sidebar.js:85
+#, js-format,php-format
+msgid "Tab %d"
+msgstr "Separador %d"
+
+#: server/security.php:37
+msgid "Missing security token. Please refresh the page and try again."
+msgstr "Falta o código de segurança. Atualize a página e tente de novo."
+
+#: server/security.php:46
+msgid "Security token is invalid. Please refresh the page and try again."
+msgstr "O código de segurança não é válido. Atualize a página e tente de novo."
+
+#: server/settings.php:60
+#: shared/config/labels-generated.js:325
+msgid "Settings"
+msgstr "Definições"
+
+#: server/settings.php:72
+msgid "Mobile, up to"
+msgstr "Telemóvel, até"
+
+#: server/settings.php:73
+msgid "Tablet, up to"
+msgstr "Tablet, até"
+
+#: server/settings.php:83
+msgid "Screen widths"
+msgstr "Larguras de ecrã"
+
+#: server/settings.php:84
+msgid "They decide when the tablet and mobile values apply, in every block of the site. At first they are the ones of WordPress."
+msgstr "Decidem quando se aplicam os valores de tablet e telemóvel, em todos os blocos do site. De início são as do WordPress."
+
+#: server/settings.php:93
+msgid "Usage statistics"
+msgstr "Estatísticas de utilização"
+
+#: server/settings.php:95
+msgid "When the plugin is deleted"
+msgstr "Quando o plugin é eliminado"
+
+#: server/settings.php:96
+msgid "Delete all themes when the plugin is deleted"
+msgstr "Apagar todos os temas quando o plugin for apagado"
+
+#: server/settings.php:97
+msgid "Leave this off to find your themes again if you reinstall the plugin."
+msgstr "Deixe desligado para voltar a encontrar os seus temas se reinstalar o plugin."
+
+#: server/storage/builtin-themes.php:45
+#: shared/themes-screen/index.js:47
+msgid "WordPress"
+msgstr "WordPress"
+
+#: server/storage/builtin-themes.php:46
+msgid "Dobra"
+msgstr "Dobra"
+
+#: server/storage/builtin-themes.php:47
+msgid "Site colors"
+msgstr "Cores do site"
+
+#: server/storage/builtin-themes.php:48
+msgid "Card"
+msgstr "Cartão"
+
+#: server/storage/builtin-themes.php:49
+msgid "Corporate"
+msgstr "Empresa"
+
+#: server/storage/builtin-themes.php:50
+msgid "Clinic"
+msgstr "Clínica"
+
+#: server/storage/builtin-themes.php:51
+msgid "Boutique"
+msgstr "Boutique"
+
+#: server/storage/builtin-themes.php:52
+msgid "Journal"
+msgstr "Jornal"
+
+#: server/storage/builtin-themes.php:53
+msgid "Graphite"
+msgstr "Grafite"
+
+#: server/storage/builtin-themes.php:54
+msgid "Ocean"
+msgstr "Oceano"
+
+#: server/storage/builtin-themes.php:55
+msgid "Terracotta"
+msgstr "Terracota"
+
+#: server/storage/builtin-themes.php:56
+msgid "Night"
+msgstr "Noite"
+
+#: server/storage/builtin-themes.php:57
+msgid "Minimal"
+msgstr "Minimalista"
+
+#: server/storage/builtin-themes.php:58
+msgid "Terminal"
+msgstr "Terminal"
+
+#: server/storage/builtin-themes.php:59
+msgid "Poster"
+msgstr "Cartaz"
+
+#: server/storage/builtin-themes.php:60
+msgid "Comic book"
+msgstr "Banda desenhada"
+
+#: server/storage/builtin-themes.php:61
+msgid "Letter"
+msgstr "Carta"
+
+#: server/storage/builtin-themes.php:62
+msgid "Soap"
+msgstr "Sabonete"
+
+#: server/storage/builtin-themes.php:63
+msgid "Nesting doll"
+msgstr "Matrioska"
+
+#: server/storage/builtin-themes.php:64
+msgid "Help center"
+msgstr "Centro de ajuda"
+
+#: server/storage/builtin-themes.php:65
+msgid "Control room"
+msgstr "Sala de controlo"
+
+#: server/storage/builtin-themes.php:66
+msgid "Switch"
+msgstr "Interruptor"
+
+#: server/storage/builtin-themes.php:67
+msgid "Paper cut-out"
+msgstr "Recortes de papel"
+
+#: server/storage/builtin-themes.php:68
+msgid "Advent calendar"
+msgstr "Calendário do Advento"
+
+#: server/storage/builtin-themes.php:69
+msgid "Magazine"
+msgstr "Revista"
+
+#: server/storage/builtin-themes.php:70
+msgid "Discreet"
+msgstr "Discreto"
+
+#: server/storage/builtin-themes.php:71
+msgid "Country estate"
+msgstr "Herdade"
+
+#: server/storage/builtin-themes.php:72
+msgid "Restaurant menu"
+msgstr "Ementa"
+
+#: server/storage/builtin-themes.php:73
+msgid "Five colors"
+msgstr "Cinco cores"
+
+#: server/storage/builtin-themes.php:74
+msgid "Folded"
+msgstr "Dobrado"
+
+#: server/storage/theme-import.php:30
+#: shared/themes-screen/files.js:49
+msgid "This file is not a Dobra Blocks theme."
+msgstr "Este ficheiro não é um tema do Dobra Blocks."
+
+#: server/storage/theme-import.php:33
+msgid "This theme was made with a newer version of Dobra Blocks. Update the plugin first."
+msgstr "Este tema foi feito com uma versão mais recente do Dobra Blocks. Atualize primeiro o plugin."
+
+#: server/storage/themes.php:44
+msgid "Theme name cannot be empty"
+msgstr "O nome do tema não pode ficar vazio"
+
+#: server/storage/themes.php:47
+msgid "Theme name cannot exceed 50 characters"
+msgstr "O nome do tema não pode ter mais de 50 caracteres"
+
+#: server/storage/themes.php:53
+msgid "Theme name can only contain letters, numbers, spaces, hyphens, and underscores"
+msgstr "O nome do tema só pode ter letras, números, espaços, hífenes e traços baixos"
+
+#: server/storage/themes.php:105
+msgid "Block type must be accordion, tabs, or toc"
+msgstr "O tipo de bloco tem de ser accordion, tabs ou toc"
+
+#: server/storage/themes.php:116
+msgid "Theme values must be an array"
+msgstr "Os valores do tema têm de ser uma lista"
+
+#. translators: %s: Attribute key
+#: server/storage/themes.php:128
+#, php-format
+msgid "Invalid value type for attribute \"%s\". Only strings, numbers, booleans, null, and arrays are allowed."
+msgstr "Tipo de valor inválido na opção \"%s\". Só são aceites texto, números, booleanos, nulo e listas."
+
+#. translators: %s: Theme name
+#: server/storage/themes.php:160
+#, php-format
+msgid "Theme \"%s\" not found"
+msgstr "Tema \"%s\" não encontrado"
+
+#: server/storage/themes.php:173
+msgid "This theme comes with the plugin and cannot be changed. Save your changes as a new theme."
+msgstr "Este tema vem com o plugin e não pode ser alterado. Guarde as suas alterações como tema novo."
+
+#. translators: %s: Theme name
+#: server/storage/themes.php:188
+#, php-format
+msgid "Theme \"%s\" already exists"
+msgstr "O tema \"%s\" já existe"
+
+#. translators: %s: Theme name
+#: server/storage/themes.php:356
+#, php-format
+msgid "Some pages still have the name \"%s\" from a theme that was renamed or deleted. Choose another name, or they would change too."
+msgstr "Algumas páginas ainda têm o nome \"%s\", de um tema que mudou de nome ou foi apagado. Escolha outro nome, senão elas também mudavam."
+
+#: server/themes-screen.php:32
+#: server/themes-screen.php:33
+#: shared/themes-screen/index.js:431
+msgid "Dobra themes"
+msgstr "Temas Dobra"
+
+#: server/themes-screen.php:91
+msgid "Themes"
+msgstr "Temas"
+
+#: server/themes-screen.php:113
+msgid "This preview is not available."
+msgstr "Esta pré-visualização não está disponível."
+
+#. translators: %s: Number of minutes. "min" is short for minutes.
+#: server/toc-list.php:442
+#: blocks/toc/edit.js:301
+#, js-format,php-format
+msgid "%s min read"
+msgstr "%s min de leitura"
+
+#: server/usage-statistics.php:391
+msgid "Send statistics about how the plugin works"
+msgstr "Enviar estatísticas sobre o funcionamento do plugin"
+
+#: server/usage-statistics.php:392
+msgid "They show the author of the plugin how it is used and whether it has problems, and help to improve it."
+msgstr "Mostram ao autor do plugin como é usado e se tem problemas, e ajudam a melhorá-lo."
+
+#: server/usage-statistics.php:393
+msgid "Sends the address of the site; the versions of the plugin, WordPress and PHP; how many published pages have accordions, tabs and tables of contents; how many themes were created; which functions and ready-made themes are in use; and the errors of the plugin (type, file, line, version and how many times)."
+msgstr "Envia o endereço do site; as versões do plugin, do WordPress e do PHP; quantas páginas publicadas têm acordeões, separadores e índices; quantos temas foram criados; que funções e temas prontos estão a ser usados; e os erros do plugin (tipo, ficheiro, linha, versão e quantas vezes)."
+
+#: server/usage-statistics.php:395
+msgid "Does not send content, nor names, emails, passwords or activity of the people who use the site."
+msgstr "Não envia conteúdo, nem nomes, emails, palavras-passe ou atividade das pessoas que usam o site."
+
+#: server/usage-statistics.php:396
+msgid "Privacy policy"
+msgstr "Política de privacidade"
+
+#: blocks/accordion-group/index.js:40
+msgid "Where are you?"
+msgstr "Onde ficam?"
+
+#: blocks/accordion-group/index.js:44
+msgid "Next to the station."
+msgstr "Ao lado da estação."
+
+#: blocks/accordion/edit.js:57
+msgid "Accordion Title"
+msgstr "Título do acordeão"
+
+#: blocks/accordion/edit.js:128
+#: native/accordion.js:146
+msgid "Accordion title…"
+msgstr "Título do acordeão…"
+
+#: blocks/accordion/edit.js:207
+msgid "Direct link"
+msgstr "Ligação direta"
+
+#: blocks/tabs/edit.js:151
+msgid "Maximum of 20 tabs allowed"
+msgstr "No máximo 20 separadores"
+
+#: blocks/tabs/edit.js:173
+msgid "You must keep at least 1 tab"
+msgstr "Tem de ficar pelo menos 1 separador"
+
+#. translators: %s: Tab title
+#: blocks/tabs/edit.js:186
+#, js-format
+msgid "Are you sure you want to delete \"%s\"? This action cannot be undone."
+msgstr "Apagar \"%s\"? Não é possível anular."
+
+#: blocks/tabs/edit.js:361
+msgid "Add a tab"
+msgstr "Adicionar um separador"
+
+#: blocks/tabs/edit.js:395
+msgid "Tabs Management"
+msgstr "Gerir separadores"
+
+#. translators: %s: Tab title
+#. translators: %s: Entry of the table of contents
+#: blocks/tabs/edit.js:422
+#: shared/editor/TocEntries.js:44
+#, js-format
+msgid "Move “%s” up"
+msgstr "Subir “%s”"
+
+#. translators: %s: Tab title
+#. translators: %s: Entry of the table of contents
+#: blocks/tabs/edit.js:430
+#: shared/editor/TocEntries.js:52
+#, js-format
+msgid "Move “%s” down"
+msgstr "Descer “%s”"
+
+#. translators: %s: Tab title
+#: blocks/tabs/edit.js:438
+#, js-format
+msgid "Remove “%s”"
+msgstr "Remover “%s”"
+
+#: blocks/tabs/edit.js:454
+msgid "+ Add Tab"
+msgstr "+ Adicionar separador"
+
+#: blocks/tabs/edit.js:464
+msgid "Loading themes…"
+msgstr "A carregar os temas…"
+
+#: blocks/tabs/tab-panel/edit.js:68
+msgid "Tab"
+msgstr "Separador"
+
+#. translators: 1: Number of headings. 2: Minimum number of headings.
+#: blocks/toc/edit.js:446
+#, js-format
+msgid "Visitors do not see this table of contents: it has %1$d headings and the minimum is %2$d."
+msgstr "Os visitantes não veem este índice: tem %1$d títulos e o mínimo é %2$d."
+
+#: blocks/toc/edit.js:469
+msgid "How to get here"
+msgstr "Como chegar"
+
+#: native/accordion.js:72
+msgid "Icon at the edge of the box"
+msgstr "Ícone na borda da caixa"
+
+#. translators: %d: Number of blocks
+#: native/convert.js:42
+#, js-format
+msgid "%d block stayed as it was: its group mixes themes or heading levels."
+msgid_plural "%d blocks stayed as they were: their group mixes themes or heading levels."
+msgstr[0] "%d bloco ficou como estava: o grupo mistura temas ou níveis de título."
+msgstr[1] "%d blocos ficaram como estavam: os grupos misturam temas ou níveis de título."
+
+#: native/convert.js:53
+msgid "Converted. Undo brings the older blocks back."
+msgstr "Convertido. Anular traz de volta os blocos antigos."
+
+#: native/convert.js:66
+msgid "Older block"
+msgstr "Bloco antigo"
+
+#: native/convert.js:69
+msgid "WordPress has this block now. Converting keeps the text, theme, options and links, and the article stays readable without this plugin."
+msgstr "O WordPress já tem este bloco. Converter mantém o texto, o tema, as opções e as ligações, e o artigo continua legível sem este plugin."
+
+#: native/convert.js:85
+msgid "Convert this block"
+msgstr "Converter este bloco"
+
+#: native/convert.js:92
+msgid "Convert the whole article"
+msgstr "Converter o artigo inteiro"
+
+#: native/CopyLink.js:46
+#: shared/editor/DirectLink.js:29
+msgid "Link copied."
+msgstr "Ligação copiada."
+
+#: native/CopyLink.js:52
+#: shared/editor/DirectLink.js:47
+msgid "Copy link"
+msgstr "Copiar ligação"
+
+#: native/CopyLink.js:55
+msgid "A link that opens it and scrolls to it. Its name is in Advanced, HTML anchor."
+msgstr "Uma ligação que o abre e desliza até ele. O nome está em Avançado, Âncora HTML."
+
+#: native/schemas.js:72
+msgid "List"
+msgstr "Lista"
+
+#: native/schemas.js:73
+msgid "Titles are not headings"
+msgstr "Os títulos não são cabeçalhos"
+
+#: native/schemas.js:74
+msgid "For titles that are not part of the structure of the page."
+msgstr "Para títulos que não fazem parte da estrutura da página."
+
+#: native/Sidebar.js:32
+msgid "What you change here is only for this item."
+msgstr "O que mudar aqui é só para este item."
+
+#: native/Sidebar.js:34
+msgid "Change all of them"
+msgstr "Mudar todos"
+
+#: native/Sidebar.js:76
+msgid "This title"
+msgstr "Este título"
+
+#: native/Sidebar.js:98
+msgid "The same colors as the other items."
+msgstr "As mesmas cores dos outros itens."
+
+#: native/titles.js:25
+#: shared/config/labels-generated.js:354
+#: shared/editor/TabSettings.js:34
+msgid "Subtitle"
+msgstr "Subtítulo"
+
+#: native/titles.js:26
+#: shared/config/labels-generated.js:8
+#: shared/editor/TabSettings.js:35
+msgid "A smaller line under the title"
+msgstr "Uma linha mais pequena por baixo do título"
+
+#: native/titles.js:30
+#: shared/config/labels-generated.js:26
+#: shared/editor/TabSettings.js:42
+msgid "Badge"
+msgstr "Etiqueta"
+
+#: native/titles.js:31
+#: shared/config/labels-generated.js:329
+#: shared/editor/TabSettings.js:43
+msgid "Short text next to the title, such as “New” or “3”."
+msgstr "Texto curto ao lado do título, como “Novo” ou “3”."
+
+#: native/titles.js:81
+#: native/titles.js:83
+#: shared/editor/TabSettings.js:50
+#: shared/editor/TabSettings.js:81
+msgid "Tab icon"
+msgstr "Ícone do separador"
+
+#: native/titles.js:93
+#: native/titles.js:96
+msgid "Hide this tab"
+msgstr "Esconder este separador"
+
+#: native/titles.js:97
+#: shared/editor/TabSettings.js:92
+msgid "Visitors do not see this tab."
+msgstr "Os visitantes não veem este separador."
+
+#. translators: %s: Theme name
+#: native/useLook.js:283
+#: shared/hooks/useThemeManager.js:255
+#, js-format
+msgid "Theme “%s” updated."
+msgstr "Tema “%s” atualizado."
+
+#: native/useLook.js:288
+#: shared/hooks/useThemeManager.js:260
+msgid "Undo"
+msgstr "Anular"
+
+#: native/useLook.js:295
+#: shared/components/ThemeSelector.js:78
+#: shared/hooks/useThemeManager.js:22
+msgid "The theme could not be saved."
+msgstr "Não foi possível guardar o tema."
+
+#. translators: %s: Theme name
+#: shared/components/ThemeSelector.js:47
+#, js-format
+msgid "%s (customized)"
+msgstr "%s (alterado)"
+
+#: shared/components/ThemeSelector.js:94
+msgid "Cancel"
+msgstr "Cancelar"
+
+#: shared/components/ThemeSelector.js:116
+#: shared/components/ThemeSelector.js:261
+msgid "Save as new theme"
+msgstr "Guardar como tema novo"
+
+#: shared/components/ThemeSelector.js:117
+msgid "Save theme"
+msgstr "Guardar tema"
+
+#: shared/components/ThemeSelector.js:123
+#: shared/themes-screen/index.js:141
+msgid "Theme name"
+msgstr "Nome do tema"
+
+#: shared/components/ThemeSelector.js:148
+msgid "Checking which pages use this theme…"
+msgstr "A ver que páginas usam este tema…"
+
+#: shared/components/ThemeSelector.js:152
+msgid "Every page that uses this theme changes."
+msgstr "Mudam todas as páginas que usam este tema."
+
+#. translators: %s: Such as "3 pages and 1 pattern or template"
+#: shared/components/ThemeSelector.js:156
+#, js-format
+msgid "Besides this page, %s with this theme will change."
+msgstr "Além desta página, este tema muda em mais %s."
+
+#: shared/components/ThemeSelector.js:160
+msgid "No other page uses this theme."
+msgstr "Mais nenhuma página usa este tema."
+
+#. translators: %s: Theme name
+#: shared/components/ThemeSelector.js:166
+#, js-format
+msgid "Update “%s”?"
+msgstr "Atualizar “%s”?"
+
+#: shared/components/ThemeSelector.js:167
+msgid "Update theme"
+msgstr "Atualizar tema"
+
+#: shared/components/ThemeSelector.js:176
+msgid "Visitors see the new look right away. Changes made in a single block stay on top of the theme."
+msgstr "Os visitantes veem logo o novo aspeto. As alterações feitas só num bloco mantêm-se por cima do tema."
+
+#: shared/components/ThemeSelector.js:237
+#: shared/themes-screen/index.js:229
+msgid "My themes"
+msgstr "Os meus temas"
+
+#: shared/components/ThemeSelector.js:241
+#: shared/themes-screen/index.js:244
+msgid "Included in the plugin"
+msgstr "Incluídos no plugin"
+
+#: shared/components/ThemeSelector.js:245
+#: shared/themes-screen/index.js:258
+msgid "Gallery"
+msgstr "Galeria"
+
+#: shared/components/ThemeSelector.js:254
+msgid "Your changes are only in this block."
+msgstr "As suas alterações estão só neste bloco."
+
+#: shared/components/ThemeSelector.js:256
+msgid "Back to the theme"
+msgstr "Repor o tema"
+
+#. translators: %s: Theme name
+#: shared/components/ThemeSelector.js:268
+#, js-format
+msgid "Update “%s”"
+msgstr "Atualizar “%s”"
+
+#: shared/components/ThemeSelector.js:282
+msgid "Settings for the whole site"
+msgstr "Definições para todo o site"
+
+#: shared/config/labels-generated.js:6
+msgid "A line that fills up while reading. Shows in the bar on phones, and in a sticky or fixed table of contents"
+msgstr "Uma linha que se enche durante a leitura. Aparece na barra no telemóvel e num índice que acompanha a página ou fixo"
+
+#: shared/config/labels-generated.js:7
+msgid "A small bar that stays at the top while reading, shows the current section and opens the list"
+msgstr "Uma barra pequena que fica no topo durante a leitura, mostra a secção atual e abre a lista"
+
+#: shared/config/labels-generated.js:9
+msgid "Above the title"
+msgstr "Por cima do título"
+
+#: shared/config/labels-generated.js:11
+msgid "Activation Mode"
+msgstr "Modo de ativação"
+
+#: shared/config/labels-generated.js:12
+msgid "Active Content Edge Border Color"
+msgstr "Cor da linha entre botão ativo e conteúdo"
+
+#: shared/config/labels-generated.js:13
+msgid "Active Content Edge Border Style"
+msgstr "Estilo da linha entre botão ativo e conteúdo"
+
+#: shared/config/labels-generated.js:14
+msgid "Active Content Edge Border Width"
+msgstr "Espessura da linha entre botão ativo e conteúdo"
+
+#: shared/config/labels-generated.js:15
+msgid "Alignment"
+msgstr "Alinhamento"
+
+#: shared/config/labels-generated.js:16
+msgid "All tabs"
+msgstr "Todos os separadores"
+
+#: shared/config/labels-generated.js:17
+msgid "Allow the TOC to be collapsed/expanded"
+msgstr "Permite fechar e abrir o índice"
+
+#: shared/config/labels-generated.js:18
+msgid "Animation"
+msgstr "Animação"
+
+#: shared/config/labels-generated.js:19
+msgid "Animation Rotation"
+msgstr "Rotação da animação"
+
+#: shared/config/labels-generated.js:20
+msgid "Auto Highlight"
+msgstr "Destaque automático"
+
+#: shared/config/labels-generated.js:21
+msgid "Background"
+msgstr "Fundo"
+
+#: shared/config/labels-generated.js:22
+msgid "Background (Active)"
+msgstr "Fundo (ativo)"
+
+#: shared/config/labels-generated.js:23
+msgid "Background (Hover)"
+msgstr "Fundo (rato por cima)"
+
+#: shared/config/labels-generated.js:24
+msgid "Background Strength"
+msgstr "Intensidade do fundo"
+
+#: shared/config/labels-generated.js:25
+msgid "Background and Blur"
+msgstr "Fundo e desfoque"
+
+#: shared/config/labels-generated.js:27
+msgid "Badge Background"
+msgstr "Fundo da etiqueta"
+
+#: shared/config/labels-generated.js:28
+msgid "Badge Corner Radius"
+msgstr "Cantos da etiqueta"
+
+#: shared/config/labels-generated.js:29
+msgid "Badge Text"
+msgstr "Texto da etiqueta"
+
+#: shared/config/labels-generated.js:30
+msgid "Badge Text Size"
+msgstr "Tamanho do texto da etiqueta"
+
+#: shared/config/labels-generated.js:31
+msgid "Behind the blur"
+msgstr "Atrás do desfoque"
+
+#: shared/config/labels-generated.js:32
+msgid "Behind the color filter"
+msgstr "Atrás do filtro de cor"
+
+#: shared/config/labels-generated.js:33
+msgid "Being Read"
+msgstr "Em leitura"
+
+#: shared/config/labels-generated.js:34
+msgid "Beside the title"
+msgstr "Ao lado do título"
+
+#: shared/config/labels-generated.js:35
+msgid "Block"
+msgstr "Bloco"
+
+#: shared/config/labels-generated.js:36
+msgid "Block Alignment"
+msgstr "Alinhamento do bloco"
+
+#: shared/config/labels-generated.js:37
+msgid "Block Background"
+msgstr "Fundo do bloco"
+
+#: shared/config/labels-generated.js:38
+msgid "Block Border Color"
+msgstr "Cor do contorno do bloco"
+
+#: shared/config/labels-generated.js:39
+msgid "Block Border Radius"
+msgstr "Cantos do bloco"
+
+#: shared/config/labels-generated.js:40
+msgid "Block Border Style"
+msgstr "Estilo do contorno do bloco"
+
+#: shared/config/labels-generated.js:41
+msgid "Block Border Width"
+msgstr "Espessura do contorno do bloco"
+
+#: shared/config/labels-generated.js:42
+msgid "Block Horizontal Alignment"
+msgstr "Alinhamento horizontal do bloco"
+
+#: shared/config/labels-generated.js:43
+msgid "Block Hover Shadow"
+msgstr "Sombra do bloco ao passar o rato"
+
+#: shared/config/labels-generated.js:44
+msgid "Block Inner Space"
+msgstr "Espaço interior do bloco"
+
+#: shared/config/labels-generated.js:45
+msgid "Block Shadow"
+msgstr "Sombra do bloco"
+
+#: shared/config/labels-generated.js:46
+msgid "Block Width"
+msgstr "Largura do bloco"
+
+#: shared/config/labels-generated.js:47
+#: shared/editor/ShadowControl.js:26
+msgid "Blur"
+msgstr "Desfoque"
+
+#: shared/config/labels-generated.js:48
+msgid "Blur Strength"
+msgstr "Força do desfoque"
+
+#: shared/config/labels-generated.js:49
+msgid "Blur the Photo"
+msgstr "Desfocar o fundo"
+
+#: shared/config/labels-generated.js:50
+msgid "Blur the Text"
+msgstr "Desfocar o texto"
+
+#: shared/config/labels-generated.js:51
+msgid "Border"
+msgstr "Contorno"
+
+#: shared/config/labels-generated.js:52
+msgid "Border Color (Bottom)"
+msgstr "Cor do contorno (em baixo)"
+
+#: shared/config/labels-generated.js:53
+msgid "Border Color (Left)"
+msgstr "Cor do contorno (à esquerda)"
+
+#: shared/config/labels-generated.js:54
+msgid "Border Color (Right)"
+msgstr "Cor do contorno (à direita)"
+
+#: shared/config/labels-generated.js:55
+msgid "Border Color (Top)"
+msgstr "Cor do contorno (em cima)"
+
+#: shared/config/labels-generated.js:56
+msgid "Border Radius (bottom Left)"
+msgstr "Canto inferior esquerdo"
+
+#: shared/config/labels-generated.js:57
+msgid "Border Radius (bottom Right)"
+msgstr "Canto inferior direito"
+
+#: shared/config/labels-generated.js:58
+msgid "Border Radius (top Left)"
+msgstr "Canto superior esquerdo"
+
+#: shared/config/labels-generated.js:59
+msgid "Border Radius (top Right)"
+msgstr "Canto superior direito"
+
+#: shared/config/labels-generated.js:60
+msgid "Border Style (Bottom)"
+msgstr "Estilo do contorno (em baixo)"
+
+#: shared/config/labels-generated.js:61
+msgid "Border Style (Left)"
+msgstr "Estilo do contorno (à esquerda)"
+
+#: shared/config/labels-generated.js:62
+msgid "Border Style (Right)"
+msgstr "Estilo do contorno (à direita)"
+
+#: shared/config/labels-generated.js:63
+msgid "Border Style (Top)"
+msgstr "Estilo do contorno (em cima)"
+
+#: shared/config/labels-generated.js:64
+msgid "Border Width (Bottom)"
+msgstr "Espessura do contorno (em baixo)"
+
+#: shared/config/labels-generated.js:65
+msgid "Border Width (Left)"
+msgstr "Espessura do contorno (à esquerda)"
+
+#: shared/config/labels-generated.js:66
+msgid "Border Width (Right)"
+msgstr "Espessura do contorno (à direita)"
+
+#: shared/config/labels-generated.js:67
+msgid "Border Width (Top)"
+msgstr "Espessura do contorno (em cima)"
+
+#: shared/config/labels-generated.js:68
+msgid "Border on the edge touching the content, giving it a merged look."
+msgstr "Contorno do lado que toca no conteúdo, para parecerem unidos."
+
+#: shared/config/labels-generated.js:69
+msgid "Borders and Corners"
+msgstr "Contornos e cantos"
+
+#: shared/config/labels-generated.js:70
+msgid "Bounce"
+msgstr "Ressalto"
+
+#: shared/config/labels-generated.js:71
+msgid "Box Shadow"
+msgstr "Sombra"
+
+#: shared/config/labels-generated.js:72
+msgid "Button"
+msgstr "Botão"
+
+#: shared/config/labels-generated.js:73
+msgid "Button Gap"
+msgstr "Espaço entre botões"
+
+#: shared/config/labels-generated.js:74
+msgid "Button position"
+msgstr "Posição do botão"
+
+#: shared/config/labels-generated.js:75
+msgid "Button style"
+msgstr "Estilo do botão"
+
+#: shared/config/labels-generated.js:76
+msgid "CSS classes to exclude from TOC"
+msgstr "Classes CSS a excluir do índice"
+
+#: shared/config/labels-generated.js:77
+msgid "CSS classes to include in TOC"
+msgstr "Classes CSS a incluir no índice"
+
+#: shared/config/labels-generated.js:78
+msgid "Center"
+msgstr "Centro"
+
+#: shared/config/labels-generated.js:79
+msgid "Class Filter Mode"
+msgstr "Filtro por classe"
+
+#: shared/config/labels-generated.js:80
+msgid "Click"
+msgstr "Clique"
+
+#: shared/config/labels-generated.js:81
+msgid "Click Behavior"
+msgstr "Ao clicar"
+
+#: shared/config/labels-generated.js:82
+msgid "Closed Tab"
+msgstr "Separador fechado"
+
+#: shared/config/labels-generated.js:83
+msgid "Collapsible"
+msgstr "Pode fechar-se"
+
+#: shared/config/labels-generated.js:84
+#: shared/editor/ShadowControl.js:51
+msgid "Color"
+msgstr "Cor"
+
+#: shared/config/labels-generated.js:85
+msgid "Color (Open)"
+msgstr "Cor (aberto)"
+
+#: shared/config/labels-generated.js:86
+msgid "Color Filter"
+msgstr "Filtro de cor"
+
+#: shared/config/labels-generated.js:87
+msgid "Color Strength"
+msgstr "Força da cor"
+
+#: shared/config/labels-generated.js:88
+msgid "Colors"
+msgstr "Cores"
+
+#: shared/config/labels-generated.js:89
+msgid "Colors only"
+msgstr "Só cores"
+
+#: shared/config/labels-generated.js:90
+msgid "Compact on Phones"
+msgstr "Compacto no telemóvel"
+
+#: shared/config/labels-generated.js:91
+msgid "Constant speed"
+msgstr "Velocidade constante"
+
+#: shared/config/labels-generated.js:92
+msgid "Content"
+msgstr "Conteúdo"
+
+#: shared/config/labels-generated.js:93
+msgid "Content Padding"
+msgstr "Espaço interior do conteúdo"
+
+#: shared/config/labels-generated.js:94
+msgid "Corners"
+msgstr "Cantos"
+
+#: shared/config/labels-generated.js:95
+msgid "Darken Behind the Titles"
+msgstr "Escurecer atrás dos títulos"
+
+#: shared/config/labels-generated.js:96
+msgid "Dashed"
+msgstr "Tracejado"
+
+#: shared/config/labels-generated.js:97
+msgid "Decimal (1, 2, 3)"
+msgstr "Decimal (1, 2, 3)"
+
+#: shared/config/labels-generated.js:98
+msgid "Decimal Leading Zero (01, 02, 03)"
+msgstr "Decimal com zero (01, 02, 03)"
+
+#: shared/config/labels-generated.js:99
+msgid "Decoration Color"
+msgstr "Cor da decoração"
+
+#: shared/config/labels-generated.js:100
+msgid "Decoration Style"
+msgstr "Estilo da decoração"
+
+#: shared/config/labels-generated.js:101
+msgid "Decoration Width"
+msgstr "Espessura da decoração"
+
+#: shared/config/labels-generated.js:102
+msgid "Different Icons for Open/Close"
+msgstr "Ícones diferentes aberto/fechado"
+
+#: shared/config/labels-generated.js:103
+msgid "Discreet Background"
+msgstr "Fundo discreto"
+
+#: shared/config/labels-generated.js:104
+msgid "Discreet: glass"
+msgstr "Discreto: vidro"
+
+#: shared/config/labels-generated.js:105
+msgid "Discreet: mist"
+msgstr "Discreto: névoa"
+
+#: shared/config/labels-generated.js:106
+msgid "Discreet: sliding"
+msgstr "Discreto: deslizante"
+
+#: shared/config/labels-generated.js:107
+msgid "Display icon in the block"
+msgstr "Mostra o ícone no bloco"
+
+#: shared/config/labels-generated.js:108
+msgid "Distance to Panel Edge"
+msgstr "Distância à borda do painel"
+
+#: shared/config/labels-generated.js:109
+msgid "Divider"
+msgstr "Linha divisória"
+
+#: shared/config/labels-generated.js:110
+msgid "Dotted"
+msgstr "Ponteado"
+
+#: shared/config/labels-generated.js:111
+msgid "Double"
+msgstr "Duplo"
+
+#: shared/config/labels-generated.js:112
+msgid "Duration"
+msgstr "Duração"
+
+#: shared/config/labels-generated.js:113
+msgid "Enable Button / Content Border"
+msgstr "Ativar linha entre botão e conteúdo"
+
+#: shared/config/labels-generated.js:114
+msgid "Enable Hierarchical Indentation"
+msgstr "Ativar avanço por nível"
+
+#: shared/config/labels-generated.js:115
+msgid "Enable Row Divider Border"
+msgstr "Ativar linha divisória da fila"
+
+#: shared/config/labels-generated.js:116
+msgid "Enable or disable border between tab row and content"
+msgstr "Liga ou desliga a linha entre a fila e o conteúdo"
+
+#: shared/config/labels-generated.js:117
+msgid "Enable smooth scrolling to headings"
+msgstr "Desliza suavemente até ao título"
+
+#: shared/config/labels-generated.js:118
+msgid "End"
+msgstr "Fim"
+
+#: shared/config/labels-generated.js:119
+msgid "Exclude Classes"
+msgstr "Classes a excluir"
+
+#: shared/config/labels-generated.js:120
+msgid "Exclude by class"
+msgstr "Excluir por classe"
+
+#: shared/config/labels-generated.js:121
+msgid "Fade"
+msgstr "Esbater"
+
+#: shared/config/labels-generated.js:122
+msgid "Far left"
+msgstr "Encostado à esquerda"
+
+#: shared/config/labels-generated.js:123
+msgid "Far right"
+msgstr "Encostado à direita"
+
+#: shared/config/labels-generated.js:124
+msgid "Fast start"
+msgstr "Início rápido"
+
+#: shared/config/labels-generated.js:125
+msgid "Filter headings by CSS class"
+msgstr "Filtra os títulos por classe CSS"
+
+#: shared/config/labels-generated.js:126
+msgid "First Color"
+msgstr "Primeira cor"
+
+#: shared/config/labels-generated.js:127
+msgid "Fixed"
+msgstr "Fixo"
+
+#: shared/config/labels-generated.js:128
+msgid "Fold Subheadings"
+msgstr "Recolher subtítulos"
+
+#: shared/config/labels-generated.js:129
+msgid "Font Family"
+msgstr "Tipo de letra"
+
+#: shared/config/labels-generated.js:130
+msgid "Font Size"
+msgstr "Tamanho da letra"
+
+#: shared/config/labels-generated.js:131
+msgid "Font Style"
+msgstr "Estilo da letra"
+
+#: shared/config/labels-generated.js:132
+msgid "Font Weight"
+msgstr "Espessura da letra"
+
+#: shared/config/labels-generated.js:133
+msgid "For titles over a photo"
+msgstr "Para títulos em cima de uma fotografia"
+
+#: shared/config/labels-generated.js:134
+msgid "Groove"
+msgstr "Sulcado"
+
+#: shared/config/labels-generated.js:135
+msgid "Group Options"
+msgstr "Opções do grupo"
+
+#: shared/config/labels-generated.js:136
+msgid "H1"
+msgstr "H1"
+
+#: shared/config/labels-generated.js:137
+msgid "H1 Font Size"
+msgstr "Tamanho da letra H1"
+
+#: shared/config/labels-generated.js:138
+msgid "H1 Font Style"
+msgstr "Estilo da letra H1"
+
+#: shared/config/labels-generated.js:139
+msgid "H1 Font Weight"
+msgstr "Espessura da letra H1"
+
+#: shared/config/labels-generated.js:140
+msgid "H1 Numbering Style"
+msgstr "Numeração H1"
+
+#: shared/config/labels-generated.js:141
+msgid "H1 Text Decoration"
+msgstr "Decoração do texto H1"
+
+#: shared/config/labels-generated.js:142
+msgid "H1 Text Transform"
+msgstr "Maiúsculas e minúsculas H1"
+
+#: shared/config/labels-generated.js:143
+msgid "H2"
+msgstr "H2"
+
+#: shared/config/labels-generated.js:144
+msgid "H2 Font Size"
+msgstr "Tamanho da letra H2"
+
+#: shared/config/labels-generated.js:145
+msgid "H2 Font Style"
+msgstr "Estilo da letra H2"
+
+#: shared/config/labels-generated.js:146
+msgid "H2 Font Weight"
+msgstr "Espessura da letra H2"
+
+#: shared/config/labels-generated.js:147
+msgid "H2 Numbering Style"
+msgstr "Numeração H2"
+
+#: shared/config/labels-generated.js:148
+msgid "H2 Text Decoration"
+msgstr "Decoração do texto H2"
+
+#: shared/config/labels-generated.js:149
+msgid "H2 Text Transform"
+msgstr "Maiúsculas e minúsculas H2"
+
+#: shared/config/labels-generated.js:150
+msgid "H3"
+msgstr "H3"
+
+#: shared/config/labels-generated.js:151
+msgid "H3 Font Size"
+msgstr "Tamanho da letra H3"
+
+#: shared/config/labels-generated.js:152
+msgid "H3 Font Style"
+msgstr "Estilo da letra H3"
+
+#: shared/config/labels-generated.js:153
+msgid "H3 Font Weight"
+msgstr "Espessura da letra H3"
+
+#: shared/config/labels-generated.js:154
+msgid "H3 Numbering Style"
+msgstr "Numeração H3"
+
+#: shared/config/labels-generated.js:155
+msgid "H3 Text Decoration"
+msgstr "Decoração do texto H3"
+
+#: shared/config/labels-generated.js:156
+msgid "H3 Text Transform"
+msgstr "Maiúsculas e minúsculas H3"
+
+#: shared/config/labels-generated.js:157
+msgid "H4"
+msgstr "H4"
+
+#: shared/config/labels-generated.js:158
+msgid "H4 Font Size"
+msgstr "Tamanho da letra H4"
+
+#: shared/config/labels-generated.js:159
+msgid "H4 Font Style"
+msgstr "Estilo da letra H4"
+
+#: shared/config/labels-generated.js:160
+msgid "H4 Font Weight"
+msgstr "Espessura da letra H4"
+
+#: shared/config/labels-generated.js:161
+msgid "H4 Numbering Style"
+msgstr "Numeração H4"
+
+#: shared/config/labels-generated.js:162
+msgid "H4 Text Decoration"
+msgstr "Decoração do texto H4"
+
+#: shared/config/labels-generated.js:163
+msgid "H4 Text Transform"
+msgstr "Maiúsculas e minúsculas H4"
+
+#: shared/config/labels-generated.js:164
+msgid "H5"
+msgstr "H5"
+
+#: shared/config/labels-generated.js:165
+msgid "H5 Font Size"
+msgstr "Tamanho da letra H5"
+
+#: shared/config/labels-generated.js:166
+msgid "H5 Font Style"
+msgstr "Estilo da letra H5"
+
+#: shared/config/labels-generated.js:167
+msgid "H5 Font Weight"
+msgstr "Espessura da letra H5"
+
+#: shared/config/labels-generated.js:168
+msgid "H5 Numbering Style"
+msgstr "Numeração H5"
+
+#: shared/config/labels-generated.js:169
+msgid "H5 Text Decoration"
+msgstr "Decoração do texto H5"
+
+#: shared/config/labels-generated.js:170
+msgid "H5 Text Transform"
+msgstr "Maiúsculas e minúsculas H5"
+
+#: shared/config/labels-generated.js:171
+msgid "H6"
+msgstr "H6"
+
+#: shared/config/labels-generated.js:172
+msgid "H6 Font Size"
+msgstr "Tamanho da letra H6"
+
+#: shared/config/labels-generated.js:173
+msgid "H6 Font Style"
+msgstr "Estilo da letra H6"
+
+#: shared/config/labels-generated.js:174
+msgid "H6 Font Weight"
+msgstr "Espessura da letra H6"
+
+#: shared/config/labels-generated.js:175
+msgid "H6 Numbering Style"
+msgstr "Numeração H6"
+
+#: shared/config/labels-generated.js:176
+msgid "H6 Text Decoration"
+msgstr "Decoração do texto H6"
+
+#: shared/config/labels-generated.js:177
+msgid "H6 Text Transform"
+msgstr "Maiúsculas e minúsculas H6"
+
+#: shared/config/labels-generated.js:178
+msgid "Header Active Border Color"
+msgstr "Cor do contorno do cabeçalho ativo"
+
+#: shared/config/labels-generated.js:179
+msgid "Header Active Font Weight"
+msgstr "Espessura da letra do cabeçalho ativo"
+
+#: shared/config/labels-generated.js:180
+msgid "Header Alignment"
+msgstr "Alinhamento do cabeçalho"
+
+#: shared/config/labels-generated.js:181
+msgid "Header Border Color"
+msgstr "Cor do contorno do cabeçalho"
+
+#: shared/config/labels-generated.js:182
+msgid "Header Border Radius"
+msgstr "Cantos do cabeçalho"
+
+#: shared/config/labels-generated.js:183
+msgid "Header Border Style"
+msgstr "Estilo do contorno do cabeçalho"
+
+#: shared/config/labels-generated.js:184
+msgid "Header Border Width"
+msgstr "Espessura do contorno do cabeçalho"
+
+#: shared/config/labels-generated.js:185
+msgid "Header Font Size"
+msgstr "Tamanho da letra do cabeçalho"
+
+#: shared/config/labels-generated.js:186
+msgid "Header Font Style"
+msgstr "Estilo da letra do cabeçalho"
+
+#: shared/config/labels-generated.js:187
+msgid "Header Font Weight"
+msgstr "Espessura da letra do cabeçalho"
+
+#: shared/config/labels-generated.js:188
+msgid "Header Hover Shadow"
+msgstr "Sombra do cabeçalho ao passar o rato"
+
+#: shared/config/labels-generated.js:189
+msgid "Header Padding"
+msgstr "Espaçamento interior do cabeçalho"
+
+#: shared/config/labels-generated.js:190
+msgid "Header Row Alignment"
+msgstr "Alinhamento da fila"
+
+#: shared/config/labels-generated.js:191
+msgid "Header Shadow"
+msgstr "Sombra do cabeçalho"
+
+#: shared/config/labels-generated.js:192
+msgid "Header Text Alignment"
+msgstr "Alinhamento do texto do cabeçalho"
+
+#: shared/config/labels-generated.js:193
+msgid "Header Text Decoration"
+msgstr "Decoração do texto do cabeçalho"
+
+#: shared/config/labels-generated.js:194
+msgid "Header Text Transform"
+msgstr "Maiúsculas e minúsculas do cabeçalho"
+
+#: shared/config/labels-generated.js:195
+msgid "Heading Level"
+msgstr "Nível do título"
+
+#: shared/config/labels-generated.js:196
+msgid "Highlight current section in TOC"
+msgstr "Destaca no índice a secção atual"
+
+#: shared/config/labels-generated.js:197
+msgid "Horizontal"
+msgstr "Horizontal"
+
+#: shared/config/labels-generated.js:198
+msgid "Horizontal Offset"
+msgstr "Desvio horizontal"
+
+#: shared/config/labels-generated.js:199
+msgid "Horizontal Offset (X)"
+msgstr "Desvio horizontal (X)"
+
+#: shared/config/labels-generated.js:200
+msgid "Horizontal Side"
+msgstr "Lado"
+
+#: shared/config/labels-generated.js:201
+msgid "Hover"
+msgstr "Ao passar o rato"
+
+#: shared/config/labels-generated.js:202
+msgid "How the speed changes during the animation"
+msgstr "Como a velocidade muda durante a animação"
+
+#: shared/config/labels-generated.js:203
+msgid "Icon"
+msgstr "Ícone"
+
+#: shared/config/labels-generated.js:204
+msgid "Icon (Open)"
+msgstr "Ícone (aberto)"
+
+#: shared/config/labels-generated.js:205
+msgid "Icon Position"
+msgstr "Posição do ícone"
+
+#: shared/config/labels-generated.js:206
+msgid "Icon When Open"
+msgstr "Ícone quando aberto"
+
+#: shared/config/labels-generated.js:207
+msgid "Image Size"
+msgstr "Tamanho da imagem"
+
+#: shared/config/labels-generated.js:208
+msgid "Image Size (Open)"
+msgstr "Tamanho da imagem (aberto)"
+
+#: shared/config/labels-generated.js:209
+msgid "In front of everything"
+msgstr "À frente de tudo"
+
+#: shared/config/labels-generated.js:210
+msgid "Inactive tabs"
+msgstr "Separadores inativos"
+
+#: shared/config/labels-generated.js:211
+msgid "Include Classes"
+msgstr "Classes a incluir"
+
+#: shared/config/labels-generated.js:212
+msgid "Include H1"
+msgstr "Incluir H1"
+
+#: shared/config/labels-generated.js:213
+msgid "Include H1 headings in TOC"
+msgstr "Inclui os títulos H1 no índice"
+
+#: shared/config/labels-generated.js:214
+msgid "Include H2"
+msgstr "Incluir H2"
+
+#: shared/config/labels-generated.js:215
+msgid "Include H3"
+msgstr "Incluir H3"
+
+#: shared/config/labels-generated.js:216
+msgid "Include H4"
+msgstr "Incluir H4"
+
+#: shared/config/labels-generated.js:217
+msgid "Include H5"
+msgstr "Incluir H5"
+
+#: shared/config/labels-generated.js:218
+msgid "Include H6"
+msgstr "Incluir H6"
+
+#: shared/config/labels-generated.js:219
+msgid "Include all headings"
+msgstr "Incluir todos os títulos"
+
+#: shared/config/labels-generated.js:220
+msgid "Include by class"
+msgstr "Incluir por classe"
+
+#: shared/config/labels-generated.js:221
+msgid "Indent headings based on document hierarchy (e.g., H3 under H2 indents once)"
+msgstr "Avança os títulos conforme o nível (por exemplo, um H3 dentro de um H2 avança uma vez)"
+
+#: shared/config/labels-generated.js:222
+msgid "Indentation Amount"
+msgstr "Valor do avanço"
+
+#: shared/config/labels-generated.js:223
+msgid "Initial Rotation"
+msgstr "Rotação inicial"
+
+#: shared/config/labels-generated.js:224
+msgid "Initial Rotation (Open)"
+msgstr "Rotação inicial (aberto)"
+
+#: shared/config/labels-generated.js:226
+msgid "Inset"
+msgstr "Para dentro"
+
+#: shared/config/labels-generated.js:227
+msgid "Item Spacing"
+msgstr "Espaço entre itens"
+
+#: shared/config/labels-generated.js:228
+msgid "Layout"
+msgstr "Disposição"
+
+#: shared/config/labels-generated.js:229
+msgid "Leave it empty to use “Search”"
+msgstr "Deixe vazio para usar “Pesquisar”"
+
+#: shared/config/labels-generated.js:230
+msgid "Left"
+msgstr "Esquerda"
+
+#: shared/config/labels-generated.js:231
+msgid "Letter Case"
+msgstr "Maiúsculas e minúsculas"
+
+#: shared/config/labels-generated.js:232
+msgid "Letter Spacing"
+msgstr "Espaço entre letras"
+
+#: shared/config/labels-generated.js:233
+msgid "Line Between Tabs and Panel"
+msgstr "Linha entre separadores e painel"
+
+#: shared/config/labels-generated.js:234
+msgid "Line Between Title and Content"
+msgstr "Linha entre o título e o conteúdo"
+
+#: shared/config/labels-generated.js:235
+msgid "Line Between the Open Tab and Its Panel"
+msgstr "Linha entre o separador aberto e o painel"
+
+#: shared/config/labels-generated.js:236
+msgid "Line Height"
+msgstr "Altura da linha"
+
+#: shared/config/labels-generated.js:237
+msgid "Line Under the Row"
+msgstr "Linha por baixo da fila"
+
+#: shared/config/labels-generated.js:238
+msgid "Line of the Open Tab"
+msgstr "Linha do separador aberto"
+
+#: shared/config/labels-generated.js:239
+msgid "Line of the Row"
+msgstr "Linha da fila"
+
+#: shared/config/labels-generated.js:240
+msgid "Link"
+msgstr "Ligação"
+
+#: shared/config/labels-generated.js:241
+msgid "Links"
+msgstr "Ligações"
+
+#: shared/config/labels-generated.js:242
+msgid "Links H1"
+msgstr "Ligações H1"
+
+#: shared/config/labels-generated.js:243
+msgid "Links H2"
+msgstr "Ligações H2"
+
+#: shared/config/labels-generated.js:244
+msgid "Links H3"
+msgstr "Ligações H3"
+
+#: shared/config/labels-generated.js:245
+msgid "Links H4"
+msgstr "Ligações H4"
+
+#: shared/config/labels-generated.js:246
+msgid "Links H5"
+msgstr "Ligações H5"
+
+#: shared/config/labels-generated.js:247
+msgid "Links H6"
+msgstr "Ligações H6"
+
+#: shared/config/labels-generated.js:248
+msgid "Links by Level"
+msgstr "Ligações por nível"
+
+#: shared/config/labels-generated.js:249
+msgid "Lists only the main headings, each with a button to open the ones below it. Where the table of contents stays in sight, the current section opens by itself"
+msgstr "Mostra só os títulos principais, cada um com um botão para abrir os que estão por baixo. Quando o índice fica à vista durante a leitura, a secção atual abre sozinha"
+
+#: shared/config/labels-generated.js:250
+msgid "Lower Alpha (a, b, c)"
+msgstr "Letras minúsculas (a, b, c)"
+
+#: shared/config/labels-generated.js:251
+msgid "Lower Roman (i, ii, iii)"
+msgstr "Romana minúscula (i, ii, iii)"
+
+#: shared/config/labels-generated.js:252
+msgid "Make tab buttons fill the full width of the row (horizontal orientation only)"
+msgstr "Os botões ocupam toda a largura da fila (só na orientação horizontal)"
+
+#: shared/config/labels-generated.js:253
+msgid "Margin"
+msgstr "Margem"
+
+#: shared/config/labels-generated.js:254
+msgid "Margin (Bottom)"
+msgstr "Margem (em baixo)"
+
+#: shared/config/labels-generated.js:255
+msgid "Margin (Left)"
+msgstr "Margem (à esquerda)"
+
+#: shared/config/labels-generated.js:256
+msgid "Margin (Right)"
+msgstr "Margem (à direita)"
+
+#: shared/config/labels-generated.js:257
+msgid "Margin (Top)"
+msgstr "Margem (em cima)"
+
+#: shared/config/labels-generated.js:259
+msgid "Mouse Over"
+msgstr "Rato por cima"
+
+#: shared/config/labels-generated.js:260
+msgid "Mouse Over the Title"
+msgstr "Rato por cima do título"
+
+#: shared/config/labels-generated.js:261
+msgid "Navigate"
+msgstr "Ir para o título"
+
+#: shared/config/labels-generated.js:262
+msgid "Navigate-and-collapse"
+msgstr "Ir para o título e fechar"
+
+#: shared/config/labels-generated.js:263
+msgid "No animation"
+msgstr "Sem animação"
+
+#: shared/config/labels-generated.js:264
+#: shared/editor/controls.js:644
+msgid "None"
+msgstr "Nenhum"
+
+#: shared/config/labels-generated.js:265
+msgid "Normal"
+msgstr "Normal"
+
+#: shared/config/labels-generated.js:266
+msgid "Numbering Style"
+msgstr "Estilo da numeração"
+
+#: shared/config/labels-generated.js:267
+msgid "Numbering style for H1 headings"
+msgstr "Numeração dos títulos H1"
+
+#: shared/config/labels-generated.js:268
+msgid "Numbering style for H2 headings"
+msgstr "Numeração dos títulos H2"
+
+#: shared/config/labels-generated.js:269
+msgid "Numbering style for H3 headings"
+msgstr "Numeração dos títulos H3"
+
+#: shared/config/labels-generated.js:270
+msgid "Numbering style for H4 headings"
+msgstr "Numeração dos títulos H4"
+
+#: shared/config/labels-generated.js:271
+msgid "Numbering style for H5 headings"
+msgstr "Numeração dos títulos H5"
+
+#: shared/config/labels-generated.js:272
+msgid "Numbering style for H6 headings"
+msgstr "Numeração dos títulos H6"
+
+#: shared/config/labels-generated.js:273
+msgid "Numbers follow the order of the accordions"
+msgstr "Os números seguem a ordem dos acordeões"
+
+#: shared/config/labels-generated.js:274
+msgid "Offset X"
+msgstr "Desvio X"
+
+#: shared/config/labels-generated.js:275
+msgid "Offset X (Open)"
+msgstr "Desvio X (aberto)"
+
+#: shared/config/labels-generated.js:276
+msgid "Offset Y"
+msgstr "Desvio Y"
+
+#: shared/config/labels-generated.js:277
+msgid "Offset Y (Open)"
+msgstr "Desvio Y (aberto)"
+
+#: shared/config/labels-generated.js:278
+msgid "Offset in pixels when scrolling to heading"
+msgstr "Margem em píxeis ao deslizar até ao título"
+
+#: shared/config/labels-generated.js:279
+msgid "On Phones"
+msgstr "No telemóvel"
+
+#: shared/config/labels-generated.js:280
+msgid "One open at a time"
+msgstr "Um aberto de cada vez"
+
+#: shared/config/labels-generated.js:281
+msgid "Only the panels"
+msgstr "Só os painéis"
+
+#: shared/config/labels-generated.js:282
+msgid "Open Tab"
+msgstr "Separador aberto"
+
+#: shared/config/labels-generated.js:283
+msgid "Open by Default"
+msgstr "Aberto ao início"
+
+#: shared/config/labels-generated.js:284
+msgid "Open icon"
+msgstr "Ícone de aberto"
+
+#: shared/config/labels-generated.js:285
+msgid "Opening an accordion closes the others"
+msgstr "Abrir um acordeão fecha os outros"
+
+#: shared/config/labels-generated.js:286
+msgid "Opens or closes every accordion of the group. Not available with one open at a time"
+msgstr "Abre ou fecha todos os acordeões do grupo. Não está disponível com um aberto de cada vez"
+
+#: shared/config/labels-generated.js:287
+msgid "Orientation"
+msgstr "Orientação"
+
+#: shared/config/labels-generated.js:288
+msgid "Outset"
+msgstr "Para fora"
+
+#: shared/config/labels-generated.js:289
+msgid "Padding (Bottom)"
+msgstr "Espaçamento interior (em baixo)"
+
+#: shared/config/labels-generated.js:290
+msgid "Padding (Left)"
+msgstr "Espaçamento interior (à esquerda)"
+
+#: shared/config/labels-generated.js:291
+msgid "Padding (Right)"
+msgstr "Espaçamento interior (à direita)"
+
+#: shared/config/labels-generated.js:292
+msgid "Padding (Top)"
+msgstr "Espaçamento interior (em cima)"
+
+#: shared/config/labels-generated.js:293
+msgid "Panel"
+msgstr "Painel"
+
+#: shared/config/labels-generated.js:294
+msgid "Panel Background"
+msgstr "Fundo do painel"
+
+#: shared/config/labels-generated.js:295
+msgid "Panel Border Color"
+msgstr "Cor do contorno do painel"
+
+#: shared/config/labels-generated.js:296
+msgid "Panel Border Radius"
+msgstr "Cantos do painel"
+
+#: shared/config/labels-generated.js:297
+msgid "Panel Border Style"
+msgstr "Estilo do contorno do painel"
+
+#: shared/config/labels-generated.js:298
+msgid "Panel Border Width"
+msgstr "Espessura do contorno do painel"
+
+#: shared/config/labels-generated.js:299
+msgid "Panel Text"
+msgstr "Texto do painel"
+
+#: shared/config/labels-generated.js:300
+msgid "Patches of color"
+msgstr "Manchas de cor"
+
+#: shared/config/labels-generated.js:301
+msgid "Photo"
+msgstr "Fotografia"
+
+#: shared/config/labels-generated.js:302
+msgid "Position Top"
+msgstr "Distância ao topo"
+
+#: shared/config/labels-generated.js:303
+msgid "Position Type"
+msgstr "Tipo de posição"
+
+#: shared/config/labels-generated.js:304
+msgid "Position and Scroll"
+msgstr "Posição e deslocamento"
+
+#: shared/config/labels-generated.js:305
+msgid "Progress Color"
+msgstr "Cor do progresso"
+
+#: shared/config/labels-generated.js:306
+msgid "Readable on Mouse Over or Touch"
+msgstr "Ler ao passar o rato ou tocar"
+
+#: shared/config/labels-generated.js:307
+msgid "Reading Progress"
+msgstr "Progresso de leitura"
+
+#: shared/config/labels-generated.js:308
+msgid "Reading Time"
+msgstr "Tempo de leitura"
+
+#: shared/config/labels-generated.js:309
+msgid "Ridge"
+msgstr "Em relevo"
+
+#: shared/config/labels-generated.js:310
+msgid "Right"
+msgstr "Direita"
+
+#: shared/config/labels-generated.js:311
+msgid "Row Background"
+msgstr "Fundo da fila"
+
+#: shared/config/labels-generated.js:312
+msgid "Row Border"
+msgstr "Contorno da fila"
+
+#: shared/config/labels-generated.js:313
+msgid "Row Border Color"
+msgstr "Cor do contorno da fila"
+
+#: shared/config/labels-generated.js:314
+msgid "Row Border Style"
+msgstr "Estilo do contorno da fila"
+
+#: shared/config/labels-generated.js:315
+msgid "Row Border Width"
+msgstr "Espessura do contorno da fila"
+
+#: shared/config/labels-generated.js:316
+msgid "Row Divider Border Color"
+msgstr "Cor da linha divisória da fila"
+
+#: shared/config/labels-generated.js:317
+msgid "Row Divider Border Style"
+msgstr "Estilo da linha divisória da fila"
+
+#: shared/config/labels-generated.js:318
+msgid "Row Divider Border Width"
+msgstr "Espessura da linha divisória da fila"
+
+#: shared/config/labels-generated.js:319
+msgid "Row Spacing"
+msgstr "Espaçamento da fila"
+
+#: shared/config/labels-generated.js:320
+msgid "Same Colors for All Levels"
+msgstr "Mesmas cores em todos os níveis"
+
+#: shared/config/labels-generated.js:321
+msgid "Scroll Offset"
+msgstr "Margem ao deslizar"
+
+#: shared/config/labels-generated.js:322
+msgid "Scrolling row"
+msgstr "Linha que desliza"
+
+#: shared/config/labels-generated.js:323
+msgid "Search box"
+msgstr "Caixa de pesquisa"
+
+#: shared/config/labels-generated.js:324
+msgid "Second Color"
+msgstr "Segunda cor"
+
+#: shared/config/labels-generated.js:326
+msgid "Shadow"
+msgstr "Sombra"
+
+#: shared/config/labels-generated.js:327
+msgid "Shadow on Mouse Over"
+msgstr "Sombra com o rato por cima"
+
+#: shared/config/labels-generated.js:328
+msgid "Shadows"
+msgstr "Sombras"
+
+#: shared/config/labels-generated.js:330
+msgid "Show Icon"
+msgstr "Mostrar ícone"
+
+#: shared/config/labels-generated.js:331
+msgid "Show Title"
+msgstr "Mostrar título"
+
+#: shared/config/labels-generated.js:332
+msgid "Shows how many minutes it takes to read the article, under the title"
+msgstr "Mostra por baixo do título quantos minutos demora a ler o artigo"
+
+#: shared/config/labels-generated.js:333
+msgid "Size"
+msgstr "Tamanho"
+
+#: shared/config/labels-generated.js:334
+msgid "Size (Open)"
+msgstr "Tamanho (aberto)"
+
+#: shared/config/labels-generated.js:335
+msgid "Slide"
+msgstr "Deslizar"
+
+#: shared/config/labels-generated.js:336
+msgid "Slide + Fade"
+msgstr "Deslizar e esbater"
+
+#: shared/config/labels-generated.js:337
+msgid "Smooth"
+msgstr "Suave"
+
+#: shared/config/labels-generated.js:338
+msgid "Smooth Scroll"
+msgstr "Deslize suave"
+
+#: shared/config/labels-generated.js:339
+msgid "Solid"
+msgstr "Contínuo"
+
+#: shared/config/labels-generated.js:340
+msgid "Space Above the Bar"
+msgstr "Espaço por cima da barra"
+
+#: shared/config/labels-generated.js:341
+msgid "Space Around the Row"
+msgstr "Espaço à volta da fila"
+
+#: shared/config/labels-generated.js:342
+msgid "Space Between Tabs"
+msgstr "Espaço entre separadores"
+
+#: shared/config/labels-generated.js:343
+msgid "Space Between Title and List"
+msgstr "Espaço entre o título e a lista"
+
+#: shared/config/labels-generated.js:344
+msgid "Space Inside Each Tab"
+msgstr "Espaço dentro de cada separador"
+
+#: shared/config/labels-generated.js:345
+msgid "Space Inside the Block"
+msgstr "Espaço dentro do bloco"
+
+#: shared/config/labels-generated.js:346
+msgid "Speed curve"
+msgstr "Curva de velocidade"
+
+#: shared/config/labels-generated.js:347
+msgid "Stack order for positioned TOC"
+msgstr "Ordem de sobreposição do índice"
+
+#: shared/config/labels-generated.js:348
+msgid "Start"
+msgstr "Início"
+
+#: shared/config/labels-generated.js:350
+msgid "Sticky"
+msgstr "Acompanha a página"
+
+#: shared/config/labels-generated.js:351
+msgid "Strength"
+msgstr "Força"
+
+#: shared/config/labels-generated.js:352
+msgid "Stretch Buttons to Row Width"
+msgstr "Esticar botões à largura da fila"
+
+#: shared/config/labels-generated.js:353
+msgid "Style for text decorations"
+msgstr "Estilo da decoração do texto"
+
+#: shared/config/labels-generated.js:355
+msgid "Subtitle Color"
+msgstr "Cor do subtítulo"
+
+#: shared/config/labels-generated.js:356
+msgid "Subtitle Text Size"
+msgstr "Tamanho do subtítulo"
+
+#: shared/config/labels-generated.js:357
+msgid "Subtitle and Badge"
+msgstr "Subtítulo e etiqueta"
+
+#: shared/config/labels-generated.js:358
+msgid "Tab Icon"
+msgstr "Ícone do separador"
+
+#: shared/config/labels-generated.js:359
+msgid "Tab Icon Color"
+msgstr "Cor do ícone do separador"
+
+#: shared/config/labels-generated.js:360
+msgid "Tab Icon Position"
+msgstr "Posição do ícone do separador"
+
+#: shared/config/labels-generated.js:361
+msgid "Tab Icon Size"
+msgstr "Tamanho do ícone do separador"
+
+#: shared/config/labels-generated.js:362
+msgid "Tab Icons, Subtitles and Badges"
+msgstr "Ícones, subtítulos e etiquetas dos separadores"
+
+#: shared/config/labels-generated.js:363
+msgid "Tab Orientation"
+msgstr "Orientação dos separadores"
+
+#: shared/config/labels-generated.js:364
+msgid "Tab Row"
+msgstr "Fila dos separadores"
+
+#: shared/config/labels-generated.js:365
+msgid "Tab Typography"
+msgstr "Letra dos separadores"
+
+#: shared/config/labels-generated.js:367
+msgid "Tabs Fill the Whole Row"
+msgstr "Os separadores ocupam a fila toda"
+
+#: shared/config/labels-generated.js:368
+msgid "Text"
+msgstr "Texto"
+
+#: shared/config/labels-generated.js:369
+msgid "Text (Active)"
+msgstr "Texto (ativo)"
+
+#: shared/config/labels-generated.js:370
+msgid "Text (Hover)"
+msgstr "Texto (rato por cima)"
+
+#: shared/config/labels-generated.js:371
+msgid "Text (Visited)"
+msgstr "Texto (visitado)"
+
+#: shared/config/labels-generated.js:372
+msgid "Text Alignment"
+msgstr "Alinhamento do texto"
+
+#: shared/config/labels-generated.js:373
+msgid "Text Decoration"
+msgstr "Decoração do texto"
+
+#: shared/config/labels-generated.js:374
+msgid "Text Position"
+msgstr "Posição do texto"
+
+#: shared/config/labels-generated.js:375
+msgid "Text in single line"
+msgstr "Texto numa só linha"
+
+#: shared/config/labels-generated.js:376
+msgid "Text of the search box"
+msgstr "Texto da caixa de pesquisa"
+
+#: shared/config/labels-generated.js:377
+msgid "The discreet ones show plain titles with a faint background, on the open tab and under the mouse"
+msgstr "Os discretos mostram títulos simples com um fundo ténue, no separador aberto e por baixo do rato"
+
+#: shared/config/labels-generated.js:378
+msgid "The title displayed above the table of contents"
+msgstr "O título mostrado por cima do índice"
+
+#: shared/config/labels-generated.js:379
+msgid "The title is always visible while the table can be collapsed"
+msgstr "O título está sempre visível enquanto o índice puder ser fechado"
+
+#: shared/config/labels-generated.js:380
+msgid "Title"
+msgstr "Título"
+
+#: shared/config/labels-generated.js:381
+msgid "Title Alignment"
+msgstr "Alinhamento do título"
+
+#: shared/config/labels-generated.js:382
+msgid "Title Padding"
+msgstr "Espaço à volta do título"
+
+#: shared/config/labels-generated.js:383
+msgid "Title Style"
+msgstr "Estilo dos títulos"
+
+#: shared/config/labels-generated.js:385
+msgid "Title Typography"
+msgstr "Letra do título"
+
+#: shared/config/labels-generated.js:386
+msgid "Titles and Panels"
+msgstr "Títulos e painéis"
+
+#: shared/config/labels-generated.js:387
+msgid "Typography"
+msgstr "Letra"
+
+#: shared/config/labels-generated.js:388
+msgid "Upper Alpha (A, B, C)"
+msgstr "Letras maiúsculas (A, B, C)"
+
+#: shared/config/labels-generated.js:389
+msgid "Upper Roman (I, II, III)"
+msgstr "Romana maiúscula (I, II, III)"
+
+#: shared/config/labels-generated.js:390
+msgid "Use different icons for open and closed states"
+msgstr "Usa ícones diferentes aberto e fechado"
+
+#: shared/config/labels-generated.js:391
+msgid "Use the same link colors for all heading levels"
+msgstr "Usa as mesmas cores de ligação em todos os níveis"
+
+#: shared/config/labels-generated.js:392
+msgid "Vertical Left"
+msgstr "Vertical à esquerda"
+
+#: shared/config/labels-generated.js:393
+msgid "Vertical Offset (Y)"
+msgstr "Desvio vertical (Y)"
+
+#: shared/config/labels-generated.js:394
+msgid "Vertical Right"
+msgstr "Vertical à direita"
+
+#: shared/config/labels-generated.js:395
+msgid "Visited"
+msgstr "Visitada"
+
+#: shared/config/labels-generated.js:396
+msgid "Visitors type a word and see only the accordions that have it"
+msgstr "Os visitantes escrevem uma palavra e veem só os acordeões que a têm"
+
+#: shared/config/labels-generated.js:397
+msgid "Wavy"
+msgstr "Ondulado"
+
+#: shared/config/labels-generated.js:398
+msgid "Weight of the Open Tab"
+msgstr "Espessura da letra do separador aberto"
+
+#: shared/config/labels-generated.js:399
+msgid "What happens when clicking a TOC item"
+msgstr "O que acontece ao clicar num item do índice"
+
+#: shared/config/labels-generated.js:400
+msgid "Where"
+msgstr "Onde"
+
+#: shared/config/labels-generated.js:401
+msgid "Whether accordion is open on page load"
+msgstr "Se o acordeão está aberto quando a página abre"
+
+#: shared/config/labels-generated.js:402
+msgid "Which Headings"
+msgstr "Que títulos entram"
+
+#: shared/config/labels-generated.js:403
+msgid "Whole Block"
+msgstr "Todo o bloco"
+
+#: shared/config/labels-generated.js:404
+msgid "Whole block"
+msgstr "Todo o bloco"
+
+#: shared/config/labels-generated.js:406
+msgid "Without it nobody can read the text: only for decoration"
+msgstr "Sem isto ninguém consegue ler o texto: serve só para decoração"
+
+#: shared/config/labels-generated.js:407
+msgid "Wrapper Padding"
+msgstr "Espaçamento interior do bloco"
+
+#: shared/config/labels-generated.js:408
+msgid "Z-Index"
+msgstr "Ordem de sobreposição (z-index)"
+
+#: shared/config/labels-generated.js:409
+msgid "“Open all” button"
+msgstr "Botão “Abrir todos”"
+
+#: shared/editor/AutoToc.js:34
+msgid "Not shown in articles with few headings or with the block."
+msgstr "Não aparece em artigos com poucos títulos ou que já têm o bloco."
+
+#. translators: %s: Contrast, such as 3.2
+#: shared/editor/BackdropControls.js:78
+#, js-format
+msgid "Part of the text is hard to read: contrast of %s to 1, and it should be 4.5 or more."
+msgstr "Parte do texto lê-se mal: o contraste é de %s para 1 e deve ser 4,5 ou mais."
+
+#. translators: %d: Strength of the color filter, in percent
+#: shared/editor/BackdropControls.js:102
+#, js-format
+msgid "Set the strength to %d"
+msgstr "Pôr a força em %d"
+
+#: shared/editor/BackdropControls.js:107
+msgid "More strength does not help here: change the color of the filter or of the text."
+msgstr "Aqui mais força não ajuda: muda a cor do filtro ou a do texto."
+
+#: shared/editor/BackdropControls.js:133
+msgid "With the background only in the panels, the titles keep a solid color."
+msgstr "Com o fundo só nos painéis, os títulos ficam com a cor lisa."
+
+#: shared/editor/BackdropControls.js:143
+msgid "0 is a solid color. Higher values let what is behind show, blurred."
+msgstr "0 é uma cor lisa. Quanto mais alto, mais se vê o que está por trás, desfocado."
+
+#: shared/editor/BlockSidebar.js:47
+msgid "Changed"
+msgstr "Alterado"
+
+#. translators: %s: Name of an option
+#: shared/editor/BlockSidebar.js:52
+#, js-format
+msgid "Undo the change: %s"
+msgstr "Anular a alteração: %s"
+
+#. translators: %s: Theme name
+#: shared/editor/BlockSidebar.js:293
+#, js-format
+msgid "The colors come from the theme %s."
+msgstr "As cores vêm do tema %s."
+
+#: shared/editor/BlockSidebar.js:308
+msgid "Options"
+msgstr "Opções"
+
+#: shared/editor/BlockSidebar.js:313
+msgid "Simple"
+msgstr "Simples"
+
+#: shared/editor/BlockSidebar.js:314
+msgid "Advanced"
+msgstr "Avançado"
+
+#. translators: %d: Number of options
+#: shared/editor/BlockSidebar.js:321
+#, js-format
+msgid "%d advanced option changed, still active."
+msgid_plural "%d advanced options changed, still active."
+msgstr[0] "%d opção avançada alterada, ainda ativa."
+msgstr[1] "%d opções avançadas alteradas, ainda ativas."
+
+#: shared/editor/BlockSidebar.js:332
+msgid "View"
+msgstr "Ver"
+
+#: shared/editor/BlockSidebar.js:335
+msgid "Restore"
+msgstr "Repor"
+
+#: shared/editor/colors.js:34
+msgid "Custom"
+msgstr "Personalizado"
+
+#. translators: %s: Name of an option whose sides have different values
+#: shared/editor/controls.js:88
+#, js-format
+msgid "%s (Mixed)"
+msgstr "%s (Misto)"
+
+#: shared/editor/controls.js:180
+#: shared/editor/controls.js:353
+msgid "Mixed"
+msgstr "Misto"
+
+#: shared/editor/controls.js:248
+msgid "All screens"
+msgstr "Todos os ecrãs"
+
+#: shared/editor/controls.js:249
+msgid "Tablet"
+msgstr "Tablet"
+
+#: shared/editor/controls.js:250
+msgid "Mobile"
+msgstr "Telemóvel"
+
+#: shared/editor/controls.js:303
+msgid "One value"
+msgstr "Um só valor"
+
+#: shared/editor/controls.js:306
+msgid "Use one value on every screen"
+msgstr "Usar um só valor em todos os ecrãs"
+
+#: shared/editor/controls.js:307
+msgid "Set a value per screen"
+msgstr "Definir um valor por ecrã"
+
+#: shared/editor/controls.js:353
+msgid "Auto"
+msgstr "Automático"
+
+#: shared/editor/controls.js:484
+msgid "System Default"
+msgstr "Predefinido do sistema"
+
+#: shared/editor/controls.js:530
+msgid "Add fonts"
+msgstr "Adicionar fontes"
+
+#: shared/editor/controls.js:621
+msgid "Underline"
+msgstr "Sublinhado"
+
+#: shared/editor/controls.js:622
+msgid "Overline"
+msgstr "Linha por cima"
+
+#: shared/editor/controls.js:623
+msgid "Line Through"
+msgstr "Rasurado"
+
+#: shared/editor/controls.js:641
+msgid "Second line"
+msgstr "Segunda linha"
+
+#: shared/editor/controls.js:703
+msgid "Oblique instead of italic"
+msgstr "Oblíquo em vez de itálico"
+
+#: shared/editor/controls.js:871
+msgid "Other border styles"
+msgstr "Outros estilos de contorno"
+
+#: shared/editor/DirectLink.js:36
+msgid "Name in the link"
+msgstr "Nome na ligação"
+
+#. translators: %s: End of an address, such as #prices
+#: shared/editor/DirectLink.js:39
+#, js-format
+msgid "A link that ends in %s opens it and scrolls to it."
+msgstr "Uma ligação que termine em %s abre-o e leva até ele."
+
+#: shared/editor/IconControl.js:144
+msgid "Character or Emoji"
+msgstr "Carácter ou emoji"
+
+#: shared/editor/IconControl.js:176
+msgid "Replace Image"
+msgstr "Substituir imagem"
+
+#: shared/editor/IconControl.js:177
+msgid "Upload Image"
+msgstr "Carregar imagem"
+
+#: shared/editor/IconControl.js:186
+#: shared/editor/ImageControl.js:39
+msgid "Remove"
+msgstr "Remover"
+
+#: shared/editor/IconControl.js:194
+msgid "Recommended: SVG or PNG with a transparent background, up to 100 × 100 px."
+msgstr "Recomendado: SVG ou PNG com fundo transparente, até 100 × 100 px."
+
+#: shared/editor/IconControl.js:224
+#: shared/editor/IconControl.js:310
+msgid "Library"
+msgstr "Biblioteca"
+
+#: shared/editor/IconControl.js:233
+#: shared/editor/IconControl.js:234
+msgid "Search icons..."
+msgstr "Procurar ícones..."
+
+#: shared/editor/IconControl.js:240
+msgid "The icons could not be loaded. Check your connection and open this list again."
+msgstr "Não foi possível carregar os ícones. Verifique a ligação e abra a lista de novo."
+
+#. translators: %s: Search text
+#: shared/editor/IconControl.js:267
+#, js-format
+msgid "No icons found matching \"%s\""
+msgstr "Nenhum ícone encontrado com \"%s\""
+
+#. translators: %d: Number of icons
+#: shared/editor/IconControl.js:276
+#, js-format
+msgid "Showing first 200 of %d icons. Use search to narrow results."
+msgstr "A mostrar os primeiros 200 de %d ícones. Use a procura para encontrar os outros."
+
+#: shared/editor/IconControl.js:308
+msgid "Character"
+msgstr "Carácter"
+
+#: shared/editor/IconControl.js:309
+msgid "Image"
+msgstr "Imagem"
+
+#: shared/editor/ImageControl.js:32
+msgid "Replace"
+msgstr "Substituir"
+
+#: shared/editor/ImageControl.js:32
+msgid "Choose a photo"
+msgstr "Escolher uma fotografia"
+
+#: shared/editor/ShadowControl.js:24
+msgid "X Offset"
+msgstr "Desvio X"
+
+#: shared/editor/ShadowControl.js:25
+msgid "Y Offset"
+msgstr "Desvio Y"
+
+#: shared/editor/ShadowControl.js:27
+msgid "Spread"
+msgstr "Expansão"
+
+#: shared/editor/ShadowControl.js:36
+msgid "Delete layer"
+msgstr "Apagar camada"
+
+#: shared/editor/ShadowControl.js:89
+msgid "Inside the block"
+msgstr "Dentro do bloco"
+
+#: shared/editor/ShadowControl.js:107
+msgid "Shadow written as CSS. Empty the field to build it with layers."
+msgstr "Sombra escrita em CSS. Esvazie o campo para a criar com camadas."
+
+#. translators: %d: Number of the shadow layer
+#: shared/editor/ShadowControl.js:125
+#, js-format
+msgid "Layer %d"
+msgstr "Camada %d"
+
+#: shared/editor/ShadowControl.js:143
+msgid "Add shadow layer"
+msgstr "Adicionar camada de sombra"
+
+#: shared/editor/TabSettings.js:63
+msgid "Close"
+msgstr "Fechar"
+
+#: shared/editor/TabSettings.js:65
+msgid "Change"
+msgstr "Mudar"
+
+#: shared/editor/TabSettings.js:65
+msgid "Choose"
+msgstr "Escolher"
+
+#: shared/editor/TabSettings.js:74
+msgid "Remove icon"
+msgstr "Remover ícone"
+
+#: shared/editor/TabSettings.js:91
+msgid "Disabled"
+msgstr "Desativado"
+
+#. translators: %s: Entry of the table of contents
+#. translators: %s: Theme name
+#: shared/editor/TocEntries.js:60
+#: shared/themes-screen/index.js:134
+#, js-format
+msgid "Rename “%s”"
+msgstr "Mudar o nome de “%s”"
+
+#. translators: %s: Entry of the table of contents
+#: shared/editor/TocEntries.js:70
+#, js-format
+msgid "Show “%s”"
+msgstr "Mostrar “%s”"
+
+#. translators: %s: Entry of the table of contents
+#: shared/editor/TocEntries.js:72
+#, js-format
+msgid "Hide “%s”"
+msgstr "Esconder “%s”"
+
+#: shared/editor/TocEntries.js:83
+msgid "Text in the table of contents"
+msgstr "Texto no índice"
+
+#: shared/editor/TocEntries.js:84
+msgid "The heading in the article stays the same. Leave empty to use its text."
+msgstr "O título no artigo não muda. Deixe vazio para usar o texto dele."
+
+#: shared/editor/TocEntries.js:114
+msgid "Entries"
+msgstr "Entradas"
+
+#: shared/editor/TocEntries.js:121
+msgid "An entry moves and hides together with the ones below it. The article does not change."
+msgstr "Uma entrada move-se e esconde-se com as que estão abaixo dela. O artigo não muda."
+
+#: shared/editor/TocEntries.js:155
+msgid "Undo all changes to the entries"
+msgstr "Anular todas as alterações às entradas"
+
+#: shared/themes-screen/index.js:55
+msgid "Not used yet"
+msgstr "Ainda por usar"
+
+#. translators: %s: Such as "3 pages"
+#: shared/themes-screen/index.js:58
+#, js-format
+msgid "In %s"
+msgstr "Em %s"
+
+#. translators: %s: Theme name
+#: shared/themes-screen/index.js:105
+#, js-format
+msgid "Actions for “%s”"
+msgstr "Ações de “%s”"
+
+#: shared/themes-screen/index.js:115
+msgid "Show in the theme list"
+msgstr "Mostrar na lista de temas"
+
+#: shared/themes-screen/index.js:135
+#: shared/themes-screen/index.js:203
+msgid "Rename"
+msgstr "Mudar nome"
+
+#: shared/themes-screen/index.js:142
+msgid "The pages that use the theme keep it."
+msgstr "As páginas que usam o tema continuam com ele."
+
+#. translators: %s: Theme name
+#: shared/themes-screen/index.js:161
+#, js-format
+msgid "Delete “%s”?"
+msgstr "Apagar “%s”?"
+
+#: shared/themes-screen/index.js:162
+#: shared/themes-screen/index.js:222
+msgid "Delete"
+msgstr "Apagar"
+
+#. translators: %s: Such as "3 pages"
+#: shared/themes-screen/index.js:171
+#, js-format
+msgid "This theme is in %s."
+msgstr "Este tema está em %s."
+
+#: shared/themes-screen/index.js:172
+msgid "No page uses this theme."
+msgstr "Nenhuma página usa este tema."
+
+#: shared/themes-screen/index.js:177
+msgid "Its blocks change to"
+msgstr "Esses blocos passam a usar"
+
+#: shared/themes-screen/index.js:188
+msgid "You can recover it for 30 days."
+msgstr "Pode recuperá-lo durante 30 dias."
+
+#: shared/themes-screen/index.js:207
+msgid "Export"
+msgstr "Exportar"
+
+#: shared/themes-screen/index.js:211
+msgid "Undo the last update"
+msgstr "Anular a última atualização"
+
+#. translators: %s: Theme name
+#: shared/themes-screen/index.js:216
+#, js-format
+msgid "“%s” looks as it did before."
+msgstr "“%s” voltou ao aspeto anterior."
+
+#: shared/themes-screen/index.js:231
+msgid "To create a theme, change a block in a page and choose “Save as new theme”."
+msgstr "Para criar um tema, altere um bloco numa página e escolha “Guardar como tema novo”."
+
+#: shared/themes-screen/index.js:246
+msgid "These never change. Use them as they are or as the start of a new theme."
+msgstr "Estes nunca mudam. Use-os como estão ou como ponto de partida para um tema novo."
+
+#: shared/themes-screen/index.js:260
+msgid "Bold looks that show how far the options go. Hide the ones you do not want in the theme list of the block: the pages that use them do not change."
+msgstr "Aspetos arrojados, que mostram até onde vão as opções. Esconda os que não quer ver na lista de temas do bloco: as páginas que os usam não mudam."
+
+#: shared/themes-screen/index.js:272
+msgid "Hide the whole gallery"
+msgstr "Esconder toda a galeria"
+
+#: shared/themes-screen/index.js:280
+msgid "Show the whole gallery"
+msgstr "Mostrar toda a galeria"
+
+#: shared/themes-screen/index.js:291
+msgid "Deleted"
+msgstr "Apagados"
+
+#. translators: %s: Date
+#: shared/themes-screen/index.js:299
+#, js-format
+msgid "can be recovered until %s"
+msgstr "pode ser recuperado até %s"
+
+#. translators: %s: Theme name
+#: shared/themes-screen/index.js:309
+#, js-format
+msgid "“%s” is back."
+msgstr "“%s” foi recuperado."
+
+#: shared/themes-screen/index.js:313
+msgid "Recover"
+msgstr "Recuperar"
+
+#. translators: %s: Theme name
+#: shared/themes-screen/index.js:328
+#, js-format
+msgid "Imported “%s”."
+msgstr "“%s” importado."
+
+#. translators: %s: Font names
+#: shared/themes-screen/index.js:332
+#, js-format
+msgid "This site does not have the font %s, so the theme uses the font of the site."
+msgstr "Este site não tem a fonte %s, por isso o tema usa a fonte do site."
+
+#. translators: %d: Number of options
+#: shared/themes-screen/index.js:338
+#, js-format
+msgid "%d option was left out because it is not safe or does not exist in this version."
+msgid_plural "%d options were left out because they are not safe or do not exist in this version."
+msgstr[0] "%d opção ficou de fora, por não ser segura ou não existir nesta versão."
+msgstr[1] "%d opções ficaram de fora, por não serem seguras ou não existirem nesta versão."
+
+#: shared/themes-screen/index.js:442
+msgid "Import themes"
+msgstr "Importar temas"
+
+#. translators: %s: Theme name
+#: shared/themes-screen/index.js:489
+#, js-format
+msgid "The theme is now called “%s”."
+msgstr "O tema chama-se agora “%s”."
+
+#. translators: %s: Theme name
+#: shared/themes-screen/index.js:508
+#, js-format
+msgid "“%s” was deleted. You can recover it below."
+msgstr "“%s” foi apagado. Pode recuperá-lo mais abaixo."
+
+#. translators: %s: Theme name
+#: shared/themes-screen/Preview.js:41
+#, js-format
+msgid "Preview of “%s”"
+msgstr "Pré-visualização de “%s”"
+
+#. translators: %d: Number of pages and posts
+#: shared/utils/theme-text.js:20
+#, js-format
+msgid "%d page"
+msgid_plural "%d pages"
+msgstr[0] "%d página"
+msgstr[1] "%d páginas"
+
+#. translators: %d: Number of patterns, templates and widgets
+#: shared/utils/theme-text.js:24
+#, js-format
+msgid "%d pattern or template"
+msgid_plural "%d patterns or templates"
+msgstr[0] "%d padrão ou modelo"
+msgstr[1] "%d padrões ou modelos"
+
+#. translators: 1: Such as "3 pages", 2: Such as "1 pattern or template"
+#: shared/utils/theme-text.js:30
+#, js-format
+msgid "%1$s and %2$s"
+msgstr "%1$s e %2$s"
+
+#: blocks/accordion-group/block.json
+msgctxt "block title"
+msgid "Dobra Accordion group"
+msgstr "Grupo de acordeões Dobra"
+
+#: blocks/accordion-group/block.json
+msgctxt "block description"
+msgid "Accordions that work together: one open at a time, numbers, or a button that opens them all."
+msgstr "Acordeões que funcionam em conjunto: um aberto de cada vez, numeração, ou um botão que os abre todos."
+
+#: blocks/accordion-group/block.json
+#: blocks/accordion/block.json
+msgctxt "block keyword"
+msgid "accordion"
+msgstr "acordeão"
+
+#: blocks/accordion-group/block.json
+#: blocks/accordion/block.json
+msgctxt "block keyword"
+msgid "faq"
+msgstr "faq"
+
+#: blocks/accordion-group/block.json
+#: blocks/accordion/block.json
+msgctxt "block keyword"
+msgid "questions"
+msgstr "perguntas"
+
+#: blocks/accordion-group/block.json
+msgctxt "block keyword"
+msgid "group"
+msgstr "grupo"
+
+#: blocks/accordion-group/block.json
+#: blocks/accordion/block.json
+msgctxt "block keyword"
+msgid "collapse"
+msgstr "fechar"
+
+#: blocks/accordion-group/block.json
+msgctxt "block keyword"
+msgid "search"
+msgstr "pesquisa"
+
+#: blocks/accordion/block.json
+msgctxt "block title"
+msgid "Dobra Accordion"
+msgstr "Acordeão Dobra"
+
+#: blocks/accordion/block.json
+msgctxt "block description"
+msgid "Create an expandable/collapsible content panel with customizable themes."
+msgstr "Um painel de conteúdo que abre e fecha, com temas personalizáveis."
+
+#: blocks/accordion/block.json
+msgctxt "block keyword"
+msgid "expand"
+msgstr "abrir"
+
+#: blocks/accordion/block.json
+msgctxt "block keyword"
+msgid "toggle"
+msgstr "alternar"
+
+#: blocks/accordion/block.json
+#: blocks/tabs/block.json
+msgctxt "block keyword"
+msgid "panel"
+msgstr "painel"
+
+#: blocks/accordion/block.json
+msgctxt "block keyword"
+msgid "details"
+msgstr "detalhes"
+
+#: blocks/accordion/block.json
+msgctxt "block keyword"
+msgid "spoiler"
+msgstr "spoiler"
+
+#: blocks/tabs/block.json
+msgctxt "block title"
+msgid "Dobra Tabs"
+msgstr "Separadores Dobra"
+
+#: blocks/tabs/block.json
+msgctxt "block description"
+msgid "Create a tabbed content interface with horizontal/vertical orientation and customizable themes."
+msgstr "Conteúdo em separadores, na horizontal ou na vertical, com temas personalizáveis."
+
+#: blocks/tabs/block.json
+msgctxt "block keyword"
+msgid "tabs"
+msgstr "separadores"
+
+#: blocks/tabs/block.json
+msgctxt "block keyword"
+msgid "tabbed"
+msgstr "abas"
+
+#: blocks/tabs/block.json
+#: blocks/toc/block.json
+msgctxt "block keyword"
+msgid "navigation"
+msgstr "navegação"
+
+#: blocks/tabs/block.json
+msgctxt "block keyword"
+msgid "switcher"
+msgstr "alternador"
+
+#: blocks/tabs/block.json
+msgctxt "block keyword"
+msgid "sections"
+msgstr "secções"
+
+#: blocks/tabs/tab-panel/block.json
+msgctxt "block title"
+msgid "Tab Panel"
+msgstr "Painel do separador"
+
+#: blocks/tabs/tab-panel/block.json
+msgctxt "block description"
+msgid "A single tab panel within a tabs block."
+msgstr "Um painel dentro do bloco de separadores."
+
+#: blocks/toc/block.json
+msgctxt "block title"
+msgid "Table of Contents"
+msgstr "Índice"
+
+#: blocks/toc/block.json
+msgctxt "block description"
+msgid "Automatically generates a navigable table of contents from post headings."
+msgstr "Cria um índice navegável a partir dos títulos do artigo."
+
+#: blocks/toc/block.json
+msgctxt "block keyword"
+msgid "toc"
+msgstr "toc"
+
+#: blocks/toc/block.json
+msgctxt "block keyword"
+msgid "table of contents"
+msgstr "índice"
+
+#: blocks/toc/block.json
+msgctxt "block keyword"
+msgid "headings"
+msgstr "títulos"
+
+#: blocks/toc/block.json
+msgctxt "block keyword"
+msgid "index"
+msgstr "index"
+
+#: blocks/toc/block.json
+msgctxt "block keyword"
+msgid "contents"
+msgstr "conteúdos"
+
+#: blocks/toc/block.json
+msgctxt "block keyword"
+msgid "summary"
+msgstr "sumário"
+
+#: blocks/toc/block.json
+msgctxt "block keyword"
+msgid "links"
+msgstr "ligações"

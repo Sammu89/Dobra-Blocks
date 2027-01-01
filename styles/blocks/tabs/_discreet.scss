@@ -1,0 +1,231 @@
+/**
+ * Discreet titles ("Title style"): plain text, with a faint background on the open tab and under
+ * the mouse. The open one always keeps some, because phones have no mouse to find it with.
+ *
+ * Only while the titles are in a row: as an accordion on phones they have the look of the theme.
+ *
+ * @package
+ * @since 1.0.0
+ */
+
+$discreet: '.dobra-tabs:is([data-tab-style="sliding"], [data-tab-style="glass"], [data-tab-style="mist"]):not(.is-stacked)';
+$dark: '[data-tab-style-dark="true"]';
+
+#{$discreet} {
+	--discreet-open: 7%;
+	--discreet-over: 13%;
+	--discreet-both: 17%;
+	--discreet-dim: brightness(1);
+	--discreet-time: 0.28s;
+
+	&#{$dark} {
+		--discreet-open: 19%;
+		--discreet-over: 29%;
+		--discreet-both: 32%;
+		--discreet-dim: brightness(0.62) saturate(1.5);
+	}
+
+	&[data-tab-style="mist"] {
+		--discreet-open: 9%;
+		--discreet-over: 16%;
+		--discreet-both: 19%;
+
+		&#{$dark} {
+			--discreet-open: 21%;
+			--discreet-over: 31%;
+			--discreet-both: 34%;
+			--discreet-dim: brightness(0.4) saturate(1.1);
+		}
+	}
+
+	> .tabs-list,
+	> .tabs-list-wrapper > .tabs-list {
+		position: relative;
+		isolation: isolate;
+		align-items: center;
+		// Room for the background around the titles, which a row that scrolls would cut
+		padding: max(10px, var(--tabs-row-spacing)) max(14px, var(--tabs-row-inset));
+		margin: 0;
+
+		.tab-button {
+			display: inline-flex;
+			flex: none;
+			align-items: center;
+			min-height: 44px;
+			margin: 0;
+			isolation: isolate;
+			background: none !important;
+			border: 0 !important;
+			border-radius: 99px;
+			box-shadow: none !important;
+			transition: color var(--discreet-time);
+
+			&::after {
+				content: none;
+			}
+
+			&:hover:not(:disabled) {
+				color: var(--tabs-button-color-hover);
+			}
+
+			&:focus-visible {
+				outline: 2px solid currentColor !important;
+				outline-offset: -2px !important;
+			}
+		}
+
+		.tab-button::before,
+		&::after {
+			content: "";
+			position: absolute;
+			z-index: -1;
+			border: 0;
+			border-radius: 99px;
+			background: color-mix(in srgb, var(--tabs-style-color) calc(var(--discreet-now) * var(--tabs-style-strength) / 100), transparent);
+			backdrop-filter: blur(10px) var(--discreet-dim);
+			pointer-events: none;
+		}
+
+		.tab-button::before {
+			--discreet-now: 0%;
+			inset: 3px 0;
+			width: auto;
+			height: auto;
+			opacity: 0;
+			transition: opacity var(--discreet-time), background-color var(--discreet-time);
+		}
+
+		.tab-button:is(.active, [aria-selected="true"])::before {
+			--discreet-now: var(--discreet-open);
+			opacity: 1;
+		}
+
+		&::after {
+			display: none;
+		}
+	}
+
+	&#{$dark} .tabs-list .tab-button {
+		text-shadow: 0 0 10px rgba(0, 0, 0, 0.6), 0 1px 2px rgba(0, 0, 0, 0.5);
+	}
+
+	/* Mist: an oval without an edge, which fades at the ends */
+	&[data-tab-style="mist"] .tabs-list .tab-button::before {
+		inset: -6px -12px;
+		border-radius: 0;
+		mask-image: radial-gradient(closest-side, #000 42%, rgba(0, 0, 0, 0.73) 60%, rgba(0, 0, 0, 0.27) 82%, transparent);
+	}
+
+	/* Glass: a clear pill, with a thread of light on its edge */
+	&[data-tab-style="glass"] .tabs-list .tab-button::before {
+		box-shadow:
+			inset 0 0 0 1px color-mix(in srgb, currentColor 13%, transparent),
+			inset 0 1px 0 color-mix(in srgb, currentColor 16%, transparent);
+	}
+
+	/* Sliding: a single background that leaves the open tab and follows the mouse. The page
+	   script (shared/page/sliding.js) moves it; without the script each title has its own. */
+	&[data-tab-style="sliding"] .tabs-list[data-sliding]::after {
+		--discreet-now: var(--discreet-over);
+		display: block;
+		left: var(--sliding-x, 0);
+		top: var(--sliding-y, 0);
+		width: var(--sliding-width, 0);
+		height: var(--sliding-height, 0);
+		opacity: 0;
+		transition: 0.38s cubic-bezier(0.3, 0.9, 0.3, 1);
+		transition-property: left, top, width, height, opacity;
+	}
+
+	&[data-tab-style="sliding"] .tabs-list[data-sliding="over"]::after {
+		opacity: 1;
+	}
+
+	@media (hover: hover) {
+		.tabs-list:not([data-sliding]) .tab-button:hover::before {
+			--discreet-now: var(--discreet-over);
+			opacity: 1;
+		}
+
+		.tabs-list:not([data-sliding]) .tab-button:is(.active, [aria-selected="true"]):hover::before {
+			--discreet-now: var(--discreet-both);
+		}
+	}
+
+	.tabs-list:not([data-sliding]) .tab-button:focus-visible::before {
+		--discreet-now: var(--discreet-over);
+		opacity: 1;
+	}
+
+	/* On its side: as wide as the longest title, and each background as wide as its own */
+	&:is([data-orientation="vertical-left"], [data-orientation="vertical-right"]) {
+		> .tabs-list,
+		> .tabs-list-wrapper > .tabs-list {
+			flex: none;
+			align-items: flex-start;
+			min-width: 0;
+			max-width: 50%;
+
+			.tab-button {
+				max-width: 100%;
+				white-space: normal;
+				text-align: start;
+			}
+		}
+
+		> .tabs-list-wrapper {
+			flex: none;
+			max-width: 50%;
+
+			> .tabs-list {
+				max-width: none;
+			}
+		}
+	}
+
+	/* A phone has no room for both side by side */
+	&[data-dobra-device="mobile"]:is([data-orientation="vertical-left"], [data-orientation="vertical-right"]) {
+		flex-direction: column;
+
+		> .tabs-list,
+		> .tabs-list-wrapper,
+		> .tabs-list-wrapper > .tabs-list {
+			flex-direction: row;
+			width: auto;
+			max-width: 100%;
+		}
+
+		.tabs-list .tab-button {
+			white-space: nowrap;
+		}
+	}
+
+	/* The arrows of a row that does not fit, as quiet as the titles */
+	.tabs-scroll-button {
+		width: 2.25rem;
+		height: 2.25rem;
+		color: inherit;
+		background: color-mix(in srgb, var(--tabs-style-color) 12%, transparent);
+		backdrop-filter: blur(12px) var(--discreet-dim);
+		border: 0;
+		border-radius: 50%;
+		box-shadow: none;
+	}
+
+	&#{$dark} .tabs-scroll-button {
+		color: #fff;
+	}
+
+	@media (prefers-reduced-motion: reduce) {
+		.tabs-list::after,
+		.tab-button::before {
+			transition: none !important;
+		}
+	}
+
+	@media (forced-colors: active) {
+		.tab-button:is(.active, [aria-selected="true"]) {
+			outline: 1px solid !important;
+		}
+	}
+}

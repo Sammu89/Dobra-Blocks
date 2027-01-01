@@ -1,0 +1,318 @@
+{
+	"divider-border-border-width-top": {
+		"cssVar": "--accordion-content-border-top-width"
+	},
+	"divider-border-border-color-top": {
+		"cssVar": "--accordion-content-border-top-color"
+	},
+	"divider-border-border-style-top": {
+		"cssVar": "--accordion-content-border-top-style"
+	},
+	"block-box-border-width-top": {
+		"cssVar": "--accordion-item-border-top-width"
+	},
+	"block-box-border-color-top": {
+		"cssVar": "--accordion-item-border-top-color"
+	},
+	"block-box-border-style-top": {
+		"cssVar": "--accordion-item-border-top-style"
+	},
+	"block-box-border-width-right": {
+		"cssVar": "--accordion-item-border-right-width"
+	},
+	"block-box-border-color-right": {
+		"cssVar": "--accordion-item-border-right-color"
+	},
+	"block-box-border-style-right": {
+		"cssVar": "--accordion-item-border-right-style"
+	},
+	"block-box-border-width-bottom": {
+		"cssVar": "--accordion-item-border-bottom-width"
+	},
+	"block-box-border-color-bottom": {
+		"cssVar": "--accordion-item-border-bottom-color"
+	},
+	"block-box-border-style-bottom": {
+		"cssVar": "--accordion-item-border-bottom-style"
+	},
+	"block-box-border-width-left": {
+		"cssVar": "--accordion-item-border-left-width"
+	},
+	"block-box-border-color-left": {
+		"cssVar": "--accordion-item-border-left-color"
+	},
+	"block-box-border-style-left": {
+		"cssVar": "--accordion-item-border-left-style"
+	},
+	"block-box-margin-top": {
+		"cssVar": "--accordion-item-margin-top",
+		"responsive": true
+	},
+	"block-box-margin-right": {
+		"cssVar": "--accordion-item-margin-right",
+		"responsive": true
+	},
+	"block-box-margin-bottom": {
+		"cssVar": "--accordion-item-margin-bottom",
+		"responsive": true
+	},
+	"block-box-margin-left": {
+		"cssVar": "--accordion-item-margin-left",
+		"responsive": true
+	},
+	"block-box-border-radius-top-left": {
+		"cssVar": "--accordion-item-border-top-left-radius"
+	},
+	"block-box-border-radius-top-right": {
+		"cssVar": "--accordion-item-border-top-right-radius"
+	},
+	"block-box-border-radius-bottom-right": {
+		"cssVar": "--accordion-item-border-bottom-right-radius"
+	},
+	"block-box-border-radius-bottom-left": {
+		"cssVar": "--accordion-item-border-bottom-left-radius"
+	},
+	"block-box-shadow": {
+		"cssVar": "--accordion-item-box-shadow",
+		"shadow": true
+	},
+	"header-box-padding-top": {
+		"cssVar": "--accordion-title-padding-top",
+		"responsive": true
+	},
+	"header-box-padding-right": {
+		"cssVar": "--accordion-title-padding-right",
+		"responsive": true
+	},
+	"header-box-padding-bottom": {
+		"cssVar": "--accordion-title-padding-bottom",
+		"responsive": true
+	},
+	"header-box-padding-left": {
+		"cssVar": "--accordion-title-padding-left",
+		"responsive": true
+	},
+	"content-box-padding-top": {
+		"cssVar": "--accordion-contentInner-padding-top",
+		"responsive": true
+	},
+	"content-box-padding-right": {
+		"cssVar": "--accordion-contentInner-padding-right",
+		"responsive": true
+	},
+	"content-box-padding-bottom": {
+		"cssVar": "--accordion-contentInner-padding-bottom",
+		"responsive": true
+	},
+	"content-box-padding-left": {
+		"cssVar": "--accordion-contentInner-padding-left",
+		"responsive": true
+	},
+	"title-color-text": {
+		"cssVar": "--accordion-title-color"
+	},
+	"title-color-background": {
+		"cssVar": "--accordion-title-background"
+	},
+	"title-color-text-hover": {
+		"cssVar": "--accordion-title-color-hover"
+	},
+	"title-color-background-hover": {
+		"cssVar": "--accordion-title-background-hover"
+	},
+	"content-color-text": {
+		"cssVar": "--accordion-content-color"
+	},
+	"content-color-background": {
+		"cssVar": "--accordion-content-background"
+	},
+	"content-typography-font-family": {
+		"cssVar": "--accordion-content-font-family"
+	},
+	"content-typography-font-size": {
+		"cssVar": "--accordion-content-font-size",
+		"responsive": true
+	},
+	"content-typography-line-height": {
+		"cssVar": "--accordion-content-line-height",
+		"unit": ""
+	},
+	"content-typography-font-style": {
+		"cssVar": "--accordion-content-font-style"
+	},
+	"content-typography-font-weight": {
+		"cssVar": "--accordion-content-font-weight",
+		"unit": ""
+	},
+	"content-typography-letter-spacing": {
+		"cssVar": "--accordion-content-letter-spacing"
+	},
+	"content-typography-text-transform": {
+		"cssVar": "--accordion-content-text-transform"
+	},
+	"content-typography-text-decoration": {
+		"cssVar": "--accordion-content-text-decoration-line"
+	},
+	"title-typography-font-family": {
+		"cssVar": "--accordion-title-font-family"
+	},
+	"title-typography-font-size": {
+		"cssVar": "--accordion-title-font-size",
+		"responsive": true
+	},
+	"title-typography-font-style": {
+		"cssVar": "--accordion-title-font-style"
+	},
+	"title-typography-no-line-break": {
+		"cssVar": "--accordion-title-white-space"
+	},
+	"title-typography-font-weight": {
+		"cssVar": "--accordion-title-font-weight",
+		"unit": ""
+	},
+	"title-typography-decoration-color": {
+		"cssVar": "--accordion-title-decoration-color"
+	},
+	"title-typography-decoration-style": {
+		"cssVar": "--accordion-title-decoration-style"
+	},
+	"title-typography-decoration-width": {
+		"cssVar": "--accordion-title-decoration-width"
+	},
+	"title-typography-letter-spacing": {
+		"cssVar": "--accordion-title-letter-spacing"
+	},
+	"title-typography-text-transform": {
+		"cssVar": "--accordion-title-text-transform"
+	},
+	"title-typography-text-decoration": {
+		"cssVar": "--accordion-title-text-decoration-line"
+	},
+	"title-typography-line-height": {
+		"cssVar": "--accordion-title-line-height",
+		"unit": ""
+	},
+	"title-typography-offset-x": {
+		"cssVar": "--accordion-title-offset-x",
+		"responsive": true
+	},
+	"title-typography-offset-y": {
+		"cssVar": "--accordion-title-offset-y",
+		"responsive": true
+	},
+	"titleAlignment": {
+		"cssVar": "--accordion-title-alignment"
+	},
+	"title-icon-show": {
+		"cssVar": "--accordion-icon-display",
+		"valueMap": {
+			"true": "inline-grid",
+			"false": "none"
+		}
+	},
+	"title-icon-animation-rotation": {
+		"cssVar": "--accordion-icon-animation-rotation",
+		"unit": "deg"
+	},
+	"title-icon-color": {
+		"cssVar": "--accordion-icon-color"
+	},
+	"title-icon-initial-rotation": {
+		"cssVar": "--accordion-icon-initial-rotation",
+		"unit": "deg"
+	},
+	"title-icon-size": {
+		"cssVar": "--accordion-icon-size",
+		"responsive": true
+	},
+	"title-icon-max-size": {
+		"cssVar": "--accordion-icon-max-size",
+		"responsive": true
+	},
+	"title-icon-offset-x": {
+		"cssVar": "--accordion-icon-offset-x",
+		"responsive": true
+	},
+	"title-icon-offset-y": {
+		"cssVar": "--accordion-icon-offset-y",
+		"responsive": true
+	},
+	"title-icon-color-is-open": {
+		"cssVar": "--accordion-icon-color-is-open"
+	},
+	"title-icon-initial-rotation-is-open": {
+		"cssVar": "--accordion-icon-initial-rotation-is-open",
+		"unit": "deg"
+	},
+	"title-icon-size-is-open": {
+		"cssVar": "--accordion-icon-size-is-open",
+		"responsive": true
+	},
+	"title-icon-max-size-is-open": {
+		"cssVar": "--accordion-icon-max-size-is-open",
+		"responsive": true
+	},
+	"title-icon-offset-x-is-open": {
+		"cssVar": "--accordion-icon-offset-x-is-open",
+		"responsive": true
+	},
+	"title-icon-offset-y-is-open": {
+		"cssVar": "--accordion-icon-offset-y-is-open",
+		"responsive": true
+	},
+	"animationDuration": {
+		"cssVar": "--accordion-animation-duration"
+	},
+	"accordionWidth": {
+		"cssVar": "--accordion-width",
+		"responsive": true,
+		"own": true
+	},
+	"subtitleColor": {
+		"cssVar": "--accordion-subtitle-color"
+	},
+	"subtitleFontSize": {
+		"cssVar": "--accordion-subtitle-font-size"
+	},
+	"badgeTextColor": {
+		"cssVar": "--accordion-badge-color"
+	},
+	"badgeBackgroundColor": {
+		"cssVar": "--accordion-badge-background"
+	},
+	"badgeFontSize": {
+		"cssVar": "--accordion-badge-font-size"
+	},
+	"badgeRadius": {
+		"cssVar": "--accordion-badge-radius"
+	},
+	"backdropImage": {
+		"cssVar": "--accordion-box-image"
+	},
+	"backdropPatch1": {
+		"cssVar": "--accordion-box-patch-1"
+	},
+	"backdropPatch2": {
+		"cssVar": "--accordion-box-patch-2"
+	},
+	"backdropBlur": {
+		"cssVar": "--accordion-box-blur"
+	},
+	"filterColor": {
+		"cssVar": "--accordion-box-filter"
+	},
+	"filterStrength": {
+		"cssVar": "--accordion-box-filter-strength",
+		"unit": "%"
+	},
+	"glassStrength": {
+		"cssVar": "--accordion-box-glass-strength",
+		"unit": "%"
+	},
+	"glassBlur": {
+		"cssVar": "--accordion-box-glass-blur"
+	},
+	"textBlur": {
+		"cssVar": "--accordion-box-text-blur"
+	}
+}

@@ -1,0 +1,63 @@
+/**
+ * Background, colour filter and blur of the table of contents
+ *
+ * The bar at the top of the screen on phones (.is-docked) keeps its plain colour: the text of the
+ * article passes under it.
+ *
+ * @package
+ * @since 1.0.0
+ */
+
+@import '../../shared/backdrop.scss';
+
+$box: --toc-box;
+
+.dobra-toc#{$backdrop}:not(.is-docked) {
+	@include backdrop-source($box);
+	@include backdrop-surface($box, center top);
+	@include backdrop-under-text;
+
+	&:not([data-position-type="sticky"], [data-position-type="fixed"]) {
+		position: relative;
+		// The options of a fixed index have values here too
+		inset: auto;
+		z-index: auto;
+	}
+
+	&[data-text-place="filter"] {
+		@include backdrop-over-text;
+	}
+
+	&[data-backdrop="photo"]:not([data-backdrop-ready]) {
+		@include backdrop-live-blur;
+	}
+}
+
+/* One surface, so its glass is the block itself, over the page */
+.dobra-toc#{$glass}:not(#{$backdrop}, .is-docked) {
+	background-color: color-mix(in srgb, var(--toc-wrapper-background-color) var(--toc-box-glass-strength), transparent);
+	backdrop-filter: blur(var(--toc-box-glass-blur));
+
+	@media (prefers-reduced-transparency: reduce) {
+		background-color: var(--toc-wrapper-background-color);
+		backdrop-filter: none;
+	}
+}
+
+/* Behind the blur. "is-read" comes from shared/page/read-text.js */
+.dobra-toc#{$backdrop}[data-text-place="blur"]:not(.is-docked, .is-selected) {
+	> .toc-header-wrapper,
+	> .toc-content {
+		@include blurred-text($box);
+	}
+
+	&:not([data-text-reveal="false"]):is(:hover, :focus-within, .is-read) > * {
+		filter: none;
+	}
+}
+
+@media print {
+	.dobra-toc#{$backdrop} {
+		@include plain-on-paper;
+	}
+}

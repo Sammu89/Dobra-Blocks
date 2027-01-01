@@ -1,0 +1,26 @@
+/**
+ * Accordion Block - Editor Styles
+ *
+ * Includes all frontend styles plus editor-specific overrides.
+ * This ensures the editor matches the frontend appearance.
+ *
+ * @package
+ * @since 1.0.0
+ */
+
+/* Import frontend styles */
+@import './frontend.scss';
+
+/* Editor-specific overrides and additions */
+
+/* The title is edited in place, which needs preserved spaces; "pre" is its no-wrap version */
+.dobra-accordion.title-no-wrap .accordion-title-text {
+	white-space: pre !important;
+}
+
+/* Disable icon animations in editor to prevent lag when adjusting settings */
+.accordion-icon-wrapper,
+.accordion-icon,
+.accordion-icon-image {
+	transition: none !important;
+}

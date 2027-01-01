@@ -1,0 +1,61 @@
+/* The panel is one element here, with the two parts of ours */
+.accordion-content.accordion-content-inner {
+	@each $side in top, right, bottom, left {
+		$variable: --accordion-contentInner-padding-#{$side};
+
+		padding-#{$side}: var(#{$variable});
+
+		[data-dobra-device="tablet"] > & {
+			padding-#{$side}: var(#{$variable}-tablet, var(#{$variable}));
+		}
+
+		[data-dobra-device="mobile"] > & {
+			padding-#{$side}: var(#{$variable}-mobile, var(#{$variable}-tablet, var(#{$variable})));
+		}
+	}
+}
+
+.wp-block-accordion.dobra-accordion-group > .dobra-accordion {
+	// WordPress puts no space around the first and the last block of a group
+	&:first-of-type {
+		margin-top: 0;
+	}
+
+	&:last-of-type {
+		margin-bottom: 0;
+	}
+
+	> .accordion-content {
+		margin-top: 0;
+		margin-bottom: 0;
+	}
+}
+
+/* No theme: the text is the one of the article, as WordPress has it */
+.dobra-accordion-theme-dobraplain {
+	.accordion-title {
+		font: inherit;
+		letter-spacing: inherit;
+		text-transform: inherit;
+	}
+
+	.accordion-title:hover .accordion-title-text {
+		text-decoration-line: underline;
+	}
+}
+
+/* Without the page script nobody could open them */
+@media (scripting: none) {
+	.accordion-content[hidden] {
+		display: block !important;
+		content-visibility: visible !important;
+	}
+}
+
+/* It has no space around its texts, which a background of their own needs */
+.dobra-accordion-theme-dobraplain:is([data-backdrop="photo"], [data-backdrop="patches"], [data-glass]:not([data-glass="100"])) {
+	> .accordion-title-wrapper .accordion-title,
+	> .accordion-content {
+		padding: 0.75rem 1rem;
+	}
+}

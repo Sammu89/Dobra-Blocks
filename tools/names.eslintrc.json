@@ -1,0 +1,40 @@
+{
+  "root": true,
+  "parser": "@babel/eslint-parser",
+  "parserOptions": {
+    "requireConfigFile": false,
+    "ecmaVersion": 2022,
+    "sourceType": "module",
+    "babelOptions": {
+      "presets": [
+        "@babel/preset-react"
+      ]
+    }
+  },
+  "env": {
+    "browser": true,
+    "es2022": true
+  },
+  "globals": {
+    "wp": "readonly",
+    "require": "readonly"
+  },
+  "plugins": [
+    "react"
+  ],
+  "rules": {
+    "no-undef": "error",
+    "react/jsx-no-undef": "error",
+    "no-unused-vars": [
+      "error",
+      {
+        "args": "after-used",
+        "caughtErrors": "none",
+        "ignoreRestSiblings": true
+      }
+    ],
+    "no-unreachable": "error",
+    "react/jsx-uses-vars": "error",
+    "react/jsx-uses-react": "error"
+  }
+}

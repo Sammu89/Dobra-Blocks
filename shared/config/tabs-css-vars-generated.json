@@ -1,0 +1,310 @@
+{
+	"tabsWidth": {
+		"cssVar": "--tabs-width",
+		"responsive": true,
+		"own": true
+	},
+	"borderColor": {
+		"cssVar": "--tabs-border-color"
+	},
+	"borderWidth": {
+		"cssVar": "--tabs-border-width"
+	},
+	"borderStyle": {
+		"cssVar": "--tabs-border-style"
+	},
+	"borderRadius": {
+		"cssVar": "--tabs-border-radius"
+	},
+	"shadow": {
+		"cssVar": "--tabs-border-shadow",
+		"shadow": true
+	},
+	"shadowHover": {
+		"cssVar": "--tabs-border-shadow-hover",
+		"shadow": true
+	},
+	"tab-button-color-text": {
+		"cssVar": "--tabs-button-color"
+	},
+	"tab-button-color-background": {
+		"cssVar": "--tabs-button-background"
+	},
+	"tab-button-color-text-hover": {
+		"cssVar": "--tabs-button-color-hover"
+	},
+	"tab-button-color-background-hover": {
+		"cssVar": "--tabs-button-background-hover"
+	},
+	"tab-button-color-text-active": {
+		"cssVar": "--tabs-button-color-active"
+	},
+	"tab-button-color-background-active": {
+		"cssVar": "--tabs-button-background-active"
+	},
+	"tabButtonFontFamily": {
+		"cssVar": "--tabs-button-font-family"
+	},
+	"tabButtonFontSize": {
+		"cssVar": "--tabs-button-font-size"
+	},
+	"tabButtonFontWeight": {
+		"cssVar": "--tabs-button-font-weight",
+		"unit": ""
+	},
+	"tabButtonFontStyle": {
+		"cssVar": "--tabs-button-font-style"
+	},
+	"tabButtonTextTransform": {
+		"cssVar": "--tabs-button-text-transform"
+	},
+	"tabButtonTextDecoration": {
+		"cssVar": "--tabs-button-text-decoration"
+	},
+	"tabButtonTextAlign": {
+		"cssVar": "--tabs-button-text-align"
+	},
+	"tabButtonPadding": {
+		"cssVar": "--tabs-button-padding"
+	},
+	"tabButtonActiveFontWeight": {
+		"cssVar": "--tabs-button-active-font-weight",
+		"unit": "",
+		"follows": "var(--tabs-button-font-weight)",
+		"default": "bold"
+	},
+	"tabButtonBorderColor": {
+		"cssVar": "--tabs-button-border-color",
+		"follows": "var(--tabs-panel-border-color)",
+		"default": {
+			"top": "#dddddd",
+			"right": "#dddddd",
+			"bottom": "#dddddd",
+			"left": "#dddddd"
+		}
+	},
+	"tabButtonActiveBorderColor": {
+		"cssVar": "--tabs-button-active-border-color",
+		"follows": "var(--tabs-panel-border-color)",
+		"default": {
+			"top": "#dddddd",
+			"right": "#dddddd",
+			"bottom": "#dddddd",
+			"left": "#dddddd"
+		}
+	},
+	"tabButtonBorderWidth": {
+		"cssVar": "--tabs-button-border-width",
+		"follows": "var(--tabs-panel-line)",
+		"default": 1
+	},
+	"tabButtonBorderStyle": {
+		"cssVar": "--tabs-button-border-style"
+	},
+	"tabButtonBorderRadius": {
+		"cssVar": "--tabs-button-border-radius"
+	},
+	"tabButtonShadow": {
+		"cssVar": "--tabs-button-border-shadow",
+		"shadow": true
+	},
+	"tabButtonShadowHover": {
+		"cssVar": "--tabs-button-border-shadow-hover",
+		"shadow": true
+	},
+	"tabPanelLine": {
+		"cssVar": "--tabs-panel-edge-layer",
+		"unit": "",
+		"valueMap": {
+			"none": "2",
+			"inactive": "1",
+			"all": "0"
+		}
+	},
+	"tabButtonActiveContentBorderColor": {
+		"cssVar": "--tabs-button-active-content-border-color"
+	},
+	"tabButtonActiveContentBorderWidth": {
+		"cssVar": "--tabs-button-active-content-border-width"
+	},
+	"tabButtonActiveContentBorderStyle": {
+		"cssVar": "--tabs-button-active-content-border-style"
+	},
+	"tabListBackgroundColor": {
+		"cssVar": "--tabs-list-bg"
+	},
+	"tabsRowBorderColor": {
+		"cssVar": "--tabs-row-border-color"
+	},
+	"tabsRowBorderWidth": {
+		"cssVar": "--tabs-row-border-width"
+	},
+	"tabsRowBorderStyle": {
+		"cssVar": "--tabs-row-border-style"
+	},
+	"tabsRowSpacing": {
+		"cssVar": "--tabs-row-spacing"
+	},
+	"tabsRowInset": {
+		"cssVar": "--tabs-row-inset"
+	},
+	"tabsButtonGap": {
+		"cssVar": "--tabs-button-gap"
+	},
+	"tabListAlignment": {
+		"cssVar": "--tabs-list-align"
+	},
+	"tabsListContentBorderColor": {
+		"cssVar": "--tabs-list-divider-border-color"
+	},
+	"tabsListContentBorderWidth": {
+		"cssVar": "--tabs-list-divider-border-width"
+	},
+	"tabsListContentBorderStyle": {
+		"cssVar": "--tabs-list-divider-border-style"
+	},
+	"panelBackgroundColor": {
+		"cssVar": "--tabs-panel-bg"
+	},
+	"panelTextColor": {
+		"cssVar": "--tabs-panel-color"
+	},
+	"panelBorderColor": {
+		"cssVar": "--tabs-panel-border-color"
+	},
+	"panelBorderWidth": {
+		"cssVar": "--tabs-panel-border-width"
+	},
+	"panelBorderStyle": {
+		"cssVar": "--tabs-panel-border-style"
+	},
+	"panelBorderRadius": {
+		"cssVar": "--tabs-panel-border-radius"
+	},
+	"tab-icon-show": {
+		"cssVar": "--tabs-icon-display",
+		"valueMap": {
+			"true": "inline-grid",
+			"false": "none"
+		}
+	},
+	"tab-icon-animation-rotation": {
+		"cssVar": "--tabs-icon-animation-rotation",
+		"unit": "deg"
+	},
+	"tab-icon-color": {
+		"cssVar": "--tabs-icon-color"
+	},
+	"tab-icon-initial-rotation": {
+		"cssVar": "--tabs-icon-initial-rotation",
+		"unit": "deg"
+	},
+	"tab-icon-size": {
+		"cssVar": "--tabs-icon-size",
+		"responsive": true
+	},
+	"tab-icon-max-size": {
+		"cssVar": "--tabs-icon-max-size",
+		"responsive": true
+	},
+	"tab-icon-offset-x": {
+		"cssVar": "--tabs-icon-offset-x",
+		"responsive": true
+	},
+	"tab-icon-offset-y": {
+		"cssVar": "--tabs-icon-offset-y",
+		"responsive": true
+	},
+	"tab-icon-color-is-open": {
+		"cssVar": "--tabs-icon-color-is-open"
+	},
+	"tab-icon-initial-rotation-is-open": {
+		"cssVar": "--tabs-icon-initial-rotation-is-open",
+		"unit": "deg"
+	},
+	"tab-icon-size-is-open": {
+		"cssVar": "--tabs-icon-size-is-open",
+		"responsive": true
+	},
+	"tab-icon-max-size-is-open": {
+		"cssVar": "--tabs-icon-max-size-is-open",
+		"responsive": true
+	},
+	"tab-icon-offset-x-is-open": {
+		"cssVar": "--tabs-icon-offset-x-is-open",
+		"responsive": true
+	},
+	"tab-icon-offset-y-is-open": {
+		"cssVar": "--tabs-icon-offset-y-is-open",
+		"responsive": true
+	},
+	"animationDuration": {
+		"cssVar": "--tabs-animation-duration"
+	},
+	"ownIconSize": {
+		"cssVar": "--tabs-own-icon-size"
+	},
+	"ownIconColor": {
+		"cssVar": "--tabs-own-icon-color"
+	},
+	"badgeTextColor": {
+		"cssVar": "--tabs-badge-color"
+	},
+	"badgeBackgroundColor": {
+		"cssVar": "--tabs-badge-background"
+	},
+	"badgeFontSize": {
+		"cssVar": "--tabs-badge-font-size"
+	},
+	"badgeRadius": {
+		"cssVar": "--tabs-badge-radius"
+	},
+	"tabStyleStrength": {
+		"cssVar": "--tabs-style-strength",
+		"unit": ""
+	},
+	"tabStyleColor": {
+		"cssVar": "--tabs-style-color"
+	},
+	"tabsBackground": {
+		"cssVar": "--tabs-box-background"
+	},
+	"backdropImage": {
+		"cssVar": "--tabs-box-image"
+	},
+	"backdropPatch1": {
+		"cssVar": "--tabs-box-patch-1"
+	},
+	"backdropPatch2": {
+		"cssVar": "--tabs-box-patch-2"
+	},
+	"backdropBlur": {
+		"cssVar": "--tabs-box-blur"
+	},
+	"filterColor": {
+		"cssVar": "--tabs-box-filter"
+	},
+	"filterStrength": {
+		"cssVar": "--tabs-box-filter-strength",
+		"unit": "%"
+	},
+	"glassStrength": {
+		"cssVar": "--tabs-box-glass-strength",
+		"unit": "%"
+	},
+	"glassBlur": {
+		"cssVar": "--tabs-box-glass-blur"
+	},
+	"textBlur": {
+		"cssVar": "--tabs-box-text-blur"
+	},
+	"tabsPadding": {
+		"cssVar": "--tabs-box-padding"
+	},
+	"subtitleColor": {
+		"cssVar": "--tabs-subtitle-color"
+	},
+	"subtitleFontSize": {
+		"cssVar": "--tabs-subtitle-font-size"
+	}
+}

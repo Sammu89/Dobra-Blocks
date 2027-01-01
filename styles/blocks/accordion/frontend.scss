@@ -1,0 +1,246 @@
+/**
+ * Accordion Block - Frontend Styles
+ *
+ * Provides core styling for accordion functionality on the frontend.
+ * Uses CSS custom properties for theming support.
+ *
+ * @package
+ * @since 1.0.0
+ */
+
+// Import auto-generated SCSS that applies CSS variables to selectors
+@import '../../shared/reset.scss';
+@include reset-accordion;
+@import './generated/styles-generated.scss';
+@import '../../shared/icon.scss';
+@import '../../shared/layout.scss';
+@import '../../shared/closed-panel.scss';
+@import '../../shared/panel-content.scss';
+@include panel-content(".accordion-content-inner");
+@import '../../shared/motion-generated.scss';
+@import './group.scss';
+@import './backdrop';
+
+/* Headings around the titles; the ones in the content keep their margins */
+.dobra-accordion {
+	.accordion-heading {
+		margin: 0 !important;
+	}
+}
+
+/* Accordion item - now the root element
+ * .dobra-accordion is the block root
+ * Border styles come from auto-generated SCSS via CSS variables
+ *
+ * IMPORTANT: Block margin uses separate margin-top/margin-bottom properties
+ * to avoid conflicting with horizontal alignment (margin-left/margin-right).
+ * See: schemas/SIDEBAR via Schema.md → "Margin vs Horizontal Alignment Conflict"
+ */
+.dobra-accordion {
+	// Never wider than its place: a narrow phone, or inside another block
+	min-width: min(100%, 18.75rem);
+	overflow: hidden;
+	transition: box-shadow 0.2s ease;
+	outline: none;
+	// Links to the block stop below the WordPress bar
+	scroll-margin-top: calc(var(--wp-admin--admin-bar--height, 0px) + 1rem);
+	// CSS variables applied via generated/styles-generated.scss
+
+	&.dobra-accordion {
+		@include block-margin(accordion-item);
+	}
+
+	// Alignment classes - horizontal margins for block positioning
+	&.dobra-align-left {
+		margin-left: 0;
+		margin-right: auto;
+	}
+
+	&.dobra-align-center {
+		margin-left: auto;
+		margin-right: auto;
+	}
+
+	&.dobra-align-right {
+		margin-left: auto;
+		margin-right: 0;
+	}
+}
+
+
+/* Accordion title wrapper */
+.accordion-title-wrapper {
+	overflow: hidden;
+	// "hidden" still scrolls: typing in a title moved down by its offset dragged the header up
+	overflow: clip;
+}
+
+/* Accordion title/button */
+.accordion-title {
+	border: none;
+	display: flex;
+	align-items: center;
+	justify-content: flex-start;
+	width: 100%;
+	cursor: pointer;
+	transition: background-color 0.2s ease, color 0.2s ease;
+	box-sizing: border-box;
+	gap: 0.5rem;
+	text-align: left;
+	// CSS variables applied via generated/styles-generated.scss
+
+	&.title-align-center {
+		justify-content: center;
+		text-align: center;
+	}
+
+	&.title-align-right {
+		justify-content: flex-end;
+		text-align: right;
+	}
+
+	&:focus {
+		// Inset box-shadow with blur for darker gradient entering from edges
+		box-shadow: inset 0 0 0.625rem rgba(0, 0, 0, 0.05);
+		// Override WordPress global focus outline style
+		outline: none;
+	}
+
+	// Reached with the keyboard. In the colour of the text, which can be read on any header, and
+	// inside the edge, because the block hides what goes over it
+	&:focus-visible {
+		outline: 3px solid currentColor;
+		// At the very edge when the header has no padding, so it stays off the text
+		outline-offset: calc(-3px - min(3px, var(--accordion-title-padding-left)));
+		// The ring follows the corners of the block
+		border-top-left-radius: max(0px, calc(var(--accordion-item-border-top-left-radius) - var(--accordion-item-border-top-width)));
+		border-top-right-radius: max(0px, calc(var(--accordion-item-border-top-right-radius) - var(--accordion-item-border-top-width)));
+	}
+
+	.dobra-accordion:not(.is-open) > .accordion-title-wrapper &:focus-visible {
+		border-bottom-left-radius: max(0px, calc(var(--accordion-item-border-bottom-left-radius) - var(--accordion-item-border-bottom-width)));
+		border-bottom-right-radius: max(0px, calc(var(--accordion-item-border-bottom-right-radius) - var(--accordion-item-border-bottom-width)));
+	}
+
+	// Extreme positions: keep icon anchored to edges while text aligns independently
+	&.icon-box-left,
+	&.icon-box-right {
+		justify-content: flex-start;
+		gap: 0.75rem;
+	}
+}
+
+.accordion-title-inline {
+	display: inline-flex;
+	align-items: center;
+	gap: 0.5rem;
+}
+
+.accordion-icon-slot {
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	flex: 0 0 auto;
+}
+
+/* Title text */
+.accordion-title-text {
+	/* Use flex: 1 1 auto to allow text to grow while respecting other flex items */
+	flex: 1 1 auto;
+	/* Ensure min-width allows text to take available space */
+	/* Use !important to override WordPress RichText's inline min-width: 1px */
+	min-width: 0 !important;
+
+	color: var(--accordion-title-color);
+	// Typography comes from generated/styles-generated.scss
+
+	// Offset positioning (for "cut" effects)
+	position: relative;
+
+	// Hover color (using parent :hover selector)
+	.accordion-title:hover & {
+		color: var(--accordion-title-color-hover, var(--accordion-title-color));
+	}
+}
+
+.accordion-title-text-wrapper {
+	display: flex;
+	flex: 1 1 auto;
+	align-items: center;
+}
+
+.accordion-title.title-align-left .accordion-title-text-wrapper {
+	justify-content: flex-start;
+	text-align: left;
+}
+
+.accordion-title.title-align-center .accordion-title-text-wrapper {
+	justify-content: center;
+	text-align: center;
+}
+
+.accordion-title.title-align-right .accordion-title-text-wrapper {
+	justify-content: flex-end;
+	text-align: right;
+}
+
+/* Width and alignment */
+@include block-layout('.dobra-accordion', --accordion-width);
+
+/* Icon. Children only, so a closed accordion nested in an open one stays closed */
+@include block-icon(
+	'accordion',
+	'accordion',
+	'.dobra-accordion.is-open > .accordion-title-wrapper'
+);
+
+/* Content */
+.accordion-content {
+	padding: 0;
+	overflow: hidden;
+
+	@include closed-panel;
+}
+
+/* Badge and subtitle */
+.accordion-title-body {
+	flex: 1 1 auto;
+	min-width: 0;
+	text-align: inherit;
+}
+
+.accordion-badge {
+	display: inline-block;
+	min-width: 1.6em;
+	margin-left: 0.25em;
+	padding: 0.2em 0.55em;
+	box-sizing: border-box;
+	font-weight: 600;
+	line-height: 1.2;
+	text-align: center;
+	vertical-align: middle;
+}
+
+.accordion-subtitle {
+	display: block;
+	margin-top: 0.2em;
+	font-weight: 400;
+	line-height: 1.4;
+}
+
+/* On paper everything is open */
+@media print {
+	.accordion-icon-wrapper {
+		display: none !important;
+	}
+}
+
+/* Accessibility - Reduced motion */
+@media (prefers-reduced-motion: reduce) {
+
+	.accordion-title,
+	.accordion-icon-wrapper,
+	.accordion-icon {
+		transition: none !important;
+	}
+}

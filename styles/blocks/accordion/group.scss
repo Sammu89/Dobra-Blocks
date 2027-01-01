@@ -1,0 +1,98 @@
+/**
+ * Accordion group: numbers, and the button that opens every accordion
+ *
+ * Part of the accordion styles, because a group is never on a page without accordions.
+ */
+
+@each $style in decimal, decimal-leading-zero, upper-roman, lower-roman, upper-alpha, lower-alpha {
+	.dobra-accordion-group[data-numbering="#{$style}"] {
+		counter-reset: gp-accordion;
+
+		// Children only: accordions inside other accordions are not part of the group
+		> .dobra-accordion {
+			counter-increment: gp-accordion;
+
+			> .accordion-title-wrapper .accordion-title-text::before {
+				content: counter(gp-accordion, #{$style}) ". ";
+			}
+		}
+	}
+}
+
+/* Search box */
+.accordion-group-search {
+	margin-bottom: 0.75rem;
+
+	input,
+	.accordion-group-search-preview {
+		display: block;
+		box-sizing: border-box;
+		width: 100%;
+		min-height: 2.75rem;
+		padding: 0.6rem 0.9rem;
+		border: 1px solid;
+		border-color: color-mix(in srgb, currentColor 45%, transparent);
+		border-radius: 4px;
+		background: transparent;
+		color: inherit;
+		font: inherit;
+	}
+
+	.accordion-group-search-preview {
+		opacity: 0.7;
+	}
+
+	// Without the page script it would do nothing
+	@media (scripting: none) {
+		display: none;
+	}
+}
+
+.accordion-group-search-status {
+	margin: 0.4rem 0 0;
+	font-size: 0.875em;
+
+	&:empty {
+		display: none;
+	}
+}
+
+.dobra-accordion-group > .dobra-accordion[hidden] {
+	display: none !important;
+}
+
+::highlight(dobra-blocks-search) {
+	background-color: #ffe58a;
+	color: #1e1e1e;
+}
+
+@media print {
+	.accordion-group-search,
+	.accordion-group-actions {
+		display: none;
+	}
+}
+
+.accordion-group-actions {
+	margin-bottom: 0.75rem;
+	text-align: right;
+
+	&.is-left {
+		text-align: left;
+	}
+
+	&.is-center {
+		text-align: center;
+	}
+}
+
+// The "button" look is the one the site gives its buttons
+.accordion-group-toggle.is-link {
+	padding: 0.25rem 0;
+	border: 0;
+	background: none;
+	color: inherit;
+	font: inherit;
+	text-decoration: underline;
+	cursor: pointer;
+}

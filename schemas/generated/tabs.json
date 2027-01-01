@@ -1,0 +1,4110 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "Tabs Block Theme Configuration",
+  "version": "1.0.0",
+  "description": "Complete theme and appearance configuration for Tabs blocks",
+  "blockType": "tabs",
+  "blockName": "Tabs",
+  "sidebar": [
+    {
+      "id": "colors",
+      "title": "Colors",
+      "openIn": [
+        "simple",
+        "advanced"
+      ],
+      "sections": [
+        {
+          "title": "Closed Tab",
+          "controls": {
+            "tab-button-color-text": "Text",
+            "tab-button-color-background": "Background",
+            "tabStyleColor": "Discreet Background"
+          }
+        },
+        {
+          "title": "Mouse Over",
+          "controls": {
+            "tab-button-color-text-hover": "Text",
+            "tab-button-color-background-hover": "Background"
+          }
+        },
+        {
+          "title": "Open Tab",
+          "controls": {
+            "tab-button-color-text-active": "Text",
+            "tab-button-color-background-active": "Background",
+            "tabButtonActiveBorderColor": "Border"
+          }
+        },
+        {
+          "title": "Panel",
+          "controls": {
+            "panelTextColor": "Text",
+            "panelBackgroundColor": "Background"
+          }
+        },
+        {
+          "title": "Block",
+          "controls": {
+            "tabsBackground": "Background",
+            "tabListBackgroundColor": "Row Background"
+          }
+        },
+        {
+          "title": "Icon",
+          "controls": {
+            "tab-icon-color": "Icon",
+            "tab-icon-color-is-open": "Icon When Open",
+            "ownIconColor": "Tab Icon"
+          }
+        },
+        {
+          "title": "Subtitle and Badge",
+          "controls": {
+            "subtitleColor": "Subtitle",
+            "badgeTextColor": "Badge Text",
+            "badgeBackgroundColor": "Badge Background"
+          }
+        }
+      ]
+    },
+    {
+      "id": "backdrop",
+      "title": "Background and Blur",
+      "openIn": [
+        "simple"
+      ],
+      "sections": [
+        {
+          "title": "",
+          "controls": [
+            "backdrop",
+            "backdropImage",
+            "backdropPatch1",
+            "backdropPatch2",
+            "backdropBlur",
+            "backdropPlace"
+          ]
+        },
+        {
+          "title": "Color Filter",
+          "controls": [
+            "filterColor",
+            "filterStrength"
+          ]
+        },
+        {
+          "title": "Blur",
+          "controls": {
+            "glass": "Titles and Panels"
+          }
+        },
+        {
+          "title": "Text",
+          "controls": [
+            "textPlace",
+            "textBlur",
+            "textReveal"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "typography",
+      "title": "Tab Typography",
+      "openIn": [
+        "simple",
+        "advanced"
+      ],
+      "sections": [
+        {
+          "title": "",
+          "controls": {
+            "tabButtonFontFamily": "",
+            "tabButtonFontSize": "Font Size",
+            "tabButtonAppearance": "",
+            "tabButtonActiveAppearance": "Weight of the Open Tab",
+            "tabButtonTextTransform": "",
+            "tabButtonTextAlign": "Text Alignment",
+            "tabButtonTextDecoration": ""
+          }
+        }
+      ]
+    },
+    {
+      "id": "titleStyle",
+      "title": "Title Style",
+      "openIn": [],
+      "sections": [
+        {
+          "title": "",
+          "controls": [
+            "tabStyle",
+            "tabStyleStrength",
+            "tabStyleDark"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "borders",
+      "title": "Borders and Corners",
+      "openIn": [
+        "advanced"
+      ],
+      "sections": [
+        {
+          "title": "Tabs",
+          "controls": {
+            "tabButtonBorder": "Border",
+            "tabButtonBorderRadius": "Corners",
+            "tabPanelLine": "",
+            "enableFocusBorder": "Line Between the Open Tab and Its Panel",
+            "tabButtonActiveContentBorder": "Line of the Open Tab"
+          }
+        },
+        {
+          "title": "Panel",
+          "controls": {
+            "panelBorder": "Border",
+            "panelBorderRadius": "Corners"
+          }
+        },
+        {
+          "title": "Block",
+          "controls": {
+            "border": "Border",
+            "borderRadius": "Corners"
+          }
+        }
+      ]
+    },
+    {
+      "id": "layout",
+      "title": "Layout",
+      "openIn": [
+        "simple"
+      ],
+      "sections": [
+        {
+          "title": "",
+          "controls": {
+            "orientation": "Orientation",
+            "mobileLayout": "",
+            "tabsButtonGap": "Space Between Tabs",
+            "tabsWidth": "",
+            "tabsHorizontalAlign": "Block Alignment",
+            "headingLevel": "",
+            "tabsPadding": "Space Inside the Block",
+            "activationMode": ""
+          }
+        }
+      ]
+    },
+    {
+      "id": "row",
+      "title": "Tab Row",
+      "openIn": [],
+      "sections": [
+        {
+          "title": "",
+          "controls": {
+            "stretchButtonsToRow": "Tabs Fill the Whole Row",
+            "tabsRowInset": "",
+            "tabListAlignment": "Alignment",
+            "tabButtonPadding": "Space Inside Each Tab",
+            "tabsRowSpacing": "Space Around the Row",
+            "tabsRowBorder": "",
+            "enableTabsListContentBorder": "Line Under the Row",
+            "tabsListContentBorder": "Line of the Row"
+          }
+        }
+      ]
+    },
+    {
+      "id": "shadows",
+      "title": "Shadows",
+      "openIn": [],
+      "sections": [
+        {
+          "title": "Tabs",
+          "controls": {
+            "tabButtonShadow": "Shadow",
+            "tabButtonShadowHover": "Shadow on Mouse Over"
+          }
+        },
+        {
+          "title": "Block",
+          "controls": {
+            "shadow": "Shadow",
+            "shadowHover": "Shadow on Mouse Over"
+          }
+        }
+      ]
+    },
+    {
+      "id": "icon",
+      "title": "Icon",
+      "openIn": [
+        "simple"
+      ],
+      "sections": [
+        {
+          "title": "",
+          "controls": [
+            "tab-icon-show",
+            "tab-icon-source",
+            "tab-icon-position",
+            "tab-icon-size",
+            "tab-icon-max-size",
+            "tab-icon-use-different-icons",
+            "tab-icon-animation-rotation",
+            "tab-icon-initial-rotation",
+            "tab-icon-offset-x",
+            "tab-icon-offset-y"
+          ]
+        },
+        {
+          "title": "Open icon",
+          "controls": [
+            "tab-icon-source-is-open",
+            "tab-icon-size-is-open",
+            "tab-icon-max-size-is-open",
+            "tab-icon-initial-rotation-is-open",
+            "tab-icon-offset-x-is-open",
+            "tab-icon-offset-y-is-open"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "tabExtras",
+      "title": "Tab Icons, Subtitles and Badges",
+      "openIn": [],
+      "sections": [
+        {
+          "title": "",
+          "controls": [
+            "ownIconPosition",
+            "ownIconSize",
+            "subtitleFontSize",
+            "badgeFontSize",
+            "badgeRadius"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "animation",
+      "title": "Animation",
+      "openIn": [],
+      "sections": [
+        {
+          "title": "",
+          "controls": [
+            "animationType",
+            "animationDuration",
+            "animationCurve"
+          ]
+        }
+      ]
+    }
+  ],
+  "attributes": {
+    "tabsWidth": {
+      "type": "string",
+      "default": "100%",
+      "label": "Block Width",
+      "description": "Tabs container width",
+      "control": "SizeControl",
+      "cssVar": "--tabs-width",
+      "cssProperty": "width",
+      "responsive": true,
+      "themeable": false,
+      "alwaysSaved": true,
+      "element": "wrapper",
+      "cssVarVariants": [
+        "--tabs-width",
+        "--tabs-width-tablet",
+        "--tabs-width-mobile"
+      ]
+    },
+    "headingLevel": {
+      "type": "string",
+      "default": "none",
+      "label": "Heading Level",
+      "description": "Semantic HTML heading level (none, h1-h6)",
+      "control": "ToggleGroupControl",
+      "options": [
+        "none",
+        "h1",
+        "h2",
+        "h3",
+        "h4",
+        "h5",
+        "h6"
+      ],
+      "themeable": false,
+      "outputsCSS": false,
+      "dataAttr": "heading-level",
+      "alwaysSaved": true
+    },
+    "tabsHorizontalAlign": {
+      "type": "string",
+      "default": "center",
+      "label": "Block Horizontal Alignment",
+      "description": "Horizontal alignment of the tabs block",
+      "control": "ToggleGroupControl",
+      "options": [
+        "left",
+        "center",
+        "right"
+      ],
+      "themeable": false
+    },
+    "orientation": {
+      "type": "string",
+      "default": "horizontal",
+      "label": "Tab Orientation",
+      "description": "Tab layout orientation",
+      "control": "ToggleGroupControl",
+      "options": [
+        {
+          "label": "Horizontal",
+          "value": "horizontal"
+        },
+        {
+          "label": "Vertical Left",
+          "value": "vertical-left"
+        },
+        {
+          "label": "Vertical Right",
+          "value": "vertical-right"
+        }
+      ],
+      "themeable": false,
+      "outputsCSS": false,
+      "dataAttr": "orientation",
+      "alwaysSaved": true,
+      "simple": true
+    },
+    "activationMode": {
+      "type": "string",
+      "default": "click",
+      "label": "Activation Mode",
+      "description": "How tabs are activated (click or hover)",
+      "control": "ToggleGroupControl",
+      "options": [
+        {
+          "label": "Click",
+          "value": "click"
+        },
+        {
+          "label": "Hover",
+          "value": "hover"
+        }
+      ],
+      "themeable": false,
+      "reason": "generalal",
+      "dataAttr": "activation-mode",
+      "alwaysSaved": true
+    },
+    "title": {
+      "type": "string",
+      "default": "Tabs",
+      "label": "Title",
+      "description": "Block title (for accessibility)",
+      "themeable": false,
+      "outputsCSS": false
+    },
+    "tabs": {
+      "type": "array",
+      "default": [
+        {
+          "id": "",
+          "title": "Tab 1",
+          "content": "",
+          "isDisabled": false
+        },
+        {
+          "id": "",
+          "title": "Tab 2",
+          "content": "",
+          "isDisabled": false
+        }
+      ],
+      "label": "Tabs",
+      "description": "Array of tab items with title, content, and state",
+      "themeable": false,
+      "outputsCSS": false
+    },
+    "tabsData": {
+      "type": "array",
+      "default": [],
+      "label": "Tabs Data",
+      "description": "Synchronized tab button data for server-side rendering",
+      "themeable": false,
+      "outputsCSS": false
+    },
+    "currentTheme": {
+      "type": "string",
+      "default": "",
+      "label": "Theme",
+      "description": "Currently active theme name (empty = Default)",
+      "themeable": false,
+      "outputsCSS": false
+    },
+    "uniqueId": {
+      "type": "string",
+      "default": "",
+      "label": "Unique ID",
+      "description": "Auto-generated unique block identifier",
+      "themeable": false,
+      "outputsCSS": false
+    },
+    "blockId": {
+      "type": "string",
+      "default": "",
+      "label": "Block ID",
+      "description": "Block-specific identification",
+      "themeable": false,
+      "outputsCSS": false
+    },
+    "borderColor": {
+      "type": "object",
+      "default": {
+        "top": "#dddddd",
+        "right": "#dddddd",
+        "bottom": "#dddddd",
+        "left": "#dddddd"
+      },
+      "label": "Block Border Color",
+      "description": "Border color for main tabs wrapper",
+      "control": "BorderControl",
+      "cssVar": "--tabs-border-color",
+      "cssProperty": "border-color",
+      "themeable": true,
+      "controlId": "border",
+      "controlLabel": "Block Border",
+      "borderPart": "color",
+      "element": "wrapper"
+    },
+    "borderWidth": {
+      "type": "number",
+      "default": 0,
+      "label": "Block Border Width",
+      "description": "Border width for main wrapper",
+      "control": "BorderControl",
+      "cssVar": "--tabs-border-width",
+      "cssProperty": "border-width",
+      "themeable": true,
+      "controlId": "border",
+      "controlLabel": "Block Border",
+      "borderPart": "width",
+      "element": "wrapper"
+    },
+    "borderStyle": {
+      "type": "object",
+      "default": {
+        "top": "solid",
+        "right": "solid",
+        "bottom": "solid",
+        "left": "solid"
+      },
+      "label": "Block Border Style",
+      "description": "Border style for wrapper",
+      "control": "BorderControl",
+      "options": [
+        {
+          "label": "None",
+          "value": "none"
+        },
+        {
+          "label": "Solid",
+          "value": "solid"
+        },
+        {
+          "label": "Dashed",
+          "value": "dashed"
+        },
+        {
+          "label": "Dotted",
+          "value": "dotted"
+        },
+        {
+          "label": "Double",
+          "value": "double"
+        }
+      ],
+      "cssVar": "--tabs-border-style",
+      "cssProperty": "border-style",
+      "themeable": true,
+      "controlId": "border",
+      "controlLabel": "Block Border",
+      "borderPart": "style",
+      "element": "wrapper"
+    },
+    "borderRadius": {
+      "type": "object",
+      "default": {
+        "topLeft": 0,
+        "topRight": 0,
+        "bottomRight": 0,
+        "bottomLeft": 0
+      },
+      "label": "Block Border Radius",
+      "description": "Corner radius for main wrapper",
+      "control": "RadiusControl",
+      "cssVar": "--tabs-border-radius",
+      "cssProperty": "border-radius",
+      "themeable": true,
+      "unit": "px",
+      "element": "wrapper"
+    },
+    "shadow": {
+      "type": "string",
+      "default": "none",
+      "label": "Block Shadow",
+      "description": "Box shadow for main wrapper",
+      "control": "ShadowControl",
+      "cssVar": "--tabs-border-shadow",
+      "cssProperty": "box-shadow",
+      "themeable": true,
+      "element": "wrapper"
+    },
+    "shadowHover": {
+      "type": "string",
+      "default": "none",
+      "label": "Block Hover Shadow",
+      "description": "Box shadow for wrapper on hover",
+      "control": "ShadowControl",
+      "state": "hover",
+      "cssVar": "--tabs-border-shadow-hover",
+      "cssProperty": "box-shadow",
+      "themeable": true,
+      "element": "wrapper"
+    },
+    "tab-button-color-text": {
+      "type": "string",
+      "default": "#666666",
+      "label": "Text",
+      "description": "Text color",
+      "control": "ColorControl",
+      "controlId": "tabButtonColor",
+      "element": "tabButton",
+      "themeable": true,
+      "outputsCSS": true,
+      "simple": true,
+      "cssProperty": "color",
+      "cssVar": "--tabs-button-color",
+      "needsMapping": true
+    },
+    "tab-button-color-background": {
+      "type": "string",
+      "default": "#f5f5f5",
+      "label": "Background",
+      "description": "Background color",
+      "control": "ColorControl",
+      "controlId": "tabButtonColor",
+      "element": "tabButton",
+      "themeable": true,
+      "outputsCSS": true,
+      "simple": true,
+      "cssProperty": "background",
+      "cssVar": "--tabs-button-background"
+    },
+    "tab-button-color-text-hover": {
+      "type": "string",
+      "default": "#333333",
+      "label": "Text (Hover)",
+      "description": "Text color",
+      "control": "ColorControl",
+      "controlId": "tabButtonColor-hover",
+      "element": "tabButton",
+      "themeable": true,
+      "outputsCSS": true,
+      "simple": true,
+      "cssProperty": "color",
+      "cssVar": "--tabs-button-color-hover",
+      "state": "hover"
+    },
+    "tab-button-color-background-hover": {
+      "type": "string",
+      "default": "#e8e8e8",
+      "label": "Background (Hover)",
+      "description": "Background color",
+      "control": "ColorControl",
+      "controlId": "tabButtonColor-hover",
+      "element": "tabButton",
+      "themeable": true,
+      "outputsCSS": true,
+      "simple": true,
+      "cssProperty": "background",
+      "cssVar": "--tabs-button-background-hover",
+      "state": "hover"
+    },
+    "tab-button-color-text-active": {
+      "type": "string",
+      "default": "#333333",
+      "label": "Text (Active)",
+      "description": "Text color",
+      "control": "ColorControl",
+      "controlId": "tabButtonColor-active",
+      "element": "tabButton",
+      "themeable": true,
+      "outputsCSS": true,
+      "simple": true,
+      "cssProperty": "color",
+      "cssVar": "--tabs-button-color-active",
+      "state": "active"
+    },
+    "tab-button-color-background-active": {
+      "type": "string",
+      "default": "#ffffff",
+      "label": "Background (Active)",
+      "description": "Background color",
+      "control": "ColorControl",
+      "controlId": "tabButtonColor-active",
+      "element": "tabButton",
+      "themeable": true,
+      "outputsCSS": true,
+      "simple": true,
+      "cssProperty": "background",
+      "cssVar": "--tabs-button-background-active",
+      "state": "active"
+    },
+    "tabButtonFontFamily": {
+      "type": "string",
+      "default": "inherit",
+      "label": "Font Family",
+      "description": "Font of the tab titles",
+      "control": "FontFamilyControl",
+      "cssVar": "--tabs-button-font-family",
+      "cssProperty": "font-family",
+      "themeable": true,
+      "simple": true,
+      "element": "tabButtonText"
+    },
+    "tabButtonFontSize": {
+      "type": "number",
+      "default": "1rem",
+      "label": "Header Font Size",
+      "description": "Font size for tab buttons (rem)",
+      "control": "FontSizeControl",
+      "cssVar": "--tabs-button-font-size",
+      "cssProperty": "font-size",
+      "themeable": true,
+      "simple": true,
+      "element": "tabButtonText"
+    },
+    "tabButtonFontWeight": {
+      "type": "string",
+      "default": "500",
+      "label": "Header Font Weight",
+      "description": "Font weight for tab buttons",
+      "control": "FontAppearanceControl",
+      "cssVar": "--tabs-button-font-weight",
+      "cssProperty": "font-weight",
+      "themeable": true,
+      "controlId": "tabButtonAppearance",
+      "element": "tabButtonText"
+    },
+    "tabButtonFontStyle": {
+      "type": "string",
+      "default": "normal",
+      "label": "Header Font Style",
+      "description": "Font style for tab buttons",
+      "control": "FontAppearanceControl",
+      "cssVar": "--tabs-button-font-style",
+      "cssProperty": "font-style",
+      "themeable": true,
+      "controlId": "tabButtonAppearance",
+      "element": "tabButtonText"
+    },
+    "tabButtonTextTransform": {
+      "type": "string",
+      "default": "none",
+      "label": "Header Text Transform",
+      "description": "Text transformation for tab buttons",
+      "control": "TextTransformControl",
+      "cssVar": "--tabs-button-text-transform",
+      "cssProperty": "text-transform",
+      "themeable": true,
+      "element": "tabButtonText"
+    },
+    "tabButtonTextDecoration": {
+      "type": "string",
+      "default": "none",
+      "label": "Header Text Decoration",
+      "description": "Text decoration for tab buttons",
+      "control": "TextDecorationControl",
+      "cssVar": "--tabs-button-text-decoration",
+      "cssProperty": "text-decoration",
+      "themeable": true,
+      "element": "tabButtonText"
+    },
+    "tabButtonTextAlign": {
+      "type": "string",
+      "default": "center",
+      "label": "Header Text Alignment",
+      "description": "Text alignment for tab buttons",
+      "control": "ToggleGroupControl",
+      "options": [
+        "left",
+        "center",
+        "right"
+      ],
+      "cssVar": "--tabs-button-text-align",
+      "cssProperty": "text-align",
+      "themeable": true,
+      "element": "tabButton"
+    },
+    "tabButtonPadding": {
+      "type": "number",
+      "default": "0.75rem",
+      "label": "Header Padding",
+      "description": "Padding for tab buttons in rem (vertical/horizontal will be computed)",
+      "control": "SizeControl",
+      "cssVar": "--tabs-button-padding",
+      "cssProperty": "padding",
+      "themeable": true,
+      "transformValue": "paddingRectangle",
+      "element": "tabButton"
+    },
+    "tabButtonActiveFontWeight": {
+      "type": "string",
+      "default": "bold",
+      "label": "Header Active Font Weight",
+      "description": "Font weight for active/selected tab button",
+      "control": "FontAppearanceControl",
+      "state": "active",
+      "cssVar": "--tabs-button-active-font-weight",
+      "cssProperty": "font-weight",
+      "themeable": true,
+      "needsMapping": true,
+      "controlId": "tabButtonActiveAppearance",
+      "follows": {
+        "option": "tabButtonFontWeight",
+        "css": "var(--tabs-button-font-weight)"
+      },
+      "element": "tabButton"
+    },
+    "tabButtonBorderColor": {
+      "type": "object",
+      "default": {
+        "top": "#dddddd",
+        "right": "#dddddd",
+        "bottom": "#dddddd",
+        "left": "#dddddd"
+      },
+      "label": "Header Border Color",
+      "description": "Border color for inactive tab buttons",
+      "control": "BorderControl",
+      "cssVar": "--tabs-button-border-color",
+      "cssProperty": "border-color",
+      "themeable": true,
+      "controlId": "tabButtonBorder",
+      "controlLabel": "Header Border",
+      "borderPart": "color",
+      "simple": true,
+      "follows": {
+        "option": "panelBorderColor",
+        "css": "var(--tabs-panel-border-color)"
+      },
+      "element": "tabButton"
+    },
+    "tabButtonActiveBorderColor": {
+      "type": "object",
+      "default": {
+        "top": "#dddddd",
+        "right": "#dddddd",
+        "bottom": "#dddddd",
+        "left": "#dddddd"
+      },
+      "label": "Header Active Border Color",
+      "description": "Border color for the active tab",
+      "control": "ColorControl",
+      "state": "active",
+      "cssVar": "--tabs-button-active-border-color",
+      "cssProperty": "border-color",
+      "themeable": true,
+      "simple": true,
+      "follows": {
+        "option": "panelBorderColor",
+        "css": "var(--tabs-panel-border-color)"
+      },
+      "element": "tabButton"
+    },
+    "tabButtonBorderWidth": {
+      "type": "number",
+      "default": 1,
+      "label": "Header Border Width",
+      "description": "Border width for tab buttons",
+      "control": "BorderControl",
+      "cssVar": "--tabs-button-border-width",
+      "cssProperty": "border-width",
+      "themeable": true,
+      "controlId": "tabButtonBorder",
+      "controlLabel": "Header Border",
+      "borderPart": "width",
+      "follows": {
+        "option": "panelBorderWidth",
+        "css": "var(--tabs-panel-line)",
+        "min": 1
+      },
+      "element": "tabButton"
+    },
+    "tabButtonBorderStyle": {
+      "type": "object",
+      "default": {
+        "top": "solid",
+        "right": "solid",
+        "bottom": "solid",
+        "left": "solid"
+      },
+      "label": "Header Border Style",
+      "description": "Border style for tab buttons",
+      "control": "BorderControl",
+      "options": [
+        {
+          "label": "None",
+          "value": "none"
+        },
+        {
+          "label": "Solid",
+          "value": "solid"
+        },
+        {
+          "label": "Dashed",
+          "value": "dashed"
+        },
+        {
+          "label": "Dotted",
+          "value": "dotted"
+        },
+        {
+          "label": "Double",
+          "value": "double"
+        }
+      ],
+      "cssVar": "--tabs-button-border-style",
+      "cssProperty": "border-style",
+      "themeable": true,
+      "controlId": "tabButtonBorder",
+      "controlLabel": "Header Border",
+      "borderPart": "style",
+      "element": "tabButton"
+    },
+    "tabButtonBorderRadius": {
+      "type": "object",
+      "default": {
+        "topLeft": 4,
+        "topRight": 4,
+        "bottomRight": 0,
+        "bottomLeft": 0
+      },
+      "label": "Header Border Radius",
+      "description": "Corner radius for tab buttons",
+      "control": "RadiusControl",
+      "cssVar": "--tabs-button-border-radius",
+      "cssProperty": "border-radius",
+      "themeable": true,
+      "unit": "px",
+      "simple": true,
+      "element": "tabButton"
+    },
+    "tabButtonShadow": {
+      "type": "string",
+      "default": "none",
+      "label": "Header Shadow",
+      "description": "Box shadow for tab buttons",
+      "control": "ShadowControl",
+      "cssVar": "--tabs-button-border-shadow",
+      "cssProperty": "box-shadow",
+      "themeable": true,
+      "element": "tabButton"
+    },
+    "tabButtonShadowHover": {
+      "type": "string",
+      "default": "none",
+      "label": "Header Hover Shadow",
+      "description": "Box shadow for tab buttons on hover",
+      "control": "ShadowControl",
+      "state": "hover",
+      "cssVar": "--tabs-button-border-shadow-hover",
+      "cssProperty": "box-shadow",
+      "themeable": true,
+      "element": "tabButton"
+    },
+    "tabPanelLine": {
+      "type": "string",
+      "default": "none",
+      "label": "Line Between Tabs and Panel",
+      "description": "Whether the border of the panel also runs under the tabs",
+      "control": "ToggleGroupControl",
+      "options": [
+        {
+          "label": "None",
+          "value": "none"
+        },
+        {
+          "label": "Inactive tabs",
+          "value": "inactive"
+        },
+        {
+          "label": "All tabs",
+          "value": "all"
+        }
+      ],
+      "cssVar": "--tabs-panel-edge-layer",
+      "cssProperty": "z-index",
+      "cssValueMap": {
+        "none": "2",
+        "inactive": "1",
+        "all": "0"
+      },
+      "themeable": true,
+      "element": "tabButton"
+    },
+    "enableFocusBorder": {
+      "type": "boolean",
+      "default": true,
+      "label": "Enable Button / Content Border",
+      "description": "Border on the edge touching the content, giving it a merged look.",
+      "control": "ToggleControl",
+      "cssVar": "--tabs-enable-focus-border",
+      "cssProperty": "border",
+      "themeable": true,
+      "outputsCSS": false,
+      "element": "tabButton"
+    },
+    "tabButtonActiveContentBorderColor": {
+      "type": "string",
+      "default": "#ffffff",
+      "label": "Active Content Edge Border Color",
+      "description": "Color of the border. Keep it the same color as panel background for a merged look.",
+      "control": "BorderControl",
+      "state": "active",
+      "cssVar": "--tabs-button-active-content-border-color",
+      "themeable": true,
+      "dependsOn": "orientation",
+      "variants": {
+        "horizontal": {
+          "cssProperty": "border-bottom-color"
+        },
+        "vertical-left": {
+          "cssProperty": "border-right-color"
+        },
+        "vertical-right": {
+          "cssProperty": "border-left-color"
+        },
+        "_default": {
+          "cssProperty": "border-bottom-color"
+        }
+      },
+      "controlId": "tabButtonActiveContentBorder",
+      "controlLabel": "Active Content Edge Border",
+      "borderPart": "color",
+      "showWhen": {
+        "enableFocusBorder": [
+          true
+        ]
+      },
+      "element": "tabButton"
+    },
+    "tabButtonActiveContentBorderWidth": {
+      "type": "number",
+      "default": 1,
+      "label": "Active Content Edge Border Width",
+      "description": "Width of the active button edge touching content",
+      "control": "BorderControl",
+      "state": "active",
+      "cssVar": "--tabs-button-active-content-border-width",
+      "themeable": true,
+      "dependsOn": "orientation",
+      "variants": {
+        "horizontal": {
+          "cssProperty": "border-bottom-width"
+        },
+        "vertical-left": {
+          "cssProperty": "border-right-width"
+        },
+        "vertical-right": {
+          "cssProperty": "border-left-width"
+        },
+        "_default": {
+          "cssProperty": "border-bottom-width"
+        }
+      },
+      "controlId": "tabButtonActiveContentBorder",
+      "controlLabel": "Active Content Edge Border",
+      "borderPart": "width",
+      "showWhen": {
+        "enableFocusBorder": [
+          true
+        ]
+      },
+      "element": "tabButton"
+    },
+    "tabButtonActiveContentBorderStyle": {
+      "type": "string",
+      "default": "solid",
+      "label": "Active Content Edge Border Style",
+      "description": "Style of the active button edge touching content",
+      "control": "BorderControl",
+      "state": "active",
+      "options": [
+        {
+          "label": "None",
+          "value": "none"
+        },
+        {
+          "label": "Solid",
+          "value": "solid"
+        },
+        {
+          "label": "Dashed",
+          "value": "dashed"
+        },
+        {
+          "label": "Dotted",
+          "value": "dotted"
+        },
+        {
+          "label": "Double",
+          "value": "double"
+        }
+      ],
+      "cssVar": "--tabs-button-active-content-border-style",
+      "themeable": true,
+      "dependsOn": "orientation",
+      "variants": {
+        "horizontal": {
+          "cssProperty": "border-bottom-style"
+        },
+        "vertical-left": {
+          "cssProperty": "border-right-style"
+        },
+        "vertical-right": {
+          "cssProperty": "border-left-style"
+        },
+        "_default": {
+          "cssProperty": "border-bottom-style"
+        }
+      },
+      "controlId": "tabButtonActiveContentBorder",
+      "controlLabel": "Active Content Edge Border",
+      "borderPart": "style",
+      "showWhen": {
+        "enableFocusBorder": [
+          true
+        ]
+      },
+      "element": "tabButton"
+    },
+    "tabListBackgroundColor": {
+      "type": "string",
+      "default": "transparent",
+      "label": "Row Background",
+      "description": "Background color for the tab navigation bar",
+      "control": "ColorControl",
+      "cssVar": "--tabs-list-bg",
+      "cssProperty": "background",
+      "themeable": true,
+      "element": "tabsList"
+    },
+    "tabsRowBorderColor": {
+      "type": "object",
+      "default": {
+        "top": "#dddddd",
+        "right": "#dddddd",
+        "bottom": "#dddddd",
+        "left": "#dddddd"
+      },
+      "label": "Row Border Color",
+      "description": "Border color for the tab row",
+      "control": "BorderControl",
+      "cssVar": "--tabs-row-border-color",
+      "cssProperty": "border-color",
+      "themeable": true,
+      "controlId": "tabsRowBorder",
+      "controlLabel": "Row Border",
+      "borderPart": "color",
+      "element": "tabsList"
+    },
+    "tabsRowBorderWidth": {
+      "type": "number",
+      "default": 0,
+      "label": "Row Border Width",
+      "description": "Border width for the tab row",
+      "control": "BorderControl",
+      "cssVar": "--tabs-row-border-width",
+      "cssProperty": "border-width",
+      "themeable": true,
+      "controlId": "tabsRowBorder",
+      "controlLabel": "Row Border",
+      "borderPart": "width",
+      "element": "tabsList"
+    },
+    "tabsRowBorderStyle": {
+      "type": "object",
+      "default": {
+        "top": "solid",
+        "right": "solid",
+        "bottom": "solid",
+        "left": "solid"
+      },
+      "label": "Row Border Style",
+      "description": "Border style for the tab row",
+      "control": "BorderControl",
+      "options": [
+        {
+          "label": "None",
+          "value": "none"
+        },
+        {
+          "label": "Solid",
+          "value": "solid"
+        },
+        {
+          "label": "Dashed",
+          "value": "dashed"
+        },
+        {
+          "label": "Dotted",
+          "value": "dotted"
+        },
+        {
+          "label": "Double",
+          "value": "double"
+        }
+      ],
+      "cssVar": "--tabs-row-border-style",
+      "cssProperty": "border-style",
+      "themeable": true,
+      "controlId": "tabsRowBorder",
+      "controlLabel": "Row Border",
+      "borderPart": "style",
+      "element": "tabsList"
+    },
+    "tabsRowSpacing": {
+      "type": "number",
+      "default": "0.5rem",
+      "label": "Row Spacing",
+      "description": "Padding/spacing for the tab row (rem)",
+      "control": "SizeControl",
+      "cssVar": "--tabs-row-spacing",
+      "themeable": true,
+      "dependsOn": "orientation",
+      "variants": {
+        "horizontal": {
+          "cssProperty": "padding-top"
+        },
+        "vertical-left": {
+          "cssProperty": "padding-left"
+        },
+        "vertical-right": {
+          "cssProperty": "padding-right"
+        },
+        "_default": {
+          "cssProperty": "padding-top"
+        }
+      },
+      "element": "tabsList"
+    },
+    "tabsRowInset": {
+      "type": "number",
+      "default": "0.5rem",
+      "label": "Distance to Panel Edge",
+      "description": "Space between the first or last tab and the edge of the panel (horizontal orientation only). At 0 the tab sits on the edge",
+      "control": "SizeControl",
+      "cssVar": "--tabs-row-inset",
+      "cssProperty": "padding-inline",
+      "themeable": true,
+      "showWhen": {
+        "orientation": [
+          "horizontal"
+        ]
+      },
+      "element": "tabsList"
+    },
+    "tabsButtonGap": {
+      "type": "number",
+      "default": "0.5rem",
+      "label": "Button Gap",
+      "description": "Spacing between individual tab buttons (rem)",
+      "control": "SizeControl",
+      "cssVar": "--tabs-button-gap",
+      "cssProperty": "gap",
+      "themeable": true,
+      "simple": true,
+      "element": "tabsList"
+    },
+    "stretchButtonsToRow": {
+      "type": "boolean",
+      "default": false,
+      "label": "Stretch Buttons to Row Width",
+      "description": "Make tab buttons fill the full width of the row (horizontal orientation only)",
+      "control": "ToggleControl",
+      "themeable": true,
+      "outputsCSS": false,
+      "disabledWhen": {
+        "orientation": [
+          "vertical-left",
+          "vertical-right"
+        ]
+      },
+      "dataAttr": "stretch-buttons",
+      "alwaysSaved": true
+    },
+    "tabListAlignment": {
+      "type": "string",
+      "default": "flex-start",
+      "label": "Header Row Alignment",
+      "description": "Alignment of tabs along the main axis",
+      "control": "ToggleGroupControl",
+      "options": [
+        {
+          "label": "Start",
+          "value": "flex-start"
+        },
+        {
+          "label": "Center",
+          "value": "center"
+        },
+        {
+          "label": "End",
+          "value": "flex-end"
+        }
+      ],
+      "cssVar": "--tabs-list-align",
+      "cssProperty": "justify-content",
+      "themeable": true,
+      "disabledWhen": {
+        "stretchButtonsToRow": [
+          true
+        ]
+      },
+      "element": "tabsList"
+    },
+    "enableTabsListContentBorder": {
+      "type": "boolean",
+      "default": false,
+      "label": "Enable Row Divider Border",
+      "description": "Enable or disable border between tab row and content",
+      "control": "ToggleControl",
+      "cssVar": "--tabs-enable-list-divider-border",
+      "cssProperty": "border",
+      "themeable": true,
+      "outputsCSS": false,
+      "element": "tabsList"
+    },
+    "tabsListContentBorderColor": {
+      "type": "string",
+      "default": "transparent",
+      "label": "Row Divider Border Color",
+      "description": "Color of the tab row edge that touches the content",
+      "control": "BorderControl",
+      "cssVar": "--tabs-list-divider-border-color",
+      "themeable": true,
+      "dependsOn": "orientation",
+      "variants": {
+        "horizontal": {
+          "cssProperty": "border-bottom-color"
+        },
+        "vertical-left": {
+          "cssProperty": "border-right-color"
+        },
+        "vertical-right": {
+          "cssProperty": "border-left-color"
+        },
+        "_default": {
+          "cssProperty": "border-bottom-color"
+        }
+      },
+      "controlId": "tabsListContentBorder",
+      "controlLabel": "Row Divider Border",
+      "borderPart": "color",
+      "showWhen": {
+        "enableTabsListContentBorder": [
+          true
+        ]
+      },
+      "element": "tabsList"
+    },
+    "tabsListContentBorderWidth": {
+      "type": "number",
+      "default": 1,
+      "label": "Row Divider Border Width",
+      "description": "Width of the tab row edge that touches the content",
+      "control": "BorderControl",
+      "cssVar": "--tabs-list-divider-border-width",
+      "themeable": true,
+      "dependsOn": "orientation",
+      "variants": {
+        "horizontal": {
+          "cssProperty": "border-bottom-width"
+        },
+        "vertical-left": {
+          "cssProperty": "border-right-width"
+        },
+        "vertical-right": {
+          "cssProperty": "border-left-width"
+        },
+        "_default": {
+          "cssProperty": "border-bottom-width"
+        }
+      },
+      "controlId": "tabsListContentBorder",
+      "controlLabel": "Row Divider Border",
+      "borderPart": "width",
+      "showWhen": {
+        "enableTabsListContentBorder": [
+          true
+        ]
+      },
+      "element": "tabsList"
+    },
+    "tabsListContentBorderStyle": {
+      "type": "string",
+      "default": "solid",
+      "label": "Row Divider Border Style",
+      "description": "Style of the tab row edge that touches the content",
+      "control": "BorderControl",
+      "options": [
+        {
+          "label": "None",
+          "value": "none"
+        },
+        {
+          "label": "Solid",
+          "value": "solid"
+        },
+        {
+          "label": "Dashed",
+          "value": "dashed"
+        },
+        {
+          "label": "Dotted",
+          "value": "dotted"
+        },
+        {
+          "label": "Double",
+          "value": "double"
+        }
+      ],
+      "cssVar": "--tabs-list-divider-border-style",
+      "themeable": true,
+      "dependsOn": "orientation",
+      "variants": {
+        "horizontal": {
+          "cssProperty": "border-bottom-style"
+        },
+        "vertical-left": {
+          "cssProperty": "border-right-style"
+        },
+        "vertical-right": {
+          "cssProperty": "border-left-style"
+        },
+        "_default": {
+          "cssProperty": "border-bottom-style"
+        }
+      },
+      "controlId": "tabsListContentBorder",
+      "controlLabel": "Row Divider Border",
+      "borderPart": "style",
+      "showWhen": {
+        "enableTabsListContentBorder": [
+          true
+        ]
+      },
+      "element": "tabsList"
+    },
+    "panelBackgroundColor": {
+      "type": "string",
+      "default": "#ffffff",
+      "label": "Panel Background",
+      "description": "Background color for tab panels",
+      "control": "ColorControl",
+      "cssVar": "--tabs-panel-bg",
+      "cssProperty": "background-color",
+      "themeable": true,
+      "simple": true,
+      "element": "tabPanel"
+    },
+    "panelTextColor": {
+      "type": "string",
+      "default": "inherit",
+      "label": "Panel Text",
+      "description": "Text color for tab panels",
+      "control": "ColorControl",
+      "cssVar": "--tabs-panel-color",
+      "cssProperty": "color",
+      "themeable": true,
+      "simple": true,
+      "element": "tabPanel"
+    },
+    "panelBorderColor": {
+      "type": "object",
+      "default": {
+        "top": "#dddddd",
+        "right": "#dddddd",
+        "bottom": "#dddddd",
+        "left": "#dddddd"
+      },
+      "label": "Panel Border Color",
+      "description": "Border color for tab content panel",
+      "control": "BorderControl",
+      "cssVar": "--tabs-panel-border-color",
+      "cssProperty": "border-color",
+      "themeable": true,
+      "controlId": "panelBorder",
+      "controlLabel": "Panel Border",
+      "borderPart": "color",
+      "simple": true,
+      "element": "tabPanel"
+    },
+    "panelBorderWidth": {
+      "type": "number",
+      "default": 1,
+      "label": "Panel Border Width",
+      "description": "Border width for tab content panel (0-10px)",
+      "control": "BorderControl",
+      "cssVar": "--tabs-panel-border-width",
+      "cssProperty": "border-width",
+      "themeable": true,
+      "controlId": "panelBorder",
+      "controlLabel": "Panel Border",
+      "borderPart": "width",
+      "element": "tabPanel"
+    },
+    "panelBorderStyle": {
+      "type": "object",
+      "default": {
+        "top": "solid",
+        "right": "solid",
+        "bottom": "solid",
+        "left": "solid"
+      },
+      "label": "Panel Border Style",
+      "description": "Border style for tab content panel",
+      "control": "BorderControl",
+      "options": [
+        {
+          "label": "None",
+          "value": "none"
+        },
+        {
+          "label": "Solid",
+          "value": "solid"
+        },
+        {
+          "label": "Dashed",
+          "value": "dashed"
+        },
+        {
+          "label": "Dotted",
+          "value": "dotted"
+        },
+        {
+          "label": "Double",
+          "value": "double"
+        }
+      ],
+      "cssVar": "--tabs-panel-border-style",
+      "cssProperty": "border-style",
+      "themeable": true,
+      "controlId": "panelBorder",
+      "controlLabel": "Panel Border",
+      "borderPart": "style",
+      "element": "tabPanel"
+    },
+    "panelBorderRadius": {
+      "type": "object",
+      "default": {
+        "topLeft": 4,
+        "topRight": 4,
+        "bottomRight": 4,
+        "bottomLeft": 4
+      },
+      "label": "Panel Border Radius",
+      "description": "Corner radius for tab content panel",
+      "control": "RadiusControl",
+      "cssVar": "--tabs-panel-border-radius",
+      "cssProperty": "border-radius",
+      "themeable": true,
+      "unit": "px",
+      "simple": true,
+      "element": "tabPanel"
+    },
+    "tab-icon-show": {
+      "simple": true,
+      "iconKey": "showIcon",
+      "type": "boolean",
+      "default": true,
+      "control": "ToggleControl",
+      "cssProperty": "display",
+      "cssVar": "--tabs-icon-display",
+      "element": "tabIcon",
+      "themeable": true,
+      "responsive": false,
+      "outputsCSS": true,
+      "panelId": "tabIcon",
+      "label": "Show Icon",
+      "description": "Display icon in the block",
+      "cssValueMap": {
+        "true": "inline-grid",
+        "false": "none"
+      }
+    },
+    "tab-icon-use-different-icons": {
+      "showWhen": {
+        "tab-icon-show": [
+          true
+        ]
+      },
+      "iconKey": "useDifferentIcons",
+      "type": "boolean",
+      "default": false,
+      "control": "ToggleControl",
+      "themeable": true,
+      "responsive": false,
+      "outputsCSS": false,
+      "label": "Different Icons for Open/Close",
+      "description": "Use different icons for open and closed states"
+    },
+    "tab-icon-position": {
+      "iconKey": "iconPosition",
+      "type": "string",
+      "default": "right",
+      "control": "ToggleGroupControl",
+      "options": [
+        {
+          "value": "left",
+          "label": "Left"
+        },
+        {
+          "value": "right",
+          "label": "Right"
+        }
+      ],
+      "showWhen": {
+        "tab-icon-show": [
+          true
+        ]
+      },
+      "simple": true,
+      "themeable": true,
+      "responsive": false,
+      "outputsCSS": false,
+      "label": "Icon Position",
+      "description": "Position of the icon relative to title"
+    },
+    "tab-icon-animation-rotation": {
+      "showWhen": {
+        "tab-icon-show": [
+          true
+        ]
+      },
+      "iconKey": "iconRotation",
+      "type": "string",
+      "default": "180deg",
+      "control": "SizeControl",
+      "cssVar": "--tabs-icon-animation-rotation",
+      "element": "tabIcon",
+      "themeable": true,
+      "responsive": false,
+      "outputsCSS": true,
+      "label": "Animation Rotation",
+      "description": "Rotation delta added when the accordion opens",
+      "min": -180,
+      "max": 180,
+      "step": 1,
+      "unit": "deg"
+    },
+    "tab-icon-source": {
+      "iconKey": "iconInactiveSource",
+      "type": "object",
+      "default": {
+        "kind": "char",
+        "value": "▾"
+      },
+      "control": "IconPicker",
+      "themeable": true,
+      "responsive": false,
+      "outputsCSS": false,
+      "label": "Icon",
+      "description": "Icon when closed",
+      "showWhen": {
+        "tab-icon-show": [
+          true
+        ]
+      },
+      "simple": true
+    },
+    "tab-icon-color": {
+      "iconKey": "iconInactiveColor",
+      "type": "string",
+      "default": "#333333",
+      "control": "ColorControl",
+      "cssProperty": "color",
+      "cssVar": "--tabs-icon-color",
+      "element": "tabIcon",
+      "themeable": true,
+      "responsive": false,
+      "outputsCSS": true,
+      "label": "Color",
+      "description": "Icon color (for character/library icons)",
+      "showWhen": {
+        "tab-icon-show": [
+          true
+        ],
+        "tab-icon-source.kind": [
+          "char",
+          "library"
+        ]
+      },
+      "simple": true
+    },
+    "tab-icon-initial-rotation": {
+      "iconKey": "iconInactiveRotation",
+      "type": "string",
+      "default": "0deg",
+      "control": "AngleControl",
+      "cssVar": "--tabs-icon-initial-rotation",
+      "element": "tabIcon",
+      "themeable": true,
+      "responsive": false,
+      "outputsCSS": true,
+      "label": "Initial Rotation",
+      "description": "Rotation applied before animation for the inactive icon",
+      "min": -180,
+      "max": 180,
+      "step": 1,
+      "unit": "deg",
+      "showWhen": {
+        "tab-icon-show": [
+          true
+        ]
+      }
+    },
+    "tab-icon-transform": {
+      "type": "string",
+      "cssProperty": "transform",
+      "cssValueByDevice": {
+        "desktop": "translate(var(--tabs-icon-offset-x), var(--tabs-icon-offset-y)) rotate(var(--tabs-icon-initial-rotation))",
+        "tablet": "translate(var(--tabs-icon-offset-x-tablet, var(--tabs-icon-offset-x)), var(--tabs-icon-offset-y-tablet, var(--tabs-icon-offset-y))) rotate(var(--tabs-icon-initial-rotation))",
+        "mobile": "translate(var(--tabs-icon-offset-x-mobile, var(--tabs-icon-offset-x-tablet, var(--tabs-icon-offset-x))), var(--tabs-icon-offset-y-mobile, var(--tabs-icon-offset-y-tablet, var(--tabs-icon-offset-y)))) rotate(var(--tabs-icon-initial-rotation))"
+      },
+      "element": "tabIcon",
+      "themeable": true,
+      "responsive": true,
+      "outputsCSS": true
+    },
+    "tab-icon-size": {
+      "iconKey": "iconInactiveSize",
+      "type": "string",
+      "default": "16px",
+      "control": "SizeControl",
+      "cssProperty": "font-size",
+      "cssVar": "--tabs-icon-size",
+      "element": "tabIcon",
+      "themeable": true,
+      "responsive": true,
+      "outputsCSS": true,
+      "label": "Size",
+      "description": "Icon size (for character/library icons)",
+      "min": 8,
+      "max": 64,
+      "step": 1,
+      "unit": "px",
+      "showWhen": {
+        "tab-icon-show": [
+          true
+        ],
+        "tab-icon-source.kind": [
+          "char",
+          "library"
+        ]
+      },
+      "cssVarVariants": [
+        "--tabs-icon-size",
+        "--tabs-icon-size-tablet",
+        "--tabs-icon-size-mobile"
+      ]
+    },
+    "tab-icon-max-size": {
+      "iconKey": "iconInactiveMaxSize",
+      "type": "string",
+      "default": "24px",
+      "control": "SizeControl",
+      "cssProperty": "max-width",
+      "cssVar": "--tabs-icon-max-size",
+      "element": "tabIcon",
+      "themeable": true,
+      "responsive": true,
+      "outputsCSS": true,
+      "label": "Image Size",
+      "description": "Maximum icon size (for image icons)",
+      "min": 8,
+      "max": 128,
+      "step": 1,
+      "unit": "px",
+      "showWhen": {
+        "tab-icon-show": [
+          true
+        ],
+        "tab-icon-source.kind": [
+          "image"
+        ]
+      },
+      "cssVarVariants": [
+        "--tabs-icon-max-size",
+        "--tabs-icon-max-size-tablet",
+        "--tabs-icon-max-size-mobile"
+      ]
+    },
+    "tab-icon-offset-x": {
+      "iconKey": "iconInactiveOffsetX",
+      "type": "string",
+      "default": "0px",
+      "control": "SizeControl",
+      "cssVar": "--tabs-icon-offset-x",
+      "element": "tabIcon",
+      "themeable": true,
+      "responsive": true,
+      "outputsCSS": true,
+      "label": "Offset X",
+      "description": "Horizontal translate offset of icon",
+      "min": -100,
+      "max": 100,
+      "step": 1,
+      "unit": "px",
+      "showWhen": {
+        "tab-icon-show": [
+          true
+        ]
+      },
+      "cssVarVariants": [
+        "--tabs-icon-offset-x",
+        "--tabs-icon-offset-x-tablet",
+        "--tabs-icon-offset-x-mobile"
+      ]
+    },
+    "tab-icon-offset-y": {
+      "iconKey": "iconInactiveOffsetY",
+      "type": "string",
+      "default": "0px",
+      "control": "SizeControl",
+      "cssVar": "--tabs-icon-offset-y",
+      "element": "tabIcon",
+      "themeable": true,
+      "responsive": true,
+      "outputsCSS": true,
+      "label": "Offset Y",
+      "description": "Vertical translate offset of icon",
+      "min": -100,
+      "max": 100,
+      "step": 1,
+      "unit": "px",
+      "showWhen": {
+        "tab-icon-show": [
+          true
+        ]
+      },
+      "cssVarVariants": [
+        "--tabs-icon-offset-y",
+        "--tabs-icon-offset-y-tablet",
+        "--tabs-icon-offset-y-mobile"
+      ]
+    },
+    "tab-icon-source-is-open": {
+      "iconKey": "iconActiveSource",
+      "type": "object",
+      "default": {
+        "kind": "char",
+        "value": "▾"
+      },
+      "control": "IconPicker",
+      "themeable": true,
+      "responsive": false,
+      "outputsCSS": false,
+      "label": "Icon (Open)",
+      "description": "Icon when open",
+      "showWhen": {
+        "tab-icon-show": [
+          true
+        ],
+        "tab-icon-use-different-icons": [
+          true
+        ]
+      },
+      "state": "is-open"
+    },
+    "tab-icon-color-is-open": {
+      "iconKey": "iconActiveColor",
+      "type": "string",
+      "default": "#333333",
+      "control": "ColorControl",
+      "cssProperty": "color",
+      "cssVar": "--tabs-icon-color-is-open",
+      "element": "tabIcon",
+      "themeable": true,
+      "responsive": false,
+      "outputsCSS": true,
+      "label": "Color (Open)",
+      "description": "Icon color (for character/library icons)",
+      "showWhen": {
+        "tab-icon-show": [
+          true
+        ],
+        "tab-icon-use-different-icons": [
+          true
+        ],
+        "tab-icon-source-is-open.kind": [
+          "char",
+          "library"
+        ]
+      },
+      "state": "is-open"
+    },
+    "tab-icon-initial-rotation-is-open": {
+      "iconKey": "iconActiveRotation",
+      "type": "string",
+      "default": "0deg",
+      "control": "AngleControl",
+      "cssVar": "--tabs-icon-initial-rotation-is-open",
+      "element": "tabIcon",
+      "themeable": true,
+      "responsive": false,
+      "outputsCSS": true,
+      "label": "Initial Rotation (Open)",
+      "description": "Rotation applied before animation for the is-open icon",
+      "min": -180,
+      "max": 180,
+      "step": 1,
+      "unit": "deg",
+      "showWhen": {
+        "tab-icon-show": [
+          true
+        ],
+        "tab-icon-use-different-icons": [
+          true
+        ]
+      },
+      "state": "is-open"
+    },
+    "tab-icon-transform-is-open": {
+      "type": "string",
+      "cssProperty": "transform",
+      "cssValueByDevice": {
+        "desktop": "translate(var(--tabs-icon-offset-x-is-open, var(--tabs-icon-offset-x)), var(--tabs-icon-offset-y-is-open, var(--tabs-icon-offset-y))) rotate(calc(var(--tabs-icon-initial-rotation-is-open, var(--tabs-icon-initial-rotation)) + var(--tabs-icon-animation-rotation)))",
+        "tablet": "translate(var(--tabs-icon-offset-x-is-open-tablet, var(--tabs-icon-offset-x-is-open, var(--tabs-icon-offset-x-tablet, var(--tabs-icon-offset-x)))), var(--tabs-icon-offset-y-is-open-tablet, var(--tabs-icon-offset-y-is-open, var(--tabs-icon-offset-y-tablet, var(--tabs-icon-offset-y))))) rotate(calc(var(--tabs-icon-initial-rotation-is-open, var(--tabs-icon-initial-rotation)) + var(--tabs-icon-animation-rotation)))",
+        "mobile": "translate(var(--tabs-icon-offset-x-is-open-mobile, var(--tabs-icon-offset-x-is-open-tablet, var(--tabs-icon-offset-x-is-open, var(--tabs-icon-offset-x-mobile, var(--tabs-icon-offset-x-tablet, var(--tabs-icon-offset-x)))))), var(--tabs-icon-offset-y-is-open-mobile, var(--tabs-icon-offset-y-is-open-tablet, var(--tabs-icon-offset-y-is-open, var(--tabs-icon-offset-y-mobile, var(--tabs-icon-offset-y-tablet, var(--tabs-icon-offset-y))))))) rotate(calc(var(--tabs-icon-initial-rotation-is-open, var(--tabs-icon-initial-rotation)) + var(--tabs-icon-animation-rotation)))"
+      },
+      "element": "tabIcon",
+      "themeable": true,
+      "responsive": true,
+      "outputsCSS": true,
+      "state": "is-open"
+    },
+    "tab-icon-size-is-open": {
+      "iconKey": "iconActiveSize",
+      "type": "string",
+      "default": "16px",
+      "control": "SizeControl",
+      "cssProperty": "font-size",
+      "cssVar": "--tabs-icon-size-is-open",
+      "element": "tabIcon",
+      "themeable": true,
+      "responsive": true,
+      "outputsCSS": true,
+      "label": "Size (Open)",
+      "description": "Icon size (for character/library icons)",
+      "min": 8,
+      "max": 64,
+      "step": 1,
+      "unit": "px",
+      "showWhen": {
+        "tab-icon-show": [
+          true
+        ],
+        "tab-icon-use-different-icons": [
+          true
+        ],
+        "tab-icon-source-is-open.kind": [
+          "char",
+          "library"
+        ]
+      },
+      "state": "is-open",
+      "cssVarVariants": [
+        "--tabs-icon-size-is-open",
+        "--tabs-icon-size-is-open-tablet",
+        "--tabs-icon-size-is-open-mobile"
+      ]
+    },
+    "tab-icon-max-size-is-open": {
+      "iconKey": "iconActiveMaxSize",
+      "type": "string",
+      "default": "24px",
+      "control": "SizeControl",
+      "cssProperty": "max-width",
+      "cssVar": "--tabs-icon-max-size-is-open",
+      "element": "tabIcon",
+      "themeable": true,
+      "responsive": true,
+      "outputsCSS": true,
+      "label": "Image Size (Open)",
+      "description": "Maximum icon size (for image icons)",
+      "min": 8,
+      "max": 128,
+      "step": 1,
+      "unit": "px",
+      "showWhen": {
+        "tab-icon-show": [
+          true
+        ],
+        "tab-icon-use-different-icons": [
+          true
+        ],
+        "tab-icon-source-is-open.kind": [
+          "image"
+        ]
+      },
+      "state": "is-open",
+      "cssVarVariants": [
+        "--tabs-icon-max-size-is-open",
+        "--tabs-icon-max-size-is-open-tablet",
+        "--tabs-icon-max-size-is-open-mobile"
+      ]
+    },
+    "tab-icon-offset-x-is-open": {
+      "iconKey": "iconActiveOffsetX",
+      "type": "string",
+      "default": "0px",
+      "control": "SizeControl",
+      "cssVar": "--tabs-icon-offset-x-is-open",
+      "element": "tabIcon",
+      "themeable": true,
+      "responsive": true,
+      "outputsCSS": true,
+      "label": "Offset X (Open)",
+      "description": "Horizontal translate offset of icon",
+      "min": -100,
+      "max": 100,
+      "step": 1,
+      "unit": "px",
+      "showWhen": {
+        "tab-icon-show": [
+          true
+        ],
+        "tab-icon-use-different-icons": [
+          true
+        ]
+      },
+      "state": "is-open",
+      "cssVarVariants": [
+        "--tabs-icon-offset-x-is-open",
+        "--tabs-icon-offset-x-is-open-tablet",
+        "--tabs-icon-offset-x-is-open-mobile"
+      ]
+    },
+    "tab-icon-offset-y-is-open": {
+      "iconKey": "iconActiveOffsetY",
+      "type": "string",
+      "default": "0px",
+      "control": "SizeControl",
+      "cssVar": "--tabs-icon-offset-y-is-open",
+      "element": "tabIcon",
+      "themeable": true,
+      "responsive": true,
+      "outputsCSS": true,
+      "label": "Offset Y (Open)",
+      "description": "Vertical translate offset of icon",
+      "min": -100,
+      "max": 100,
+      "step": 1,
+      "unit": "px",
+      "showWhen": {
+        "tab-icon-show": [
+          true
+        ],
+        "tab-icon-use-different-icons": [
+          true
+        ]
+      },
+      "state": "is-open",
+      "cssVarVariants": [
+        "--tabs-icon-offset-y-is-open",
+        "--tabs-icon-offset-y-is-open-tablet",
+        "--tabs-icon-offset-y-is-open-mobile"
+      ]
+    },
+    "animationType": {
+      "themeable": true,
+      "type": "string",
+      "default": "slideFade",
+      "label": "Animation",
+      "description": "How the text of a tab appears",
+      "order": 1,
+      "control": "ToggleGroupControl",
+      "options": [
+        {
+          "value": "none",
+          "label": "No animation"
+        },
+        {
+          "value": "fade",
+          "label": "Fade"
+        },
+        {
+          "value": "slide",
+          "label": "Slide"
+        },
+        {
+          "value": "slideFade",
+          "label": "Slide + Fade"
+        }
+      ],
+      "outputsCSS": false,
+      "dataAttr": "animation-type"
+    },
+    "animationDuration": {
+      "themeable": true,
+      "type": "string",
+      "default": "200ms",
+      "label": "Duration",
+      "description": "Animation duration in milliseconds",
+      "order": 2,
+      "control": "SizeControl",
+      "min": 0,
+      "max": 2000,
+      "step": 50,
+      "element": "wrapper",
+      "cssVar": "--tabs-animation-duration",
+      "cssProperty": "transition-duration",
+      "showWhen": {
+        "animationType": [
+          "fade",
+          "slide",
+          "slideFade"
+        ]
+      }
+    },
+    "animationCurve": {
+      "themeable": true,
+      "type": "string",
+      "default": "fast-start",
+      "label": "Speed curve",
+      "description": "How the speed changes during the animation",
+      "order": 3,
+      "control": "SelectControl",
+      "options": [
+        {
+          "value": "smooth",
+          "label": "Smooth"
+        },
+        {
+          "value": "fast-start",
+          "label": "Fast start"
+        },
+        {
+          "value": "linear",
+          "label": "Constant speed"
+        },
+        {
+          "value": "bounce",
+          "label": "Bounce"
+        }
+      ],
+      "outputsCSS": false,
+      "dataAttr": "animation-curve",
+      "showWhen": {
+        "animationType": [
+          "fade",
+          "slide",
+          "slideFade"
+        ]
+      }
+    },
+    "ownIconPosition": {
+      "type": "string",
+      "default": "beside",
+      "label": "Tab Icon Position",
+      "description": "Where the icon of each tab goes",
+      "control": "ToggleGroupControl",
+      "options": [
+        {
+          "label": "Beside the title",
+          "value": "beside"
+        },
+        {
+          "label": "Above the title",
+          "value": "above"
+        }
+      ],
+      "themeable": true,
+      "outputsCSS": false,
+      "dataAttr": "own-icon-position",
+      "simple": true,
+      "simpleWhen": "icon"
+    },
+    "ownIconSize": {
+      "type": "string",
+      "default": "1.25em",
+      "label": "Tab Icon Size",
+      "description": "Size of the icon of each tab",
+      "control": "SizeControl",
+      "cssVar": "--tabs-own-icon-size",
+      "cssProperty": "font-size",
+      "themeable": true,
+      "element": "ownIcon"
+    },
+    "ownIconColor": {
+      "inherits": "tab-button-color-text",
+      "type": "string",
+      "default": "inherit",
+      "label": "Tab Icon Color",
+      "description": "Color of the icon of each tab",
+      "control": "ColorControl",
+      "cssVar": "--tabs-own-icon-color",
+      "cssProperty": "color",
+      "themeable": true,
+      "simple": true,
+      "simpleWhen": "icon",
+      "element": "ownIcon"
+    },
+    "badgeTextColor": {
+      "type": "string",
+      "default": "#ffffff",
+      "label": "Badge Text",
+      "description": "Text color of the badges",
+      "control": "ColorControl",
+      "controlId": "badge",
+      "cssVar": "--tabs-badge-color",
+      "cssProperty": "color",
+      "themeable": true,
+      "simple": true,
+      "simpleWhen": "badge",
+      "element": "badge"
+    },
+    "badgeBackgroundColor": {
+      "type": "string",
+      "default": "#b3261e",
+      "label": "Badge Background",
+      "description": "Background color of the badges",
+      "control": "ColorControl",
+      "controlId": "badge",
+      "cssVar": "--tabs-badge-background",
+      "cssProperty": "background-color",
+      "themeable": true,
+      "simple": true,
+      "simpleWhen": "badge",
+      "element": "badge"
+    },
+    "badgeFontSize": {
+      "type": "string",
+      "default": "0.75em",
+      "label": "Badge Text Size",
+      "description": "Text size of the badges",
+      "control": "SizeControl",
+      "cssVar": "--tabs-badge-font-size",
+      "cssProperty": "font-size",
+      "themeable": true,
+      "element": "badge"
+    },
+    "badgeRadius": {
+      "type": "string",
+      "default": "10px",
+      "label": "Badge Corner Radius",
+      "description": "Roundness of the badges",
+      "control": "SizeControl",
+      "cssVar": "--tabs-badge-radius",
+      "cssProperty": "border-radius",
+      "themeable": true,
+      "element": "badge"
+    },
+    "mobileLayout": {
+      "type": "string",
+      "default": "scroll",
+      "label": "On Phones",
+      "description": "A row of tabs to scroll sideways, or one title under another, each opening its text below",
+      "control": "ToggleGroupControl",
+      "options": [
+        {
+          "label": "Scrolling row",
+          "value": "scroll"
+        },
+        {
+          "label": "Accordion",
+          "value": "accordion"
+        }
+      ],
+      "themeable": false,
+      "outputsCSS": false,
+      "dataAttr": "mobile-layout",
+      "simple": true
+    },
+    "tabStyle": {
+      "type": "string",
+      "default": "tabs",
+      "label": "Title Style",
+      "description": "The discreet ones show plain titles with a faint background, on the open tab and under the mouse",
+      "control": "SelectControl",
+      "options": [
+        {
+          "label": "Tabs",
+          "value": "tabs"
+        },
+        {
+          "label": "Discreet: sliding",
+          "value": "sliding"
+        },
+        {
+          "label": "Discreet: glass",
+          "value": "glass"
+        },
+        {
+          "label": "Discreet: mist",
+          "value": "mist"
+        }
+      ],
+      "themeable": true,
+      "outputsCSS": false,
+      "dataAttr": "tab-style",
+      "simple": true,
+      "bringsAlong": {
+        "when": [
+          "sliding",
+          "glass",
+          "mist"
+        ],
+        "values": {
+          "tab-button-color-text": "color-mix(in srgb, currentColor 74%, transparent)",
+          "tab-button-color-text-hover": "currentColor",
+          "tab-button-color-text-active": "currentColor",
+          "tabListBackgroundColor": "transparent"
+        }
+      }
+    },
+    "tabStyleStrength": {
+      "type": "number",
+      "default": 100,
+      "label": "Background Strength",
+      "control": "RangeControl",
+      "min": 20,
+      "max": 300,
+      "step": 10,
+      "cssVar": "--tabs-style-strength",
+      "themeable": true,
+      "simple": true,
+      "showWhen": {
+        "tabStyle": [
+          "sliding",
+          "glass",
+          "mist"
+        ]
+      },
+      "unit": "",
+      "element": "wrapper"
+    },
+    "tabStyleDark": {
+      "type": "boolean",
+      "default": false,
+      "label": "Darken Behind the Titles",
+      "description": "For titles over a photo",
+      "control": "ToggleControl",
+      "themeable": true,
+      "outputsCSS": false,
+      "dataAttr": "tab-style-dark",
+      "simple": true,
+      "showWhen": {
+        "tabStyle": [
+          "sliding",
+          "glass",
+          "mist"
+        ]
+      }
+    },
+    "tabStyleColor": {
+      "inherits": "tab-button-color-text",
+      "type": "string",
+      "default": "currentColor",
+      "label": "Discreet Background",
+      "control": "ColorControl",
+      "cssVar": "--tabs-style-color",
+      "themeable": true,
+      "simple": true,
+      "showWhen": {
+        "tabStyle": [
+          "sliding",
+          "glass",
+          "mist"
+        ]
+      },
+      "element": "wrapper"
+    },
+    "tabsBackground": {
+      "type": "string",
+      "default": "transparent",
+      "label": "Block Background",
+      "control": "ColorControl",
+      "cssVar": "--tabs-box-background",
+      "cssProperty": "background",
+      "themeable": true,
+      "simple": true,
+      "element": "wrapper"
+    },
+    "backdrop": {
+      "themeable": true,
+      "type": "string",
+      "default": "none",
+      "label": "Background",
+      "control": "SelectControl",
+      "options": [
+        {
+          "value": "none",
+          "label": "Colors only"
+        },
+        {
+          "value": "photo",
+          "label": "Photo"
+        },
+        {
+          "value": "patches",
+          "label": "Patches of color"
+        }
+      ],
+      "outputsCSS": false,
+      "dataAttr": "backdrop",
+      "simple": true,
+      "bringsAlong": {
+        "when": [
+          "photo",
+          "patches"
+        ],
+        "values": {
+          "tab-button-color-text": "#ffffff",
+          "tab-button-color-background": "#4a3c32",
+          "tab-button-color-text-hover": "#ffffff",
+          "tab-button-color-background-hover": "#6b594b",
+          "tab-button-color-text-active": "#ffffff",
+          "tab-button-color-background-active": "#1b1410",
+          "panelTextColor": "#ffffff",
+          "panelBackgroundColor": "#1b1410",
+          "tab-icon-color": "#ffffff",
+          "tab-icon-color-is-open": "#ffffff",
+          "tabStyleDark": true,
+          "tabsPadding": "1rem",
+          "glassStrength": 35,
+          "glassBlur": 16
+        }
+      }
+    },
+    "backdropImage": {
+      "themeable": true,
+      "type": "string",
+      "default": "none",
+      "label": "Photo",
+      "control": "ImageControl",
+      "cssVar": "--tabs-box-image",
+      "nativeProperty": "background-image",
+      "simple": true,
+      "showWhen": {
+        "backdrop": [
+          "photo"
+        ]
+      }
+    },
+    "backdropPatch1": {
+      "themeable": true,
+      "type": "string",
+      "default": "#b5482f",
+      "label": "First Color",
+      "control": "ColorControl",
+      "cssVar": "--tabs-box-patch-1",
+      "simple": true,
+      "showWhen": {
+        "backdrop": [
+          "patches"
+        ]
+      }
+    },
+    "backdropPatch2": {
+      "themeable": true,
+      "type": "string",
+      "default": "#2f5d62",
+      "label": "Second Color",
+      "control": "ColorControl",
+      "cssVar": "--tabs-box-patch-2",
+      "simple": true,
+      "showWhen": {
+        "backdrop": [
+          "patches"
+        ]
+      }
+    },
+    "backdropBlur": {
+      "themeable": true,
+      "type": "number",
+      "control": "RangeControl",
+      "min": 0,
+      "default": 22,
+      "max": 60,
+      "unit": "px",
+      "label": "Blur the Photo",
+      "cssVar": "--tabs-box-blur",
+      "simple": true,
+      "showWhen": {
+        "backdrop": [
+          "photo"
+        ]
+      }
+    },
+    "backdropPlace": {
+      "themeable": true,
+      "type": "string",
+      "default": "block",
+      "label": "Where",
+      "control": "ToggleGroupControl",
+      "options": [
+        {
+          "value": "block",
+          "label": "Whole block"
+        },
+        {
+          "value": "panels",
+          "label": "Only the panels"
+        }
+      ],
+      "outputsCSS": false,
+      "dataAttr": "backdrop-place",
+      "showWhen": {
+        "backdrop": [
+          "photo",
+          "patches"
+        ]
+      }
+    },
+    "filterColor": {
+      "themeable": true,
+      "type": "string",
+      "default": "#15100c",
+      "label": "Color",
+      "control": "ColorControl",
+      "gradient": true,
+      "cssVar": "--tabs-box-filter",
+      "simple": true,
+      "showWhen": {
+        "backdrop": [
+          "photo",
+          "patches"
+        ]
+      }
+    },
+    "filterStrength": {
+      "themeable": true,
+      "type": "number",
+      "control": "FilterControl",
+      "min": 0,
+      "default": 45,
+      "max": 100,
+      "unit": "%",
+      "label": "Strength",
+      "readable": [
+        [
+          "tab-button-color-text",
+          "tab-button-color-background"
+        ],
+        [
+          "tab-button-color-text-hover",
+          "tab-button-color-background-hover"
+        ],
+        [
+          "tab-button-color-text-active",
+          "tab-button-color-background-active"
+        ],
+        [
+          "panelTextColor",
+          "panelBackgroundColor"
+        ]
+      ],
+      "cssVar": "--tabs-box-filter-strength",
+      "simple": true,
+      "showWhen": {
+        "backdrop": [
+          "photo",
+          "patches"
+        ]
+      }
+    },
+    "glassStrength": {
+      "themeable": true,
+      "type": "number",
+      "control": "GlassControl",
+      "min": 0,
+      "default": 100,
+      "max": 100,
+      "unit": "%",
+      "label": "Color Strength",
+      "controlId": "glass",
+      "cssVar": "--tabs-box-glass-strength",
+      "dataAttr": "glass",
+      "simple": true
+    },
+    "glassBlur": {
+      "themeable": true,
+      "type": "number",
+      "control": "GlassControl",
+      "min": 0,
+      "default": 0,
+      "max": 40,
+      "unit": "px",
+      "label": "Blur Strength",
+      "controlId": "glass",
+      "cssVar": "--tabs-box-glass-blur",
+      "simple": true
+    },
+    "textPlace": {
+      "themeable": true,
+      "type": "string",
+      "default": "front",
+      "label": "Text Position",
+      "control": "SelectControl",
+      "options": [
+        {
+          "value": "front",
+          "label": "In front of everything"
+        },
+        {
+          "value": "filter",
+          "label": "Behind the color filter"
+        },
+        {
+          "value": "blur",
+          "label": "Behind the blur"
+        }
+      ],
+      "outputsCSS": false,
+      "dataAttr": "text-place",
+      "showWhen": {
+        "backdrop": [
+          "photo",
+          "patches"
+        ]
+      }
+    },
+    "textBlur": {
+      "themeable": true,
+      "type": "number",
+      "control": "RangeControl",
+      "min": 1,
+      "default": 5,
+      "max": 16,
+      "unit": "px",
+      "label": "Blur the Text",
+      "cssVar": "--tabs-box-text-blur",
+      "showWhen": {
+        "backdrop": [
+          "photo",
+          "patches"
+        ],
+        "textPlace": [
+          "blur"
+        ]
+      }
+    },
+    "textReveal": {
+      "themeable": true,
+      "type": "boolean",
+      "default": true,
+      "label": "Readable on Mouse Over or Touch",
+      "description": "Without it nobody can read the text: only for decoration",
+      "control": "ToggleControl",
+      "outputsCSS": false,
+      "dataAttr": "text-reveal",
+      "showWhen": {
+        "backdrop": [
+          "photo",
+          "patches"
+        ],
+        "textPlace": [
+          "blur"
+        ]
+      }
+    },
+    "tabsPadding": {
+      "type": "string",
+      "default": "0px",
+      "label": "Block Inner Space",
+      "control": "SizeControl",
+      "cssVar": "--tabs-box-padding",
+      "cssProperty": "padding",
+      "themeable": true,
+      "element": "wrapper"
+    },
+    "subtitleColor": {
+      "inherits": "tab-button-color-text",
+      "type": "string",
+      "default": "inherit",
+      "label": "Subtitle Color",
+      "description": "Color of the line under the title of each tab",
+      "control": "ColorControl",
+      "cssVar": "--tabs-subtitle-color",
+      "cssProperty": "color",
+      "themeable": true,
+      "simple": true,
+      "simpleWhen": "subtitle",
+      "element": "subtitle"
+    },
+    "subtitleFontSize": {
+      "type": "string",
+      "default": "0.8em",
+      "label": "Subtitle Text Size",
+      "description": "Text size of the line under the title of each tab",
+      "control": "SizeControl",
+      "cssVar": "--tabs-subtitle-font-size",
+      "cssProperty": "font-size",
+      "themeable": true,
+      "element": "subtitle"
+    }
+  },
+  "structure": {
+    "elements": {
+      "wrapper": {
+        "id": "wrapper",
+        "selector": ".dobra-tabs",
+        "tag": "div",
+        "classes": [
+          "dobra-tabs"
+        ],
+        "attributes": {},
+        "children": [
+          "tabsList",
+          "tabsPanels"
+        ],
+        "parent": null,
+        "isSlot": false
+      },
+      "tabsList": {
+        "id": "tabsList",
+        "selector": ".tabs-list",
+        "tag": "div",
+        "classes": [
+          "tabs-list"
+        ],
+        "attributes": {
+          "role": "tablist"
+        },
+        "children": [],
+        "parent": "wrapper",
+        "isSlot": false
+      },
+      "tabsPanels": {
+        "id": "tabsPanels",
+        "selector": ".tabs-panels",
+        "tag": "div",
+        "classes": [
+          "tabs-panels"
+        ],
+        "attributes": {},
+        "children": [],
+        "parent": "wrapper",
+        "isSlot": false
+      },
+      "tabButton": {
+        "id": "tabButton",
+        "selector": ".tab-button",
+        "tag": "button",
+        "classes": [
+          "tab-button"
+        ],
+        "attributes": {
+          "role": "tab"
+        },
+        "children": [
+          "ownIcon",
+          "tabButtonText",
+          "badge",
+          "subtitle"
+        ],
+        "parent": null,
+        "isSlot": false
+      },
+      "ownIcon": {
+        "id": "ownIcon",
+        "selector": ".tab-own-icon",
+        "tag": "span",
+        "classes": [
+          "tab-own-icon"
+        ],
+        "attributes": {},
+        "children": [],
+        "parent": "tabButton",
+        "isSlot": false
+      },
+      "tabButtonText": {
+        "id": "tabButtonText",
+        "selector": ".tab-button-text",
+        "tag": "span",
+        "classes": [
+          "tab-button-text"
+        ],
+        "attributes": {},
+        "children": [],
+        "parent": "tabButton",
+        "isSlot": false
+      },
+      "badge": {
+        "id": "badge",
+        "selector": ".tab-badge",
+        "tag": "span",
+        "classes": [
+          "tab-badge"
+        ],
+        "attributes": {},
+        "children": [],
+        "parent": "tabButton",
+        "isSlot": false
+      },
+      "subtitle": {
+        "id": "subtitle",
+        "selector": ".tab-subtitle",
+        "tag": "span",
+        "classes": [
+          "tab-subtitle"
+        ],
+        "attributes": {},
+        "children": [],
+        "parent": "tabButton",
+        "isSlot": false
+      },
+      "tabPanel": {
+        "id": "tabPanel",
+        "selector": ".tab-panel",
+        "tag": "div",
+        "classes": [
+          "tab-panel"
+        ],
+        "attributes": {
+          "role": "tabpanel"
+        },
+        "children": [
+          "panelSlot"
+        ],
+        "parent": null,
+        "isSlot": false
+      },
+      "panelSlot": {
+        "id": "panelSlot",
+        "selector": null,
+        "tag": "slot",
+        "classes": [],
+        "attributes": {},
+        "children": [],
+        "parent": "tabPanel",
+        "isSlot": true
+      }
+    },
+    "variations": {},
+    "slots": {
+      "tabButtons": {
+        "name": "tabButtons",
+        "content": "\n      <button class=\"tab-button\" data-el=\"tabButton\" role=\"tab\">\n        <span class=\"tab-own-icon\" data-el=\"ownIcon\"></span>\n        <span class=\"tab-button-text\" data-el=\"tabButtonText\"></span>\n        <span class=\"tab-badge\" data-el=\"badge\"></span>\n        <span class=\"tab-subtitle\" data-el=\"subtitle\"></span>\n      </button>\n    ",
+        "node": {}
+      },
+      "tabPanels": {
+        "name": "tabPanels",
+        "content": "\n      <div class=\"tab-panel\" data-el=\"tabPanel\" role=\"tabpanel\">\n        <slot data-el=\"panelSlot\"></slot>\n      </div>\n    ",
+        "node": {}
+      }
+    },
+    "conditions": [],
+    "placeholders": [
+      "headingLevel"
+    ],
+    "template": "<!-- Template: Tabs Structure -->\n    <div class=\"dobra-tabs\" data-el=\"wrapper\">\n      <div class=\"tabs-list\" data-el=\"tabsList\" role=\"tablist\">\n        <template data-slot=\"tabButtons\"></template>\n      </div>\n\n      <div class=\"tabs-panels\" data-el=\"tabsPanels\">\n        <template data-slot=\"tabPanels\"></template>\n      </div>\n    </div>\n\n    <template data-slot=\"tabButtons\">\n      <button class=\"tab-button\" data-el=\"tabButton\" role=\"tab\">\n        <span class=\"tab-own-icon\" data-el=\"ownIcon\"></span>\n        <span class=\"tab-button-text\" data-el=\"tabButtonText\"></span>\n        <span class=\"tab-badge\" data-el=\"badge\"></span>\n        <span class=\"tab-subtitle\" data-el=\"subtitle\"></span>\n      </button>\n    </template>\n\n    <template data-slot=\"tabPanels\">\n      <div class=\"tab-panel\" data-el=\"tabPanel\" role=\"tabpanel\">\n        <slot data-el=\"panelSlot\"></slot>\n      </div>\n    </template>\n<!-- End Template: Tabs Structure -->\n\n  <section id=\"instructions\">\n    <h2>Instructions</h2>\n    <pre>\nTemplate syntax:\n- data-el defines the element id used by the generator.\n- class defines the selector (first class is the selector).\n- Use <template data-slot=\"name\"> to define reusable fragments and\n  <template data-slot=\"name\"></template> where you want to inject them.\n- Use <template data-when=\"expression\"> for conditional branches and\n  <template data-else> for fallback.\n- Use <template data-switch=\"expr\"> with child <template data-case=\"value\">\n  and <template data-default> for variations.\n- Curly-brace placeholders (e.g., {headingLevel}) are string substitutions.\n- <slot> is a leaf placeholder for InnerBlocks or dynamic content.\n    </pre>\n  </section>\n</body>\n</html>\n"
+  },
+  "defaultValues": {
+    "tabsWidth": "100%",
+    "headingLevel": "none",
+    "tabsHorizontalAlign": "center",
+    "orientation": "horizontal",
+    "activationMode": "click",
+    "title": "Tabs",
+    "tabs": [
+      {
+        "id": "",
+        "title": "Tab 1",
+        "content": "",
+        "isDisabled": false
+      },
+      {
+        "id": "",
+        "title": "Tab 2",
+        "content": "",
+        "isDisabled": false
+      }
+    ],
+    "tabsData": [],
+    "currentTheme": "",
+    "uniqueId": "",
+    "blockId": "",
+    "borderColor": {
+      "top": "#dddddd",
+      "right": "#dddddd",
+      "bottom": "#dddddd",
+      "left": "#dddddd"
+    },
+    "borderWidth": 0,
+    "borderStyle": {
+      "top": "solid",
+      "right": "solid",
+      "bottom": "solid",
+      "left": "solid"
+    },
+    "borderRadius": {
+      "topLeft": 0,
+      "topRight": 0,
+      "bottomRight": 0,
+      "bottomLeft": 0
+    },
+    "shadow": "none",
+    "shadowHover": "none",
+    "tab-button-color-text": "#666666",
+    "tab-button-color-background": "#f5f5f5",
+    "tab-button-color-text-hover": "#333333",
+    "tab-button-color-background-hover": "#e8e8e8",
+    "tab-button-color-text-active": "#333333",
+    "tab-button-color-background-active": "#ffffff",
+    "tabButtonFontFamily": "inherit",
+    "tabButtonFontSize": "1rem",
+    "tabButtonFontWeight": "500",
+    "tabButtonFontStyle": "normal",
+    "tabButtonTextTransform": "none",
+    "tabButtonTextDecoration": "none",
+    "tabButtonTextAlign": "center",
+    "tabButtonPadding": "0.75rem",
+    "tabButtonActiveFontWeight": "bold",
+    "tabButtonBorderColor": {
+      "top": "#dddddd",
+      "right": "#dddddd",
+      "bottom": "#dddddd",
+      "left": "#dddddd"
+    },
+    "tabButtonActiveBorderColor": {
+      "top": "#dddddd",
+      "right": "#dddddd",
+      "bottom": "#dddddd",
+      "left": "#dddddd"
+    },
+    "tabButtonBorderWidth": 1,
+    "tabButtonBorderStyle": {
+      "top": "solid",
+      "right": "solid",
+      "bottom": "solid",
+      "left": "solid"
+    },
+    "tabButtonBorderRadius": {
+      "topLeft": 4,
+      "topRight": 4,
+      "bottomRight": 0,
+      "bottomLeft": 0
+    },
+    "tabButtonShadow": "none",
+    "tabButtonShadowHover": "none",
+    "tabPanelLine": "none",
+    "enableFocusBorder": true,
+    "tabButtonActiveContentBorderColor": "#ffffff",
+    "tabButtonActiveContentBorderWidth": 1,
+    "tabButtonActiveContentBorderStyle": "solid",
+    "tabListBackgroundColor": "transparent",
+    "tabsRowBorderColor": {
+      "top": "#dddddd",
+      "right": "#dddddd",
+      "bottom": "#dddddd",
+      "left": "#dddddd"
+    },
+    "tabsRowBorderWidth": 0,
+    "tabsRowBorderStyle": {
+      "top": "solid",
+      "right": "solid",
+      "bottom": "solid",
+      "left": "solid"
+    },
+    "tabsRowSpacing": "0.5rem",
+    "tabsRowInset": "0.5rem",
+    "tabsButtonGap": "0.5rem",
+    "stretchButtonsToRow": false,
+    "tabListAlignment": "flex-start",
+    "enableTabsListContentBorder": false,
+    "tabsListContentBorderColor": "transparent",
+    "tabsListContentBorderWidth": 1,
+    "tabsListContentBorderStyle": "solid",
+    "panelBackgroundColor": "#ffffff",
+    "panelTextColor": "inherit",
+    "panelBorderColor": {
+      "top": "#dddddd",
+      "right": "#dddddd",
+      "bottom": "#dddddd",
+      "left": "#dddddd"
+    },
+    "panelBorderWidth": 1,
+    "panelBorderStyle": {
+      "top": "solid",
+      "right": "solid",
+      "bottom": "solid",
+      "left": "solid"
+    },
+    "panelBorderRadius": {
+      "topLeft": 4,
+      "topRight": 4,
+      "bottomRight": 4,
+      "bottomLeft": 4
+    },
+    "tab-icon-show": true,
+    "tab-icon-use-different-icons": false,
+    "tab-icon-position": "right",
+    "tab-icon-animation-rotation": "180deg",
+    "tab-icon-source": {
+      "kind": "char",
+      "value": "▾"
+    },
+    "tab-icon-color": "#333333",
+    "tab-icon-initial-rotation": "0deg",
+    "tab-icon-size": "16px",
+    "tab-icon-max-size": "24px",
+    "tab-icon-offset-x": "0px",
+    "tab-icon-offset-y": "0px",
+    "tab-icon-source-is-open": {
+      "kind": "char",
+      "value": "▾"
+    },
+    "tab-icon-color-is-open": "#333333",
+    "tab-icon-initial-rotation-is-open": "0deg",
+    "tab-icon-size-is-open": "16px",
+    "tab-icon-max-size-is-open": "24px",
+    "tab-icon-offset-x-is-open": "0px",
+    "tab-icon-offset-y-is-open": "0px",
+    "animationType": "slideFade",
+    "animationDuration": "200ms",
+    "animationCurve": "fast-start",
+    "ownIconPosition": "beside",
+    "ownIconSize": "1.25em",
+    "ownIconColor": "inherit",
+    "badgeTextColor": "#ffffff",
+    "badgeBackgroundColor": "#b3261e",
+    "badgeFontSize": "0.75em",
+    "badgeRadius": "10px",
+    "mobileLayout": "scroll",
+    "tabStyle": "tabs",
+    "tabStyleStrength": 100,
+    "tabStyleDark": false,
+    "tabStyleColor": "currentColor",
+    "tabsBackground": "transparent",
+    "backdrop": "none",
+    "backdropImage": "none",
+    "backdropPatch1": "#b5482f",
+    "backdropPatch2": "#2f5d62",
+    "backdropBlur": 22,
+    "backdropPlace": "block",
+    "filterColor": "#15100c",
+    "filterStrength": 45,
+    "glassStrength": 100,
+    "glassBlur": 0,
+    "textPlace": "front",
+    "textBlur": 5,
+    "textReveal": true,
+    "tabsPadding": "0px",
+    "subtitleColor": "inherit",
+    "subtitleFontSize": "0.8em"
+  },
+  "cssVarMap": {
+    "--tabs-width": {
+      "attribute": "tabsWidth",
+      "element": "wrapper",
+      "selector": ".dobra-tabs",
+      "cssProperty": "width",
+      "state": "base",
+      "responsive": true,
+      "type": "string"
+    },
+    "--tabs-width-tablet": {
+      "attribute": "tabsWidth",
+      "element": "wrapper",
+      "selector": ".dobra-tabs",
+      "cssProperty": "width",
+      "state": "base",
+      "device": "tablet",
+      "responsive": true,
+      "type": "string"
+    },
+    "--tabs-width-mobile": {
+      "attribute": "tabsWidth",
+      "element": "wrapper",
+      "selector": ".dobra-tabs",
+      "cssProperty": "width",
+      "state": "base",
+      "device": "mobile",
+      "responsive": true,
+      "type": "string"
+    },
+    "--tabs-border-color": {
+      "attribute": "borderColor",
+      "element": "wrapper",
+      "selector": ".dobra-tabs",
+      "cssProperty": "border-color",
+      "state": "base",
+      "responsive": false,
+      "type": "object"
+    },
+    "--tabs-border-width": {
+      "attribute": "borderWidth",
+      "element": "wrapper",
+      "selector": ".dobra-tabs",
+      "cssProperty": "border-width",
+      "state": "base",
+      "responsive": false,
+      "type": "number"
+    },
+    "--tabs-border-style": {
+      "attribute": "borderStyle",
+      "element": "wrapper",
+      "selector": ".dobra-tabs",
+      "cssProperty": "border-style",
+      "state": "base",
+      "responsive": false,
+      "type": "object"
+    },
+    "--tabs-border-radius": {
+      "attribute": "borderRadius",
+      "element": "wrapper",
+      "selector": ".dobra-tabs",
+      "cssProperty": "border-radius",
+      "state": "base",
+      "responsive": false,
+      "type": "object"
+    },
+    "--tabs-border-shadow": {
+      "attribute": "shadow",
+      "element": "wrapper",
+      "selector": ".dobra-tabs",
+      "cssProperty": "box-shadow",
+      "state": "base",
+      "responsive": false,
+      "type": "string"
+    },
+    "--tabs-border-shadow-hover": {
+      "attribute": "shadowHover",
+      "element": "wrapper",
+      "selector": ".dobra-tabs",
+      "cssProperty": "box-shadow",
+      "state": "hover",
+      "responsive": false,
+      "type": "string"
+    },
+    "--tabs-button-color": {
+      "attribute": "tab-button-color-text",
+      "element": "tabButton",
+      "selector": ".tab-button",
+      "cssProperty": "color",
+      "state": "base",
+      "responsive": false,
+      "type": "string"
+    },
+    "--tabs-button-background": {
+      "attribute": "tab-button-color-background",
+      "element": "tabButton",
+      "selector": ".tab-button",
+      "cssProperty": "background",
+      "state": "base",
+      "responsive": false,
+      "type": "string"
+    },
+    "--tabs-button-color-hover": {
+      "attribute": "tab-button-color-text-hover",
+      "element": "tabButton",
+      "selector": ".tab-button",
+      "cssProperty": "color",
+      "state": "hover",
+      "responsive": false,
+      "type": "string"
+    },
+    "--tabs-button-background-hover": {
+      "attribute": "tab-button-color-background-hover",
+      "element": "tabButton",
+      "selector": ".tab-button",
+      "cssProperty": "background",
+      "state": "hover",
+      "responsive": false,
+      "type": "string"
+    },
+    "--tabs-button-color-active": {
+      "attribute": "tab-button-color-text-active",
+      "element": "tabButton",
+      "selector": ".tab-button",
+      "cssProperty": "color",
+      "state": "active",
+      "responsive": false,
+      "type": "string"
+    },
+    "--tabs-button-background-active": {
+      "attribute": "tab-button-color-background-active",
+      "element": "tabButton",
+      "selector": ".tab-button",
+      "cssProperty": "background",
+      "state": "active",
+      "responsive": false,
+      "type": "string"
+    },
+    "--tabs-button-font-family": {
+      "attribute": "tabButtonFontFamily",
+      "element": "tabButtonText",
+      "selector": ".tab-button-text",
+      "cssProperty": "font-family",
+      "state": "base",
+      "responsive": false,
+      "type": "string"
+    },
+    "--tabs-button-font-size": {
+      "attribute": "tabButtonFontSize",
+      "element": "tabButtonText",
+      "selector": ".tab-button-text",
+      "cssProperty": "font-size",
+      "state": "base",
+      "responsive": false,
+      "type": "number"
+    },
+    "--tabs-button-font-weight": {
+      "attribute": "tabButtonFontWeight",
+      "element": "tabButtonText",
+      "selector": ".tab-button-text",
+      "cssProperty": "font-weight",
+      "state": "base",
+      "responsive": false,
+      "type": "string"
+    },
+    "--tabs-button-font-style": {
+      "attribute": "tabButtonFontStyle",
+      "element": "tabButtonText",
+      "selector": ".tab-button-text",
+      "cssProperty": "font-style",
+      "state": "base",
+      "responsive": false,
+      "type": "string"
+    },
+    "--tabs-button-text-transform": {
+      "attribute": "tabButtonTextTransform",
+      "element": "tabButtonText",
+      "selector": ".tab-button-text",
+      "cssProperty": "text-transform",
+      "state": "base",
+      "responsive": false,
+      "type": "string"
+    },
+    "--tabs-button-text-decoration": {
+      "attribute": "tabButtonTextDecoration",
+      "element": "tabButtonText",
+      "selector": ".tab-button-text",
+      "cssProperty": "text-decoration",
+      "state": "base",
+      "responsive": false,
+      "type": "string"
+    },
+    "--tabs-button-text-align": {
+      "attribute": "tabButtonTextAlign",
+      "element": "tabButton",
+      "selector": ".tab-button",
+      "cssProperty": "text-align",
+      "state": "base",
+      "responsive": false,
+      "type": "string"
+    },
+    "--tabs-button-padding": {
+      "attribute": "tabButtonPadding",
+      "element": "tabButton",
+      "selector": ".tab-button",
+      "cssProperty": "padding",
+      "state": "base",
+      "responsive": false,
+      "type": "number"
+    },
+    "--tabs-button-active-font-weight": {
+      "attribute": "tabButtonActiveFontWeight",
+      "element": "tabButton",
+      "selector": ".tab-button",
+      "cssProperty": "font-weight",
+      "state": "active",
+      "responsive": false,
+      "type": "string"
+    },
+    "--tabs-button-border-color": {
+      "attribute": "tabButtonBorderColor",
+      "element": "tabButton",
+      "selector": ".tab-button",
+      "cssProperty": "border-color",
+      "state": "base",
+      "responsive": false,
+      "type": "object"
+    },
+    "--tabs-button-active-border-color": {
+      "attribute": "tabButtonActiveBorderColor",
+      "element": "tabButton",
+      "selector": ".tab-button",
+      "cssProperty": "border-color",
+      "state": "active",
+      "responsive": false,
+      "type": "object"
+    },
+    "--tabs-button-border-width": {
+      "attribute": "tabButtonBorderWidth",
+      "element": "tabButton",
+      "selector": ".tab-button",
+      "cssProperty": "border-width",
+      "state": "base",
+      "responsive": false,
+      "type": "number"
+    },
+    "--tabs-button-border-style": {
+      "attribute": "tabButtonBorderStyle",
+      "element": "tabButton",
+      "selector": ".tab-button",
+      "cssProperty": "border-style",
+      "state": "base",
+      "responsive": false,
+      "type": "object"
+    },
+    "--tabs-button-border-radius": {
+      "attribute": "tabButtonBorderRadius",
+      "element": "tabButton",
+      "selector": ".tab-button",
+      "cssProperty": "border-radius",
+      "state": "base",
+      "responsive": false,
+      "type": "object"
+    },
+    "--tabs-button-border-shadow": {
+      "attribute": "tabButtonShadow",
+      "element": "tabButton",
+      "selector": ".tab-button",
+      "cssProperty": "box-shadow",
+      "state": "base",
+      "responsive": false,
+      "type": "string"
+    },
+    "--tabs-button-border-shadow-hover": {
+      "attribute": "tabButtonShadowHover",
+      "element": "tabButton",
+      "selector": ".tab-button",
+      "cssProperty": "box-shadow",
+      "state": "hover",
+      "responsive": false,
+      "type": "string"
+    },
+    "--tabs-panel-edge-layer": {
+      "attribute": "tabPanelLine",
+      "element": "tabButton",
+      "selector": ".tab-button",
+      "cssProperty": "z-index",
+      "state": "base",
+      "responsive": false,
+      "type": "string"
+    },
+    "--tabs-enable-focus-border": {
+      "attribute": "enableFocusBorder",
+      "element": "tabButton",
+      "selector": ".tab-button",
+      "cssProperty": "border",
+      "state": "base",
+      "responsive": false,
+      "type": "boolean"
+    },
+    "--tabs-button-active-content-border-color": {
+      "attribute": "tabButtonActiveContentBorderColor",
+      "element": "tabButton",
+      "selector": ".tab-button",
+      "cssProperty": null,
+      "state": "active",
+      "responsive": false,
+      "type": "string"
+    },
+    "--tabs-button-active-content-border-width": {
+      "attribute": "tabButtonActiveContentBorderWidth",
+      "element": "tabButton",
+      "selector": ".tab-button",
+      "cssProperty": null,
+      "state": "active",
+      "responsive": false,
+      "type": "number"
+    },
+    "--tabs-button-active-content-border-style": {
+      "attribute": "tabButtonActiveContentBorderStyle",
+      "element": "tabButton",
+      "selector": ".tab-button",
+      "cssProperty": null,
+      "state": "active",
+      "responsive": false,
+      "type": "string"
+    },
+    "--tabs-list-bg": {
+      "attribute": "tabListBackgroundColor",
+      "element": "tabsList",
+      "selector": ".tabs-list",
+      "cssProperty": "background",
+      "state": "base",
+      "responsive": false,
+      "type": "string"
+    },
+    "--tabs-row-border-color": {
+      "attribute": "tabsRowBorderColor",
+      "element": "tabsList",
+      "selector": ".tabs-list",
+      "cssProperty": "border-color",
+      "state": "base",
+      "responsive": false,
+      "type": "object"
+    },
+    "--tabs-row-border-width": {
+      "attribute": "tabsRowBorderWidth",
+      "element": "tabsList",
+      "selector": ".tabs-list",
+      "cssProperty": "border-width",
+      "state": "base",
+      "responsive": false,
+      "type": "number"
+    },
+    "--tabs-row-border-style": {
+      "attribute": "tabsRowBorderStyle",
+      "element": "tabsList",
+      "selector": ".tabs-list",
+      "cssProperty": "border-style",
+      "state": "base",
+      "responsive": false,
+      "type": "object"
+    },
+    "--tabs-row-spacing": {
+      "attribute": "tabsRowSpacing",
+      "element": "tabsList",
+      "selector": ".tabs-list",
+      "cssProperty": null,
+      "state": "base",
+      "responsive": false,
+      "type": "number"
+    },
+    "--tabs-row-inset": {
+      "attribute": "tabsRowInset",
+      "element": "tabsList",
+      "selector": ".tabs-list",
+      "cssProperty": "padding-inline",
+      "state": "base",
+      "responsive": false,
+      "type": "number"
+    },
+    "--tabs-button-gap": {
+      "attribute": "tabsButtonGap",
+      "element": "tabsList",
+      "selector": ".tabs-list",
+      "cssProperty": "gap",
+      "state": "base",
+      "responsive": false,
+      "type": "number"
+    },
+    "--tabs-list-align": {
+      "attribute": "tabListAlignment",
+      "element": "tabsList",
+      "selector": ".tabs-list",
+      "cssProperty": "justify-content",
+      "state": "base",
+      "responsive": false,
+      "type": "string"
+    },
+    "--tabs-enable-list-divider-border": {
+      "attribute": "enableTabsListContentBorder",
+      "element": "tabsList",
+      "selector": ".tabs-list",
+      "cssProperty": "border",
+      "state": "base",
+      "responsive": false,
+      "type": "boolean"
+    },
+    "--tabs-list-divider-border-color": {
+      "attribute": "tabsListContentBorderColor",
+      "element": "tabsList",
+      "selector": ".tabs-list",
+      "cssProperty": null,
+      "state": "base",
+      "responsive": false,
+      "type": "string"
+    },
+    "--tabs-list-divider-border-width": {
+      "attribute": "tabsListContentBorderWidth",
+      "element": "tabsList",
+      "selector": ".tabs-list",
+      "cssProperty": null,
+      "state": "base",
+      "responsive": false,
+      "type": "number"
+    },
+    "--tabs-list-divider-border-style": {
+      "attribute": "tabsListContentBorderStyle",
+      "element": "tabsList",
+      "selector": ".tabs-list",
+      "cssProperty": null,
+      "state": "base",
+      "responsive": false,
+      "type": "string"
+    },
+    "--tabs-panel-bg": {
+      "attribute": "panelBackgroundColor",
+      "element": "tabPanel",
+      "selector": ".tab-panel",
+      "cssProperty": "background-color",
+      "state": "base",
+      "responsive": false,
+      "type": "string"
+    },
+    "--tabs-panel-color": {
+      "attribute": "panelTextColor",
+      "element": "tabPanel",
+      "selector": ".tab-panel",
+      "cssProperty": "color",
+      "state": "base",
+      "responsive": false,
+      "type": "string"
+    },
+    "--tabs-panel-border-color": {
+      "attribute": "panelBorderColor",
+      "element": "tabPanel",
+      "selector": ".tab-panel",
+      "cssProperty": "border-color",
+      "state": "base",
+      "responsive": false,
+      "type": "object"
+    },
+    "--tabs-panel-border-width": {
+      "attribute": "panelBorderWidth",
+      "element": "tabPanel",
+      "selector": ".tab-panel",
+      "cssProperty": "border-width",
+      "state": "base",
+      "responsive": false,
+      "type": "number"
+    },
+    "--tabs-panel-border-style": {
+      "attribute": "panelBorderStyle",
+      "element": "tabPanel",
+      "selector": ".tab-panel",
+      "cssProperty": "border-style",
+      "state": "base",
+      "responsive": false,
+      "type": "object"
+    },
+    "--tabs-panel-border-radius": {
+      "attribute": "panelBorderRadius",
+      "element": "tabPanel",
+      "selector": ".tab-panel",
+      "cssProperty": "border-radius",
+      "state": "base",
+      "responsive": false,
+      "type": "object"
+    },
+    "--tabs-icon-display": {
+      "attribute": "tab-icon-show",
+      "element": "tabIcon",
+      "selector": null,
+      "cssProperty": "display",
+      "state": "base",
+      "responsive": false,
+      "type": "boolean"
+    },
+    "--tabs-icon-animation-rotation": {
+      "attribute": "tab-icon-animation-rotation",
+      "element": "tabIcon",
+      "selector": null,
+      "cssProperty": null,
+      "state": "base",
+      "responsive": false,
+      "type": "string"
+    },
+    "--tabs-icon-color": {
+      "attribute": "tab-icon-color",
+      "element": "tabIcon",
+      "selector": null,
+      "cssProperty": "color",
+      "state": "base",
+      "responsive": false,
+      "type": "string"
+    },
+    "--tabs-icon-initial-rotation": {
+      "attribute": "tab-icon-initial-rotation",
+      "element": "tabIcon",
+      "selector": null,
+      "cssProperty": null,
+      "state": "base",
+      "responsive": false,
+      "type": "string"
+    },
+    "--tabs-icon-size": {
+      "attribute": "tab-icon-size",
+      "element": "tabIcon",
+      "selector": null,
+      "cssProperty": "font-size",
+      "state": "base",
+      "responsive": true,
+      "type": "string"
+    },
+    "--tabs-icon-size-tablet": {
+      "attribute": "tab-icon-size",
+      "element": "tabIcon",
+      "selector": null,
+      "cssProperty": "font-size",
+      "state": "base",
+      "device": "tablet",
+      "responsive": true,
+      "type": "string"
+    },
+    "--tabs-icon-size-mobile": {
+      "attribute": "tab-icon-size",
+      "element": "tabIcon",
+      "selector": null,
+      "cssProperty": "font-size",
+      "state": "base",
+      "device": "mobile",
+      "responsive": true,
+      "type": "string"
+    },
+    "--tabs-icon-max-size": {
+      "attribute": "tab-icon-max-size",
+      "element": "tabIcon",
+      "selector": null,
+      "cssProperty": "max-width",
+      "state": "base",
+      "responsive": true,
+      "type": "string"
+    },
+    "--tabs-icon-max-size-tablet": {
+      "attribute": "tab-icon-max-size",
+      "element": "tabIcon",
+      "selector": null,
+      "cssProperty": "max-width",
+      "state": "base",
+      "device": "tablet",
+      "responsive": true,
+      "type": "string"
+    },
+    "--tabs-icon-max-size-mobile": {
+      "attribute": "tab-icon-max-size",
+      "element": "tabIcon",
+      "selector": null,
+      "cssProperty": "max-width",
+      "state": "base",
+      "device": "mobile",
+      "responsive": true,
+      "type": "string"
+    },
+    "--tabs-icon-offset-x": {
+      "attribute": "tab-icon-offset-x",
+      "element": "tabIcon",
+      "selector": null,
+      "cssProperty": null,
+      "state": "base",
+      "responsive": true,
+      "type": "string"
+    },
+    "--tabs-icon-offset-x-tablet": {
+      "attribute": "tab-icon-offset-x",
+      "element": "tabIcon",
+      "selector": null,
+      "cssProperty": null,
+      "state": "base",
+      "device": "tablet",
+      "responsive": true,
+      "type": "string"
+    },
+    "--tabs-icon-offset-x-mobile": {
+      "attribute": "tab-icon-offset-x",
+      "element": "tabIcon",
+      "selector": null,
+      "cssProperty": null,
+      "state": "base",
+      "device": "mobile",
+      "responsive": true,
+      "type": "string"
+    },
+    "--tabs-icon-offset-y": {
+      "attribute": "tab-icon-offset-y",
+      "element": "tabIcon",
+      "selector": null,
+      "cssProperty": null,
+      "state": "base",
+      "responsive": true,
+      "type": "string"
+    },
+    "--tabs-icon-offset-y-tablet": {
+      "attribute": "tab-icon-offset-y",
+      "element": "tabIcon",
+      "selector": null,
+      "cssProperty": null,
+      "state": "base",
+      "device": "tablet",
+      "responsive": true,
+      "type": "string"
+    },
+    "--tabs-icon-offset-y-mobile": {
+      "attribute": "tab-icon-offset-y",
+      "element": "tabIcon",
+      "selector": null,
+      "cssProperty": null,
+      "state": "base",
+      "device": "mobile",
+      "responsive": true,
+      "type": "string"
+    },
+    "--tabs-icon-color-is-open": {
+      "attribute": "tab-icon-color-is-open",
+      "element": "tabIcon",
+      "selector": null,
+      "cssProperty": "color",
+      "state": "is-open",
+      "responsive": false,
+      "type": "string"
+    },
+    "--tabs-icon-initial-rotation-is-open": {
+      "attribute": "tab-icon-initial-rotation-is-open",
+      "element": "tabIcon",
+      "selector": null,
+      "cssProperty": null,
+      "state": "is-open",
+      "responsive": false,
+      "type": "string"
+    },
+    "--tabs-icon-size-is-open": {
+      "attribute": "tab-icon-size-is-open",
+      "element": "tabIcon",
+      "selector": null,
+      "cssProperty": "font-size",
+      "state": "is-open",
+      "responsive": true,
+      "type": "string"
+    },
+    "--tabs-icon-size-is-open-tablet": {
+      "attribute": "tab-icon-size-is-open",
+      "element": "tabIcon",
+      "selector": null,
+      "cssProperty": "font-size",
+      "state": "is-open",
+      "device": "tablet",
+      "responsive": true,
+      "type": "string"
+    },
+    "--tabs-icon-size-is-open-mobile": {
+      "attribute": "tab-icon-size-is-open",
+      "element": "tabIcon",
+      "selector": null,
+      "cssProperty": "font-size",
+      "state": "is-open",
+      "device": "mobile",
+      "responsive": true,
+      "type": "string"
+    },
+    "--tabs-icon-max-size-is-open": {
+      "attribute": "tab-icon-max-size-is-open",
+      "element": "tabIcon",
+      "selector": null,
+      "cssProperty": "max-width",
+      "state": "is-open",
+      "responsive": true,
+      "type": "string"
+    },
+    "--tabs-icon-max-size-is-open-tablet": {
+      "attribute": "tab-icon-max-size-is-open",
+      "element": "tabIcon",
+      "selector": null,
+      "cssProperty": "max-width",
+      "state": "is-open",
+      "device": "tablet",
+      "responsive": true,
+      "type": "string"
+    },
+    "--tabs-icon-max-size-is-open-mobile": {
+      "attribute": "tab-icon-max-size-is-open",
+      "element": "tabIcon",
+      "selector": null,
+      "cssProperty": "max-width",
+      "state": "is-open",
+      "device": "mobile",
+      "responsive": true,
+      "type": "string"
+    },
+    "--tabs-icon-offset-x-is-open": {
+      "attribute": "tab-icon-offset-x-is-open",
+      "element": "tabIcon",
+      "selector": null,
+      "cssProperty": null,
+      "state": "is-open",
+      "responsive": true,
+      "type": "string"
+    },
+    "--tabs-icon-offset-x-is-open-tablet": {
+      "attribute": "tab-icon-offset-x-is-open",
+      "element": "tabIcon",
+      "selector": null,
+      "cssProperty": null,
+      "state": "is-open",
+      "device": "tablet",
+      "responsive": true,
+      "type": "string"
+    },
+    "--tabs-icon-offset-x-is-open-mobile": {
+      "attribute": "tab-icon-offset-x-is-open",
+      "element": "tabIcon",
+      "selector": null,
+      "cssProperty": null,
+      "state": "is-open",
+      "device": "mobile",
+      "responsive": true,
+      "type": "string"
+    },
+    "--tabs-icon-offset-y-is-open": {
+      "attribute": "tab-icon-offset-y-is-open",
+      "element": "tabIcon",
+      "selector": null,
+      "cssProperty": null,
+      "state": "is-open",
+      "responsive": true,
+      "type": "string"
+    },
+    "--tabs-icon-offset-y-is-open-tablet": {
+      "attribute": "tab-icon-offset-y-is-open",
+      "element": "tabIcon",
+      "selector": null,
+      "cssProperty": null,
+      "state": "is-open",
+      "device": "tablet",
+      "responsive": true,
+      "type": "string"
+    },
+    "--tabs-icon-offset-y-is-open-mobile": {
+      "attribute": "tab-icon-offset-y-is-open",
+      "element": "tabIcon",
+      "selector": null,
+      "cssProperty": null,
+      "state": "is-open",
+      "device": "mobile",
+      "responsive": true,
+      "type": "string"
+    },
+    "--tabs-animation-duration": {
+      "attribute": "animationDuration",
+      "element": "wrapper",
+      "selector": ".dobra-tabs",
+      "cssProperty": "transition-duration",
+      "state": "base",
+      "responsive": false,
+      "type": "string"
+    },
+    "--tabs-own-icon-size": {
+      "attribute": "ownIconSize",
+      "element": "ownIcon",
+      "selector": ".tab-own-icon",
+      "cssProperty": "font-size",
+      "state": "base",
+      "responsive": false,
+      "type": "string"
+    },
+    "--tabs-own-icon-color": {
+      "attribute": "ownIconColor",
+      "element": "ownIcon",
+      "selector": ".tab-own-icon",
+      "cssProperty": "color",
+      "state": "base",
+      "responsive": false,
+      "type": "string"
+    },
+    "--tabs-badge-color": {
+      "attribute": "badgeTextColor",
+      "element": "badge",
+      "selector": ".tab-badge",
+      "cssProperty": "color",
+      "state": "base",
+      "responsive": false,
+      "type": "string"
+    },
+    "--tabs-badge-background": {
+      "attribute": "badgeBackgroundColor",
+      "element": "badge",
+      "selector": ".tab-badge",
+      "cssProperty": "background-color",
+      "state": "base",
+      "responsive": false,
+      "type": "string"
+    },
+    "--tabs-badge-font-size": {
+      "attribute": "badgeFontSize",
+      "element": "badge",
+      "selector": ".tab-badge",
+      "cssProperty": "font-size",
+      "state": "base",
+      "responsive": false,
+      "type": "string"
+    },
+    "--tabs-badge-radius": {
+      "attribute": "badgeRadius",
+      "element": "badge",
+      "selector": ".tab-badge",
+      "cssProperty": "border-radius",
+      "state": "base",
+      "responsive": false,
+      "type": "string"
+    },
+    "--tabs-style-strength": {
+      "attribute": "tabStyleStrength",
+      "element": "wrapper",
+      "selector": ".dobra-tabs",
+      "cssProperty": null,
+      "state": "base",
+      "responsive": false,
+      "type": "number"
+    },
+    "--tabs-style-color": {
+      "attribute": "tabStyleColor",
+      "element": "wrapper",
+      "selector": ".dobra-tabs",
+      "cssProperty": null,
+      "state": "base",
+      "responsive": false,
+      "type": "string"
+    },
+    "--tabs-box-background": {
+      "attribute": "tabsBackground",
+      "element": "wrapper",
+      "selector": ".dobra-tabs",
+      "cssProperty": "background",
+      "state": "base",
+      "responsive": false,
+      "type": "string"
+    },
+    "--tabs-box-image": {
+      "attribute": "backdropImage",
+      "element": null,
+      "selector": null,
+      "cssProperty": null,
+      "state": "base",
+      "responsive": false,
+      "type": "string"
+    },
+    "--tabs-box-patch-1": {
+      "attribute": "backdropPatch1",
+      "element": null,
+      "selector": null,
+      "cssProperty": null,
+      "state": "base",
+      "responsive": false,
+      "type": "string"
+    },
+    "--tabs-box-patch-2": {
+      "attribute": "backdropPatch2",
+      "element": null,
+      "selector": null,
+      "cssProperty": null,
+      "state": "base",
+      "responsive": false,
+      "type": "string"
+    },
+    "--tabs-box-blur": {
+      "attribute": "backdropBlur",
+      "element": null,
+      "selector": null,
+      "cssProperty": null,
+      "state": "base",
+      "responsive": false,
+      "type": "number"
+    },
+    "--tabs-box-filter": {
+      "attribute": "filterColor",
+      "element": null,
+      "selector": null,
+      "cssProperty": null,
+      "state": "base",
+      "responsive": false,
+      "type": "string"
+    },
+    "--tabs-box-filter-strength": {
+      "attribute": "filterStrength",
+      "element": null,
+      "selector": null,
+      "cssProperty": null,
+      "state": "base",
+      "responsive": false,
+      "type": "number"
+    },
+    "--tabs-box-glass-strength": {
+      "attribute": "glassStrength",
+      "element": null,
+      "selector": null,
+      "cssProperty": null,
+      "state": "base",
+      "responsive": false,
+      "type": "number"
+    },
+    "--tabs-box-glass-blur": {
+      "attribute": "glassBlur",
+      "element": null,
+      "selector": null,
+      "cssProperty": null,
+      "state": "base",
+      "responsive": false,
+      "type": "number"
+    },
+    "--tabs-box-text-blur": {
+      "attribute": "textBlur",
+      "element": null,
+      "selector": null,
+      "cssProperty": null,
+      "state": "base",
+      "responsive": false,
+      "type": "number"
+    },
+    "--tabs-box-padding": {
+      "attribute": "tabsPadding",
+      "element": "wrapper",
+      "selector": ".dobra-tabs",
+      "cssProperty": "padding",
+      "state": "base",
+      "responsive": false,
+      "type": "string"
+    },
+    "--tabs-subtitle-color": {
+      "attribute": "subtitleColor",
+      "element": "subtitle",
+      "selector": ".tab-subtitle",
+      "cssProperty": "color",
+      "state": "base",
+      "responsive": false,
+      "type": "string"
+    },
+    "--tabs-subtitle-font-size": {
+      "attribute": "subtitleFontSize",
+      "element": "subtitle",
+      "selector": ".tab-subtitle",
+      "cssProperty": "font-size",
+      "state": "base",
+      "responsive": false,
+      "type": "string"
+    }
+  },
+  "selectorVarMap": {
+    ".dobra-tabs": [
+      "--tabs-width",
+      "--tabs-border-color",
+      "--tabs-border-width",
+      "--tabs-border-style",
+      "--tabs-border-radius",
+      "--tabs-border-shadow",
+      "--tabs-border-shadow-hover",
+      "--tabs-animation-duration",
+      "--tabs-style-strength",
+      "--tabs-style-color",
+      "--tabs-box-background",
+      "--tabs-box-padding"
+    ],
+    ".tab-button": [
+      "--tabs-button-color",
+      "--tabs-button-background",
+      "--tabs-button-color-hover",
+      "--tabs-button-background-hover",
+      "--tabs-button-color-active",
+      "--tabs-button-background-active",
+      "--tabs-button-text-align",
+      "--tabs-button-padding",
+      "--tabs-button-active-font-weight",
+      "--tabs-button-border-color",
+      "--tabs-button-active-border-color",
+      "--tabs-button-border-width",
+      "--tabs-button-border-style",
+      "--tabs-button-border-radius",
+      "--tabs-button-border-shadow",
+      "--tabs-button-border-shadow-hover",
+      "--tabs-panel-edge-layer",
+      "--tabs-enable-focus-border",
+      "--tabs-button-active-content-border-color",
+      "--tabs-button-active-content-border-width",
+      "--tabs-button-active-content-border-style"
+    ],
+    ".tab-button-text": [
+      "--tabs-button-font-family",
+      "--tabs-button-font-size",
+      "--tabs-button-font-weight",
+      "--tabs-button-font-style",
+      "--tabs-button-text-transform",
+      "--tabs-button-text-decoration"
+    ],
+    ".tabs-list": [
+      "--tabs-list-bg",
+      "--tabs-row-border-color",
+      "--tabs-row-border-width",
+      "--tabs-row-border-style",
+      "--tabs-row-spacing",
+      "--tabs-row-inset",
+      "--tabs-button-gap",
+      "--tabs-list-align",
+      "--tabs-enable-list-divider-border",
+      "--tabs-list-divider-border-color",
+      "--tabs-list-divider-border-width",
+      "--tabs-list-divider-border-style"
+    ],
+    ".tab-panel": [
+      "--tabs-panel-bg",
+      "--tabs-panel-color",
+      "--tabs-panel-border-color",
+      "--tabs-panel-border-width",
+      "--tabs-panel-border-style",
+      "--tabs-panel-border-radius"
+    ],
+    ".tab-own-icon": [
+      "--tabs-own-icon-size",
+      "--tabs-own-icon-color"
+    ],
+    ".tab-badge": [
+      "--tabs-badge-color",
+      "--tabs-badge-background",
+      "--tabs-badge-font-size",
+      "--tabs-badge-radius"
+    ],
+    ".tab-subtitle": [
+      "--tabs-subtitle-color",
+      "--tabs-subtitle-font-size"
+    ]
+  },
+  "responsiveSelectors": [
+    {
+      "element": "wrapper",
+      "selector": ".dobra-tabs",
+      "state": "base",
+      "device": "tablet",
+      "cssVars": [
+        "--tabs-width-tablet"
+      ]
+    },
+    {
+      "element": "wrapper",
+      "selector": ".dobra-tabs",
+      "state": "base",
+      "device": "mobile",
+      "cssVars": [
+        "--tabs-width-mobile"
+      ]
+    }
+  ],
+  "_meta": {
+    "generator": "comprehensive-expander.js",
+    "version": "2.0.0",
+    "totalAttributes": 115,
+    "totalDefaults": 113,
+    "totalCssVars": 106,
+    "totalSelectors": 8,
+    "totalResponsiveSelectors": 2
+  }
+}

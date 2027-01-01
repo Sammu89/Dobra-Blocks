@@ -1,0 +1,57 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/block.json",
+	"apiVersion": 3,
+	"name": "dobra-blocks/accordion-group",
+	"version": "1.0.0",
+	"title": "Dobra Accordion group",
+	"category": "design",
+	"icon": "excerpt-view",
+	"description": "Accordions that work together: one open at a time, numbers, or a button that opens them all.",
+	"keywords": [
+		"accordion",
+		"faq",
+		"questions",
+		"group",
+		"collapse",
+		"search"
+	],
+	"textdomain": "dobra-blocks",
+	"editorScript": "dobra-blocks-editor",
+	"supports": {
+		"html": false,
+		"align": false,
+		"anchor": true,
+		"className": false,
+		"customClassName": true
+	},
+	"attributes": {
+		"numbering": {
+			"type": "string",
+			"default": "none"
+		},
+		"oneAtATime": {
+			"type": "boolean",
+			"default": true
+		},
+		"searchPlaceholder": {
+			"type": "string",
+			"default": ""
+		},
+		"showSearch": {
+			"type": "boolean",
+			"default": false
+		},
+		"showToggleAll": {
+			"type": "boolean",
+			"default": false
+		},
+		"toggleAllAlign": {
+			"type": "string",
+			"default": "right"
+		},
+		"toggleAllStyle": {
+			"type": "string",
+			"default": "link"
+		}
+	}
+}

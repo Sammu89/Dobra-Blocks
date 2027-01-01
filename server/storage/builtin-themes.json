@@ -1,0 +1,2794 @@
+{
+	"accordion": {
+		"dobra:site": {
+			"title-color-background": "var(--wp--preset--color--base, #ffffff)",
+			"title-color-background-hover": "var(--wp--preset--color--contrast, #1e1e1e)",
+			"title-color-text": "var(--wp--preset--color--contrast, #1e1e1e)",
+			"title-color-text-hover": "var(--wp--preset--color--base, #ffffff)",
+			"title-icon-color": "currentColor",
+			"title-icon-source": {
+				"kind": "library",
+				"value": "lucide:Plus"
+			},
+			"title-icon-size": "20px",
+			"title-icon-size-is-open": "20px",
+			"title-icon-color-is-open": "currentColor",
+			"title-icon-position": "box-right",
+			"content-color-background": "var(--wp--preset--color--base, #ffffff)",
+			"content-color-text": "var(--wp--preset--color--contrast, #1e1e1e)",
+			"block-box-border-width-top": "1px",
+			"block-box-border-width-right": "1px",
+			"block-box-border-width-bottom": "1px",
+			"block-box-border-width-left": "1px",
+			"block-box-border-color-top": "var(--wp--preset--color--contrast, #1e1e1e)",
+			"block-box-border-color-right": "var(--wp--preset--color--contrast, #1e1e1e)",
+			"block-box-border-color-bottom": "var(--wp--preset--color--contrast, #1e1e1e)",
+			"block-box-border-color-left": "var(--wp--preset--color--contrast, #1e1e1e)",
+			"block-box-border-radius-top-left": "0px",
+			"block-box-border-radius-top-right": "0px",
+			"block-box-border-radius-bottom-right": "0px",
+			"block-box-border-radius-bottom-left": "0px",
+			"block-box-shadow": [],
+			"block-box-margin-top": "0.75em",
+			"block-box-margin-bottom": "0.75em",
+			"badgeTextColor": "var(--wp--preset--color--base, #ffffff)",
+			"badgeBackgroundColor": "var(--wp--preset--color--contrast, #1e1e1e)",
+			"title-icon-use-different-icons": true,
+			"title-icon-source-is-open": {
+				"kind": "library",
+				"value": "lucide:Minus"
+			},
+			"title-icon-animation-rotation": "0deg"
+		},
+		"dobra:card": {
+			"title-color-background": "#ffffff",
+			"title-color-background-hover": "#f8fafc",
+			"title-color-text": "#1e293b",
+			"title-color-text-hover": "#1d4ed8",
+			"title-icon-color": "#2563eb",
+			"title-icon-source": {
+				"kind": "library",
+				"value": "lucide:ChevronDown"
+			},
+			"title-icon-size": "20px",
+			"title-icon-size-is-open": "20px",
+			"title-icon-color-is-open": "#2563eb",
+			"title-icon-position": "box-right",
+			"content-color-background": "#ffffff",
+			"content-color-text": "#475569",
+			"block-box-border-width-top": "1px",
+			"block-box-border-width-right": "1px",
+			"block-box-border-width-bottom": "1px",
+			"block-box-border-width-left": "1px",
+			"block-box-border-color-top": "#e2e8f0",
+			"block-box-border-color-right": "#e2e8f0",
+			"block-box-border-color-bottom": "#e2e8f0",
+			"block-box-border-color-left": "#e2e8f0",
+			"block-box-border-radius-top-left": "14px",
+			"block-box-border-radius-top-right": "14px",
+			"block-box-border-radius-bottom-right": "14px",
+			"block-box-border-radius-bottom-left": "14px",
+			"block-box-shadow": [
+				{
+					"x": {
+						"value": 0,
+						"unit": "px"
+					},
+					"y": {
+						"value": 1,
+						"unit": "px"
+					},
+					"blur": {
+						"value": 3,
+						"unit": "px"
+					},
+					"spread": {
+						"value": 0,
+						"unit": "px"
+					},
+					"color": "rgba(15,23,42,0.08)",
+					"inset": false
+				},
+				{
+					"x": {
+						"value": 0,
+						"unit": "px"
+					},
+					"y": {
+						"value": 6,
+						"unit": "px"
+					},
+					"blur": {
+						"value": 18,
+						"unit": "px"
+					},
+					"spread": {
+						"value": 0,
+						"unit": "px"
+					},
+					"color": "rgba(15,23,42,0.06)",
+					"inset": false
+				}
+			],
+			"block-box-margin-top": "0.75em",
+			"block-box-margin-bottom": "0.75em",
+			"badgeTextColor": "#ffffff",
+			"badgeBackgroundColor": "#2563eb",
+			"header-box-padding-top": "18px",
+			"header-box-padding-right": "22px",
+			"header-box-padding-bottom": "18px",
+			"header-box-padding-left": "22px",
+			"content-box-padding-top": "4px",
+			"content-box-padding-right": "22px",
+			"content-box-padding-bottom": "22px",
+			"content-box-padding-left": "22px",
+			"title-typography-font-size": {
+				"value": "18px",
+				"tablet": "18px",
+				"mobile": "16px"
+			},
+			"content-typography-line-height": "1.6"
+		},
+		"dobra:corporate": {
+			"title-color-background": "linear-gradient(100deg, #0c2620 0%, #1f5a4b 52%, #0c2620 100%)",
+			"title-color-background-hover": "linear-gradient(100deg, #123a30 0%, #2a7060 52%, #123a30 100%)",
+			"title-color-text": "#f1dfb4",
+			"title-color-text-hover": "#ffffff",
+			"title-icon-color": "#c5a467",
+			"title-icon-source": {
+				"kind": "library",
+				"value": "lucide:Plus"
+			},
+			"title-icon-size": "24px",
+			"title-icon-size-is-open": "24px",
+			"title-icon-color-is-open": "#c5a467",
+			"title-icon-position": "box-right",
+			"content-color-background": "#fbf8f0",
+			"content-color-text": "#2f3a36",
+			"block-box-border-width-top": "5px",
+			"block-box-border-width-right": "1px",
+			"block-box-border-width-bottom": "1px",
+			"block-box-border-width-left": "1px",
+			"block-box-border-color-top": "#c5a467",
+			"block-box-border-color-right": "#12332c",
+			"block-box-border-color-bottom": "#12332c",
+			"block-box-border-color-left": "#12332c",
+			"block-box-border-radius-top-left": "2px",
+			"block-box-border-radius-top-right": "2px",
+			"block-box-border-radius-bottom-right": "2px",
+			"block-box-border-radius-bottom-left": "2px",
+			"block-box-shadow": [
+				{
+					"x": {
+						"value": 0,
+						"unit": "px"
+					},
+					"y": {
+						"value": 14,
+						"unit": "px"
+					},
+					"blur": {
+						"value": 34,
+						"unit": "px"
+					},
+					"spread": {
+						"value": 0,
+						"unit": "px"
+					},
+					"color": "rgba(12,38,32,0.22)",
+					"inset": false
+				}
+			],
+			"block-box-margin-top": "0.8em",
+			"block-box-margin-bottom": "0.8em",
+			"badgeTextColor": "#12332c",
+			"badgeBackgroundColor": "#c5a467",
+			"title-icon-use-different-icons": true,
+			"title-icon-source-is-open": {
+				"kind": "library",
+				"value": "lucide:Minus"
+			},
+			"title-icon-animation-rotation": "0deg",
+			"title-typography-font-size": {
+				"value": "26px",
+				"tablet": "24px",
+				"mobile": "21px"
+			},
+			"title-typography-font-weight": "400",
+			"content-typography-line-height": "1.75",
+			"title-typography-letter-spacing": "0.01em",
+			"divider-border-border-width-top": "3px",
+			"divider-border-border-color-top": "#c5a467",
+			"divider-border-border-style-top": "double",
+			"header-box-padding-top": "24px",
+			"header-box-padding-right": "30px",
+			"header-box-padding-bottom": "24px",
+			"header-box-padding-left": "30px",
+			"content-box-padding-top": "24px",
+			"content-box-padding-right": "30px",
+			"content-box-padding-bottom": "24px",
+			"content-box-padding-left": "30px",
+			"title-typography-font-family": "'Palatino Linotype', Palatino, 'Book Antiqua', Georgia, serif",
+			"block-box-border-style-top": "double"
+		},
+		"dobra:clinic": {
+			"title-color-background": "#e6f4f1",
+			"title-color-background-hover": "#d3ebe6",
+			"title-color-text": "#134e4a",
+			"title-color-text-hover": "#0b3b38",
+			"title-icon-color": "#0f766e",
+			"title-icon-source": {
+				"kind": "library",
+				"value": "lucide:Plus"
+			},
+			"title-icon-size": "20px",
+			"title-icon-size-is-open": "20px",
+			"title-icon-color-is-open": "#0f766e",
+			"title-icon-position": "box-left",
+			"content-color-background": "#f5fbf9",
+			"content-color-text": "#24504c",
+			"block-box-border-width-top": "0px",
+			"block-box-border-width-right": "0px",
+			"block-box-border-width-bottom": "0px",
+			"block-box-border-width-left": "0px",
+			"block-box-border-color-top": "#e6f4f1",
+			"block-box-border-color-right": "#e6f4f1",
+			"block-box-border-color-bottom": "#e6f4f1",
+			"block-box-border-color-left": "#e6f4f1",
+			"block-box-border-radius-top-left": "18px",
+			"block-box-border-radius-top-right": "18px",
+			"block-box-border-radius-bottom-right": "18px",
+			"block-box-border-radius-bottom-left": "18px",
+			"block-box-shadow": [],
+			"block-box-margin-top": "0.6em",
+			"block-box-margin-bottom": "0.6em",
+			"badgeTextColor": "#ffffff",
+			"badgeBackgroundColor": "#0f766e",
+			"title-icon-use-different-icons": true,
+			"title-icon-source-is-open": {
+				"kind": "library",
+				"value": "lucide:Minus"
+			},
+			"title-icon-animation-rotation": "0deg",
+			"header-box-padding-top": "16px",
+			"header-box-padding-right": "20px",
+			"header-box-padding-bottom": "16px",
+			"header-box-padding-left": "20px",
+			"content-box-padding-top": "18px",
+			"content-box-padding-right": "22px",
+			"content-box-padding-bottom": "18px",
+			"content-box-padding-left": "22px",
+			"content-typography-line-height": "1.6"
+		},
+		"dobra:boutique": {
+			"title-color-background": "#f6f3ee",
+			"title-color-background-hover": "#ece6dc",
+			"title-color-text": "#2b2724",
+			"title-color-text-hover": "#000000",
+			"title-icon-color": "#75604a",
+			"title-icon-source": {
+				"kind": "library",
+				"value": "lucide:Plus"
+			},
+			"title-icon-size": "18px",
+			"title-icon-size-is-open": "18px",
+			"title-icon-color-is-open": "#75604a",
+			"title-icon-position": "box-right",
+			"content-color-background": "#f6f3ee",
+			"content-color-text": "#4a4440",
+			"block-box-border-width-top": "0px",
+			"block-box-border-width-right": "0px",
+			"block-box-border-width-bottom": "0px",
+			"block-box-border-width-left": "0px",
+			"block-box-border-color-top": "#f6f3ee",
+			"block-box-border-color-right": "#f6f3ee",
+			"block-box-border-color-bottom": "#f6f3ee",
+			"block-box-border-color-left": "#f6f3ee",
+			"block-box-border-radius-top-left": "0px",
+			"block-box-border-radius-top-right": "0px",
+			"block-box-border-radius-bottom-right": "0px",
+			"block-box-border-radius-bottom-left": "0px",
+			"block-box-shadow": [],
+			"block-box-margin-top": "0.5em",
+			"block-box-margin-bottom": "0.5em",
+			"badgeTextColor": "#ffffff",
+			"badgeBackgroundColor": "#75604a",
+			"title-icon-use-different-icons": true,
+			"title-icon-source-is-open": {
+				"kind": "library",
+				"value": "lucide:Minus"
+			},
+			"title-icon-animation-rotation": "0deg",
+			"title-typography-text-transform": "uppercase",
+			"title-typography-letter-spacing": "0.12em",
+			"title-typography-font-size": {
+				"value": "14px",
+				"tablet": "14px",
+				"mobile": "13px"
+			},
+			"title-typography-font-weight": "500",
+			"content-typography-font-size": {
+				"value": "15px",
+				"tablet": "15px",
+				"mobile": "15px"
+			},
+			"content-typography-line-height": "1.7",
+			"header-box-padding-top": "20px",
+			"header-box-padding-right": "24px",
+			"header-box-padding-bottom": "20px",
+			"header-box-padding-left": "24px",
+			"content-box-padding-top": "4px",
+			"content-box-padding-right": "24px",
+			"content-box-padding-bottom": "26px",
+			"content-box-padding-left": "24px"
+		},
+		"dobra:journal": {
+			"title-color-background": "transparent",
+			"title-color-background-hover": "rgba(127,127,127,0.14)",
+			"title-color-text": "currentColor",
+			"title-color-text-hover": "currentColor",
+			"title-icon-color": "currentColor",
+			"title-icon-source": {
+				"kind": "library",
+				"value": "lucide:ChevronDown"
+			},
+			"title-icon-size": "24px",
+			"title-icon-size-is-open": "24px",
+			"title-icon-color-is-open": "currentColor",
+			"title-icon-position": "box-right",
+			"content-color-background": "transparent",
+			"content-color-text": "currentColor",
+			"block-box-border-width-top": "3px",
+			"block-box-border-width-right": "0px",
+			"block-box-border-width-bottom": "0px",
+			"block-box-border-width-left": "0px",
+			"block-box-border-color-top": "currentColor",
+			"block-box-border-color-right": "currentColor",
+			"block-box-border-color-bottom": "currentColor",
+			"block-box-border-color-left": "currentColor",
+			"block-box-border-radius-top-left": "0px",
+			"block-box-border-radius-top-right": "0px",
+			"block-box-border-radius-bottom-right": "0px",
+			"block-box-border-radius-bottom-left": "0px",
+			"block-box-shadow": [],
+			"block-box-margin-top": "1em",
+			"block-box-margin-bottom": "1em",
+			"badgeTextColor": "#ffffff",
+			"badgeBackgroundColor": "#9f1239",
+			"title-typography-font-size": {
+				"value": "24px",
+				"tablet": "22px",
+				"mobile": "19px"
+			},
+			"title-typography-font-weight": "700",
+			"title-typography-line-height": "1.25",
+			"content-typography-font-size": {
+				"value": "17px",
+				"tablet": "17px",
+				"mobile": "16px"
+			},
+			"content-typography-line-height": "1.7",
+			"header-box-padding-top": "14px",
+			"header-box-padding-right": "10px",
+			"header-box-padding-bottom": "14px",
+			"header-box-padding-left": "10px",
+			"content-box-padding-top": "2px",
+			"content-box-padding-right": "10px",
+			"content-box-padding-bottom": "2px",
+			"content-box-padding-left": "10px"
+		},
+		"dobra:graphite": {
+			"title-color-background": "#27272a",
+			"title-color-background-hover": "#3f3f46",
+			"title-color-text": "#ffffff",
+			"title-color-text-hover": "#ffffff",
+			"title-icon-color": "#d4d4d8",
+			"title-icon-source": {
+				"kind": "library",
+				"value": "lucide:ChevronDown"
+			},
+			"title-icon-size": "20px",
+			"title-icon-size-is-open": "20px",
+			"title-icon-color-is-open": "#d4d4d8",
+			"title-icon-position": "box-right",
+			"content-color-background": "#ffffff",
+			"content-color-text": "#3f3f46",
+			"block-box-border-width-top": "1px",
+			"block-box-border-width-right": "1px",
+			"block-box-border-width-bottom": "1px",
+			"block-box-border-width-left": "1px",
+			"block-box-border-color-top": "#27272a",
+			"block-box-border-color-right": "#27272a",
+			"block-box-border-color-bottom": "#27272a",
+			"block-box-border-color-left": "#27272a",
+			"block-box-border-radius-top-left": "6px",
+			"block-box-border-radius-top-right": "6px",
+			"block-box-border-radius-bottom-right": "6px",
+			"block-box-border-radius-bottom-left": "6px",
+			"block-box-shadow": [],
+			"block-box-margin-top": "0.4em",
+			"block-box-margin-bottom": "0.4em",
+			"badgeTextColor": "#27272a",
+			"badgeBackgroundColor": "#ffffff",
+			"header-box-padding-top": "14px",
+			"header-box-padding-right": "18px",
+			"header-box-padding-bottom": "14px",
+			"header-box-padding-left": "18px",
+			"content-box-padding-top": "18px",
+			"content-box-padding-right": "18px",
+			"content-box-padding-bottom": "18px",
+			"content-box-padding-left": "18px"
+		},
+		"dobra:minimal": {
+			"title-color-background": "transparent",
+			"title-color-background-hover": "transparent",
+			"content-color-background": "transparent",
+			"title-color-text": "#1a1a1a",
+			"title-color-text-hover": "#5b3fa0",
+			"title-icon-use-different-icons": true,
+			"title-icon-source": {
+				"kind": "char",
+				"value": "+"
+			},
+			"title-icon-source-is-open": {
+				"kind": "char",
+				"value": "−"
+			},
+			"title-icon-animation-rotation": "0deg",
+			"title-icon-size": "24px",
+			"title-icon-size-is-open": "24px",
+			"title-icon-color": "#5b3fa0",
+			"title-icon-color-is-open": "#5b3fa0",
+			"title-icon-position": "box-right",
+			"block-box-border-width-top": "0px",
+			"block-box-border-width-right": "0px",
+			"block-box-border-width-left": "0px",
+			"block-box-margin-top": "0em",
+			"block-box-margin-bottom": "0em",
+			"block-box-border-radius-top-left": "0px",
+			"block-box-border-radius-top-right": "0px",
+			"block-box-border-radius-bottom-right": "0px",
+			"block-box-border-radius-bottom-left": "0px",
+			"block-box-shadow": [],
+			"header-box-padding-left": "0px",
+			"header-box-padding-right": "0px",
+			"content-box-padding-left": "0px",
+			"content-box-padding-right": "0px",
+			"badgeTextColor": "#ffffff",
+			"badgeBackgroundColor": "#5b3fa0"
+		},
+		"dobra:ocean": {
+			"title-color-background": "#0b4f6c",
+			"title-color-text": "#ffffff",
+			"title-color-background-hover": "#083a50",
+			"title-color-text-hover": "#ffffff",
+			"title-icon-color": "#7fd6f5",
+			"content-color-background": "#eef7fb",
+			"content-color-text": "#12303d",
+			"block-box-border-color-top": "#0b4f6c",
+			"block-box-border-color-right": "#0b4f6c",
+			"block-box-border-color-bottom": "#0b4f6c",
+			"block-box-border-color-left": "#0b4f6c",
+			"block-box-border-radius-top-left": "10px",
+			"block-box-border-radius-top-right": "10px",
+			"block-box-border-radius-bottom-right": "10px",
+			"block-box-border-radius-bottom-left": "10px",
+			"block-box-shadow": [
+				{
+					"x": {
+						"value": 0,
+						"unit": "px"
+					},
+					"y": {
+						"value": 3,
+						"unit": "px"
+					},
+					"blur": {
+						"value": 10,
+						"unit": "px"
+					},
+					"spread": {
+						"value": 0,
+						"unit": "px"
+					},
+					"color": "rgba(11,79,108,0.15)",
+					"inset": false
+				}
+			],
+			"title-icon-source": {
+				"kind": "library",
+				"value": "lucide:ChevronDown"
+			},
+			"title-icon-size": "20px",
+			"badgeTextColor": "#ffffff",
+			"badgeBackgroundColor": "#b34a17"
+		},
+		"dobra:terracotta": {
+			"title-color-background": "#fbeee6",
+			"title-color-text": "#8a3b12",
+			"title-color-background-hover": "#f5dccb",
+			"title-color-text-hover": "#6d2c0b",
+			"title-icon-color": "#b34a17",
+			"title-icon-position": "left",
+			"title-typography-font-family": "Georgia, serif",
+			"title-typography-font-size": {
+				"value": "22px",
+				"tablet": "20px",
+				"mobile": "17px"
+			},
+			"content-typography-font-family": "Georgia, serif",
+			"content-typography-line-height": "1.7",
+			"block-box-border-color-top": "#e2b89d",
+			"block-box-border-color-right": "#e2b89d",
+			"block-box-border-color-bottom": "#e2b89d",
+			"block-box-border-color-left": "#e2b89d",
+			"block-box-shadow": [
+				{
+					"x": {
+						"value": 0,
+						"unit": "px"
+					},
+					"y": {
+						"value": 6,
+						"unit": "px"
+					},
+					"blur": {
+						"value": 16,
+						"unit": "px"
+					},
+					"spread": {
+						"value": 0,
+						"unit": "px"
+					},
+					"color": "rgba(138,59,18,0.18)",
+					"inset": false
+				}
+			],
+			"badgeTextColor": "#ffffff",
+			"badgeBackgroundColor": "#4a2410"
+		},
+		"dobra:night": {
+			"title-color-background": "#151a22",
+			"title-color-text": "#e8edf5",
+			"title-color-background-hover": "#232a36",
+			"title-color-text-hover": "#ffffff",
+			"title-icon-color": "#ffd166",
+			"title-icon-source": {
+				"kind": "library",
+				"value": "lucide:ChevronRight"
+			},
+			"title-icon-position": "box-left",
+			"title-icon-animation-rotation": "90deg",
+			"title-icon-size": "20px",
+			"content-color-background": "#1d2430",
+			"content-color-text": "#d5dce8",
+			"block-box-border-color-top": "#2f3949",
+			"block-box-border-color-right": "#2f3949",
+			"block-box-border-color-bottom": "#2f3949",
+			"block-box-border-color-left": "#2f3949",
+			"block-box-border-radius-top-left": "6px",
+			"block-box-border-radius-top-right": "6px",
+			"block-box-border-radius-bottom-right": "6px",
+			"block-box-border-radius-bottom-left": "6px",
+			"block-box-shadow": [
+				{
+					"x": {
+						"value": 0,
+						"unit": "px"
+					},
+					"y": {
+						"value": 4,
+						"unit": "px"
+					},
+					"blur": {
+						"value": 14,
+						"unit": "px"
+					},
+					"spread": {
+						"value": 0,
+						"unit": "px"
+					},
+					"color": "rgba(0,0,0,0.3)",
+					"inset": false
+				}
+			],
+			"badgeTextColor": "#151a22",
+			"badgeBackgroundColor": "#ffd166"
+		},
+		"dobra:terminal": {
+			"block-box-border-color-top": "#39ff14",
+			"block-box-border-color-right": "#39ff14",
+			"block-box-border-color-bottom": "#39ff14",
+			"block-box-border-color-left": "#39ff14",
+			"block-box-border-style-top": "dashed",
+			"block-box-border-style-right": "dashed",
+			"block-box-border-style-bottom": "dashed",
+			"block-box-border-style-left": "dashed",
+			"block-box-border-radius-top-left": "0px",
+			"block-box-border-radius-top-right": "0px",
+			"block-box-border-radius-bottom-right": "0px",
+			"block-box-border-radius-bottom-left": "0px",
+			"title-color-background": "#050805",
+			"title-color-background-hover": "#0d1f0d",
+			"title-color-text": "#39ff14",
+			"title-color-text-hover": "#b6ffa8",
+			"content-color-background": "#050805",
+			"content-color-text": "#39ff14",
+			"title-typography-font-family": "ui-monospace, Menlo, Consolas, monospace",
+			"content-typography-font-family": "ui-monospace, Menlo, Consolas, monospace",
+			"content-typography-font-size": "14px",
+			"title-typography-font-weight": "400",
+			"title-typography-letter-spacing": "1px",
+			"title-icon-use-different-icons": true,
+			"title-icon-source": {
+				"kind": "char",
+				"value": "[+]"
+			},
+			"title-icon-source-is-open": {
+				"kind": "char",
+				"value": "[−]"
+			},
+			"title-icon-animation-rotation": "0deg",
+			"title-icon-position": "left",
+			"title-icon-color": "#39ff14",
+			"title-icon-color-is-open": "#39ff14",
+			"block-box-shadow": [
+				{
+					"x": {
+						"value": 0,
+						"unit": "px"
+					},
+					"y": {
+						"value": 0,
+						"unit": "px"
+					},
+					"blur": {
+						"value": 24,
+						"unit": "px"
+					},
+					"spread": {
+						"value": 0,
+						"unit": "px"
+					},
+					"color": "rgba(57,255,20,0.55)",
+					"inset": false
+				},
+				{
+					"x": {
+						"value": 0,
+						"unit": "px"
+					},
+					"y": {
+						"value": 0,
+						"unit": "px"
+					},
+					"blur": {
+						"value": 60,
+						"unit": "px"
+					},
+					"spread": {
+						"value": 0,
+						"unit": "px"
+					},
+					"color": "rgba(57,255,20,0.25)",
+					"inset": false
+				}
+			],
+			"animationCurve": "linear",
+			"animationDuration": "120ms"
+		},
+		"dobra:poster": {
+			"block-box-border-width-top": "0px",
+			"block-box-border-width-right": "0px",
+			"block-box-border-width-bottom": "0px",
+			"block-box-border-width-left": "0px",
+			"block-box-border-color-top": "#ff3d00",
+			"block-box-border-color-right": "#ff3d00",
+			"block-box-border-color-bottom": "#ff3d00",
+			"block-box-border-color-left": "#ff3d00",
+			"block-box-border-radius-top-left": "80px",
+			"block-box-border-radius-top-right": "0px",
+			"block-box-border-radius-bottom-right": "80px",
+			"block-box-border-radius-bottom-left": "0px",
+			"title-color-background": "linear-gradient(120deg, #ff3d00 0%, #ff0080 50%, #7928ca 100%)",
+			"title-color-background-hover": "linear-gradient(120deg, #7928ca 0%, #ff0080 50%, #ff3d00 100%)",
+			"title-color-text": "#ffffff",
+			"title-color-text-hover": "#ffffff",
+			"title-typography-font-family": "Impact, \"Arial Black\", sans-serif",
+			"title-typography-font-size": {
+				"value": "120px",
+				"tablet": "92px",
+				"mobile": "52px"
+			},
+			"title-typography-font-weight": "900",
+			"title-typography-line-height": "0.8",
+			"title-typography-text-transform": "uppercase",
+			"title-typography-offset-x": "-0.02em",
+			"title-typography-offset-y": "0.3em",
+			"title-icon-source": {
+				"kind": "library",
+				"value": "lucide:Star"
+			},
+			"title-icon-size": {
+				"value": "64px",
+				"tablet": "48px",
+				"mobile": "32px"
+			},
+			"title-icon-color": "#ffe600",
+			"title-icon-animation-rotation": "360deg",
+			"header-box-padding-top": {
+				"value": "4px",
+				"tablet": "8px",
+				"mobile": "28px"
+			},
+			"header-box-padding-right": "40px",
+			"header-box-padding-bottom": "0px",
+			"header-box-padding-left": "0px",
+			"content-box-padding-top": "40px",
+			"content-box-padding-right": "40px",
+			"content-box-padding-bottom": "40px",
+			"content-box-padding-left": "40px",
+			"content-color-background": "#14001f",
+			"content-color-text": "#ffffff",
+			"content-typography-font-size": "24px",
+			"block-box-shadow": [
+				{
+					"x": {
+						"value": 0,
+						"unit": "px"
+					},
+					"y": {
+						"value": 30,
+						"unit": "px"
+					},
+					"blur": {
+						"value": 60,
+						"unit": "px"
+					},
+					"spread": {
+						"value": -10,
+						"unit": "px"
+					},
+					"color": "rgba(121,40,202,0.6)",
+					"inset": false
+				}
+			],
+			"animationType": "slideFade",
+			"animationCurve": "bounce",
+			"animationDuration": "900ms"
+		},
+		"dobra:comic": {
+			"block-box-border-width-top": "5px",
+			"block-box-border-width-right": "5px",
+			"block-box-border-width-bottom": "5px",
+			"block-box-border-width-left": "5px",
+			"block-box-border-color-top": "#000000",
+			"block-box-border-color-right": "#000000",
+			"block-box-border-color-bottom": "#000000",
+			"block-box-border-color-left": "#000000",
+			"block-box-border-radius-top-left": "0px",
+			"block-box-border-radius-top-right": "0px",
+			"block-box-border-radius-bottom-right": "0px",
+			"block-box-border-radius-bottom-left": "0px",
+			"title-color-background": "#ffe600",
+			"title-color-background-hover": "#00e5ff",
+			"title-color-text": "#000000",
+			"content-color-background": "#ff5ca8",
+			"content-color-text": "#000000",
+			"title-typography-font-family": "Impact, \"Arial Black\", sans-serif",
+			"title-typography-font-size": "30px",
+			"title-typography-font-style": "italic",
+			"content-typography-font-size": "20px",
+			"content-typography-font-weight": "700",
+			"divider-border-border-width-top": "5px",
+			"divider-border-border-color-top": "#000000",
+			"title-icon-use-different-icons": true,
+			"title-icon-source": {
+				"kind": "char",
+				"value": "💥"
+			},
+			"title-icon-source-is-open": {
+				"kind": "char",
+				"value": "👀"
+			},
+			"title-icon-animation-rotation": "0deg",
+			"title-icon-size": "34px",
+			"title-icon-size-is-open": "34px",
+			"title-icon-position": "box-right",
+			"block-box-shadow": [
+				{
+					"x": {
+						"value": 12,
+						"unit": "px"
+					},
+					"y": {
+						"value": 12,
+						"unit": "px"
+					},
+					"blur": {
+						"value": 0,
+						"unit": "px"
+					},
+					"spread": {
+						"value": 0,
+						"unit": "px"
+					},
+					"color": "#000000",
+					"inset": false
+				}
+			],
+			"animationType": "none"
+		},
+		"dobra:letter": {
+			"block-box-border-width-top": "6px",
+			"block-box-border-width-right": "6px",
+			"block-box-border-width-bottom": "6px",
+			"block-box-border-width-left": "6px",
+			"block-box-border-color-top": "#b08d57",
+			"block-box-border-color-right": "#b08d57",
+			"block-box-border-color-bottom": "#b08d57",
+			"block-box-border-color-left": "#b08d57",
+			"block-box-border-style-top": "double",
+			"block-box-border-style-right": "double",
+			"block-box-border-style-bottom": "double",
+			"block-box-border-style-left": "double",
+			"block-box-border-radius-top-left": "2px",
+			"block-box-border-radius-top-right": "2px",
+			"block-box-border-radius-bottom-right": "2px",
+			"block-box-border-radius-bottom-left": "2px",
+			"title-color-background": "#fbf5e6",
+			"title-color-background-hover": "#f5ecd2",
+			"title-color-text": "#5a3e1b",
+			"title-color-text-hover": "#5a3e1b",
+			"content-color-background": "#fbf5e6",
+			"content-color-text": "#5a3e1b",
+			"title-typography-font-family": "Georgia, serif",
+			"content-typography-font-family": "Georgia, serif",
+			"title-typography-font-size": "28px",
+			"title-typography-font-weight": "400",
+			"title-typography-font-style": "italic",
+			"title-typography-text-decoration": "underline",
+			"title-typography-decoration-style": "wavy",
+			"title-typography-decoration-color": "#c9a66b",
+			"title-typography-decoration-width": "1px",
+			"content-typography-font-style": "italic",
+			"content-typography-font-size": "19px",
+			"content-typography-line-height": "2",
+			"content-box-padding-top": "36px",
+			"content-box-padding-right": "36px",
+			"content-box-padding-bottom": "36px",
+			"content-box-padding-left": "36px",
+			"header-box-padding-top": "28px",
+			"header-box-padding-right": "28px",
+			"header-box-padding-bottom": "28px",
+			"header-box-padding-left": "28px",
+			"titleAlignment": "center",
+			"title-icon-use-different-icons": true,
+			"title-icon-source": {
+				"kind": "library",
+				"value": "lucide:Mail"
+			},
+			"title-icon-source-is-open": {
+				"kind": "library",
+				"value": "lucide:MailOpen"
+			},
+			"title-icon-animation-rotation": "0deg",
+			"title-icon-size": "28px",
+			"title-icon-size-is-open": "28px",
+			"title-icon-color": "#b08d57",
+			"title-icon-color-is-open": "#b08d57",
+			"title-icon-position": "left",
+			"animationType": "fade",
+			"animationDuration": "1200ms",
+			"block-box-shadow": [
+				{
+					"x": {
+						"value": 0,
+						"unit": "px"
+					},
+					"y": {
+						"value": 2,
+						"unit": "px"
+					},
+					"blur": {
+						"value": 4,
+						"unit": "px"
+					},
+					"spread": {
+						"value": 0,
+						"unit": "px"
+					},
+					"color": "rgba(90,62,27,0.2)",
+					"inset": false
+				}
+			]
+		},
+		"dobra:soap": {
+			"block-box-border-width-top": "0px",
+			"block-box-border-width-right": "0px",
+			"block-box-border-width-bottom": "0px",
+			"block-box-border-width-left": "0px",
+			"block-box-border-color-top": "#e6e9ef",
+			"block-box-border-color-right": "#e6e9ef",
+			"block-box-border-color-bottom": "#e6e9ef",
+			"block-box-border-color-left": "#e6e9ef",
+			"block-box-border-radius-top-left": "32px",
+			"block-box-border-radius-top-right": "32px",
+			"block-box-border-radius-bottom-right": "32px",
+			"block-box-border-radius-bottom-left": "32px",
+			"title-color-background": "#e6e9ef",
+			"title-color-background-hover": "#e6e9ef",
+			"title-color-text": "#5b6475",
+			"title-color-text-hover": "#2f6bff",
+			"content-color-background": "#e6e9ef",
+			"content-color-text": "#5b6475",
+			"header-box-padding-top": "26px",
+			"header-box-padding-right": "26px",
+			"header-box-padding-bottom": "26px",
+			"header-box-padding-left": "26px",
+			"content-box-padding-top": "26px",
+			"content-box-padding-right": "26px",
+			"content-box-padding-bottom": "26px",
+			"content-box-padding-left": "26px",
+			"title-icon-source": {
+				"kind": "library",
+				"value": "lucide:Power"
+			},
+			"title-icon-size": "26px",
+			"title-icon-color": "#2f6bff",
+			"title-icon-position": "box-right",
+			"block-box-shadow": [
+				{
+					"x": {
+						"value": 10,
+						"unit": "px"
+					},
+					"y": {
+						"value": 10,
+						"unit": "px"
+					},
+					"blur": {
+						"value": 24,
+						"unit": "px"
+					},
+					"spread": {
+						"value": 0,
+						"unit": "px"
+					},
+					"color": "rgba(163,177,198,0.8)",
+					"inset": false
+				}
+			]
+		},
+		"dobra:doll": {
+			"block-box-border-width-top": "0px",
+			"block-box-border-width-right": "0px",
+			"block-box-border-width-bottom": "0px",
+			"block-box-border-width-left": "0px",
+			"block-box-border-color-top": "#d7263d",
+			"block-box-border-color-right": "#d7263d",
+			"block-box-border-color-bottom": "#d7263d",
+			"block-box-border-color-left": "#d7263d",
+			"block-box-border-radius-top-left": "28px",
+			"block-box-border-radius-top-right": "28px",
+			"block-box-border-radius-bottom-right": "28px",
+			"block-box-border-radius-bottom-left": "28px",
+			"title-color-background": "#d7263d",
+			"title-color-background-hover": "#b01e31",
+			"title-color-text": "#ffffff",
+			"title-color-text-hover": "#ffffff",
+			"content-color-background": "#d7263d",
+			"content-color-text": "#ffffff",
+			"title-icon-color": "#ffffff",
+			"title-icon-source": {
+				"kind": "library",
+				"value": "lucide:Plus"
+			},
+			"title-icon-size": "24px",
+			"title-icon-animation-rotation": "135deg",
+			"title-icon-position": "box-right",
+			"block-box-shadow": [
+				{
+					"x": {
+						"value": 0,
+						"unit": "px"
+					},
+					"y": {
+						"value": 6,
+						"unit": "px"
+					},
+					"blur": {
+						"value": 18,
+						"unit": "px"
+					},
+					"spread": {
+						"value": 0,
+						"unit": "px"
+					},
+					"color": "rgba(0,0,0,0.25)",
+					"inset": false
+				}
+			],
+			"animationCurve": "bounce",
+			"animationDuration": "600ms"
+		},
+		"dobra:help": {
+			"block-box-border-width-top": "0px",
+			"block-box-border-width-right": "0px",
+			"block-box-border-width-bottom": "0px",
+			"block-box-border-width-left": "8px",
+			"block-box-border-color-top": "#111827",
+			"block-box-border-color-right": "#111827",
+			"block-box-border-color-bottom": "#111827",
+			"block-box-border-color-left": "#7c3aed",
+			"block-box-border-radius-top-left": "0px",
+			"block-box-border-radius-top-right": "0px",
+			"block-box-border-radius-bottom-right": "0px",
+			"block-box-border-radius-bottom-left": "0px",
+			"block-box-margin-top": "0.4em",
+			"block-box-margin-bottom": "0.4em",
+			"title-color-background": "#111827",
+			"title-color-background-hover": "#1f2937",
+			"title-color-text": "#f9fafb",
+			"title-color-text-hover": "#ffffff",
+			"content-color-background": "#f3f4f6",
+			"content-color-text": "#111827",
+			"title-icon-color": "#9ca3af",
+			"title-icon-source": {
+				"kind": "library",
+				"value": "lucide:ArrowDown"
+			},
+			"title-icon-position": "box-right",
+			"block-box-shadow": [],
+			"subtitleColor": "#9ca3af",
+			"badgeBackgroundColor": "#facc15",
+			"badgeTextColor": "#111827",
+			"badgeRadius": "0px"
+		},
+		"dobra:default": {},
+		"dobra:plain": {
+			"title-color-background": "transparent",
+			"title-color-background-hover": "transparent",
+			"title-color-text": "inherit",
+			"title-color-text-hover": "inherit",
+			"content-color-background": "transparent",
+			"content-color-text": "inherit",
+			"block-box-border-width-top": "0px",
+			"block-box-border-width-right": "0px",
+			"block-box-border-width-bottom": "0px",
+			"block-box-border-width-left": "0px",
+			"block-box-border-radius-top-left": "0px",
+			"block-box-border-radius-top-right": "0px",
+			"block-box-border-radius-bottom-right": "0px",
+			"block-box-border-radius-bottom-left": "0px",
+			"block-box-shadow": [],
+			"block-box-margin-top": "var(--wp--style--block-gap, 1.2rem)",
+			"block-box-margin-bottom": "var(--wp--style--block-gap, 1.2rem)",
+			"header-box-padding-top": "var(--wp--preset--spacing--20, 1em)",
+			"header-box-padding-bottom": "var(--wp--preset--spacing--20, 1em)",
+			"header-box-padding-left": "0px",
+			"header-box-padding-right": "0px",
+			"content-box-padding-top": "0px",
+			"content-box-padding-right": "0px",
+			"content-box-padding-bottom": "0px",
+			"content-box-padding-left": "0px",
+			"title-typography-font-family": "inherit",
+			"title-typography-font-size": "inherit",
+			"title-typography-font-style": "inherit",
+			"title-typography-font-weight": "inherit",
+			"title-typography-line-height": "inherit",
+			"title-typography-letter-spacing": "inherit",
+			"title-typography-text-transform": "inherit",
+			"content-typography-font-family": "inherit",
+			"content-typography-font-size": "inherit",
+			"content-typography-font-style": "inherit",
+			"content-typography-font-weight": "inherit",
+			"content-typography-line-height": "inherit",
+			"content-typography-letter-spacing": "inherit",
+			"content-typography-text-transform": "inherit",
+			"title-icon-source": {
+				"kind": "char",
+				"value": "+"
+			},
+			"title-icon-color": "currentColor",
+			"title-icon-size": "1em",
+			"title-icon-animation-rotation": "45deg",
+			"title-icon-position": "box-right"
+		}
+	},
+	"tabs": {
+		"dobra:site": {
+			"tab-button-color-background": "var(--wp--preset--color--base, #ffffff)",
+			"tab-button-color-text": "var(--wp--preset--color--contrast, #1e1e1e)",
+			"tab-button-color-background-hover": "var(--wp--preset--color--base, #ffffff)",
+			"tab-button-color-text-hover": "var(--wp--preset--color--contrast, #1e1e1e)",
+			"tab-button-color-background-active": "var(--wp--preset--color--contrast, #1e1e1e)",
+			"tab-button-color-text-active": "var(--wp--preset--color--base, #ffffff)",
+			"tab-icon-show": false,
+			"badgeTextColor": "var(--wp--preset--color--base, #ffffff)",
+			"badgeBackgroundColor": "var(--wp--preset--color--contrast, #1e1e1e)",
+			"tabButtonBorderColor": {
+				"top": "var(--wp--preset--color--contrast, #1e1e1e)",
+				"right": "var(--wp--preset--color--contrast, #1e1e1e)",
+				"bottom": "var(--wp--preset--color--contrast, #1e1e1e)",
+				"left": "var(--wp--preset--color--contrast, #1e1e1e)"
+			},
+			"tabButtonActiveBorderColor": {
+				"top": "var(--wp--preset--color--contrast, #1e1e1e)",
+				"right": "var(--wp--preset--color--contrast, #1e1e1e)",
+				"bottom": "var(--wp--preset--color--contrast, #1e1e1e)",
+				"left": "var(--wp--preset--color--contrast, #1e1e1e)"
+			},
+			"tabButtonActiveContentBorderColor": "var(--wp--preset--color--contrast, #1e1e1e)",
+			"tabButtonBorderRadius": {
+				"topLeft": 0,
+				"topRight": 0,
+				"bottomRight": 0,
+				"bottomLeft": 0
+			},
+			"tabButtonActiveFontWeight": "500",
+			"tabsRowInset": "0px",
+			"tabsButtonGap": "0.25rem",
+			"tabPanelLine": "all",
+			"panelBackgroundColor": "var(--wp--preset--color--base, #ffffff)",
+			"panelTextColor": "var(--wp--preset--color--contrast, #1e1e1e)",
+			"panelBorderColor": {
+				"top": "var(--wp--preset--color--contrast, #1e1e1e)",
+				"right": "var(--wp--preset--color--contrast, #1e1e1e)",
+				"bottom": "var(--wp--preset--color--contrast, #1e1e1e)",
+				"left": "var(--wp--preset--color--contrast, #1e1e1e)"
+			},
+			"panelBorderRadius": {
+				"topLeft": 0,
+				"topRight": 0,
+				"bottomRight": 0,
+				"bottomLeft": 0
+			}
+		},
+		"dobra:card": {
+			"tab-button-color-background": "transparent",
+			"tab-button-color-text": "#475569",
+			"tab-button-color-background-hover": "#e2e8f0",
+			"tab-button-color-text-hover": "#1e293b",
+			"tab-button-color-background-active": "#ffffff",
+			"tab-button-color-text-active": "#1d4ed8",
+			"tab-icon-show": false,
+			"badgeTextColor": "#ffffff",
+			"badgeBackgroundColor": "#2563eb",
+			"tabButtonBorderWidth": 0,
+			"tabButtonBorderRadius": {
+				"topLeft": 9,
+				"topRight": 9,
+				"bottomRight": 0,
+				"bottomLeft": 0
+			},
+			"tabButtonActiveFontWeight": "500",
+			"tabButtonFontWeight": "500",
+			"enableFocusBorder": false,
+			"tabListBackgroundColor": "#f1f5f9",
+			"tabsRowSpacing": "0.4rem",
+			"tabsRowInset": "0.4rem",
+			"tabsButtonGap": "0.25rem",
+			"borderWidth": 1,
+			"borderColor": {
+				"top": "#e2e8f0",
+				"right": "#e2e8f0",
+				"bottom": "#e2e8f0",
+				"left": "#e2e8f0"
+			},
+			"borderRadius": {
+				"topLeft": 14,
+				"topRight": 14,
+				"bottomRight": 14,
+				"bottomLeft": 14
+			},
+			"shadow": [
+				{
+					"x": {
+						"value": 0,
+						"unit": "px"
+					},
+					"y": {
+						"value": 1,
+						"unit": "px"
+					},
+					"blur": {
+						"value": 3,
+						"unit": "px"
+					},
+					"spread": {
+						"value": 0,
+						"unit": "px"
+					},
+					"color": "rgba(15,23,42,0.08)",
+					"inset": false
+				},
+				{
+					"x": {
+						"value": 0,
+						"unit": "px"
+					},
+					"y": {
+						"value": 6,
+						"unit": "px"
+					},
+					"blur": {
+						"value": 18,
+						"unit": "px"
+					},
+					"spread": {
+						"value": 0,
+						"unit": "px"
+					},
+					"color": "rgba(15,23,42,0.06)",
+					"inset": false
+				}
+			],
+			"panelBackgroundColor": "#ffffff",
+			"panelTextColor": "#475569",
+			"panelBorderWidth": 0,
+			"panelBorderRadius": {
+				"topLeft": 0,
+				"topRight": 0,
+				"bottomRight": 0,
+				"bottomLeft": 0
+			}
+		},
+		"dobra:corporate": {
+			"tab-button-color-background": "transparent",
+			"tab-button-color-text": "#f1dfb4",
+			"tab-button-color-background-hover": "rgba(255,255,255,0.10)",
+			"tab-button-color-text-hover": "#ffffff",
+			"tab-button-color-background-active": "#fbf8f0",
+			"tab-button-color-text-active": "#12332c",
+			"tab-icon-show": false,
+			"badgeTextColor": "#12332c",
+			"badgeBackgroundColor": "#c5a467",
+			"tabButtonBorderWidth": 0,
+			"tabButtonBorderRadius": {
+				"topLeft": 2,
+				"topRight": 2,
+				"bottomRight": 0,
+				"bottomLeft": 0
+			},
+			"tabButtonFontWeight": "400",
+			"tabButtonActiveFontWeight": "400",
+			"enableFocusBorder": false,
+			"tabListBackgroundColor": "linear-gradient(100deg, #0c2620 0%, #1f5a4b 52%, #0c2620 100%)",
+			"tabsRowInset": "1.25rem",
+			"tabsRowSpacing": "1.1rem",
+			"tabsButtonGap": "0.25rem",
+			"tabButtonPadding": "1rem",
+			"borderRadius": {
+				"topLeft": 2,
+				"topRight": 2,
+				"bottomRight": 2,
+				"bottomLeft": 2
+			},
+			"borderWidth": 1,
+			"borderColor": {
+				"top": "#12332c",
+				"right": "#12332c",
+				"bottom": "#12332c",
+				"left": "#12332c"
+			},
+			"shadow": [
+				{
+					"x": {
+						"value": 0,
+						"unit": "px"
+					},
+					"y": {
+						"value": 14,
+						"unit": "px"
+					},
+					"blur": {
+						"value": 34,
+						"unit": "px"
+					},
+					"spread": {
+						"value": 0,
+						"unit": "px"
+					},
+					"color": "rgba(12,38,32,0.22)",
+					"inset": false
+				}
+			],
+			"enableTabsListContentBorder": false,
+			"panelBackgroundColor": "#fbf8f0",
+			"panelTextColor": "#2f3a36",
+			"tabPanelLine": "inactive",
+			"tabButtonActiveContentBorderColor": "#fbf8f0",
+			"panelBorderColor": {
+				"top": "#c5a467",
+				"right": "#fbf8f0",
+				"bottom": "#fbf8f0",
+				"left": "#fbf8f0"
+			},
+			"panelBorderWidth": 3,
+			"panelBorderStyle": {
+				"top": "double",
+				"right": "solid",
+				"bottom": "solid",
+				"left": "solid"
+			},
+			"panelBorderRadius": {
+				"topLeft": 0,
+				"topRight": 0,
+				"bottomRight": 0,
+				"bottomLeft": 0
+			},
+			"tabButtonFontFamily": "'Palatino Linotype', Palatino, 'Book Antiqua', Georgia, serif",
+			"tabButtonFontSize": "1.3rem"
+		},
+		"dobra:clinic": {
+			"tab-button-color-background": "#e6f4f1",
+			"tab-button-color-text": "#134e4a",
+			"tab-button-color-background-hover": "#d3ebe6",
+			"tab-button-color-text-hover": "#0b3b38",
+			"tab-button-color-background-active": "#0f766e",
+			"tab-button-color-text-active": "#ffffff",
+			"tab-icon-show": false,
+			"badgeTextColor": "#ffffff",
+			"badgeBackgroundColor": "#9a3412",
+			"tabButtonBorderWidth": 0,
+			"tabButtonBorderRadius": {
+				"topLeft": 999,
+				"topRight": 999,
+				"bottomRight": 999,
+				"bottomLeft": 999
+			},
+			"tabButtonActiveFontWeight": "500",
+			"enableFocusBorder": false,
+			"tabsRowInset": "1px",
+			"tabsRowSpacing": "0.5rem",
+			"tabsButtonGap": "0.5rem",
+			"enableTabsListContentBorder": true,
+			"tabsListContentBorderColor": "transparent",
+			"tabsListContentBorderWidth": 10,
+			"panelBackgroundColor": "#f5fbf9",
+			"panelTextColor": "#24504c",
+			"panelBorderWidth": 0,
+			"panelBorderRadius": {
+				"topLeft": 18,
+				"topRight": 18,
+				"bottomRight": 18,
+				"bottomLeft": 18
+			}
+		},
+		"dobra:boutique": {
+			"tab-button-color-background": "transparent",
+			"tab-button-color-text": "#6b5f54",
+			"tab-button-color-background-hover": "transparent",
+			"tab-button-color-text-hover": "#000000",
+			"tab-button-color-background-active": "transparent",
+			"tab-button-color-text-active": "#2b2724",
+			"tab-icon-show": false,
+			"badgeTextColor": "#ffffff",
+			"badgeBackgroundColor": "#75604a",
+			"tabButtonFontSize": "0.8125rem",
+			"tabButtonTextTransform": "uppercase",
+			"tabButtonFontWeight": "500",
+			"tabButtonActiveFontWeight": "500",
+			"tabButtonPadding": "1rem",
+			"tabButtonBorderWidth": 0,
+			"tabButtonActiveContentBorderColor": "#2b2724",
+			"tabButtonActiveContentBorderWidth": 4,
+			"tabListAlignment": "center",
+			"tabListBackgroundColor": "#f6f3ee",
+			"tabsRowSpacing": "0.5rem",
+			"tabsButtonGap": "0.75rem",
+			"enableTabsListContentBorder": false,
+			"panelBackgroundColor": "#f6f3ee",
+			"panelTextColor": "#4a4440",
+			"panelBorderColor": {
+				"top": "#cfc4b4",
+				"right": "#f6f3ee",
+				"bottom": "#f6f3ee",
+				"left": "#f6f3ee"
+			},
+			"panelBorderRadius": {
+				"topLeft": 0,
+				"topRight": 0,
+				"bottomRight": 0,
+				"bottomLeft": 0
+			}
+		},
+		"dobra:journal": {
+			"tab-button-color-background": "transparent",
+			"tab-button-color-text": "currentColor",
+			"tab-button-color-background-hover": "rgba(127,127,127,0.14)",
+			"tab-button-color-text-hover": "currentColor",
+			"tab-button-color-background-active": "transparent",
+			"tab-button-color-text-active": "currentColor",
+			"tab-icon-show": false,
+			"badgeTextColor": "#ffffff",
+			"badgeBackgroundColor": "#9f1239",
+			"tabButtonFontSize": "1.25rem",
+			"tabButtonFontWeight": "500",
+			"tabButtonActiveFontWeight": "500",
+			"tabButtonBorderWidth": 0,
+			"tabButtonBorderRadius": {
+				"topLeft": 0,
+				"topRight": 0,
+				"bottomRight": 0,
+				"bottomLeft": 0
+			},
+			"tabButtonActiveContentBorderColor": "currentColor",
+			"tabButtonActiveContentBorderWidth": 5,
+			"tabsRowInset": "0px",
+			"tabsRowSpacing": "0rem",
+			"tabsButtonGap": "0.5rem",
+			"panelBackgroundColor": "transparent",
+			"panelTextColor": "currentColor",
+			"panelBorderColor": {
+				"top": "currentColor",
+				"right": "currentColor",
+				"bottom": "currentColor",
+				"left": "currentColor"
+			},
+			"panelBorderStyle": {
+				"top": "solid",
+				"right": "none",
+				"bottom": "none",
+				"left": "none"
+			},
+			"panelBorderRadius": {
+				"topLeft": 0,
+				"topRight": 0,
+				"bottomRight": 0,
+				"bottomLeft": 0
+			}
+		},
+		"dobra:graphite": {
+			"tab-button-color-background": "#27272a",
+			"tab-button-color-text": "#e4e4e7",
+			"tab-button-color-background-hover": "#3f3f46",
+			"tab-button-color-text-hover": "#ffffff",
+			"tab-button-color-background-active": "#ffffff",
+			"tab-button-color-text-active": "#27272a",
+			"tab-icon-show": false,
+			"badgeTextColor": "#ffffff",
+			"badgeBackgroundColor": "#b91c1c",
+			"tabButtonBorderWidth": 0,
+			"tabButtonBorderRadius": {
+				"topLeft": 5,
+				"topRight": 5,
+				"bottomRight": 0,
+				"bottomLeft": 0
+			},
+			"tabButtonActiveFontWeight": "500",
+			"tabButtonActiveContentBorderColor": "#ffffff",
+			"tabListBackgroundColor": "#27272a",
+			"tabsRowSpacing": "0.5rem",
+			"tabsButtonGap": "0.25rem",
+			"borderRadius": {
+				"topLeft": 6,
+				"topRight": 6,
+				"bottomRight": 6,
+				"bottomLeft": 6
+			},
+			"panelBackgroundColor": "#ffffff",
+			"panelTextColor": "#3f3f46",
+			"panelBorderColor": {
+				"top": "#27272a",
+				"right": "#27272a",
+				"bottom": "#27272a",
+				"left": "#27272a"
+			},
+			"panelBorderRadius": {
+				"topLeft": 0,
+				"topRight": 0,
+				"bottomRight": 6,
+				"bottomLeft": 6
+			}
+		},
+		"dobra:minimal": {
+			"tab-button-color-background": "#ffffff",
+			"tab-button-color-text": "#5c5c5c",
+			"tab-button-color-background-hover": "#f4f1fa",
+			"tab-button-color-text-hover": "#5b3fa0",
+			"tab-button-color-background-active": "#ffffff",
+			"tab-button-color-text-active": "#5b3fa0",
+			"tab-icon-show": false,
+			"tabButtonBorderWidth": 0,
+			"enableFocusBorder": false,
+			"enableTabsListContentBorder": true,
+			"tabsListContentBorderColor": "#5b3fa0",
+			"tabsListContentBorderWidth": 3,
+			"panelBackgroundColor": "transparent",
+			"panelBorderWidth": 0,
+			"panelBorderRadius": {
+				"topLeft": 0,
+				"topRight": 0,
+				"bottomRight": 0,
+				"bottomLeft": 0
+			},
+			"badgeTextColor": "#ffffff",
+			"badgeBackgroundColor": "#5b3fa0"
+		},
+		"dobra:discreet": {
+			"tab-button-color-text": "color-mix(in srgb, currentColor 74%, transparent)",
+			"tab-button-color-background": "transparent",
+			"tab-button-color-text-hover": "currentColor",
+			"tab-button-color-background-hover": "transparent",
+			"tab-button-color-text-active": "currentColor",
+			"tab-button-color-background-active": "transparent",
+			"tab-icon-show": false,
+			"tabStyle": "sliding",
+			"tabButtonFontWeight": "inherit",
+			"tabButtonActiveFontWeight": "inherit",
+			"tabButtonPadding": "0.5em 0.9em",
+			"tabButtonBorderWidth": 0,
+			"tabButtonBorderRadius": {
+				"topLeft": 0,
+				"topRight": 0,
+				"bottomRight": 0,
+				"bottomLeft": 0
+			},
+			"enableFocusBorder": false,
+			"tabsRowInset": "0px",
+			"tabsRowSpacing": "0px",
+			"tabsButtonGap": "2px",
+			"panelBackgroundColor": "transparent",
+			"panelTextColor": "inherit",
+			"panelBorderWidth": 0,
+			"panelBorderRadius": {
+				"topLeft": 0,
+				"topRight": 0,
+				"bottomRight": 0,
+				"bottomLeft": 0
+			}
+		},
+		"dobra:ocean": {
+			"tab-button-color-background": "#0b4f6c",
+			"tab-button-color-text": "#ffffff",
+			"tab-button-color-background-hover": "#083a50",
+			"tab-button-color-text-hover": "#ffffff",
+			"tab-button-color-background-active": "#eef7fb",
+			"tab-button-color-text-active": "#0b4f6c",
+			"tab-icon-show": false,
+			"tabButtonActiveContentBorderColor": "#eef7fb",
+			"panelBorderColor": {
+				"top": "#0b4f6c",
+				"right": "#0b4f6c",
+				"bottom": "#0b4f6c",
+				"left": "#0b4f6c"
+			},
+			"panelBackgroundColor": "#eef7fb",
+			"panelTextColor": "#12303d",
+			"badgeTextColor": "#ffffff",
+			"badgeBackgroundColor": "#b34a17"
+		},
+		"dobra:terracotta": {
+			"tab-button-color-background": "#fbeee6",
+			"tab-button-color-text": "#8a3b12",
+			"tab-button-color-background-hover": "#f5dccb",
+			"tab-button-color-text-hover": "#6d2c0b",
+			"tab-button-color-background-active": "#b34a17",
+			"tab-button-color-text-active": "#ffffff",
+			"tab-icon-show": false,
+			"tabButtonBorderColor": {
+				"top": "#e2b89d",
+				"right": "#e2b89d",
+				"bottom": "#e2b89d",
+				"left": "#e2b89d"
+			},
+			"tabButtonActiveBorderColor": {
+				"top": "#b34a17",
+				"right": "#b34a17",
+				"bottom": "#b34a17",
+				"left": "#b34a17"
+			},
+			"tabButtonActiveContentBorderColor": "#b34a17",
+			"panelBorderColor": {
+				"top": "#e2b89d",
+				"right": "#e2b89d",
+				"bottom": "#e2b89d",
+				"left": "#e2b89d"
+			},
+			"panelBackgroundColor": "#fffaf6",
+			"panelTextColor": "#4a2410",
+			"badgeTextColor": "#ffffff",
+			"badgeBackgroundColor": "#4a2410"
+		},
+		"dobra:night": {
+			"tab-button-color-background": "#232a36",
+			"tab-button-color-text": "#b9c4d6",
+			"tab-button-color-background-hover": "#2f3949",
+			"tab-button-color-text-hover": "#ffffff",
+			"tab-button-color-background-active": "#151a22",
+			"tab-button-color-text-active": "#ffd166",
+			"tab-icon-show": false,
+			"tabButtonBorderColor": {
+				"top": "#151a22",
+				"right": "#151a22",
+				"bottom": "#151a22",
+				"left": "#151a22"
+			},
+			"tabButtonActiveBorderColor": {
+				"top": "#151a22",
+				"right": "#151a22",
+				"bottom": "#151a22",
+				"left": "#151a22"
+			},
+			"tabButtonActiveContentBorderColor": "#151a22",
+			"tabListBackgroundColor": "#0f131a",
+			"panelBackgroundColor": "#151a22",
+			"panelTextColor": "#d5dce8",
+			"panelBorderColor": {
+				"top": "#151a22",
+				"right": "#151a22",
+				"bottom": "#151a22",
+				"left": "#151a22"
+			},
+			"panelBorderRadius": {
+				"topLeft": 0,
+				"topRight": 0,
+				"bottomRight": 0,
+				"bottomLeft": 0
+			},
+			"badgeTextColor": "#151a22",
+			"badgeBackgroundColor": "#ffd166"
+		},
+		"dobra:control-room": {
+			"tab-button-color-background": "#04121a",
+			"tab-button-color-background-hover": "#0a2a3a",
+			"tab-button-color-background-active": "#00e5ff",
+			"tab-button-color-text": "#00e5ff",
+			"tab-button-color-text-hover": "#ffffff",
+			"tab-button-color-text-active": "#04121a",
+			"tab-icon-show": false,
+			"ownIconPosition": "above",
+			"ownIconSize": "2.2em",
+			"tabButtonBorderColor": {
+				"top": "#00e5ff",
+				"right": "#00e5ff",
+				"bottom": "#00e5ff",
+				"left": "#00e5ff"
+			},
+			"tabButtonActiveBorderColor": {
+				"top": "#00e5ff",
+				"right": "#00e5ff",
+				"bottom": "#00e5ff",
+				"left": "#00e5ff"
+			},
+			"tabButtonBorderWidth": 2,
+			"tabButtonBorderRadius": {
+				"topLeft": 0,
+				"topRight": 0,
+				"bottomRight": 0,
+				"bottomLeft": 0
+			},
+			"tabButtonTextTransform": "uppercase",
+			"tabButtonPadding": "1.25rem",
+			"tabsButtonGap": "0.75rem",
+			"tabsRowSpacing": "1rem",
+			"tabListBackgroundColor": "#04121a",
+			"panelBackgroundColor": "#04121a",
+			"panelTextColor": "#9ff5ff",
+			"panelBorderColor": {
+				"top": "#00e5ff",
+				"right": "#00e5ff",
+				"bottom": "#00e5ff",
+				"left": "#00e5ff"
+			},
+			"panelBorderWidth": 2,
+			"panelBorderRadius": {
+				"topLeft": 0,
+				"topRight": 0,
+				"bottomRight": 0,
+				"bottomLeft": 0
+			},
+			"shadow": [
+				{
+					"x": {
+						"value": 0,
+						"unit": "px"
+					},
+					"y": {
+						"value": 0,
+						"unit": "px"
+					},
+					"blur": {
+						"value": 40,
+						"unit": "px"
+					},
+					"spread": {
+						"value": 0,
+						"unit": "px"
+					},
+					"color": "rgba(0,229,255,0.5)",
+					"inset": false
+				}
+			],
+			"tabPanelLine": "all",
+			"badgeBackgroundColor": "#ff2e63",
+			"badgeRadius": "0px",
+			"animationType": "fade",
+			"animationDuration": "80ms",
+			"animationCurve": "linear"
+		},
+		"dobra:switch": {
+			"tab-button-color-background": "transparent",
+			"tab-button-color-background-hover": "rgba(255,255,255,0.15)",
+			"tab-button-color-background-active": "linear-gradient(90deg, #ff9a3c 0%, #ff4d8d 100%)",
+			"tab-button-color-text": "#d9d3ff",
+			"tab-button-color-text-hover": "#ffffff",
+			"tab-button-color-text-active": "#ffffff",
+			"tab-icon-show": false,
+			"ownIconSize": "1.5em",
+			"tabButtonBorderWidth": 0,
+			"tabButtonBorderRadius": {
+				"topLeft": 60,
+				"topRight": 60,
+				"bottomRight": 60,
+				"bottomLeft": 60
+			},
+			"tabButtonFontSize": "1.4rem",
+			"tabButtonPadding": "1.2rem",
+			"stretchButtonsToRow": true,
+			"tabListBackgroundColor": "#2a1f5c",
+			"tabsRowSpacing": "0.6rem",
+			"borderRadius": {
+				"topLeft": 60,
+				"topRight": 60,
+				"bottomRight": 60,
+				"bottomLeft": 60
+			},
+			"panelBackgroundColor": "#2a1f5c",
+			"panelTextColor": "#ffffff",
+			"panelBorderWidth": 0,
+			"panelBorderRadius": {
+				"topLeft": 0,
+				"topRight": 0,
+				"bottomRight": 60,
+				"bottomLeft": 60
+			},
+			"animationCurve": "bounce",
+			"animationDuration": "700ms",
+			"enableFocusBorder": false
+		},
+		"dobra:cutout": {
+			"tab-button-color-background": "#ffffff",
+			"tab-button-color-background-hover": "#ffe600",
+			"tab-button-color-background-active": "#ff5ca8",
+			"tab-button-color-text": "#000000",
+			"tab-button-color-text-hover": "#000000",
+			"tab-button-color-text-active": "#000000",
+			"tab-icon-show": false,
+			"tabButtonFontSize": "1.75rem",
+			"tabButtonFontWeight": "900",
+			"tabButtonActiveFontWeight": "900",
+			"tabButtonTextTransform": "uppercase",
+			"tabButtonFontStyle": "italic",
+			"tabButtonBorderColor": {
+				"top": "#000000",
+				"right": "#000000",
+				"bottom": "#000000",
+				"left": "#000000"
+			},
+			"tabButtonActiveBorderColor": {
+				"top": "#000000",
+				"right": "#000000",
+				"bottom": "#000000",
+				"left": "#000000"
+			},
+			"tabButtonBorderWidth": 5,
+			"tabButtonBorderRadius": {
+				"topLeft": 0,
+				"topRight": 0,
+				"bottomRight": 0,
+				"bottomLeft": 0
+			},
+			"tabsButtonGap": "0rem",
+			"tabsRowSpacing": "1rem",
+			"tabListBackgroundColor": "#00e5ff",
+			"panelBackgroundColor": "#ff5ca8",
+			"panelTextColor": "#000000",
+			"panelBorderColor": {
+				"top": "#000000",
+				"right": "#000000",
+				"bottom": "#000000",
+				"left": "#000000"
+			},
+			"panelBorderWidth": 5,
+			"panelBorderRadius": {
+				"topLeft": 0,
+				"topRight": 0,
+				"bottomRight": 0,
+				"bottomLeft": 0
+			},
+			"shadow": [
+				{
+					"x": {
+						"value": 14,
+						"unit": "px"
+					},
+					"y": {
+						"value": 14,
+						"unit": "px"
+					},
+					"blur": {
+						"value": 0,
+						"unit": "px"
+					},
+					"spread": {
+						"value": 0,
+						"unit": "px"
+					},
+					"color": "#000000",
+					"inset": false
+				}
+			],
+			"animationType": "none"
+		},
+		"dobra:calendar": {
+			"tab-button-color-background": "#b3261e",
+			"tab-button-color-background-hover": "#e0a100",
+			"tab-button-color-background-active": "#14532d",
+			"tab-button-color-text": "#ffffff",
+			"tab-button-color-text-hover": "#ffffff",
+			"tab-button-color-text-active": "#ffe08a",
+			"tab-icon-show": false,
+			"tabButtonBorderColor": {
+				"top": "#ffe08a",
+				"right": "#ffe08a",
+				"bottom": "#ffe08a",
+				"left": "#ffe08a"
+			},
+			"tabButtonActiveBorderColor": {
+				"top": "#ffe08a",
+				"right": "#ffe08a",
+				"bottom": "#ffe08a",
+				"left": "#ffe08a"
+			},
+			"tabButtonBorderWidth": 3,
+			"tabButtonBorderStyle": {
+				"top": "dotted",
+				"right": "dotted",
+				"bottom": "dotted",
+				"left": "dotted"
+			},
+			"tabButtonBorderRadius": {
+				"topLeft": 50,
+				"topRight": 50,
+				"bottomRight": 50,
+				"bottomLeft": 50
+			},
+			"tabButtonPadding": "1rem",
+			"tabsButtonGap": "0.6rem",
+			"tabsRowSpacing": "1rem",
+			"panelBackgroundColor": "#14532d",
+			"panelTextColor": "#ffe08a",
+			"panelBorderColor": {
+				"top": "#ffe08a",
+				"right": "#ffe08a",
+				"bottom": "#ffe08a",
+				"left": "#ffe08a"
+			},
+			"panelBorderWidth": 6,
+			"panelBorderStyle": {
+				"top": "double",
+				"right": "double",
+				"bottom": "double",
+				"left": "double"
+			},
+			"panelBorderRadius": {
+				"topLeft": 30,
+				"topRight": 30,
+				"bottomRight": 30,
+				"bottomLeft": 30
+			},
+			"enableFocusBorder": false,
+			"animationCurve": "bounce",
+			"animationDuration": "500ms"
+		},
+		"dobra:magazine": {
+			"tab-button-color-background": "transparent",
+			"tab-button-color-background-hover": "transparent",
+			"tab-button-color-background-active": "transparent",
+			"tab-button-color-text": "#756d60",
+			"tab-button-color-text-hover": "#1a1a1a",
+			"tab-button-color-text-active": "#1a1a1a",
+			"tab-icon-show": false,
+			"tabButtonFontSize": "2.2rem",
+			"tabButtonFontWeight": "300",
+			"tabButtonActiveFontWeight": "300",
+			"tabButtonTextAlign": "left",
+			"tabButtonPadding": "0.5rem",
+			"tabButtonBorderWidth": 0,
+			"subtitleFontSize": "0.4em",
+			"subtitleColor": "#8a6d3b",
+			"enableFocusBorder": false,
+			"enableTabsListContentBorder": true,
+			"tabsListContentBorderColor": "#1a1a1a",
+			"panelBackgroundColor": "transparent",
+			"panelBorderWidth": 0,
+			"animationType": "fade",
+			"animationDuration": "900ms"
+		},
+		"dobra:herdade": {
+			"tab-button-color-text": "#ffffff",
+			"tab-button-color-background": "transparent",
+			"tab-button-color-text-hover": "#ffffff",
+			"tab-button-color-background-hover": "transparent",
+			"tab-button-color-text-active": "#ffffff",
+			"tab-button-color-background-active": "transparent",
+			"tab-icon-show": false,
+			"tabStyle": "mist",
+			"tabButtonFontWeight": "inherit",
+			"tabButtonActiveFontWeight": "inherit",
+			"tabButtonPadding": "0.5em 0.9em",
+			"tabButtonBorderWidth": 0,
+			"tabButtonBorderRadius": {
+				"topLeft": 0,
+				"topRight": 0,
+				"bottomRight": 0,
+				"bottomLeft": 0
+			},
+			"enableFocusBorder": false,
+			"tabsRowInset": "0px",
+			"tabsRowSpacing": "0px",
+			"tabsButtonGap": "2px",
+			"panelBackgroundColor": "transparent",
+			"panelTextColor": "#ffffff",
+			"panelBorderWidth": 0,
+			"panelBorderRadius": {
+				"topLeft": 0,
+				"topRight": 0,
+				"bottomRight": 0,
+				"bottomLeft": 0
+			},
+			"tabStyleDark": true,
+			"tabButtonFontFamily": "\"Marcellus\", \"Palatino Linotype\", Palatino, Georgia, serif",
+			"tabButtonFontSize": "1.25rem",
+			"tabsBackground": "#3d3a1c",
+			"backdrop": "photo",
+			"backdropImage": "url(%images%/herdade.webp)",
+			"backdropBlur": 0,
+			"filterStrength": 100,
+			"filterColor": "linear-gradient(rgba(0,0,0,0.4), rgba(0,0,0,0.2) 45%, rgba(0,0,0,0.5))",
+			"tabsPadding": "2rem 1rem 6rem",
+			"borderRadius": {
+				"topLeft": 14,
+				"topRight": 14,
+				"bottomRight": 14,
+				"bottomLeft": 14
+			}
+		},
+		"dobra:default": {},
+		"dobra:plain": {
+			"tab-button-color-text": "inherit",
+			"tab-button-color-background": "transparent",
+			"tab-button-color-text-hover": "inherit",
+			"tab-button-color-background-hover": "transparent",
+			"tab-button-color-text-active": "inherit",
+			"tab-button-color-background-active": "transparent",
+			"tab-icon-show": false,
+			"tabButtonFontSize": "inherit",
+			"tabButtonFontWeight": "inherit",
+			"tabButtonTextTransform": "inherit",
+			"tabButtonActiveFontWeight": "inherit",
+			"tabButtonPadding": "var(--wp--preset--spacing--20, 0.5em) var(--wp--preset--spacing--30, 1em)",
+			"tabButtonBorderWidth": 0,
+			"tabButtonBorderRadius": {
+				"topLeft": 0,
+				"topRight": 0,
+				"bottomRight": 0,
+				"bottomLeft": 0
+			},
+			"enableFocusBorder": false,
+			"tabsRowSpacing": "0px",
+			"tabsRowInset": "0px",
+			"tabsButtonGap": "var(--wp--style--block-gap, 1.2rem)",
+			"panelBackgroundColor": "transparent",
+			"panelTextColor": "inherit",
+			"panelBorderWidth": 0,
+			"panelBorderRadius": {
+				"topLeft": 0,
+				"topRight": 0,
+				"bottomRight": 0,
+				"bottomLeft": 0
+			}
+		}
+	},
+	"toc": {
+		"dobra:site": {
+			"wrapperBackgroundColor": "var(--wp--preset--color--base, #ffffff)",
+			"title-color-text": "var(--wp--preset--color--contrast, #1e1e1e)",
+			"title-color-text-hover": "var(--wp--preset--color--contrast, #1e1e1e)",
+			"toc-icon-color": "var(--wp--preset--color--contrast, #1e1e1e)",
+			"toc-icon-source": {
+				"kind": "library",
+				"value": "lucide:ChevronDown"
+			},
+			"toc-icon-size": "20px",
+			"link-color-text": "var(--wp--preset--color--contrast, #1e1e1e)",
+			"link-color-text-visited": "var(--wp--preset--color--contrast, #1e1e1e)",
+			"link-color-text-hover": "var(--wp--preset--color--contrast, #1e1e1e)",
+			"link-color-text-active": "var(--wp--preset--color--contrast, #1e1e1e)",
+			"blockBorderWidth": "1",
+			"blockBorderColor": {
+				"top": "var(--wp--preset--color--contrast, #1e1e1e)",
+				"right": "var(--wp--preset--color--contrast, #1e1e1e)",
+				"bottom": "var(--wp--preset--color--contrast, #1e1e1e)",
+				"left": "var(--wp--preset--color--contrast, #1e1e1e)"
+			},
+			"blockBorderRadius": {
+				"topLeft": 0,
+				"topRight": 0,
+				"bottomRight": 0,
+				"bottomLeft": 0,
+				"unit": "px"
+			},
+			"titleFontSize": "18px",
+			"titleFontWeight": "600",
+			"h2FontSize": "16px",
+			"h2FontWeight": "500",
+			"h3FontSize": "15px",
+			"h3FontWeight": "normal",
+			"h4FontSize": "14px",
+			"h5FontSize": "14px",
+			"h6FontSize": "14px",
+			"progressColor": "var(--wp--preset--color--contrast, #1e1e1e)",
+			"wrapperPadding": "18px",
+			"titlePadding": "18px"
+		},
+		"dobra:card": {
+			"wrapperBackgroundColor": "#ffffff",
+			"title-color-text": "#1e293b",
+			"title-color-text-hover": "#1d4ed8",
+			"toc-icon-color": "#2563eb",
+			"toc-icon-source": {
+				"kind": "library",
+				"value": "lucide:ChevronDown"
+			},
+			"toc-icon-size": "20px",
+			"link-color-text": "#475569",
+			"link-color-text-visited": "#475569",
+			"link-color-text-hover": "#1d4ed8",
+			"link-color-text-active": "#1d4ed8",
+			"blockBorderWidth": "1",
+			"blockBorderColor": {
+				"top": "#e2e8f0",
+				"right": "#e2e8f0",
+				"bottom": "#e2e8f0",
+				"left": "#e2e8f0"
+			},
+			"blockBorderRadius": {
+				"topLeft": 14,
+				"topRight": 14,
+				"bottomRight": 14,
+				"bottomLeft": 14,
+				"unit": "px"
+			},
+			"titleFontSize": "18px",
+			"titleFontWeight": "600",
+			"h2FontSize": "16px",
+			"h2FontWeight": "500",
+			"h3FontSize": "15px",
+			"h3FontWeight": "normal",
+			"h4FontSize": "14px",
+			"h5FontSize": "14px",
+			"h6FontSize": "14px",
+			"progressColor": "#2563eb",
+			"blockShadow": [
+				{
+					"x": {
+						"value": 0,
+						"unit": "px"
+					},
+					"y": {
+						"value": 1,
+						"unit": "px"
+					},
+					"blur": {
+						"value": 3,
+						"unit": "px"
+					},
+					"spread": {
+						"value": 0,
+						"unit": "px"
+					},
+					"color": "rgba(15,23,42,0.08)",
+					"inset": false
+				},
+				{
+					"x": {
+						"value": 0,
+						"unit": "px"
+					},
+					"y": {
+						"value": 6,
+						"unit": "px"
+					},
+					"blur": {
+						"value": 18,
+						"unit": "px"
+					},
+					"spread": {
+						"value": 0,
+						"unit": "px"
+					},
+					"color": "rgba(15,23,42,0.06)",
+					"inset": false
+				}
+			],
+			"wrapperPadding": "22px",
+			"titlePadding": "22px",
+			"h1NumberingStyle": "none",
+			"h2NumberingStyle": "none",
+			"h3NumberingStyle": "none",
+			"h4NumberingStyle": "none",
+			"h5NumberingStyle": "none",
+			"h6NumberingStyle": "none"
+		},
+		"dobra:corporate": {
+			"wrapperBackgroundColor": "#fbf8f0",
+			"title-color-text": "#f1dfb4",
+			"title-color-text-hover": "#ffffff",
+			"toc-icon-color": "#c5a467",
+			"toc-icon-source": {
+				"kind": "library",
+				"value": "lucide:Plus"
+			},
+			"toc-icon-size": "24px",
+			"link-color-text": "#12332c",
+			"link-color-text-visited": "#12332c",
+			"link-color-text-hover": "#8a6a2f",
+			"link-color-text-active": "#8a6a2f",
+			"blockBorderWidth": "1",
+			"blockBorderColor": {
+				"top": "#12332c",
+				"right": "#12332c",
+				"bottom": "#12332c",
+				"left": "#12332c"
+			},
+			"blockBorderRadius": {
+				"topLeft": 2,
+				"topRight": 2,
+				"bottomRight": 2,
+				"bottomLeft": 2,
+				"unit": "px"
+			},
+			"titleFontSize": "26px",
+			"titleFontWeight": "400",
+			"h2FontSize": "16px",
+			"h2FontWeight": "500",
+			"h3FontSize": "15px",
+			"h3FontWeight": "normal",
+			"h4FontSize": "14px",
+			"h5FontSize": "14px",
+			"h6FontSize": "14px",
+			"progressColor": "#8a6a2f",
+			"wrapperPadding": "24px",
+			"titlePadding": "24px",
+			"listTopSpacing": "24px",
+			"itemSpacing": "0.75rem",
+			"blockShadow": [
+				{
+					"x": {
+						"value": 0,
+						"unit": "px"
+					},
+					"y": {
+						"value": 14,
+						"unit": "px"
+					},
+					"blur": {
+						"value": 34,
+						"unit": "px"
+					},
+					"spread": {
+						"value": 0,
+						"unit": "px"
+					},
+					"color": "rgba(12,38,32,0.22)",
+					"inset": false
+				}
+			],
+			"h2NumberingStyle": "upper-roman",
+			"title-color-background": "linear-gradient(100deg, #0c2620 0%, #1f5a4b 52%, #0c2620 100%)",
+			"title-color-background-hover": "linear-gradient(100deg, #123a30 0%, #2a7060 52%, #123a30 100%)",
+			"toc-icon-use-different-icons": true,
+			"toc-icon-source-is-open": {
+				"kind": "library",
+				"value": "lucide:Minus"
+			},
+			"toc-icon-animation-rotation": "0deg",
+			"toc-icon-size-is-open": "24px",
+			"toc-icon-color-is-open": "#c5a467",
+			"toc-icon-position": "box-right",
+			"titleFontFamily": "'Palatino Linotype', Palatino, 'Book Antiqua', Georgia, serif"
+		},
+		"dobra:clinic": {
+			"wrapperBackgroundColor": "#e6f4f1",
+			"title-color-text": "#134e4a",
+			"title-color-text-hover": "#0b3b38",
+			"toc-icon-color": "#0f766e",
+			"toc-icon-source": {
+				"kind": "library",
+				"value": "lucide:ChevronDown"
+			},
+			"toc-icon-size": "20px",
+			"link-color-text": "#134e4a",
+			"link-color-text-visited": "#134e4a",
+			"link-color-text-hover": "#0f766e",
+			"link-color-text-active": "#0f766e",
+			"blockBorderWidth": "0",
+			"blockBorderColor": {
+				"top": "#e6f4f1",
+				"right": "#e6f4f1",
+				"bottom": "#e6f4f1",
+				"left": "#e6f4f1"
+			},
+			"blockBorderRadius": {
+				"topLeft": 18,
+				"topRight": 18,
+				"bottomRight": 18,
+				"bottomLeft": 18,
+				"unit": "px"
+			},
+			"titleFontSize": "18px",
+			"titleFontWeight": "600",
+			"h2FontSize": "16px",
+			"h2FontWeight": "500",
+			"h3FontSize": "15px",
+			"h3FontWeight": "normal",
+			"h4FontSize": "14px",
+			"h5FontSize": "14px",
+			"h6FontSize": "14px",
+			"progressColor": "#0f766e",
+			"wrapperPadding": "22px",
+			"titlePadding": "22px",
+			"h1NumberingStyle": "none",
+			"h2NumberingStyle": "none",
+			"h3NumberingStyle": "none",
+			"h4NumberingStyle": "none",
+			"h5NumberingStyle": "none",
+			"h6NumberingStyle": "none"
+		},
+		"dobra:boutique": {
+			"wrapperBackgroundColor": "#f6f3ee",
+			"title-color-text": "#2b2724",
+			"title-color-text-hover": "#000000",
+			"toc-icon-color": "#75604a",
+			"toc-icon-source": {
+				"kind": "library",
+				"value": "lucide:Plus"
+			},
+			"toc-icon-size": "18px",
+			"link-color-text": "#4a4440",
+			"link-color-text-visited": "#4a4440",
+			"link-color-text-hover": "#000000",
+			"link-color-text-active": "#000000",
+			"blockBorderWidth": "0",
+			"blockBorderColor": {
+				"top": "#f6f3ee",
+				"right": "#f6f3ee",
+				"bottom": "#f6f3ee",
+				"left": "#f6f3ee"
+			},
+			"blockBorderRadius": {
+				"topLeft": 0,
+				"topRight": 0,
+				"bottomRight": 0,
+				"bottomLeft": 0,
+				"unit": "px"
+			},
+			"titleFontSize": "14px",
+			"titleFontWeight": "500",
+			"h2FontSize": "16px",
+			"h2FontWeight": "500",
+			"h3FontSize": "15px",
+			"h3FontWeight": "normal",
+			"h4FontSize": "14px",
+			"h5FontSize": "14px",
+			"h6FontSize": "14px",
+			"progressColor": "#75604a",
+			"titleTextTransform": "uppercase",
+			"titleAlignment": "center",
+			"wrapperPadding": "28px",
+			"titlePadding": "28px",
+			"itemSpacing": "0.75rem",
+			"toc-icon-use-different-icons": true,
+			"toc-icon-source-is-open": {
+				"kind": "library",
+				"value": "lucide:Minus"
+			},
+			"toc-icon-animation-rotation": "0deg",
+			"toc-icon-size-is-open": "18px",
+			"toc-icon-color-is-open": "#75604a",
+			"h1NumberingStyle": "none",
+			"h2NumberingStyle": "none",
+			"h3NumberingStyle": "none",
+			"h4NumberingStyle": "none",
+			"h5NumberingStyle": "none",
+			"h6NumberingStyle": "none"
+		},
+		"dobra:journal": {
+			"wrapperBackgroundColor": "transparent",
+			"title-color-text": "currentColor",
+			"title-color-text-hover": "currentColor",
+			"toc-icon-color": "currentColor",
+			"toc-icon-source": {
+				"kind": "library",
+				"value": "lucide:ChevronDown"
+			},
+			"toc-icon-size": "20px",
+			"link-color-text": "currentColor",
+			"link-color-text-visited": "currentColor",
+			"link-color-text-hover": "currentColor",
+			"link-color-text-active": "currentColor",
+			"blockBorderWidth": "3",
+			"blockBorderColor": {
+				"top": "currentColor",
+				"right": "currentColor",
+				"bottom": "currentColor",
+				"left": "currentColor"
+			},
+			"blockBorderRadius": {
+				"topLeft": 0,
+				"topRight": 0,
+				"bottomRight": 0,
+				"bottomLeft": 0,
+				"unit": "px"
+			},
+			"titleFontSize": "22px",
+			"titleFontWeight": "700",
+			"h2FontSize": "17px",
+			"h2FontWeight": "500",
+			"h3FontSize": "15px",
+			"h3FontWeight": "normal",
+			"h4FontSize": "14px",
+			"h5FontSize": "14px",
+			"h6FontSize": "14px",
+			"progressColor": "#9f1239",
+			"blockBorderStyle": {
+				"top": "solid",
+				"right": "none",
+				"bottom": "solid",
+				"left": "none"
+			},
+			"wrapperPadding": "14px",
+			"titlePadding": "14px"
+		},
+		"dobra:graphite": {
+			"wrapperBackgroundColor": "#ffffff",
+			"title-color-text": "#ffffff",
+			"title-color-text-hover": "#ffffff",
+			"toc-icon-color": "#d4d4d8",
+			"toc-icon-source": {
+				"kind": "library",
+				"value": "lucide:ChevronDown"
+			},
+			"toc-icon-size": "20px",
+			"link-color-text": "#3f3f46",
+			"link-color-text-visited": "#3f3f46",
+			"link-color-text-hover": "#000000",
+			"link-color-text-active": "#000000",
+			"blockBorderWidth": "1",
+			"blockBorderColor": {
+				"top": "#27272a",
+				"right": "#27272a",
+				"bottom": "#27272a",
+				"left": "#27272a"
+			},
+			"blockBorderRadius": {
+				"topLeft": 6,
+				"topRight": 6,
+				"bottomRight": 6,
+				"bottomLeft": 6,
+				"unit": "px"
+			},
+			"titleFontSize": "18px",
+			"titleFontWeight": "600",
+			"h2FontSize": "16px",
+			"h2FontWeight": "500",
+			"h3FontSize": "15px",
+			"h3FontWeight": "normal",
+			"h4FontSize": "14px",
+			"h5FontSize": "14px",
+			"h6FontSize": "14px",
+			"progressColor": "#27272a",
+			"wrapperPadding": "18px",
+			"titlePadding": "18px",
+			"listTopSpacing": "16px",
+			"title-color-background": "#27272a",
+			"title-color-background-hover": "#3f3f46"
+		},
+		"dobra:minimal": {
+			"wrapperBackgroundColor": "transparent",
+			"blockBorderWidth": "0",
+			"wrapperPadding": "0rem",
+			"h2NumberingStyle": "none",
+			"h3NumberingStyle": "none",
+			"h4NumberingStyle": "none",
+			"toc-icon-show": false,
+			"titleTextTransform": "uppercase",
+			"titleFontSize": "14px",
+			"link-color-text": "#5b3fa0",
+			"link-color-text-visited": "#5b3fa0",
+			"link-color-text-hover": "#1a1a1a",
+			"link-color-text-active": "#1a1a1a",
+			"h2FontSize": "16px",
+			"h2FontWeight": "normal",
+			"h3FontSize": "15px",
+			"h3FontWeight": "normal",
+			"progressColor": "#5b3fa0"
+		},
+		"dobra:ocean": {
+			"wrapperBackgroundColor": "#eef7fb",
+			"title-color-background": "#0b4f6c",
+			"title-color-text": "#ffffff",
+			"title-color-background-hover": "#083a50",
+			"title-color-text-hover": "#ffffff",
+			"toc-icon-color": "#7fd6f5",
+			"link-color-text": "#0b4f6c",
+			"link-color-text-visited": "#0b4f6c",
+			"link-color-text-hover": "#b34a17",
+			"link-color-text-active": "#b34a17",
+			"blockBorderColor": {
+				"top": "#0b4f6c",
+				"right": "#0b4f6c",
+				"bottom": "#0b4f6c",
+				"left": "#0b4f6c"
+			},
+			"blockBorderRadius": {
+				"topLeft": 10,
+				"topRight": 10,
+				"bottomRight": 10,
+				"bottomLeft": 10,
+				"unit": "px"
+			},
+			"h2FontSize": "17px",
+			"h3FontSize": "15px",
+			"h3FontWeight": "normal",
+			"h4FontSize": "14px",
+			"progressColor": "#b34a17"
+		},
+		"dobra:terracotta": {
+			"wrapperBackgroundColor": "#fffaf6",
+			"title-color-text": "#8a3b12",
+			"title-color-text-hover": "#6d2c0b",
+			"toc-icon-color": "#b34a17",
+			"link-color-text": "#8a3b12",
+			"link-color-text-visited": "#8a3b12",
+			"link-color-text-hover": "#4a2410",
+			"link-color-text-active": "#4a2410",
+			"blockBorderColor": {
+				"top": "#e2b89d",
+				"right": "#e2b89d",
+				"bottom": "#e2b89d",
+				"left": "#e2b89d"
+			},
+			"h2NumberingStyle": "upper-roman",
+			"h3NumberingStyle": "lower-alpha",
+			"h2FontSize": "18px",
+			"h3FontSize": "16px",
+			"h3FontStyle": "italic",
+			"h3FontWeight": "normal",
+			"h4FontSize": "14px",
+			"progressColor": "#b34a17"
+		},
+		"dobra:night": {
+			"wrapperBackgroundColor": "#151a22",
+			"title-color-text": "#ffd166",
+			"title-color-text-hover": "#ffffff",
+			"toc-icon-color": "#ffd166",
+			"link-color-text": "#d5dce8",
+			"link-color-text-visited": "#d5dce8",
+			"link-color-text-hover": "#ffd166",
+			"link-color-text-active": "#ffd166",
+			"blockBorderColor": {
+				"top": "#151a22",
+				"right": "#151a22",
+				"bottom": "#151a22",
+				"left": "#151a22"
+			},
+			"blockShadow": [
+				{
+					"x": {
+						"value": 0,
+						"unit": "px"
+					},
+					"y": {
+						"value": 6,
+						"unit": "px"
+					},
+					"blur": {
+						"value": 18,
+						"unit": "px"
+					},
+					"spread": {
+						"value": 0,
+						"unit": "px"
+					},
+					"color": "rgba(0,0,0,0.35)",
+					"inset": false
+				}
+			],
+			"h2FontSize": "16px",
+			"h3FontSize": "15px",
+			"h3FontWeight": "normal",
+			"h4FontSize": "14px",
+			"progressColor": "#ffd166"
+		},
+		"dobra:terminal": {
+			"wrapperBackgroundColor": "#050805",
+			"title-color-text": "#39ff14",
+			"title-color-text-hover": "#b6ffa8",
+			"toc-icon-use-different-icons": true,
+			"toc-icon-source": {
+				"kind": "char",
+				"value": "[+]"
+			},
+			"toc-icon-source-is-open": {
+				"kind": "char",
+				"value": "[−]"
+			},
+			"toc-icon-animation-rotation": "0deg",
+			"toc-icon-color": "#39ff14",
+			"toc-icon-color-is-open": "#39ff14",
+			"link-color-text": "#39ff14",
+			"link-color-text-visited": "#39ff14",
+			"link-color-text-hover": "#ffffff",
+			"link-color-text-active": "#ffe600",
+			"blockBorderColor": {
+				"top": "#39ff14",
+				"right": "#39ff14",
+				"bottom": "#39ff14",
+				"left": "#39ff14"
+			},
+			"blockBorderStyle": {
+				"top": "dashed",
+				"right": "dashed",
+				"bottom": "dashed",
+				"left": "dashed"
+			},
+			"blockBorderRadius": {
+				"topLeft": 0,
+				"topRight": 0,
+				"bottomRight": 0,
+				"bottomLeft": 0,
+				"unit": "px"
+			},
+			"blockShadow": [
+				{
+					"x": {
+						"value": 0,
+						"unit": "px"
+					},
+					"y": {
+						"value": 0,
+						"unit": "px"
+					},
+					"blur": {
+						"value": 24,
+						"unit": "px"
+					},
+					"spread": {
+						"value": 0,
+						"unit": "px"
+					},
+					"color": "rgba(57,255,20,0.55)",
+					"inset": false
+				}
+			],
+			"h2NumberingStyle": "decimal-leading-zero",
+			"h3NumberingStyle": "decimal-leading-zero",
+			"h2FontSize": "14px",
+			"h3FontSize": "14px",
+			"h4FontSize": "14px",
+			"h2FontWeight": "400",
+			"h3FontWeight": "400",
+			"h2TextTransform": "lowercase",
+			"h3TextTransform": "lowercase",
+			"h4TextTransform": "lowercase",
+			"titleFontSize": "14px",
+			"titleFontWeight": "400",
+			"itemSpacing": "2px"
+		},
+		"dobra:poster": {
+			"wrapperBackgroundColor": "#ffe600",
+			"title-color-background": "linear-gradient(120deg, #ff3d00 0%, #ff0080 50%, #7928ca 100%)",
+			"title-color-background-hover": "linear-gradient(120deg, #7928ca 0%, #ff0080 50%, #ff3d00 100%)",
+			"title-color-text": "#ffffff",
+			"title-color-text-hover": "#ffffff",
+			"titleFontSize": "34px",
+			"titleFontWeight": "900",
+			"titleTextTransform": "uppercase",
+			"titleAlignment": "center",
+			"toc-icon-source": {
+				"kind": "library",
+				"value": "lucide:Star"
+			},
+			"toc-icon-size": "40px",
+			"toc-icon-color": "#ffe600",
+			"toc-icon-animation-rotation": "360deg",
+			"link-color-text": "#14001f",
+			"link-color-text-visited": "#14001f",
+			"link-color-text-hover": "#ff0080",
+			"link-color-text-active": "#7928ca",
+			"blockBorderColor": {
+				"top": "#14001f",
+				"right": "#14001f",
+				"bottom": "#14001f",
+				"left": "#14001f"
+			},
+			"blockBorderWidth": "6",
+			"blockBorderRadius": {
+				"topLeft": 60,
+				"topRight": 0,
+				"bottomRight": 60,
+				"bottomLeft": 0,
+				"unit": "px"
+			},
+			"blockShadow": [
+				{
+					"x": {
+						"value": 14,
+						"unit": "px"
+					},
+					"y": {
+						"value": 14,
+						"unit": "px"
+					},
+					"blur": {
+						"value": 0,
+						"unit": "px"
+					},
+					"spread": {
+						"value": 0,
+						"unit": "px"
+					},
+					"color": "#14001f",
+					"inset": false
+				}
+			],
+			"wrapperPadding": "2rem",
+			"h2FontSize": "32px",
+			"h2FontWeight": "900",
+			"h2TextTransform": "uppercase",
+			"h2NumberingStyle": "none",
+			"itemSpacing": "0px",
+			"animationCurve": "bounce",
+			"animationDuration": "900ms"
+		},
+		"dobra:menu": {
+			"wrapperBackgroundColor": "#1c1410",
+			"title-color-text": "#d4af37",
+			"title-color-text-hover": "#f4e2a1",
+			"titleFontSize": "30px",
+			"titleFontWeight": "300",
+			"titleFontStyle": "italic",
+			"titleAlignment": "center",
+			"toc-icon-show": false,
+			"link-color-text": "#f4e2a1",
+			"link-color-text-visited": "#f4e2a1",
+			"link-color-text-hover": "#d4af37",
+			"link-color-text-active": "#d4af37",
+			"blockBorderColor": {
+				"top": "#d4af37",
+				"right": "#d4af37",
+				"bottom": "#d4af37",
+				"left": "#d4af37"
+			},
+			"blockBorderWidth": "6",
+			"blockBorderStyle": {
+				"top": "double",
+				"right": "double",
+				"bottom": "double",
+				"left": "double"
+			},
+			"blockBorderRadius": {
+				"topLeft": 0,
+				"topRight": 0,
+				"bottomRight": 0,
+				"bottomLeft": 0,
+				"unit": "px"
+			},
+			"wrapperPadding": "3rem",
+			"h2FontSize": "20px",
+			"h2FontWeight": "300",
+			"h2FontStyle": "italic",
+			"h2NumberingStyle": "upper-roman",
+			"itemSpacing": "1.25rem",
+			"animationType": "fade",
+			"animationDuration": "1200ms"
+		},
+		"dobra:levels": {
+			"unifiedLinkColors": false,
+			"h3-color-text": "#d7263d",
+			"h3-color-text-visited": "#d7263d",
+			"h4-color-text": "#d9600f",
+			"h4-color-text-visited": "#d9600f",
+			"h5-color-text": "#1b8a5a",
+			"h5-color-text-visited": "#1b8a5a",
+			"h6-color-text": "#8e2fb8",
+			"h6-color-text-visited": "#8e2fb8",
+			"h2-color-text": "#1f6fd6",
+			"h2-color-text-visited": "#1f6fd6",
+			"h2NumberingStyle": "upper-alpha",
+			"h3NumberingStyle": "upper-roman",
+			"h4NumberingStyle": "decimal-leading-zero",
+			"h5NumberingStyle": "lower-alpha",
+			"h6NumberingStyle": "lower-roman",
+			"h2FontSize": "34px",
+			"h3FontSize": "28px",
+			"h4FontSize": "22px",
+			"h5FontSize": "16px",
+			"h6FontSize": "12px",
+			"h2FontWeight": "900",
+			"h4FontStyle": "italic",
+			"h4TextTransform": "uppercase",
+			"h6TextDecoration": "underline",
+			"levelIndent": "3rem",
+			"wrapperBackgroundColor": "#fffdf5",
+			"blockBorderWidth": "0",
+			"blockShadow": [
+				{
+					"x": {
+						"value": 0,
+						"unit": "px"
+					},
+					"y": {
+						"value": 20,
+						"unit": "px"
+					},
+					"blur": {
+						"value": 50,
+						"unit": "px"
+					},
+					"spread": {
+						"value": 0,
+						"unit": "px"
+					},
+					"color": "rgba(0,0,0,0.2)",
+					"inset": false
+				}
+			]
+		},
+		"dobra:folded": {
+			"foldSublevels": true,
+			"showReadingTime": true,
+			"showProgress": true,
+			"progressColor": "#ff2e63",
+			"title-color-background": "#0f172a",
+			"title-color-background-hover": "#1e293b",
+			"title-color-text": "#ffffff",
+			"title-color-text-hover": "#ffffff",
+			"toc-icon-color": "#ff2e63",
+			"toc-icon-source": {
+				"kind": "library",
+				"value": "lucide:ListTree"
+			},
+			"toc-icon-size": "22px",
+			"toc-icon-animation-rotation": "0deg",
+			"link-color-text": "#0f172a",
+			"link-color-text-visited": "#0f172a",
+			"link-color-text-hover": "#ff2e63",
+			"link-color-text-active": "#ff2e63",
+			"blockBorderColor": {
+				"top": "#0f172a",
+				"right": "#0f172a",
+				"bottom": "#0f172a",
+				"left": "#0f172a"
+			},
+			"blockBorderWidth": "2",
+			"blockBorderRadius": {
+				"topLeft": 24,
+				"topRight": 24,
+				"bottomRight": 24,
+				"bottomLeft": 24,
+				"unit": "px"
+			},
+			"h2FontSize": "16px",
+			"h3FontSize": "15px",
+			"h4FontSize": "14px",
+			"h5FontSize": "14px",
+			"h6FontSize": "14px"
+		}
+	}
+}

@@ -1,0 +1,39 @@
+/**
+ * Closed panels of the accordion and the tabs
+ *
+ * On paper and without JavaScript there is nothing to click, so they are open.
+ */
+@mixin closed-panel {
+	@media print {
+		&[hidden] {
+			display: block !important;
+			content-visibility: visible !important;
+		}
+	}
+
+	// Nobody can open them without JavaScript
+	@media (scripting: none) {
+		&[hidden] {
+			display: block !important;
+			content-visibility: visible !important;
+		}
+	}
+
+	@media not print {
+		&[hidden]:not([hidden="until-found"]) {
+			display: none;
+		}
+
+		// The search of the browser finds their text: closed, but still there without a size
+		&[hidden="until-found"] {
+			height: auto !important;
+			min-height: 0 !important;
+			margin-top: 0 !important;
+			margin-bottom: 0 !important;
+			padding-top: 0 !important;
+			padding-bottom: 0 !important;
+			border-top-width: 0 !important;
+			border-bottom-width: 0 !important;
+		}
+	}
+}

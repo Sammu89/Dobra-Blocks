@@ -1,0 +1,26 @@
+/**
+ * Space around the content of a panel.
+ *
+ * It is the panel's padding alone: the first block brings no margin above and the last none
+ * below, as in WordPress's own accordion and tabs. In the editor the blocks are two elements
+ * further in, and the + button can come after the last one.
+ *
+ * $root: selector of the element with the padding
+ */
+@mixin panel-content($root) {
+	#{$root} > :first-child,
+	#{$root} .block-editor-inner-blocks:first-child > .block-editor-block-list__layout > .wp-block:first-child {
+		margin-block-start: 0;
+	}
+
+	#{$root} > :last-child {
+		margin-block-end: 0;
+	}
+
+	#{$root} .block-editor-inner-blocks:first-child > .block-editor-block-list__layout {
+		> .wp-block:last-child,
+		> .wp-block:has(+ .block-list-appender) {
+			margin-block-end: 0;
+		}
+	}
+}

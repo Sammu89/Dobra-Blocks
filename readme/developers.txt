@@ -1,0 +1,44 @@
+## For developers
+
+This repository has the source of the plugin. To install it, use the zip in [Releases](https://github.com/Sammu89/dobra-blocks/releases), not the "Code > Download ZIP" button, which has no compiled files.
+
+### Requirements
+
+- WordPress 6.2 or later, PHP 7.4 or later
+- To build: Node.js 18 or later, npm 8 or later
+
+### Build
+
+```
+npm ci
+npm run build
+```
+
+The compiled plugin is in `dist/dobra-blocks`, and the zip to install in `dist/dobra-blocks-VERSION.zip`. In WordPress, go to Plugins > Add New > Upload Plugin.
+
+### A new version
+
+Write the number in `dobra-blocks.php` (two places) and in `package.json`, and the page of the release in `docs/releases/VERSION.md`. After a push to `main`, GitHub prepares a draft release with that page and the zip.
+
+### Folders
+
+| Folder | Contents |
+| --- | --- |
+| `schemas/blocks/` | Every option of each block, in one place. The attributes, the sidebar, the styles and the PHP lists are generated from here. |
+| `blocks/` | The plugin's own blocks |
+| `native/`, `server/native/` | What is added to the blocks of WordPress 7.1 and later |
+| `shared/` | Editor controls, page scripts and the themes screen |
+| `styles/` | Sass |
+| `server/` | PHP |
+| `languages/` | Translations |
+| `tools/` | Build tools |
+| `readme/` | The texts of this page and of WordPress.org, in seven languages. Change them there and run `node tools/build-readme.mjs`. |
+| `docs/` | This page in other languages, the pages of the releases and the [privacy policy of the statistics](docs/statistics-privacy.md) |
+
+Files with `generated` in the name are written by the build. Do not change them by hand.
+
+See [CONTRIBUTING.md](CONTRIBUTING.md) to report a problem or suggest a change, and [SECURITY.md](SECURITY.md) for security problems.
+
+## License
+
+GPL-2.0-or-later. The icons are from [Lucide](https://lucide.dev) (ISC, with parts from Feather, MIT). The photo in `images/` is public domain (CC0). See [LICENSE](LICENSE).

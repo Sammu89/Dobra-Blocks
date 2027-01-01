@@ -1,0 +1,42 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/block.json",
+	"apiVersion": 3,
+	"name": "dobra-blocks/tab-panel",
+	"version": "1.0.0",
+	"title": "Tab Panel",
+	"category": "design",
+	"parent": ["dobra-blocks/tabs"],
+	"description": "A single tab panel within a tabs block.",
+	"textdomain": "dobra-blocks",
+	"supports": {
+		"html": false,
+		"reusable": false,
+		"inserter": false
+	},
+	"attributes": {
+		"tabId": {
+			"type": "string"
+		},
+		"title": {
+			"type": "string",
+			"default": ""
+		},
+		"icon": {
+			"type": "object"
+		},
+		"badge": {
+			"type": "string"
+		},
+		"subtitle": {
+			"type": "string"
+		},
+		"linkName": {
+			"type": "string"
+		},
+		"isDisabled": {
+			"type": "boolean",
+			"default": false
+		}
+	},
+	"usesContext": ["dobra-blocks/tabs/activeTab"]
+}

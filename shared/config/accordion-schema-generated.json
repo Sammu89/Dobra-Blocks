@@ -1,0 +1,2277 @@
+{
+	"blockType": "accordion",
+	"groups": [
+		{
+			"id": "colors",
+			"title": "Colors",
+			"openIn": [
+				"simple",
+				"advanced"
+			],
+			"subgroups": [
+				"Title",
+				"Mouse Over",
+				"Panel",
+				"Icon",
+				"Subtitle and Badge"
+			]
+		},
+		{
+			"id": "backdrop",
+			"title": "Background and Blur",
+			"openIn": [
+				"simple"
+			],
+			"subgroups": [
+				"Color Filter",
+				"Blur",
+				"Text"
+			]
+		},
+		{
+			"id": "typography",
+			"title": "Typography",
+			"openIn": [
+				"simple",
+				"advanced"
+			],
+			"subgroups": [
+				"Title",
+				"Content"
+			]
+		},
+		{
+			"id": "borders",
+			"title": "Borders and Corners",
+			"openIn": [
+				"advanced"
+			],
+			"subgroups": [
+				"Block",
+				"Divider"
+			]
+		},
+		{
+			"id": "layout",
+			"title": "Layout",
+			"openIn": [
+				"simple"
+			],
+			"subgroups": []
+		},
+		{
+			"id": "shadows",
+			"title": "Shadow",
+			"openIn": [],
+			"subgroups": []
+		},
+		{
+			"id": "icon",
+			"title": "Icon",
+			"openIn": [
+				"simple"
+			],
+			"subgroups": [
+				"Open icon"
+			]
+		},
+		{
+			"id": "titleExtras",
+			"title": "Subtitle and Badge",
+			"openIn": [],
+			"subgroups": []
+		},
+		{
+			"id": "animation",
+			"title": "Animation",
+			"openIn": [],
+			"subgroups": []
+		}
+	],
+	"attributes": {
+		"accordionHorizontalAlign": {
+			"type": "string",
+			"default": "center",
+			"label": "Block Alignment",
+			"control": "ToggleGroupControl",
+			"options": [
+				"left",
+				"center",
+				"right"
+			],
+			"group": "layout",
+			"position": 67
+		},
+		"accordionId": {
+			"type": "string",
+			"default": ""
+		},
+		"accordionWidth": {
+			"type": [
+				"string",
+				"number",
+				"object"
+			],
+			"default": "100%",
+			"label": "Block Width",
+			"control": "SizeControl",
+			"cssProperty": "width",
+			"responsive": true,
+			"group": "layout",
+			"position": 66
+		},
+		"animationCurve": {
+			"type": "string",
+			"default": "smooth",
+			"themeable": true,
+			"label": "Speed curve",
+			"control": "SelectControl",
+			"options": [
+				{
+					"value": "smooth",
+					"label": "Smooth"
+				},
+				{
+					"value": "fast-start",
+					"label": "Fast start"
+				},
+				{
+					"value": "linear",
+					"label": "Constant speed"
+				},
+				{
+					"value": "bounce",
+					"label": "Bounce"
+				}
+			],
+			"showWhen": {
+				"animationType": [
+					"fade",
+					"slide",
+					"slideFade"
+				]
+			},
+			"help": "How the speed changes during the animation",
+			"group": "animation",
+			"position": 106
+		},
+		"animationDuration": {
+			"type": [
+				"string",
+				"number",
+				"object"
+			],
+			"default": "250ms",
+			"themeable": true,
+			"label": "Duration",
+			"control": "SizeControl",
+			"cssProperty": "transition-duration",
+			"min": 0,
+			"max": 2000,
+			"step": 50,
+			"showWhen": {
+				"animationType": [
+					"fade",
+					"slide",
+					"slideFade"
+				]
+			},
+			"group": "animation",
+			"position": 105
+		},
+		"animationType": {
+			"type": "string",
+			"default": "slide",
+			"themeable": true,
+			"label": "Animation",
+			"control": "ToggleGroupControl",
+			"options": [
+				{
+					"value": "none",
+					"label": "No animation"
+				},
+				{
+					"value": "fade",
+					"label": "Fade"
+				},
+				{
+					"value": "slide",
+					"label": "Slide"
+				},
+				{
+					"value": "slideFade",
+					"label": "Slide + Fade"
+				}
+			],
+			"group": "animation",
+			"position": 104
+		},
+		"backdrop": {
+			"type": "string",
+			"default": "none",
+			"themeable": true,
+			"bringsAlong": {
+				"when": [
+					"photo",
+					"patches"
+				],
+				"values": {
+					"title-color-text": "#ffffff",
+					"title-color-background": "#1b1410",
+					"title-color-text-hover": "#ffffff",
+					"title-color-background-hover": "#4a3c32",
+					"content-color-text": "#ffffff",
+					"content-color-background": "#1b1410",
+					"title-icon-color": "#ffffff",
+					"title-icon-color-is-open": "#ffffff",
+					"glassStrength": 35,
+					"glassBlur": 16
+				}
+			},
+			"label": "Background",
+			"control": "SelectControl",
+			"options": [
+				{
+					"value": "none",
+					"label": "Colors only"
+				},
+				{
+					"value": "photo",
+					"label": "Photo"
+				},
+				{
+					"value": "patches",
+					"label": "Patches of color"
+				}
+			],
+			"simple": true,
+			"group": "backdrop",
+			"position": 11
+		},
+		"backdropBlur": {
+			"type": [
+				"string",
+				"number",
+				"object"
+			],
+			"default": 22,
+			"themeable": true,
+			"label": "Blur the Photo",
+			"control": "RangeControl",
+			"min": 0,
+			"max": 60,
+			"unit": "px",
+			"simple": true,
+			"showWhen": {
+				"backdrop": [
+					"photo"
+				]
+			},
+			"group": "backdrop",
+			"position": 15
+		},
+		"backdropImage": {
+			"type": "string",
+			"default": "none",
+			"themeable": true,
+			"label": "Photo",
+			"control": "ImageControl",
+			"simple": true,
+			"showWhen": {
+				"backdrop": [
+					"photo"
+				]
+			},
+			"group": "backdrop",
+			"position": 12
+		},
+		"backdropPatch1": {
+			"type": "string",
+			"default": "#b5482f",
+			"themeable": true,
+			"label": "First Color",
+			"control": "ColorControl",
+			"simple": true,
+			"showWhen": {
+				"backdrop": [
+					"patches"
+				]
+			},
+			"group": "backdrop",
+			"position": 13
+		},
+		"backdropPatch2": {
+			"type": "string",
+			"default": "#2f5d62",
+			"themeable": true,
+			"label": "Second Color",
+			"control": "ColorControl",
+			"simple": true,
+			"showWhen": {
+				"backdrop": [
+					"patches"
+				]
+			},
+			"group": "backdrop",
+			"position": 14
+		},
+		"backdropPlace": {
+			"type": "string",
+			"default": "block",
+			"themeable": true,
+			"label": "Where",
+			"control": "ToggleGroupControl",
+			"options": [
+				{
+					"value": "block",
+					"label": "Whole block"
+				},
+				{
+					"value": "panels",
+					"label": "Only the panels"
+				}
+			],
+			"showWhen": {
+				"backdrop": [
+					"photo",
+					"patches"
+				]
+			},
+			"group": "backdrop",
+			"position": 16
+		},
+		"badge": {
+			"type": "string",
+			"default": "",
+			"label": "Badge",
+			"control": "TextControl",
+			"simple": true,
+			"help": "Short text next to the title, such as “New” or “3”.",
+			"group": "titleExtras",
+			"position": 101
+		},
+		"badgeBackgroundColor": {
+			"type": "string",
+			"default": "#b3261e",
+			"themeable": true,
+			"label": "Badge Background",
+			"control": "ColorControl",
+			"controlId": "badge",
+			"cssProperty": "background-color",
+			"simple": true,
+			"simpleWhen": "badge",
+			"group": "colors",
+			"position": 10,
+			"subgroup": "Subtitle and Badge",
+			"controlLabel": "Badge Background"
+		},
+		"badgeFontSize": {
+			"type": [
+				"string",
+				"number",
+				"object"
+			],
+			"default": "0.75em",
+			"themeable": true,
+			"label": "Badge Text Size",
+			"control": "SizeControl",
+			"cssProperty": "font-size",
+			"group": "titleExtras",
+			"position": 102
+		},
+		"badgeRadius": {
+			"type": [
+				"string",
+				"number",
+				"object"
+			],
+			"default": "10px",
+			"themeable": true,
+			"label": "Badge Corner Radius",
+			"control": "SizeControl",
+			"cssProperty": "border-radius",
+			"group": "titleExtras",
+			"position": 103
+		},
+		"badgeTextColor": {
+			"type": "string",
+			"default": "#ffffff",
+			"themeable": true,
+			"label": "Badge Text",
+			"control": "ColorControl",
+			"controlId": "badge",
+			"cssProperty": "color",
+			"simple": true,
+			"simpleWhen": "badge",
+			"group": "colors",
+			"position": 9,
+			"subgroup": "Subtitle and Badge",
+			"controlLabel": "Badge Text"
+		},
+		"block-box-border-color-bottom": {
+			"type": [
+				"string",
+				"number",
+				"object"
+			],
+			"default": "#dddddd",
+			"themeable": true,
+			"label": "Border Color (Bottom)",
+			"control": "BorderControl",
+			"controlId": "blockBox",
+			"controlLabel": "Border",
+			"cssProperty": "border-bottom-color",
+			"simple": true,
+			"group": "borders",
+			"position": 54,
+			"subgroup": "Block"
+		},
+		"block-box-border-color-left": {
+			"type": [
+				"string",
+				"number",
+				"object"
+			],
+			"default": "#dddddd",
+			"themeable": true,
+			"label": "Border Color (Left)",
+			"control": "BorderControl",
+			"controlId": "blockBox",
+			"controlLabel": "Border",
+			"cssProperty": "border-left-color",
+			"simple": true,
+			"group": "borders",
+			"position": 57,
+			"subgroup": "Block"
+		},
+		"block-box-border-color-right": {
+			"type": [
+				"string",
+				"number",
+				"object"
+			],
+			"default": "#dddddd",
+			"themeable": true,
+			"label": "Border Color (Right)",
+			"control": "BorderControl",
+			"controlId": "blockBox",
+			"controlLabel": "Border",
+			"cssProperty": "border-right-color",
+			"simple": true,
+			"group": "borders",
+			"position": 51,
+			"subgroup": "Block"
+		},
+		"block-box-border-color-top": {
+			"type": [
+				"string",
+				"number",
+				"object"
+			],
+			"default": "#dddddd",
+			"themeable": true,
+			"label": "Border Color (Top)",
+			"control": "BorderControl",
+			"controlId": "blockBox",
+			"controlLabel": "Border",
+			"cssProperty": "border-top-color",
+			"simple": true,
+			"group": "borders",
+			"position": 48,
+			"subgroup": "Block"
+		},
+		"block-box-border-radius-bottom-left": {
+			"type": [
+				"string",
+				"number",
+				"object"
+			],
+			"default": "4px",
+			"themeable": true,
+			"label": "Border Radius (bottom Left)",
+			"control": "RadiusControl",
+			"controlId": "blockBoxRadius",
+			"controlLabel": "Corners",
+			"cssProperty": "border-bottom-left-radius",
+			"simple": true,
+			"group": "borders",
+			"position": 62,
+			"subgroup": "Block"
+		},
+		"block-box-border-radius-bottom-right": {
+			"type": [
+				"string",
+				"number",
+				"object"
+			],
+			"default": "4px",
+			"themeable": true,
+			"label": "Border Radius (bottom Right)",
+			"control": "RadiusControl",
+			"controlId": "blockBoxRadius",
+			"controlLabel": "Corners",
+			"cssProperty": "border-bottom-right-radius",
+			"simple": true,
+			"group": "borders",
+			"position": 61,
+			"subgroup": "Block"
+		},
+		"block-box-border-radius-top-left": {
+			"type": [
+				"string",
+				"number",
+				"object"
+			],
+			"default": "4px",
+			"themeable": true,
+			"label": "Border Radius (top Left)",
+			"control": "RadiusControl",
+			"controlId": "blockBoxRadius",
+			"controlLabel": "Corners",
+			"cssProperty": "border-top-left-radius",
+			"simple": true,
+			"group": "borders",
+			"position": 59,
+			"subgroup": "Block"
+		},
+		"block-box-border-radius-top-right": {
+			"type": [
+				"string",
+				"number",
+				"object"
+			],
+			"default": "4px",
+			"themeable": true,
+			"label": "Border Radius (top Right)",
+			"control": "RadiusControl",
+			"controlId": "blockBoxRadius",
+			"controlLabel": "Corners",
+			"cssProperty": "border-top-right-radius",
+			"simple": true,
+			"group": "borders",
+			"position": 60,
+			"subgroup": "Block"
+		},
+		"block-box-border-style-bottom": {
+			"type": [
+				"string",
+				"number",
+				"object"
+			],
+			"default": "solid",
+			"themeable": true,
+			"label": "Border Style (Bottom)",
+			"control": "BorderControl",
+			"controlId": "blockBox",
+			"controlLabel": "Border",
+			"cssProperty": "border-bottom-style",
+			"options": [
+				{
+					"value": "none",
+					"label": "None"
+				},
+				{
+					"value": "solid",
+					"label": "Solid"
+				},
+				{
+					"value": "dashed",
+					"label": "Dashed"
+				},
+				{
+					"value": "dotted",
+					"label": "Dotted"
+				},
+				{
+					"value": "double",
+					"label": "Double"
+				}
+			],
+			"group": "borders",
+			"position": 55,
+			"subgroup": "Block"
+		},
+		"block-box-border-style-left": {
+			"type": [
+				"string",
+				"number",
+				"object"
+			],
+			"default": "solid",
+			"themeable": true,
+			"label": "Border Style (Left)",
+			"control": "BorderControl",
+			"controlId": "blockBox",
+			"controlLabel": "Border",
+			"cssProperty": "border-left-style",
+			"options": [
+				{
+					"value": "none",
+					"label": "None"
+				},
+				{
+					"value": "solid",
+					"label": "Solid"
+				},
+				{
+					"value": "dashed",
+					"label": "Dashed"
+				},
+				{
+					"value": "dotted",
+					"label": "Dotted"
+				},
+				{
+					"value": "double",
+					"label": "Double"
+				}
+			],
+			"group": "borders",
+			"position": 58,
+			"subgroup": "Block"
+		},
+		"block-box-border-style-right": {
+			"type": [
+				"string",
+				"number",
+				"object"
+			],
+			"default": "solid",
+			"themeable": true,
+			"label": "Border Style (Right)",
+			"control": "BorderControl",
+			"controlId": "blockBox",
+			"controlLabel": "Border",
+			"cssProperty": "border-right-style",
+			"options": [
+				{
+					"value": "none",
+					"label": "None"
+				},
+				{
+					"value": "solid",
+					"label": "Solid"
+				},
+				{
+					"value": "dashed",
+					"label": "Dashed"
+				},
+				{
+					"value": "dotted",
+					"label": "Dotted"
+				},
+				{
+					"value": "double",
+					"label": "Double"
+				}
+			],
+			"group": "borders",
+			"position": 52,
+			"subgroup": "Block"
+		},
+		"block-box-border-style-top": {
+			"type": [
+				"string",
+				"number",
+				"object"
+			],
+			"default": "solid",
+			"themeable": true,
+			"label": "Border Style (Top)",
+			"control": "BorderControl",
+			"controlId": "blockBox",
+			"controlLabel": "Border",
+			"cssProperty": "border-top-style",
+			"options": [
+				{
+					"value": "none",
+					"label": "None"
+				},
+				{
+					"value": "solid",
+					"label": "Solid"
+				},
+				{
+					"value": "dashed",
+					"label": "Dashed"
+				},
+				{
+					"value": "dotted",
+					"label": "Dotted"
+				},
+				{
+					"value": "double",
+					"label": "Double"
+				}
+			],
+			"group": "borders",
+			"position": 49,
+			"subgroup": "Block"
+		},
+		"block-box-border-width-bottom": {
+			"type": [
+				"string",
+				"number",
+				"object"
+			],
+			"default": "1px",
+			"themeable": true,
+			"label": "Border Width (Bottom)",
+			"control": "BorderControl",
+			"controlId": "blockBox",
+			"controlLabel": "Border",
+			"cssProperty": "border-bottom-width",
+			"group": "borders",
+			"position": 53,
+			"subgroup": "Block"
+		},
+		"block-box-border-width-left": {
+			"type": [
+				"string",
+				"number",
+				"object"
+			],
+			"default": "1px",
+			"themeable": true,
+			"label": "Border Width (Left)",
+			"control": "BorderControl",
+			"controlId": "blockBox",
+			"controlLabel": "Border",
+			"cssProperty": "border-left-width",
+			"group": "borders",
+			"position": 56,
+			"subgroup": "Block"
+		},
+		"block-box-border-width-right": {
+			"type": [
+				"string",
+				"number",
+				"object"
+			],
+			"default": "1px",
+			"themeable": true,
+			"label": "Border Width (Right)",
+			"control": "BorderControl",
+			"controlId": "blockBox",
+			"controlLabel": "Border",
+			"cssProperty": "border-right-width",
+			"group": "borders",
+			"position": 50,
+			"subgroup": "Block"
+		},
+		"block-box-border-width-top": {
+			"type": [
+				"string",
+				"number",
+				"object"
+			],
+			"default": "1px",
+			"themeable": true,
+			"label": "Border Width (Top)",
+			"control": "BorderControl",
+			"controlId": "blockBox",
+			"controlLabel": "Border",
+			"cssProperty": "border-top-width",
+			"group": "borders",
+			"position": 47,
+			"subgroup": "Block"
+		},
+		"block-box-margin-bottom": {
+			"type": [
+				"string",
+				"number",
+				"object"
+			],
+			"default": "1em",
+			"themeable": true,
+			"label": "Margin (Bottom)",
+			"control": "SpacingControl",
+			"controlId": "blockBoxMargin",
+			"controlLabel": "Margin",
+			"cssProperty": "margin-bottom",
+			"responsive": true,
+			"group": "layout",
+			"position": 80
+		},
+		"block-box-margin-left": {
+			"type": [
+				"string",
+				"number",
+				"object"
+			],
+			"default": "0em",
+			"themeable": true,
+			"label": "Margin (Left)",
+			"control": "SpacingControl",
+			"controlId": "blockBoxMargin",
+			"controlLabel": "Margin",
+			"cssProperty": "margin-left",
+			"responsive": true,
+			"group": "layout",
+			"position": 81
+		},
+		"block-box-margin-right": {
+			"type": [
+				"string",
+				"number",
+				"object"
+			],
+			"default": "0em",
+			"themeable": true,
+			"label": "Margin (Right)",
+			"control": "SpacingControl",
+			"controlId": "blockBoxMargin",
+			"controlLabel": "Margin",
+			"cssProperty": "margin-right",
+			"responsive": true,
+			"group": "layout",
+			"position": 79
+		},
+		"block-box-margin-top": {
+			"type": [
+				"string",
+				"number",
+				"object"
+			],
+			"default": "1em",
+			"themeable": true,
+			"label": "Margin (Top)",
+			"control": "SpacingControl",
+			"controlId": "blockBoxMargin",
+			"controlLabel": "Margin",
+			"cssProperty": "margin-top",
+			"responsive": true,
+			"group": "layout",
+			"position": 78
+		},
+		"block-box-shadow": {
+			"type": "array",
+			"default": [
+				{
+					"x": {
+						"value": 0,
+						"unit": "px"
+					},
+					"y": {
+						"value": 8,
+						"unit": "px"
+					},
+					"blur": {
+						"value": 24,
+						"unit": "px"
+					},
+					"spread": {
+						"value": 0,
+						"unit": "px"
+					},
+					"color": "rgba(0,0,0,0.15)",
+					"inset": false
+				}
+			],
+			"themeable": true,
+			"label": "Box Shadow",
+			"control": "ShadowControl",
+			"cssProperty": "box-shadow",
+			"group": "shadows",
+			"position": 82
+		},
+		"blockId": {
+			"type": "string",
+			"default": ""
+		},
+		"content": {
+			"type": "string",
+			"default": ""
+		},
+		"content-box-padding-bottom": {
+			"type": [
+				"string",
+				"number",
+				"object"
+			],
+			"default": "16px",
+			"themeable": true,
+			"label": "Padding (Bottom)",
+			"control": "SpacingControl",
+			"controlId": "contentBoxPadding",
+			"controlLabel": "Content Padding",
+			"cssProperty": "padding-bottom",
+			"responsive": true,
+			"group": "layout",
+			"position": 76
+		},
+		"content-box-padding-left": {
+			"type": [
+				"string",
+				"number",
+				"object"
+			],
+			"default": "16px",
+			"themeable": true,
+			"label": "Padding (Left)",
+			"control": "SpacingControl",
+			"controlId": "contentBoxPadding",
+			"controlLabel": "Content Padding",
+			"cssProperty": "padding-left",
+			"responsive": true,
+			"group": "layout",
+			"position": 77
+		},
+		"content-box-padding-right": {
+			"type": [
+				"string",
+				"number",
+				"object"
+			],
+			"default": "16px",
+			"themeable": true,
+			"label": "Padding (Right)",
+			"control": "SpacingControl",
+			"controlId": "contentBoxPadding",
+			"controlLabel": "Content Padding",
+			"cssProperty": "padding-right",
+			"responsive": true,
+			"group": "layout",
+			"position": 75
+		},
+		"content-box-padding-top": {
+			"type": [
+				"string",
+				"number",
+				"object"
+			],
+			"default": "16px",
+			"themeable": true,
+			"label": "Padding (Top)",
+			"control": "SpacingControl",
+			"controlId": "contentBoxPadding",
+			"controlLabel": "Content Padding",
+			"cssProperty": "padding-top",
+			"responsive": true,
+			"group": "layout",
+			"position": 74
+		},
+		"content-color-background": {
+			"type": "string",
+			"default": "#ffffff",
+			"themeable": true,
+			"label": "Background",
+			"control": "ColorControl",
+			"controlId": "contentColor",
+			"cssProperty": "background",
+			"simple": true,
+			"group": "colors",
+			"position": 5,
+			"subgroup": "Panel",
+			"controlLabel": "Background"
+		},
+		"content-color-text": {
+			"type": "string",
+			"default": "#333333",
+			"themeable": true,
+			"label": "Text",
+			"control": "ColorControl",
+			"controlId": "contentColor",
+			"cssProperty": "color",
+			"simple": true,
+			"group": "colors",
+			"position": 4,
+			"subgroup": "Panel",
+			"controlLabel": "Text"
+		},
+		"content-typography-font-family": {
+			"type": "string",
+			"default": "inherit",
+			"themeable": true,
+			"label": "Font Family",
+			"control": "FontFamilyControl",
+			"cssProperty": "font-family",
+			"group": "typography",
+			"position": 39,
+			"subgroup": "Content"
+		},
+		"content-typography-font-size": {
+			"type": [
+				"string",
+				"number",
+				"object"
+			],
+			"default": "16px",
+			"themeable": true,
+			"label": "Font Size",
+			"control": "FontSizeControl",
+			"cssProperty": "font-size",
+			"responsive": true,
+			"simple": true,
+			"group": "typography",
+			"position": 40,
+			"subgroup": "Content"
+		},
+		"content-typography-font-style": {
+			"type": "string",
+			"default": "normal",
+			"themeable": true,
+			"label": "Font Style",
+			"control": "FontAppearanceControl",
+			"controlId": "contentTypographyAppearance",
+			"cssProperty": "font-style",
+			"group": "typography",
+			"position": 41,
+			"subgroup": "Content"
+		},
+		"content-typography-font-weight": {
+			"type": [
+				"number",
+				"string"
+			],
+			"default": "400",
+			"themeable": true,
+			"label": "Font Weight",
+			"control": "FontAppearanceControl",
+			"controlId": "contentTypographyAppearance",
+			"cssProperty": "font-weight",
+			"min": 100,
+			"max": 900,
+			"step": 100,
+			"group": "typography",
+			"position": 42,
+			"subgroup": "Content"
+		},
+		"content-typography-letter-spacing": {
+			"type": [
+				"string",
+				"number",
+				"object"
+			],
+			"default": "normal",
+			"themeable": true,
+			"label": "Letter Spacing",
+			"control": "LetterSpacingControl",
+			"cssProperty": "letter-spacing",
+			"group": "typography",
+			"position": 45,
+			"subgroup": "Content"
+		},
+		"content-typography-line-height": {
+			"type": [
+				"string",
+				"number",
+				"object"
+			],
+			"default": "1.5",
+			"themeable": true,
+			"label": "Line Height",
+			"control": "LineHeightControl",
+			"cssProperty": "line-height",
+			"group": "typography",
+			"position": 44,
+			"subgroup": "Content"
+		},
+		"content-typography-text-decoration": {
+			"type": "string",
+			"default": "none",
+			"themeable": true,
+			"label": "Text Decoration",
+			"control": "TextDecorationControl",
+			"cssProperty": "text-decoration-line",
+			"group": "typography",
+			"position": 46,
+			"subgroup": "Content"
+		},
+		"content-typography-text-transform": {
+			"type": "string",
+			"default": "none",
+			"themeable": true,
+			"label": "Letter Case",
+			"control": "TextTransformControl",
+			"cssProperty": "text-transform",
+			"group": "typography",
+			"position": 43,
+			"subgroup": "Content"
+		},
+		"currentTheme": {
+			"type": "string",
+			"default": ""
+		},
+		"customizations": {
+			"type": "object",
+			"default": {}
+		},
+		"divider-border-border-color-top": {
+			"type": [
+				"string",
+				"number",
+				"object"
+			],
+			"default": "#dddddd",
+			"themeable": true,
+			"label": "Border Color (Top)",
+			"control": "BorderControl",
+			"controlId": "dividerBorder",
+			"controlLabel": "Line Between Title and Content",
+			"cssProperty": "border-top-color",
+			"group": "borders",
+			"position": 64,
+			"subgroup": "Divider"
+		},
+		"divider-border-border-style-top": {
+			"type": [
+				"string",
+				"number",
+				"object"
+			],
+			"default": "solid",
+			"themeable": true,
+			"label": "Border Style (Top)",
+			"control": "BorderControl",
+			"controlId": "dividerBorder",
+			"controlLabel": "Line Between Title and Content",
+			"cssProperty": "border-top-style",
+			"options": [
+				{
+					"value": "none",
+					"label": "None"
+				},
+				{
+					"value": "solid",
+					"label": "Solid"
+				},
+				{
+					"value": "dashed",
+					"label": "Dashed"
+				},
+				{
+					"value": "dotted",
+					"label": "Dotted"
+				},
+				{
+					"value": "double",
+					"label": "Double"
+				}
+			],
+			"group": "borders",
+			"position": 65,
+			"subgroup": "Divider"
+		},
+		"divider-border-border-width-top": {
+			"type": [
+				"string",
+				"number",
+				"object"
+			],
+			"default": "0px",
+			"themeable": true,
+			"label": "Border Width (Top)",
+			"control": "BorderControl",
+			"controlId": "dividerBorder",
+			"controlLabel": "Line Between Title and Content",
+			"cssProperty": "border-top-width",
+			"group": "borders",
+			"position": 63,
+			"subgroup": "Divider"
+		},
+		"filterColor": {
+			"type": "string",
+			"default": "#15100c",
+			"themeable": true,
+			"label": "Color",
+			"control": "ColorControl",
+			"simple": true,
+			"showWhen": {
+				"backdrop": [
+					"photo",
+					"patches"
+				]
+			},
+			"gradient": true,
+			"group": "backdrop",
+			"position": 17,
+			"subgroup": "Color Filter"
+		},
+		"filterStrength": {
+			"type": "number",
+			"default": 45,
+			"themeable": true,
+			"label": "Strength",
+			"control": "FilterControl",
+			"min": 0,
+			"max": 100,
+			"unit": "%",
+			"simple": true,
+			"showWhen": {
+				"backdrop": [
+					"photo",
+					"patches"
+				]
+			},
+			"readable": [
+				[
+					"title-color-text",
+					"title-color-background"
+				],
+				[
+					"title-color-text-hover",
+					"title-color-background-hover"
+				],
+				[
+					"content-color-text",
+					"content-color-background"
+				]
+			],
+			"group": "backdrop",
+			"position": 18,
+			"subgroup": "Color Filter"
+		},
+		"glassBlur": {
+			"type": "number",
+			"default": 0,
+			"themeable": true,
+			"label": "Blur Strength",
+			"control": "GlassControl",
+			"controlId": "glass",
+			"min": 0,
+			"max": 40,
+			"unit": "px",
+			"simple": true,
+			"group": "backdrop",
+			"position": 20,
+			"subgroup": "Blur",
+			"controlLabel": "Titles and Panels"
+		},
+		"glassStrength": {
+			"type": "number",
+			"default": 100,
+			"themeable": true,
+			"label": "Color Strength",
+			"control": "GlassControl",
+			"controlId": "glass",
+			"min": 0,
+			"max": 100,
+			"unit": "%",
+			"simple": true,
+			"group": "backdrop",
+			"position": 19,
+			"subgroup": "Blur",
+			"controlLabel": "Titles and Panels"
+		},
+		"header-box-padding-bottom": {
+			"type": [
+				"string",
+				"number",
+				"object"
+			],
+			"default": "12px",
+			"themeable": true,
+			"label": "Padding (Bottom)",
+			"control": "SpacingControl",
+			"controlId": "headerBoxPadding",
+			"controlLabel": "Header Padding",
+			"cssProperty": "padding-bottom",
+			"responsive": true,
+			"group": "layout",
+			"position": 72
+		},
+		"header-box-padding-left": {
+			"type": [
+				"string",
+				"number",
+				"object"
+			],
+			"default": "16px",
+			"themeable": true,
+			"label": "Padding (Left)",
+			"control": "SpacingControl",
+			"controlId": "headerBoxPadding",
+			"controlLabel": "Header Padding",
+			"cssProperty": "padding-left",
+			"responsive": true,
+			"group": "layout",
+			"position": 73
+		},
+		"header-box-padding-right": {
+			"type": [
+				"string",
+				"number",
+				"object"
+			],
+			"default": "16px",
+			"themeable": true,
+			"label": "Padding (Right)",
+			"control": "SpacingControl",
+			"controlId": "headerBoxPadding",
+			"controlLabel": "Header Padding",
+			"cssProperty": "padding-right",
+			"responsive": true,
+			"group": "layout",
+			"position": 71
+		},
+		"header-box-padding-top": {
+			"type": [
+				"string",
+				"number",
+				"object"
+			],
+			"default": "12px",
+			"themeable": true,
+			"label": "Padding (Top)",
+			"control": "SpacingControl",
+			"controlId": "headerBoxPadding",
+			"controlLabel": "Header Padding",
+			"cssProperty": "padding-top",
+			"responsive": true,
+			"group": "layout",
+			"position": 70
+		},
+		"headingLevel": {
+			"type": "string",
+			"default": "none",
+			"label": "Heading Level",
+			"control": "ToggleGroupControl",
+			"options": [
+				"none",
+				"h1",
+				"h2",
+				"h3",
+				"h4",
+				"h5",
+				"h6"
+			],
+			"group": "layout",
+			"position": 68
+		},
+		"initiallyOpen": {
+			"type": "boolean",
+			"default": false,
+			"label": "Open by Default",
+			"control": "ToggleControl",
+			"simple": true,
+			"help": "Whether accordion is open on page load",
+			"group": "layout",
+			"position": 69
+		},
+		"subtitle": {
+			"type": "string",
+			"default": "",
+			"label": "Subtitle",
+			"control": "TextControl",
+			"simple": true,
+			"help": "A smaller line under the title",
+			"group": "titleExtras",
+			"position": 99
+		},
+		"subtitleColor": {
+			"type": "string",
+			"default": "inherit",
+			"themeable": true,
+			"label": "Subtitle Color",
+			"control": "ColorControl",
+			"cssProperty": "color",
+			"simple": true,
+			"simpleWhen": "subtitle",
+			"inherits": "title-color-text",
+			"group": "colors",
+			"position": 8,
+			"subgroup": "Subtitle and Badge",
+			"controlLabel": "Subtitle"
+		},
+		"subtitleFontSize": {
+			"type": [
+				"string",
+				"number",
+				"object"
+			],
+			"default": "0.8em",
+			"themeable": true,
+			"label": "Subtitle Text Size",
+			"control": "SizeControl",
+			"cssProperty": "font-size",
+			"group": "titleExtras",
+			"position": 100
+		},
+		"textBlur": {
+			"type": [
+				"string",
+				"number",
+				"object"
+			],
+			"default": 5,
+			"themeable": true,
+			"label": "Blur the Text",
+			"control": "RangeControl",
+			"min": 1,
+			"max": 16,
+			"unit": "px",
+			"showWhen": {
+				"backdrop": [
+					"photo",
+					"patches"
+				],
+				"textPlace": [
+					"blur"
+				]
+			},
+			"group": "backdrop",
+			"position": 22,
+			"subgroup": "Text"
+		},
+		"textPlace": {
+			"type": "string",
+			"default": "front",
+			"themeable": true,
+			"label": "Text Position",
+			"control": "SelectControl",
+			"options": [
+				{
+					"value": "front",
+					"label": "In front of everything"
+				},
+				{
+					"value": "filter",
+					"label": "Behind the color filter"
+				},
+				{
+					"value": "blur",
+					"label": "Behind the blur"
+				}
+			],
+			"showWhen": {
+				"backdrop": [
+					"photo",
+					"patches"
+				]
+			},
+			"group": "backdrop",
+			"position": 21,
+			"subgroup": "Text"
+		},
+		"textReveal": {
+			"type": "boolean",
+			"default": true,
+			"themeable": true,
+			"label": "Readable on Mouse Over or Touch",
+			"control": "ToggleControl",
+			"showWhen": {
+				"backdrop": [
+					"photo",
+					"patches"
+				],
+				"textPlace": [
+					"blur"
+				]
+			},
+			"help": "Without it nobody can read the text: only for decoration",
+			"group": "backdrop",
+			"position": 23,
+			"subgroup": "Text"
+		},
+		"title": {
+			"type": "string",
+			"default": "Accordion Title"
+		},
+		"title-color-background": {
+			"type": "string",
+			"default": "#f5f5f5",
+			"themeable": true,
+			"label": "Background",
+			"control": "ColorControl",
+			"controlId": "titleColor",
+			"cssProperty": "background",
+			"simple": true,
+			"group": "colors",
+			"position": 1,
+			"subgroup": "Title",
+			"controlLabel": "Background"
+		},
+		"title-color-background-hover": {
+			"type": "string",
+			"default": "#e8e8e8",
+			"themeable": true,
+			"label": "Background (Hover)",
+			"control": "ColorControl",
+			"controlId": "titleColor-hover",
+			"cssProperty": "background",
+			"simple": true,
+			"state": "hover",
+			"group": "colors",
+			"position": 3,
+			"subgroup": "Mouse Over",
+			"controlLabel": "Background"
+		},
+		"title-color-text": {
+			"type": "string",
+			"default": "#333333",
+			"themeable": true,
+			"label": "Text",
+			"control": "ColorControl",
+			"controlId": "titleColor",
+			"cssProperty": "color",
+			"simple": true,
+			"group": "colors",
+			"position": 0,
+			"subgroup": "Title",
+			"controlLabel": "Text"
+		},
+		"title-color-text-hover": {
+			"type": "string",
+			"default": "#000000",
+			"themeable": true,
+			"label": "Text (Hover)",
+			"control": "ColorControl",
+			"controlId": "titleColor-hover",
+			"cssProperty": "color",
+			"simple": true,
+			"state": "hover",
+			"group": "colors",
+			"position": 2,
+			"subgroup": "Mouse Over",
+			"controlLabel": "Text"
+		},
+		"title-icon-animation-rotation": {
+			"type": [
+				"string",
+				"number",
+				"object"
+			],
+			"default": "180deg",
+			"themeable": true,
+			"iconKey": "iconRotation",
+			"label": "Animation Rotation",
+			"control": "SizeControl",
+			"min": -180,
+			"max": 180,
+			"step": 1,
+			"unit": "deg",
+			"showWhen": {
+				"title-icon-show": [
+					true
+				]
+			},
+			"group": "icon",
+			"position": 89
+		},
+		"title-icon-color": {
+			"type": "string",
+			"default": "#333333",
+			"themeable": true,
+			"iconKey": "iconInactiveColor",
+			"label": "Color",
+			"control": "ColorControl",
+			"cssProperty": "color",
+			"simple": true,
+			"showWhen": {
+				"title-icon-show": [
+					true
+				],
+				"title-icon-source.kind": [
+					"char",
+					"library"
+				]
+			},
+			"group": "colors",
+			"position": 6,
+			"subgroup": "Icon",
+			"controlLabel": "Icon"
+		},
+		"title-icon-color-is-open": {
+			"type": "string",
+			"default": "#333333",
+			"themeable": true,
+			"iconKey": "iconActiveColor",
+			"label": "Color (Open)",
+			"control": "ColorControl",
+			"cssProperty": "color",
+			"showWhen": {
+				"title-icon-show": [
+					true
+				],
+				"title-icon-use-different-icons": [
+					true
+				],
+				"title-icon-source-is-open.kind": [
+					"char",
+					"library"
+				]
+			},
+			"state": "is-open",
+			"group": "colors",
+			"position": 7,
+			"subgroup": "Icon",
+			"controlLabel": "Icon When Open"
+		},
+		"title-icon-initial-rotation": {
+			"type": [
+				"string",
+				"number",
+				"object"
+			],
+			"default": "0deg",
+			"themeable": true,
+			"iconKey": "iconInactiveRotation",
+			"label": "Initial Rotation",
+			"control": "AngleControl",
+			"min": -180,
+			"max": 180,
+			"step": 1,
+			"unit": "deg",
+			"showWhen": {
+				"title-icon-show": [
+					true
+				]
+			},
+			"group": "icon",
+			"position": 90
+		},
+		"title-icon-initial-rotation-is-open": {
+			"type": [
+				"string",
+				"number",
+				"object"
+			],
+			"default": "0deg",
+			"themeable": true,
+			"iconKey": "iconActiveRotation",
+			"label": "Initial Rotation (Open)",
+			"control": "AngleControl",
+			"min": -180,
+			"max": 180,
+			"step": 1,
+			"unit": "deg",
+			"showWhen": {
+				"title-icon-show": [
+					true
+				],
+				"title-icon-use-different-icons": [
+					true
+				]
+			},
+			"state": "is-open",
+			"group": "icon",
+			"position": 96,
+			"subgroup": "Open icon"
+		},
+		"title-icon-max-size": {
+			"type": [
+				"string",
+				"number",
+				"object"
+			],
+			"default": "24px",
+			"themeable": true,
+			"iconKey": "iconInactiveMaxSize",
+			"label": "Image Size",
+			"control": "SizeControl",
+			"cssProperty": "max-width",
+			"min": 8,
+			"max": 128,
+			"step": 1,
+			"unit": "px",
+			"responsive": true,
+			"showWhen": {
+				"title-icon-show": [
+					true
+				],
+				"title-icon-source.kind": [
+					"image"
+				]
+			},
+			"group": "icon",
+			"position": 87
+		},
+		"title-icon-max-size-is-open": {
+			"type": [
+				"string",
+				"number",
+				"object"
+			],
+			"default": "24px",
+			"themeable": true,
+			"iconKey": "iconActiveMaxSize",
+			"label": "Image Size (Open)",
+			"control": "SizeControl",
+			"cssProperty": "max-width",
+			"min": 8,
+			"max": 128,
+			"step": 1,
+			"unit": "px",
+			"responsive": true,
+			"showWhen": {
+				"title-icon-show": [
+					true
+				],
+				"title-icon-use-different-icons": [
+					true
+				],
+				"title-icon-source-is-open.kind": [
+					"image"
+				]
+			},
+			"state": "is-open",
+			"group": "icon",
+			"position": 95,
+			"subgroup": "Open icon"
+		},
+		"title-icon-offset-x": {
+			"type": [
+				"string",
+				"number",
+				"object"
+			],
+			"default": "0px",
+			"themeable": true,
+			"iconKey": "iconInactiveOffsetX",
+			"label": "Offset X",
+			"control": "SizeControl",
+			"min": -100,
+			"max": 100,
+			"step": 1,
+			"unit": "px",
+			"responsive": true,
+			"showWhen": {
+				"title-icon-show": [
+					true
+				]
+			},
+			"group": "icon",
+			"position": 91
+		},
+		"title-icon-offset-x-is-open": {
+			"type": [
+				"string",
+				"number",
+				"object"
+			],
+			"default": "0px",
+			"themeable": true,
+			"iconKey": "iconActiveOffsetX",
+			"label": "Offset X (Open)",
+			"control": "SizeControl",
+			"min": -100,
+			"max": 100,
+			"step": 1,
+			"unit": "px",
+			"responsive": true,
+			"showWhen": {
+				"title-icon-show": [
+					true
+				],
+				"title-icon-use-different-icons": [
+					true
+				]
+			},
+			"state": "is-open",
+			"group": "icon",
+			"position": 97,
+			"subgroup": "Open icon"
+		},
+		"title-icon-offset-y": {
+			"type": [
+				"string",
+				"number",
+				"object"
+			],
+			"default": "0px",
+			"themeable": true,
+			"iconKey": "iconInactiveOffsetY",
+			"label": "Offset Y",
+			"control": "SizeControl",
+			"min": -100,
+			"max": 100,
+			"step": 1,
+			"unit": "px",
+			"responsive": true,
+			"showWhen": {
+				"title-icon-show": [
+					true
+				]
+			},
+			"group": "icon",
+			"position": 92
+		},
+		"title-icon-offset-y-is-open": {
+			"type": [
+				"string",
+				"number",
+				"object"
+			],
+			"default": "0px",
+			"themeable": true,
+			"iconKey": "iconActiveOffsetY",
+			"label": "Offset Y (Open)",
+			"control": "SizeControl",
+			"min": -100,
+			"max": 100,
+			"step": 1,
+			"unit": "px",
+			"responsive": true,
+			"showWhen": {
+				"title-icon-show": [
+					true
+				],
+				"title-icon-use-different-icons": [
+					true
+				]
+			},
+			"state": "is-open",
+			"group": "icon",
+			"position": 98,
+			"subgroup": "Open icon"
+		},
+		"title-icon-position": {
+			"type": "string",
+			"default": "right",
+			"themeable": true,
+			"iconKey": "iconPosition",
+			"label": "Icon Position",
+			"control": "ToggleGroupControl",
+			"options": [
+				{
+					"value": "left",
+					"label": "Left"
+				},
+				{
+					"value": "right",
+					"label": "Right"
+				},
+				{
+					"value": "box-left",
+					"label": "Far left"
+				},
+				{
+					"value": "box-right",
+					"label": "Far right"
+				}
+			],
+			"simple": true,
+			"showWhen": {
+				"title-icon-show": [
+					true
+				]
+			},
+			"group": "icon",
+			"position": 85
+		},
+		"title-icon-show": {
+			"type": "boolean",
+			"default": true,
+			"themeable": true,
+			"iconKey": "showIcon",
+			"label": "Show Icon",
+			"control": "ToggleControl",
+			"cssProperty": "display",
+			"simple": true,
+			"help": "Display icon in the block",
+			"group": "icon",
+			"position": 83
+		},
+		"title-icon-size": {
+			"type": [
+				"string",
+				"number",
+				"object"
+			],
+			"default": "16px",
+			"themeable": true,
+			"iconKey": "iconInactiveSize",
+			"label": "Size",
+			"control": "SizeControl",
+			"cssProperty": "font-size",
+			"min": 8,
+			"max": 64,
+			"step": 1,
+			"unit": "px",
+			"responsive": true,
+			"showWhen": {
+				"title-icon-show": [
+					true
+				],
+				"title-icon-source.kind": [
+					"char",
+					"library"
+				]
+			},
+			"group": "icon",
+			"position": 86
+		},
+		"title-icon-size-is-open": {
+			"type": [
+				"string",
+				"number",
+				"object"
+			],
+			"default": "16px",
+			"themeable": true,
+			"iconKey": "iconActiveSize",
+			"label": "Size (Open)",
+			"control": "SizeControl",
+			"cssProperty": "font-size",
+			"min": 8,
+			"max": 64,
+			"step": 1,
+			"unit": "px",
+			"responsive": true,
+			"showWhen": {
+				"title-icon-show": [
+					true
+				],
+				"title-icon-use-different-icons": [
+					true
+				],
+				"title-icon-source-is-open.kind": [
+					"char",
+					"library"
+				]
+			},
+			"state": "is-open",
+			"group": "icon",
+			"position": 94,
+			"subgroup": "Open icon"
+		},
+		"title-icon-source": {
+			"type": "object",
+			"default": {
+				"kind": "char",
+				"value": "▾"
+			},
+			"themeable": true,
+			"iconKey": "iconInactiveSource",
+			"label": "Icon",
+			"control": "IconPicker",
+			"simple": true,
+			"showWhen": {
+				"title-icon-show": [
+					true
+				]
+			},
+			"group": "icon",
+			"position": 84
+		},
+		"title-icon-source-is-open": {
+			"type": "object",
+			"default": {
+				"kind": "char",
+				"value": "▾"
+			},
+			"themeable": true,
+			"iconKey": "iconActiveSource",
+			"label": "Icon (Open)",
+			"control": "IconPicker",
+			"showWhen": {
+				"title-icon-show": [
+					true
+				],
+				"title-icon-use-different-icons": [
+					true
+				]
+			},
+			"state": "is-open",
+			"group": "icon",
+			"position": 93,
+			"subgroup": "Open icon"
+		},
+		"title-icon-transform": {
+			"type": [
+				"string",
+				"number",
+				"object"
+			],
+			"themeable": true
+		},
+		"title-icon-transform-is-open": {
+			"type": [
+				"string",
+				"number",
+				"object"
+			],
+			"themeable": true
+		},
+		"title-icon-use-different-icons": {
+			"type": "boolean",
+			"default": false,
+			"themeable": true,
+			"iconKey": "useDifferentIcons",
+			"label": "Different Icons for Open/Close",
+			"control": "ToggleControl",
+			"showWhen": {
+				"title-icon-show": [
+					true
+				]
+			},
+			"help": "Use different icons for open and closed states",
+			"group": "icon",
+			"position": 88
+		},
+		"title-typography-decoration-color": {
+			"type": "string",
+			"default": "currentColor",
+			"themeable": true,
+			"label": "Decoration Color",
+			"control": "ColorControl",
+			"cssProperty": "text-decoration-color",
+			"showWhen": {
+				"title-typography-text-decoration": [
+					"underline",
+					"overline",
+					"line-through",
+					"underline overline",
+					"underline line-through",
+					"overline line-through",
+					"underline overline line-through"
+				]
+			},
+			"group": "typography",
+			"position": 33,
+			"subgroup": "Title"
+		},
+		"title-typography-decoration-style": {
+			"type": "string",
+			"default": "solid",
+			"themeable": true,
+			"label": "Decoration Style",
+			"control": "SelectControl",
+			"cssProperty": "text-decoration-style",
+			"options": [
+				{
+					"value": "solid",
+					"label": "Solid"
+				},
+				{
+					"value": "dashed",
+					"label": "Dashed"
+				},
+				{
+					"value": "dotted",
+					"label": "Dotted"
+				},
+				{
+					"value": "wavy",
+					"label": "Wavy"
+				},
+				{
+					"value": "double",
+					"label": "Double"
+				}
+			],
+			"showWhen": {
+				"title-typography-text-decoration": [
+					"underline",
+					"overline",
+					"line-through",
+					"underline overline",
+					"underline line-through",
+					"overline line-through",
+					"underline overline line-through"
+				]
+			},
+			"help": "Style for text decorations",
+			"group": "typography",
+			"position": 34,
+			"subgroup": "Title"
+		},
+		"title-typography-decoration-width": {
+			"type": [
+				"string",
+				"number",
+				"object"
+			],
+			"default": "auto",
+			"themeable": true,
+			"label": "Decoration Width",
+			"control": "SizeControl",
+			"cssProperty": "text-decoration-thickness",
+			"showWhen": {
+				"title-typography-text-decoration": [
+					"underline",
+					"overline",
+					"line-through",
+					"underline overline",
+					"underline line-through",
+					"overline line-through",
+					"underline overline line-through"
+				]
+			},
+			"group": "typography",
+			"position": 35,
+			"subgroup": "Title"
+		},
+		"title-typography-font-family": {
+			"type": "string",
+			"default": "inherit",
+			"themeable": true,
+			"label": "Font Family",
+			"control": "FontFamilyControl",
+			"cssProperty": "font-family",
+			"simple": true,
+			"group": "typography",
+			"position": 24,
+			"subgroup": "Title"
+		},
+		"title-typography-font-size": {
+			"type": [
+				"string",
+				"number",
+				"object"
+			],
+			"default": "18px",
+			"themeable": true,
+			"label": "Font Size",
+			"control": "FontSizeControl",
+			"cssProperty": "font-size",
+			"responsive": true,
+			"simple": true,
+			"group": "typography",
+			"position": 25,
+			"subgroup": "Title"
+		},
+		"title-typography-font-style": {
+			"type": "string",
+			"default": "normal",
+			"themeable": true,
+			"label": "Font Style",
+			"control": "FontAppearanceControl",
+			"controlId": "titleTypographyAppearance",
+			"cssProperty": "font-style",
+			"group": "typography",
+			"position": 26,
+			"subgroup": "Title"
+		},
+		"title-typography-font-weight": {
+			"type": [
+				"number",
+				"string"
+			],
+			"default": "600",
+			"themeable": true,
+			"label": "Font Weight",
+			"control": "FontAppearanceControl",
+			"controlId": "titleTypographyAppearance",
+			"cssProperty": "font-weight",
+			"min": 100,
+			"max": 900,
+			"step": 100,
+			"group": "typography",
+			"position": 27,
+			"subgroup": "Title"
+		},
+		"title-typography-letter-spacing": {
+			"type": [
+				"string",
+				"number",
+				"object"
+			],
+			"default": "normal",
+			"themeable": true,
+			"label": "Letter Spacing",
+			"control": "LetterSpacingControl",
+			"cssProperty": "letter-spacing",
+			"group": "typography",
+			"position": 31,
+			"subgroup": "Title"
+		},
+		"title-typography-line-height": {
+			"type": [
+				"string",
+				"number",
+				"object"
+			],
+			"default": "1.4",
+			"themeable": true,
+			"label": "Line Height",
+			"control": "LineHeightControl",
+			"cssProperty": "line-height",
+			"group": "typography",
+			"position": 30,
+			"subgroup": "Title"
+		},
+		"title-typography-no-line-break": {
+			"type": "string",
+			"default": "normal",
+			"themeable": true,
+			"label": "Text in single line",
+			"control": "ToggleControl",
+			"cssProperty": "white-space",
+			"on": "nowrap",
+			"off": "normal",
+			"group": "typography",
+			"position": 36,
+			"subgroup": "Title"
+		},
+		"title-typography-offset-x": {
+			"type": [
+				"string",
+				"number",
+				"object"
+			],
+			"default": "0px",
+			"themeable": true,
+			"label": "Horizontal Offset (X)",
+			"control": "SizeControl",
+			"cssProperty": "left",
+			"min": -100,
+			"max": 100,
+			"responsive": true,
+			"group": "typography",
+			"position": 37,
+			"subgroup": "Title"
+		},
+		"title-typography-offset-y": {
+			"type": [
+				"string",
+				"number",
+				"object"
+			],
+			"default": "0px",
+			"themeable": true,
+			"label": "Vertical Offset (Y)",
+			"control": "SizeControl",
+			"cssProperty": "top",
+			"min": -100,
+			"max": 100,
+			"responsive": true,
+			"group": "typography",
+			"position": 38,
+			"subgroup": "Title"
+		},
+		"title-typography-text-decoration": {
+			"type": "string",
+			"default": "none",
+			"themeable": true,
+			"label": "Text Decoration",
+			"control": "TextDecorationControl",
+			"cssProperty": "text-decoration-line",
+			"group": "typography",
+			"position": 32,
+			"subgroup": "Title"
+		},
+		"title-typography-text-transform": {
+			"type": "string",
+			"default": "none",
+			"themeable": true,
+			"label": "Letter Case",
+			"control": "TextTransformControl",
+			"cssProperty": "text-transform",
+			"group": "typography",
+			"position": 28,
+			"subgroup": "Title"
+		},
+		"titleAlignment": {
+			"type": "string",
+			"default": "left",
+			"themeable": true,
+			"label": "Title Alignment",
+			"control": "ToggleGroupControl",
+			"cssProperty": "text-align",
+			"options": [
+				"left",
+				"center",
+				"right"
+			],
+			"group": "typography",
+			"position": 29,
+			"subgroup": "Title"
+		},
+		"uniqueId": {
+			"type": "string",
+			"default": ""
+		}
+	}
+}

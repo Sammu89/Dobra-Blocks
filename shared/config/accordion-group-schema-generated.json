@@ -1,0 +1,153 @@
+{
+	"blockType": "accordion-group",
+	"groups": [
+		{
+			"id": "groupOptions",
+			"title": "Group Options",
+			"openIn": [
+				"simple",
+				"advanced"
+			],
+			"subgroups": []
+		}
+	],
+	"attributes": {
+		"numbering": {
+			"type": "string",
+			"default": "none",
+			"label": "Numbering Style",
+			"control": "SelectControl",
+			"options": [
+				{
+					"label": "None",
+					"value": "none"
+				},
+				{
+					"label": "Decimal (1, 2, 3)",
+					"value": "decimal"
+				},
+				{
+					"label": "Decimal Leading Zero (01, 02, 03)",
+					"value": "decimal-leading-zero"
+				},
+				{
+					"label": "Upper Roman (I, II, III)",
+					"value": "upper-roman"
+				},
+				{
+					"label": "Lower Roman (i, ii, iii)",
+					"value": "lower-roman"
+				},
+				{
+					"label": "Upper Alpha (A, B, C)",
+					"value": "upper-alpha"
+				},
+				{
+					"label": "Lower Alpha (a, b, c)",
+					"value": "lower-alpha"
+				}
+			],
+			"simple": true,
+			"help": "Numbers follow the order of the accordions",
+			"group": "groupOptions",
+			"position": 1
+		},
+		"oneAtATime": {
+			"type": "boolean",
+			"default": true,
+			"label": "One open at a time",
+			"control": "ToggleControl",
+			"simple": true,
+			"help": "Opening an accordion closes the others",
+			"group": "groupOptions",
+			"position": 0
+		},
+		"searchPlaceholder": {
+			"type": "string",
+			"default": "",
+			"label": "Text of the search box",
+			"control": "TextControl",
+			"simple": true,
+			"showWhen": {
+				"showSearch": [
+					true
+				]
+			},
+			"help": "Leave it empty to use “Search”",
+			"group": "groupOptions",
+			"position": 6
+		},
+		"showSearch": {
+			"type": "boolean",
+			"default": false,
+			"label": "Search box",
+			"control": "ToggleControl",
+			"simple": true,
+			"help": "Visitors type a word and see only the accordions that have it",
+			"group": "groupOptions",
+			"position": 5
+		},
+		"showToggleAll": {
+			"type": "boolean",
+			"default": false,
+			"label": "“Open all” button",
+			"control": "ToggleControl",
+			"simple": true,
+			"disabledWhen": {
+				"oneAtATime": [
+					true
+				]
+			},
+			"help": "Opens or closes every accordion of the group. Not available with one open at a time",
+			"group": "groupOptions",
+			"position": 2
+		},
+		"toggleAllAlign": {
+			"type": "string",
+			"default": "right",
+			"label": "Button position",
+			"control": "ToggleGroupControl",
+			"options": [
+				"left",
+				"center",
+				"right"
+			],
+			"showWhen": {
+				"showToggleAll": [
+					true
+				],
+				"oneAtATime": [
+					false
+				]
+			},
+			"group": "groupOptions",
+			"position": 4
+		},
+		"toggleAllStyle": {
+			"type": "string",
+			"default": "link",
+			"label": "Button style",
+			"control": "ToggleGroupControl",
+			"options": [
+				{
+					"label": "Link",
+					"value": "link"
+				},
+				{
+					"label": "Button",
+					"value": "button"
+				}
+			],
+			"showWhen": {
+				"showToggleAll": [
+					true
+				],
+				"oneAtATime": [
+					false
+				]
+			},
+			"group": "groupOptions",
+			"position": 3
+		}
+	}
+}

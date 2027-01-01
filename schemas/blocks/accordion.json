@@ -1,0 +1,752 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "Accordion Block Theme Configuration Schema (minified)",
+  "version": "1.0.0",
+  "description": "Complete theme and appearance configuration for Accordion blocks",
+  "blockType": "accordion",
+  "blockName": "Accordion",
+  "sidebar": [
+    {
+      "id": "colors",
+      "title": "Colors",
+      "openIn": ["simple", "advanced"],
+      "sections": [
+        {
+          "title": "Title",
+          "controls": {
+            "title-color-text": "Text",
+            "title-color-background": "Background"
+          }
+        },
+        {
+          "title": "Mouse Over",
+          "controls": {
+            "title-color-text-hover": "Text",
+            "title-color-background-hover": "Background"
+          }
+        },
+        {
+          "title": "Panel",
+          "controls": {
+            "content-color-text": "Text",
+            "content-color-background": "Background"
+          }
+        },
+        {
+          "title": "Icon",
+          "controls": {
+            "title-icon-color": "Icon",
+            "title-icon-color-is-open": "Icon When Open"
+          }
+        },
+        {
+          "title": "Subtitle and Badge",
+          "controls": {
+            "subtitleColor": "Subtitle",
+            "badgeTextColor": "Badge Text",
+            "badgeBackgroundColor": "Badge Background"
+          }
+        }
+      ]
+    },
+    {
+      "id": "backdrop",
+      "title": "Background and Blur",
+      "openIn": ["simple"],
+      "sections": [
+        {
+          "title": "",
+          "controls": [
+            "backdrop",
+            "backdropImage",
+            "backdropPatch1",
+            "backdropPatch2",
+            "backdropBlur",
+            "backdropPlace"
+          ]
+        },
+        {
+          "title": "Color Filter",
+          "controls": [
+            "filterColor",
+            "filterStrength"
+          ]
+        },
+        {
+          "title": "Blur",
+          "controls": {
+            "glass": "Titles and Panels"
+          }
+        },
+        {
+          "title": "Text",
+          "controls": [
+            "textPlace",
+            "textBlur",
+            "textReveal"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "typography",
+      "title": "Typography",
+      "openIn": ["simple", "advanced"],
+      "sections": [
+        {
+          "title": "Title",
+          "controls": [
+            "title-typography-font-family",
+            "title-typography-font-size",
+            "titleTypographyAppearance",
+            "title-typography-text-transform",
+            "titleAlignment",
+            "title-typography-line-height",
+            "title-typography-letter-spacing",
+            "title-typography-text-decoration",
+            "title-typography-decoration-color",
+            "title-typography-decoration-style",
+            "title-typography-decoration-width",
+            "title-typography-no-line-break",
+            "title-typography-offset-x",
+            "title-typography-offset-y"
+          ]
+        },
+        {
+          "title": "Content",
+          "controls": [
+            "content-typography-font-family",
+            "content-typography-font-size",
+            "contentTypographyAppearance",
+            "content-typography-text-transform",
+            "content-typography-line-height",
+            "content-typography-letter-spacing",
+            "content-typography-text-decoration"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "borders",
+      "title": "Borders and Corners",
+      "openIn": ["advanced"],
+      "sections": [
+        {
+          "title": "Block",
+          "controls": {
+            "blockBox": "Border",
+            "blockBoxRadius": "Corners"
+          }
+        },
+        {
+          "title": "Divider",
+          "controls": {
+            "dividerBorder": "Line Between Title and Content"
+          }
+        }
+      ]
+    },
+    {
+      "id": "layout",
+      "title": "Layout",
+      "openIn": ["simple"],
+      "sections": [
+        {
+          "title": "",
+          "controls": [
+            "accordionWidth",
+            "accordionHorizontalAlign",
+            "headingLevel",
+            "initiallyOpen",
+            "headerBoxPadding",
+            "contentBoxPadding",
+            "blockBoxMargin"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "shadows",
+      "title": "Shadow",
+      "openIn": [],
+      "sections": [
+        {
+          "title": "",
+          "controls": [
+            "block-box-shadow"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "icon",
+      "title": "Icon",
+      "openIn": ["simple"],
+      "sections": [
+        {
+          "title": "",
+          "controls": [
+            "title-icon-show",
+            "title-icon-source",
+            "title-icon-position",
+            "title-icon-size",
+            "title-icon-max-size",
+            "title-icon-use-different-icons",
+            "title-icon-animation-rotation",
+            "title-icon-initial-rotation",
+            "title-icon-offset-x",
+            "title-icon-offset-y"
+          ]
+        },
+        {
+          "title": "Open icon",
+          "controls": [
+            "title-icon-source-is-open",
+            "title-icon-size-is-open",
+            "title-icon-max-size-is-open",
+            "title-icon-initial-rotation-is-open",
+            "title-icon-offset-x-is-open",
+            "title-icon-offset-y-is-open"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "titleExtras",
+      "title": "Subtitle and Badge",
+      "openIn": [],
+      "sections": [
+        {
+          "title": "",
+          "controls": [
+            "subtitle",
+            "subtitleFontSize",
+            "badge",
+            "badgeFontSize",
+            "badgeRadius"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "animation",
+      "title": "Animation",
+      "openIn": [],
+      "sections": [
+        {
+          "title": "",
+          "controls": [
+            "animationType",
+            "animationDuration",
+            "animationCurve"
+          ]
+        }
+      ]
+    }
+  ],
+  "attributes": {
+    "dividerBorder": {
+      "type": "border-panel",
+      "themeable": true,
+      "appliesTo": "content",
+      "fields": [
+        "top"
+      ],
+      "default": {
+        "width": {
+          "top": 0,
+          "unit": "px"
+        },
+        "color": {
+          "top": "#dddddd"
+        },
+        "style": {
+          "top": "solid"
+        }
+      }
+    },
+    "blockBox": {
+      "type": "box-panel",
+      "themeable": true,
+      "appliesTo": "item",
+      "fields": [
+        "border",
+        "radius",
+        "shadow",
+        "margin"
+      ],
+      "default": {
+        "border": {
+          "width": {
+            "top": 1,
+            "right": 1,
+            "bottom": 1,
+            "left": 1,
+            "unit": "px"
+          },
+          "color": {
+            "top": "#dddddd",
+            "right": "#dddddd",
+            "bottom": "#dddddd",
+            "left": "#dddddd"
+          },
+          "style": {
+            "top": "solid",
+            "right": "solid",
+            "bottom": "solid",
+            "left": "solid"
+          }
+        },
+        "radius": {
+          "topLeft": 4,
+          "topRight": 4,
+          "bottomRight": 4,
+          "bottomLeft": 4,
+          "unit": "px"
+        },
+        "shadow": [
+          {
+            "x": {
+              "value": 0,
+              "unit": "px"
+            },
+            "y": {
+              "value": 8,
+              "unit": "px"
+            },
+            "blur": {
+              "value": 24,
+              "unit": "px"
+            },
+            "spread": {
+              "value": 0,
+              "unit": "px"
+            },
+            "color": "rgba(0,0,0,0.15)",
+            "inset": false
+          }
+        ],
+        "margin": {
+          "top": 1,
+          "right": 0,
+          "bottom": 1,
+          "left": 0,
+          "unit": "em"
+        }
+      },
+      "spacingLabel": "Margin",
+      "simple": [
+        "borderColor",
+        "radius"
+      ]
+    },
+    "headerBox": {
+      "type": "box-panel",
+      "themeable": true,
+      "appliesTo": "title",
+      "fields": [
+        "padding"
+      ],
+      "default": {
+        "padding": {
+          "top": 12,
+          "right": 16,
+          "bottom": 12,
+          "left": 16,
+          "unit": "px"
+        }
+      },
+      "spacingLabel": "Header Padding"
+    },
+    "contentBox": {
+      "type": "box-panel",
+      "themeable": true,
+      "appliesTo": "contentInner",
+      "fields": [
+        "padding"
+      ],
+      "default": {
+        "padding": {
+          "top": 16,
+          "right": 16,
+          "bottom": 16,
+          "left": 16,
+          "unit": "px"
+        }
+      },
+      "spacingLabel": "Content Padding"
+    },
+    "titleColor": {
+      "type": "color-panel",
+      "appliesTo": "title",
+      "states": [
+        "base",
+        "hover"
+      ],
+      "default": {
+        "text": "#333333",
+        "background": "#f5f5f5",
+        "hover": {
+          "text": "#000000",
+          "background": "#e8e8e8"
+        }
+      },
+      "simple": true
+    },
+    "contentColor": {
+      "type": "color-panel",
+      "appliesTo": "content",
+      "default": {
+        "text": "#333333",
+        "background": "#ffffff"
+      },
+      "simple": true
+    },
+    "contentTypography": {
+      "type": "typography-panel",
+      "cssVar": "accordion-content",
+      "appliesTo": "contentInner",
+      "fields": [
+        "fontFamily",
+        "fontSize",
+        "lineHeight",
+        "fontStyle",
+        "fontWeight",
+        "letterSpacing",
+        "textTransform",
+        "textDecoration"
+      ],
+      "default": {
+        "fontFamily": "inherit",
+        "fontSize": "16px",
+        "lineHeight": "1.5",
+        "fontWeight": "400",
+        "letterSpacing": "normal",
+        "textTransform": "none",
+        "textDecoration": "none"
+      },
+      "simple": [
+        "fontSize"
+      ]
+    },
+    "titleTypography": {
+      "type": "typography-panel",
+      "cssVar": "accordion-title",
+      "expand": true,
+      "appliesTo": "titleText",
+      "fields": [
+        "fontFamily",
+        "fontSize",
+        "fontStyle",
+        "noLineBreak",
+        "fontWeight",
+        "decorationColor",
+        "decorationStyle",
+        "decorationWidth",
+        "letterSpacing",
+        "textTransform",
+        "textDecoration",
+        "lineHeight",
+        "offsetX",
+        "offsetY"
+      ],
+      "states": [
+        "base"
+      ],
+      "default": {
+        "noLineBreak": "normal",
+        "decorationColor": "currentColor",
+        "decorationStyle": "solid",
+        "decorationWidth": "auto",
+        "fontFamily": "inherit",
+        "fontSize": "18px",
+        "lineHeight": "1.4",
+        "fontWeight": "600",
+        "letterSpacing": "normal",
+        "textTransform": "none",
+        "textDecoration": "none"
+      },
+      "simple": [
+        "fontFamily",
+        "fontSize"
+      ]
+    },
+    "titleAlignment": {
+      "changesMarkup": true,
+      "type": "string",
+      "default": "left",
+      "cssVar": "accordion-title-alignment",
+      "cssProperty": "text-align",
+      "appliesTo": "titleText",
+      "label": "Title Alignment",
+      "description": "Horizontal alignment of the title text",
+      "themeable": true,
+      "control": "ToggleGroupControl",
+      "options": [
+        "left",
+        "center",
+        "right"
+      ],
+      "outputsCSS": true
+    },
+    "titleIcon": {
+      "type": "icon-panel",
+      "cssVar": "accordion-icon",
+      "appliesTo": "icon",
+      "simple": true
+    },
+    "animation": {
+      "type": "animation-panel",
+      "appliesTo": "item",
+      "description": "How the accordion opens and closes",
+      "default": {
+        "type": "slide",
+        "duration": "250ms",
+        "curve": "smooth"
+      },
+      "typeAlwaysSaved": true
+    },
+    "accordionWidth": {
+      "type": "string",
+      "default": "100%",
+      "label": "Block Width",
+      "description": "Accordion container width",
+      "control": "SizeControl",
+      "appliesTo": "item",
+      "cssVar": "accordion-width",
+      "cssProperty": "width",
+      "responsive": true,
+      "themeable": false,
+      "alwaysSaved": true
+    },
+    "headingLevel": {
+      "type": "string",
+      "default": "none",
+      "label": "Heading Level",
+      "description": "Semantic HTML heading level for accessibility",
+      "control": "ToggleGroupControl",
+      "themeable": false,
+      "outputsCSS": false,
+      "options": [
+        "none",
+        "h1",
+        "h2",
+        "h3",
+        "h4",
+        "h5",
+        "h6"
+      ]
+    },
+    "accordionHorizontalAlign": {
+      "type": "string",
+      "default": "center",
+      "label": "Block Alignment",
+      "description": "Horizontal alignment of the accordion",
+      "control": "ToggleGroupControl",
+      "themeable": false,
+      "options": [
+        "left",
+        "center",
+        "right"
+      ]
+    },
+    "initiallyOpen": {
+      "type": "boolean",
+      "default": false,
+      "label": "Open by Default",
+      "description": "Whether accordion is open on page load",
+      "control": "ToggleControl",
+      "themeable": false,
+      "simple": true
+    },
+    "accordionId": {
+      "type": "string",
+      "default": "",
+      "label": "Accordion ID",
+      "description": "Unique identifier for the accordion block",
+      "themeable": false,
+      "outputsCSS": false,
+      "visibleOnSidebar": false
+    },
+    "blockId": {
+      "type": "string",
+      "default": "",
+      "label": "Block ID",
+      "description": "Block-specific identification",
+      "themeable": false,
+      "outputsCSS": false,
+      "visibleOnSidebar": false
+    },
+    "content": {
+      "type": "string",
+      "default": "",
+      "label": "Content",
+      "description": "The accordion content (rich text)",
+      "themeable": false,
+      "outputsCSS": false,
+      "visibleOnSidebar": false
+    },
+    "currentTheme": {
+      "type": "string",
+      "default": "",
+      "label": "Theme",
+      "description": "Currently active theme name (empty = Default)",
+      "themeable": false,
+      "outputsCSS": false,
+      "visibleOnSidebar": false
+    },
+    "customizations": {
+      "type": "object",
+      "default": {},
+      "label": "Customizations",
+      "description": "Block-specific customizations (Tier 3 CSS)",
+      "themeable": false,
+      "outputsCSS": false,
+      "visibleOnSidebar": false
+    },
+    "title": {
+      "type": "string",
+      "default": "Accordion Title",
+      "label": "Title",
+      "description": "The accordion title text",
+      "themeable": false,
+      "outputsCSS": false,
+      "visibleOnSidebar": false
+    },
+    "uniqueId": {
+      "type": "string",
+      "default": "",
+      "label": "Unique ID",
+      "description": "Auto-generated unique block identifier",
+      "themeable": false,
+      "outputsCSS": false,
+      "visibleOnSidebar": false
+    },
+    "subtitle": {
+      "type": "string",
+      "default": "",
+      "label": "Subtitle",
+      "description": "A smaller line under the title",
+      "control": "TextControl",
+      "themeable": false,
+      "outputsCSS": false,
+      "simple": true
+    },
+    "badge": {
+      "type": "string",
+      "default": "",
+      "label": "Badge",
+      "description": "Short text next to the title, such as “New” or “3”.",
+      "control": "TextControl",
+      "themeable": false,
+      "outputsCSS": false,
+      "simple": true
+    },
+    "subtitleColor": {
+      "inherits": "title-color-text",
+      "type": "string",
+      "default": "inherit",
+      "label": "Subtitle Color",
+      "description": "Color of the line under the title",
+      "control": "ColorControl",
+      "appliesTo": "subtitle",
+      "cssVar": "accordion-subtitle-color",
+      "cssProperty": "color",
+      "themeable": true,
+      "simple": true,
+      "simpleWhen": "subtitle"
+    },
+    "subtitleFontSize": {
+      "type": "string",
+      "default": "0.8em",
+      "label": "Subtitle Text Size",
+      "description": "Text size of the line under the title",
+      "control": "SizeControl",
+      "appliesTo": "subtitle",
+      "cssVar": "accordion-subtitle-font-size",
+      "cssProperty": "font-size",
+      "themeable": true
+    },
+    "badgeTextColor": {
+      "type": "string",
+      "default": "#ffffff",
+      "label": "Badge Text",
+      "description": "Text color of the badge",
+      "control": "ColorControl",
+      "controlId": "badge",
+      "appliesTo": "badge",
+      "cssVar": "accordion-badge-color",
+      "cssProperty": "color",
+      "themeable": true,
+      "simple": true,
+      "simpleWhen": "badge"
+    },
+    "badgeBackgroundColor": {
+      "type": "string",
+      "default": "#b3261e",
+      "label": "Badge Background",
+      "description": "Background color of the badge",
+      "control": "ColorControl",
+      "controlId": "badge",
+      "appliesTo": "badge",
+      "cssVar": "accordion-badge-background",
+      "cssProperty": "background-color",
+      "themeable": true,
+      "simple": true,
+      "simpleWhen": "badge"
+    },
+    "badgeFontSize": {
+      "type": "string",
+      "default": "0.75em",
+      "label": "Badge Text Size",
+      "description": "Text size of the badge",
+      "control": "SizeControl",
+      "appliesTo": "badge",
+      "cssVar": "accordion-badge-font-size",
+      "cssProperty": "font-size",
+      "themeable": true
+    },
+    "badgeRadius": {
+      "type": "string",
+      "default": "10px",
+      "label": "Badge Corner Radius",
+      "description": "Roundness of the badge",
+      "control": "SizeControl",
+      "appliesTo": "badge",
+      "cssVar": "accordion-badge-radius",
+      "cssProperty": "border-radius",
+      "themeable": true
+    },
+    "backdrop": {
+      "type": "backdrop-panel",
+      "appliesTo": "item",
+      "panel": "Only the panels",
+      "companions": {
+        "title-color-text": "#ffffff",
+        "title-color-background": "#1b1410",
+        "title-color-text-hover": "#ffffff",
+        "title-color-background-hover": "#4a3c32",
+        "content-color-text": "#ffffff",
+        "content-color-background": "#1b1410",
+        "title-icon-color": "#ffffff",
+        "title-icon-color-is-open": "#ffffff",
+        "glassStrength": 35,
+        "glassBlur": 16
+      },
+      "readable": [
+        [
+          "title-color-text",
+          "title-color-background"
+        ],
+        [
+          "title-color-text-hover",
+          "title-color-background-hover"
+        ],
+        [
+          "content-color-text",
+          "content-color-background"
+        ]
+      ]
+    }
+  }
+}

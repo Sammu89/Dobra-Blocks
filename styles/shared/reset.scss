@@ -1,0 +1,125 @@
+/**
+ * What the site's theme gives to every button, heading, link, list and image, and no option of
+ * the blocks covers. Without this the page looks different from the editor.
+ *
+ * The values are the ones of the browser, so nothing changes where the theme sets nothing. Only
+ * the font of the buttons is not: browsers give them one of their own (Arial), and "font of the
+ * site" is what the options promise.
+ *
+ * Include it before the other styles, which build on it. Each block resets only its own parts:
+ * a page loads the styles of its blocks one after another, and a reset of the parts of another
+ * block would undo the options of a block above it.
+ */
+
+@mixin reset-button {
+	min-width: auto; // with 0, the tabs of a row that does not fit are squeezed instead of scrolling
+	max-width: none;
+	min-height: auto;
+	margin: 0;
+	border-radius: 0;
+	box-shadow: none;
+	font-family: inherit;
+	letter-spacing: normal;
+	line-height: normal;
+	text-decoration: none;
+	text-shadow: none;
+	text-transform: none;
+	opacity: 1;
+}
+
+@mixin reset-heading {
+	max-width: none;
+	padding: 0;
+	border: 0;
+	background: none;
+
+	&::before,
+	&::after {
+		content: none;
+	}
+}
+
+@mixin reset-image {
+	max-width: none;
+	margin: 0;
+	padding: 0;
+	border: 0;
+	border-radius: 0;
+	box-shadow: none;
+}
+
+@mixin reset-accordion {
+	.accordion-title {
+		@include reset-button;
+		// The badge and the subtitle are sized from it
+		font-size: 13.3333px;
+		// Of the icon: the text of the title has its own option
+		font-weight: 400;
+		font-style: normal;
+	}
+
+	.accordion-heading {
+		@include reset-heading;
+	}
+
+	.accordion-icon-image {
+		@include reset-image;
+	}
+
+	.accordion-group-search input {
+		max-width: none;
+		margin: 0;
+		box-shadow: none;
+	}
+}
+
+@mixin reset-tabs {
+	.tab-button,
+	.tabs-scroll-button {
+		@include reset-button;
+	}
+
+	.tabs-scroll-button {
+		padding: 1px 6px;
+		font-size: 13.3333px;
+	}
+
+	.tab-heading {
+		@include reset-heading;
+	}
+
+	.tab-icon-image,
+	.tab-own-icon-image {
+		@include reset-image;
+	}
+}
+
+@mixin reset-toc {
+	.toc-fold,
+	button.toc-title {
+		@include reset-button;
+	}
+
+	.toc-item {
+		margin: 0;
+		padding: 0;
+		border: 0;
+		background: none;
+
+		&::before {
+			content: none;
+		}
+	}
+
+	.toc-link {
+		padding: 0;
+		border: 0;
+		background: none;
+		box-shadow: none;
+		font: inherit;
+	}
+
+	.toc-icon-image {
+		@include reset-image;
+	}
+}

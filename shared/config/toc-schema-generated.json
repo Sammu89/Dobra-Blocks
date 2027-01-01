@@ -1,0 +1,3017 @@
+{
+	"blockType": "toc",
+	"groups": [
+		{
+			"id": "colors",
+			"title": "Colors",
+			"openIn": [
+				"simple",
+				"advanced"
+			],
+			"subgroups": [
+				"Title",
+				"Mouse Over the Title",
+				"Links",
+				"Links H1",
+				"Links H2",
+				"Links H3",
+				"Links H4",
+				"Links H5",
+				"Links H6",
+				"Block",
+				"Icon"
+			]
+		},
+		{
+			"id": "backdrop",
+			"title": "Background and Blur",
+			"openIn": [
+				"simple"
+			],
+			"subgroups": [
+				"Color Filter",
+				"Blur",
+				"Text"
+			]
+		},
+		{
+			"id": "blockOptions",
+			"title": "Settings",
+			"openIn": [
+				"simple"
+			],
+			"subgroups": []
+		},
+		{
+			"id": "headerTypography",
+			"title": "Title Typography",
+			"openIn": [
+				"advanced"
+			],
+			"subgroups": []
+		},
+		{
+			"id": "headingStyles",
+			"title": "Links by Level",
+			"openIn": [],
+			"oneSectionAtATime": true,
+			"subgroups": [
+				"H1",
+				"H2",
+				"H3",
+				"H4",
+				"H5",
+				"H6"
+			]
+		},
+		{
+			"id": "filtering",
+			"title": "Which Headings",
+			"openIn": [],
+			"subgroups": []
+		},
+		{
+			"id": "borders",
+			"title": "Borders and Corners",
+			"openIn": [],
+			"subgroups": []
+		},
+		{
+			"id": "layout",
+			"title": "Layout",
+			"openIn": [],
+			"subgroups": []
+		},
+		{
+			"id": "positionScroll",
+			"title": "Position and Scroll",
+			"openIn": [],
+			"subgroups": []
+		},
+		{
+			"id": "shadows",
+			"title": "Shadows",
+			"openIn": [],
+			"subgroups": []
+		},
+		{
+			"id": "icon",
+			"title": "Icon",
+			"openIn": [],
+			"subgroups": [
+				"Open icon"
+			]
+		},
+		{
+			"id": "animation",
+			"title": "Animation",
+			"openIn": [],
+			"subgroups": []
+		}
+	],
+	"attributes": {
+		"customizations": {
+			"type": "object",
+			"default": {}
+		},
+		"animationCurve": {
+			"type": "string",
+			"default": "smooth",
+			"themeable": true,
+			"label": "Speed curve",
+			"control": "SelectControl",
+			"options": [
+				{
+					"value": "smooth",
+					"label": "Smooth"
+				},
+				{
+					"value": "fast-start",
+					"label": "Fast start"
+				},
+				{
+					"value": "linear",
+					"label": "Constant speed"
+				},
+				{
+					"value": "bounce",
+					"label": "Bounce"
+				}
+			],
+			"showWhen": {
+				"isCollapsible": [
+					true
+				],
+				"animationType": [
+					"fade",
+					"slide",
+					"slideFade"
+				]
+			},
+			"help": "How the speed changes during the animation",
+			"group": "animation",
+			"position": 156
+		},
+		"animationDuration": {
+			"type": [
+				"string",
+				"number",
+				"object"
+			],
+			"default": "300ms",
+			"themeable": true,
+			"label": "Duration",
+			"control": "SizeControl",
+			"cssProperty": "transition-duration",
+			"min": 0,
+			"max": 2000,
+			"step": 50,
+			"showWhen": {
+				"isCollapsible": [
+					true
+				],
+				"animationType": [
+					"fade",
+					"slide",
+					"slideFade"
+				]
+			},
+			"group": "animation",
+			"position": 155
+		},
+		"animationType": {
+			"type": "string",
+			"default": "slide",
+			"themeable": true,
+			"label": "Animation",
+			"control": "ToggleGroupControl",
+			"options": [
+				{
+					"value": "none",
+					"label": "No animation"
+				},
+				{
+					"value": "fade",
+					"label": "Fade"
+				},
+				{
+					"value": "slide",
+					"label": "Slide"
+				},
+				{
+					"value": "slideFade",
+					"label": "Slide + Fade"
+				}
+			],
+			"showWhen": {
+				"isCollapsible": [
+					true
+				]
+			},
+			"group": "animation",
+			"position": 154
+		},
+		"autoHighlight": {
+			"type": "boolean",
+			"default": true,
+			"themeable": true,
+			"label": "Auto Highlight",
+			"control": "ToggleControl",
+			"help": "Highlight current section in TOC",
+			"group": "positionScroll",
+			"position": 135
+		},
+		"backdrop": {
+			"type": "string",
+			"default": "none",
+			"themeable": true,
+			"bringsAlong": {
+				"when": [
+					"photo",
+					"patches"
+				],
+				"values": {
+					"wrapperBackgroundColor": "#1b1410",
+					"title-color-text": "#ffffff",
+					"title-color-text-hover": "#ffffff",
+					"link-color-text": "#ffffff",
+					"link-color-text-hover": "#ffd9a0",
+					"link-color-text-visited": "#ffffff",
+					"link-color-text-active": "#ffd9a0",
+					"toc-icon-color": "#ffffff",
+					"toc-icon-color-is-open": "#ffffff",
+					"progressColor": "#ffd9a0",
+					"filterStrength": 60
+				}
+			},
+			"label": "Background",
+			"control": "SelectControl",
+			"options": [
+				{
+					"value": "none",
+					"label": "Colors only"
+				},
+				{
+					"value": "photo",
+					"label": "Photo"
+				},
+				{
+					"value": "patches",
+					"label": "Patches of color"
+				}
+			],
+			"simple": true,
+			"group": "backdrop",
+			"position": 37
+		},
+		"backdropBlur": {
+			"type": [
+				"string",
+				"number",
+				"object"
+			],
+			"default": 22,
+			"themeable": true,
+			"label": "Blur the Photo",
+			"control": "RangeControl",
+			"min": 0,
+			"max": 60,
+			"unit": "px",
+			"simple": true,
+			"showWhen": {
+				"backdrop": [
+					"photo"
+				]
+			},
+			"group": "backdrop",
+			"position": 41
+		},
+		"backdropImage": {
+			"type": "string",
+			"default": "none",
+			"themeable": true,
+			"label": "Photo",
+			"control": "ImageControl",
+			"simple": true,
+			"showWhen": {
+				"backdrop": [
+					"photo"
+				]
+			},
+			"group": "backdrop",
+			"position": 38
+		},
+		"backdropPatch1": {
+			"type": "string",
+			"default": "#b5482f",
+			"themeable": true,
+			"label": "First Color",
+			"control": "ColorControl",
+			"simple": true,
+			"showWhen": {
+				"backdrop": [
+					"patches"
+				]
+			},
+			"group": "backdrop",
+			"position": 39
+		},
+		"backdropPatch2": {
+			"type": "string",
+			"default": "#2f5d62",
+			"themeable": true,
+			"label": "Second Color",
+			"control": "ColorControl",
+			"simple": true,
+			"showWhen": {
+				"backdrop": [
+					"patches"
+				]
+			},
+			"group": "backdrop",
+			"position": 40
+		},
+		"block-box-margin-bottom": {
+			"type": [
+				"string",
+				"number",
+				"object"
+			],
+			"default": "1em",
+			"themeable": true,
+			"label": "Margin (Bottom)",
+			"control": "SpacingControl",
+			"controlId": "blockBoxMargin",
+			"controlLabel": "Margin",
+			"cssProperty": "margin-bottom",
+			"responsive": true,
+			"group": "layout",
+			"position": 126
+		},
+		"block-box-margin-left": {
+			"type": [
+				"string",
+				"number",
+				"object"
+			],
+			"default": "0em",
+			"themeable": true,
+			"label": "Margin (Left)",
+			"control": "SpacingControl",
+			"controlId": "blockBoxMargin",
+			"controlLabel": "Margin",
+			"cssProperty": "margin-left",
+			"responsive": true,
+			"group": "layout",
+			"position": 127
+		},
+		"block-box-margin-right": {
+			"type": [
+				"string",
+				"number",
+				"object"
+			],
+			"default": "0em",
+			"themeable": true,
+			"label": "Margin (Right)",
+			"control": "SpacingControl",
+			"controlId": "blockBoxMargin",
+			"controlLabel": "Margin",
+			"cssProperty": "margin-right",
+			"responsive": true,
+			"group": "layout",
+			"position": 125
+		},
+		"block-box-margin-top": {
+			"type": [
+				"string",
+				"number",
+				"object"
+			],
+			"default": "1em",
+			"themeable": true,
+			"label": "Margin (Top)",
+			"control": "SpacingControl",
+			"controlId": "blockBoxMargin",
+			"controlLabel": "Margin",
+			"cssProperty": "margin-top",
+			"responsive": true,
+			"group": "layout",
+			"position": 124
+		},
+		"blockBorderColor": {
+			"type": [
+				"object",
+				"string",
+				"number"
+			],
+			"default": {
+				"top": "#dddddd",
+				"right": "#dddddd",
+				"bottom": "#dddddd",
+				"left": "#dddddd"
+			},
+			"themeable": true,
+			"label": "Block Border Color",
+			"control": "BorderControl",
+			"controlId": "blockBorder",
+			"controlLabel": "Border",
+			"cssProperty": "border-color",
+			"simple": true,
+			"borderPart": "color",
+			"group": "borders",
+			"position": 112
+		},
+		"blockBorderRadius": {
+			"type": [
+				"object",
+				"string",
+				"number"
+			],
+			"default": {
+				"topLeft": 4,
+				"topRight": 4,
+				"bottomRight": 4,
+				"bottomLeft": 4,
+				"unit": "px"
+			},
+			"themeable": true,
+			"label": "Block Border Radius",
+			"control": "RadiusControl",
+			"cssProperty": "border-radius",
+			"simple": true,
+			"group": "borders",
+			"position": 115,
+			"controlLabel": "Corners"
+		},
+		"blockBorderStyle": {
+			"type": [
+				"object",
+				"string",
+				"number"
+			],
+			"default": {
+				"top": "solid",
+				"right": "solid",
+				"bottom": "solid",
+				"left": "solid"
+			},
+			"themeable": true,
+			"label": "Block Border Style",
+			"control": "BorderControl",
+			"controlId": "blockBorder",
+			"controlLabel": "Border",
+			"cssProperty": "border-style",
+			"options": [
+				{
+					"label": "None",
+					"value": "none"
+				},
+				{
+					"label": "Solid",
+					"value": "solid"
+				},
+				{
+					"label": "Dashed",
+					"value": "dashed"
+				},
+				{
+					"label": "Dotted",
+					"value": "dotted"
+				},
+				{
+					"label": "Double",
+					"value": "double"
+				},
+				{
+					"label": "Groove",
+					"value": "groove"
+				},
+				{
+					"label": "Ridge",
+					"value": "ridge"
+				},
+				{
+					"label": "Inset",
+					"value": "inset"
+				},
+				{
+					"label": "Outset",
+					"value": "outset"
+				}
+			],
+			"borderPart": "style",
+			"group": "borders",
+			"position": 114
+		},
+		"blockBorderWidth": {
+			"type": [
+				"string",
+				"number",
+				"object"
+			],
+			"default": "1",
+			"themeable": true,
+			"label": "Block Border Width",
+			"control": "BorderControl",
+			"controlId": "blockBorder",
+			"controlLabel": "Border",
+			"cssProperty": "border-width",
+			"borderPart": "width",
+			"group": "borders",
+			"position": 113
+		},
+		"blockShadow": {
+			"type": [
+				"array",
+				"string"
+			],
+			"default": "none",
+			"themeable": true,
+			"label": "Block Shadow",
+			"control": "ShadowControl",
+			"cssProperty": "box-shadow",
+			"group": "shadows",
+			"position": 136,
+			"controlLabel": "Shadow"
+		},
+		"blockShadowHover": {
+			"type": [
+				"array",
+				"string"
+			],
+			"default": "none",
+			"themeable": true,
+			"label": "Block Hover Shadow",
+			"control": "ShadowControl",
+			"cssProperty": "box-shadow",
+			"state": "hover",
+			"group": "shadows",
+			"position": 137,
+			"controlLabel": "Shadow on Mouse Over"
+		},
+		"clickBehavior": {
+			"type": "string",
+			"default": "navigate",
+			"themeable": true,
+			"label": "Click Behavior",
+			"control": "SelectControl",
+			"options": [
+				"navigate",
+				"navigate-and-collapse"
+			],
+			"showWhen": {
+				"isCollapsible": [
+					true
+				]
+			},
+			"help": "What happens when clicking a TOC item",
+			"group": "blockOptions",
+			"position": 58
+		},
+		"compactOnMobile": {
+			"type": "boolean",
+			"default": false,
+			"themeable": true,
+			"label": "Compact on Phones",
+			"control": "ToggleControl",
+			"simple": true,
+			"help": "A small bar that stays at the top while reading, shows the current section and opens the list",
+			"group": "blockOptions",
+			"position": 56
+		},
+		"compactTop": {
+			"type": [
+				"string",
+				"number",
+				"object"
+			],
+			"default": "0px",
+			"themeable": true,
+			"label": "Space Above the Bar",
+			"control": "SizeControl",
+			"cssProperty": "top",
+			"showWhen": {
+				"compactOnMobile": [
+					true
+				]
+			},
+			"group": "blockOptions",
+			"position": 57
+		},
+		"currentTheme": {
+			"type": "string",
+			"default": ""
+		},
+		"enableHierarchicalIndent": {
+			"type": "boolean",
+			"default": true,
+			"themeable": true,
+			"label": "Enable Hierarchical Indentation",
+			"control": "ToggleControl",
+			"simple": true,
+			"help": "Indent headings based on document hierarchy (e.g., H3 under H2 indents once)",
+			"group": "layout",
+			"position": 116
+		},
+		"excludeClasses": {
+			"type": "string",
+			"default": "",
+			"themeable": true,
+			"label": "Exclude Classes",
+			"control": "TextControl",
+			"help": "CSS classes to exclude from TOC",
+			"group": "filtering",
+			"position": 111
+		},
+		"excludeLevels": {
+			"type": "array",
+			"default": [],
+			"themeable": true
+		},
+		"filterColor": {
+			"type": "string",
+			"default": "#15100c",
+			"themeable": true,
+			"label": "Color",
+			"control": "ColorControl",
+			"simple": true,
+			"showWhen": {
+				"backdrop": [
+					"photo",
+					"patches"
+				]
+			},
+			"gradient": true,
+			"group": "backdrop",
+			"position": 42,
+			"subgroup": "Color Filter"
+		},
+		"filterMode": {
+			"type": "string",
+			"default": "Include all headings",
+			"label": "Class Filter Mode",
+			"control": "SelectControl",
+			"options": [
+				"Include all headings",
+				"Include by class",
+				"Exclude by class"
+			],
+			"help": "Filter headings by CSS class",
+			"group": "filtering",
+			"position": 109
+		},
+		"filterStrength": {
+			"type": "number",
+			"default": 45,
+			"themeable": true,
+			"label": "Strength",
+			"control": "FilterControl",
+			"min": 0,
+			"max": 100,
+			"unit": "%",
+			"simple": true,
+			"showWhen": {
+				"backdrop": [
+					"photo",
+					"patches"
+				]
+			},
+			"readable": [
+				[
+					"title-color-text"
+				],
+				[
+					"link-color-text"
+				],
+				[
+					"link-color-text-hover"
+				],
+				[
+					"link-color-text-active"
+				]
+			],
+			"group": "backdrop",
+			"position": 43,
+			"subgroup": "Color Filter"
+		},
+		"foldSublevels": {
+			"type": "boolean",
+			"default": false,
+			"themeable": true,
+			"label": "Fold Subheadings",
+			"control": "ToggleControl",
+			"help": "Lists only the main headings, each with a button to open the ones below it. Where the table of contents stays in sight, the current section opens by itself",
+			"group": "blockOptions",
+			"position": 53
+		},
+		"glassBlur": {
+			"type": "number",
+			"default": 0,
+			"themeable": true,
+			"label": "Blur Strength",
+			"control": "GlassControl",
+			"controlId": "glass",
+			"min": 0,
+			"max": 40,
+			"unit": "px",
+			"simple": true,
+			"showWhen": {
+				"backdrop": [
+					"none"
+				]
+			},
+			"group": "backdrop",
+			"position": 45,
+			"subgroup": "Blur",
+			"controlLabel": "Whole Block"
+		},
+		"glassStrength": {
+			"type": "number",
+			"default": 100,
+			"themeable": true,
+			"label": "Color Strength",
+			"control": "GlassControl",
+			"controlId": "glass",
+			"min": 0,
+			"max": 100,
+			"unit": "%",
+			"simple": true,
+			"showWhen": {
+				"backdrop": [
+					"none"
+				]
+			},
+			"group": "backdrop",
+			"position": 44,
+			"subgroup": "Blur",
+			"controlLabel": "Whole Block"
+		},
+		"h1-color-text": {
+			"type": "string",
+			"default": "inherit",
+			"themeable": true,
+			"label": "Text",
+			"control": "ColorControl",
+			"controlId": "h1Color",
+			"cssProperty": "color",
+			"showWhen": {
+				"unifiedLinkColors": [
+					false
+				]
+			},
+			"group": "colors",
+			"position": 9,
+			"subgroup": "Links H1",
+			"controlLabel": "Text"
+		},
+		"h1-color-text-active": {
+			"type": "string",
+			"default": "inherit",
+			"themeable": true,
+			"label": "Text (Active)",
+			"control": "ColorControl",
+			"controlId": "h1Color-active",
+			"cssProperty": "color",
+			"showWhen": {
+				"unifiedLinkColors": [
+					false
+				]
+			},
+			"state": "active",
+			"group": "colors",
+			"position": 12,
+			"subgroup": "Links H1",
+			"controlLabel": "Being Read"
+		},
+		"h1-color-text-hover": {
+			"type": "string",
+			"default": "inherit",
+			"themeable": true,
+			"label": "Text (Hover)",
+			"control": "ColorControl",
+			"controlId": "h1Color-hover",
+			"cssProperty": "color",
+			"showWhen": {
+				"unifiedLinkColors": [
+					false
+				]
+			},
+			"state": "hover",
+			"group": "colors",
+			"position": 10,
+			"subgroup": "Links H1",
+			"controlLabel": "Mouse Over"
+		},
+		"h1-color-text-visited": {
+			"type": "string",
+			"default": "inherit",
+			"themeable": true,
+			"label": "Text (Visited)",
+			"control": "ColorControl",
+			"controlId": "h1Color-visited",
+			"cssProperty": "color",
+			"showWhen": {
+				"unifiedLinkColors": [
+					false
+				]
+			},
+			"state": "visited",
+			"group": "colors",
+			"position": 11,
+			"subgroup": "Links H1",
+			"controlLabel": "Visited"
+		},
+		"h1FontSize": {
+			"type": [
+				"string",
+				"number",
+				"object"
+			],
+			"default": "1.5rem",
+			"themeable": true,
+			"label": "H1 Font Size",
+			"control": "FontSizeControl",
+			"cssProperty": "font-size",
+			"group": "headingStyles",
+			"position": 67,
+			"subgroup": "H1"
+		},
+		"h1FontStyle": {
+			"type": "string",
+			"default": "normal",
+			"themeable": true,
+			"label": "H1 Font Style",
+			"control": "FontAppearanceControl",
+			"controlId": "h1Appearance",
+			"cssProperty": "font-style",
+			"group": "headingStyles",
+			"position": 69,
+			"subgroup": "H1"
+		},
+		"h1FontWeight": {
+			"type": "string",
+			"default": "700",
+			"themeable": true,
+			"label": "H1 Font Weight",
+			"control": "FontAppearanceControl",
+			"controlId": "h1Appearance",
+			"cssProperty": "font-weight",
+			"group": "headingStyles",
+			"position": 68,
+			"subgroup": "H1"
+		},
+		"h1NumberingStyle": {
+			"type": "string",
+			"default": "decimal",
+			"themeable": true,
+			"label": "H1 Numbering Style",
+			"control": "SelectControl",
+			"options": [
+				{
+					"label": "None",
+					"value": "none"
+				},
+				{
+					"label": "Decimal (1, 2, 3)",
+					"value": "decimal"
+				},
+				{
+					"label": "Decimal Leading Zero (01, 02, 03)",
+					"value": "decimal-leading-zero"
+				},
+				{
+					"label": "Upper Roman (I, II, III)",
+					"value": "upper-roman"
+				},
+				{
+					"label": "Lower Roman (i, ii, iii)",
+					"value": "lower-roman"
+				},
+				{
+					"label": "Upper Alpha (A, B, C)",
+					"value": "upper-alpha"
+				},
+				{
+					"label": "Lower Alpha (a, b, c)",
+					"value": "lower-alpha"
+				}
+			],
+			"help": "Numbering style for H1 headings",
+			"group": "headingStyles",
+			"position": 66,
+			"subgroup": "H1"
+		},
+		"h1TextDecoration": {
+			"type": "string",
+			"default": "none",
+			"themeable": true,
+			"label": "H1 Text Decoration",
+			"control": "TextDecorationControl",
+			"cssProperty": "text-decoration",
+			"group": "headingStyles",
+			"position": 71,
+			"subgroup": "H1"
+		},
+		"h1TextTransform": {
+			"type": "string",
+			"default": "none",
+			"themeable": true,
+			"label": "H1 Text Transform",
+			"control": "TextTransformControl",
+			"cssProperty": "text-transform",
+			"group": "headingStyles",
+			"position": 70,
+			"subgroup": "H1"
+		},
+		"h2-color-text": {
+			"type": "string",
+			"default": "inherit",
+			"themeable": true,
+			"label": "Text",
+			"control": "ColorControl",
+			"controlId": "h2Color",
+			"cssProperty": "color",
+			"showWhen": {
+				"unifiedLinkColors": [
+					false
+				]
+			},
+			"group": "colors",
+			"position": 13,
+			"subgroup": "Links H2",
+			"controlLabel": "Text"
+		},
+		"h2-color-text-active": {
+			"type": "string",
+			"default": "inherit",
+			"themeable": true,
+			"label": "Text (Active)",
+			"control": "ColorControl",
+			"controlId": "h2Color-active",
+			"cssProperty": "color",
+			"showWhen": {
+				"unifiedLinkColors": [
+					false
+				]
+			},
+			"state": "active",
+			"group": "colors",
+			"position": 16,
+			"subgroup": "Links H2",
+			"controlLabel": "Being Read"
+		},
+		"h2-color-text-hover": {
+			"type": "string",
+			"default": "inherit",
+			"themeable": true,
+			"label": "Text (Hover)",
+			"control": "ColorControl",
+			"controlId": "h2Color-hover",
+			"cssProperty": "color",
+			"showWhen": {
+				"unifiedLinkColors": [
+					false
+				]
+			},
+			"state": "hover",
+			"group": "colors",
+			"position": 14,
+			"subgroup": "Links H2",
+			"controlLabel": "Mouse Over"
+		},
+		"h2-color-text-visited": {
+			"type": "string",
+			"default": "inherit",
+			"themeable": true,
+			"label": "Text (Visited)",
+			"control": "ColorControl",
+			"controlId": "h2Color-visited",
+			"cssProperty": "color",
+			"showWhen": {
+				"unifiedLinkColors": [
+					false
+				]
+			},
+			"state": "visited",
+			"group": "colors",
+			"position": 15,
+			"subgroup": "Links H2",
+			"controlLabel": "Visited"
+		},
+		"h2FontSize": {
+			"type": [
+				"string",
+				"number",
+				"object"
+			],
+			"default": "1.25rem",
+			"themeable": true,
+			"label": "H2 Font Size",
+			"control": "FontSizeControl",
+			"cssProperty": "font-size",
+			"group": "headingStyles",
+			"position": 73,
+			"subgroup": "H2"
+		},
+		"h2FontStyle": {
+			"type": "string",
+			"default": "normal",
+			"themeable": true,
+			"label": "H2 Font Style",
+			"control": "FontAppearanceControl",
+			"controlId": "h2Appearance",
+			"cssProperty": "font-style",
+			"group": "headingStyles",
+			"position": 75,
+			"subgroup": "H2"
+		},
+		"h2FontWeight": {
+			"type": "string",
+			"default": "600",
+			"themeable": true,
+			"label": "H2 Font Weight",
+			"control": "FontAppearanceControl",
+			"controlId": "h2Appearance",
+			"cssProperty": "font-weight",
+			"group": "headingStyles",
+			"position": 74,
+			"subgroup": "H2"
+		},
+		"h2NumberingStyle": {
+			"type": "string",
+			"default": "decimal",
+			"themeable": true,
+			"label": "H2 Numbering Style",
+			"control": "SelectControl",
+			"options": [
+				{
+					"label": "None",
+					"value": "none"
+				},
+				{
+					"label": "Decimal (1, 2, 3)",
+					"value": "decimal"
+				},
+				{
+					"label": "Decimal Leading Zero (01, 02, 03)",
+					"value": "decimal-leading-zero"
+				},
+				{
+					"label": "Upper Roman (I, II, III)",
+					"value": "upper-roman"
+				},
+				{
+					"label": "Lower Roman (i, ii, iii)",
+					"value": "lower-roman"
+				},
+				{
+					"label": "Upper Alpha (A, B, C)",
+					"value": "upper-alpha"
+				},
+				{
+					"label": "Lower Alpha (a, b, c)",
+					"value": "lower-alpha"
+				}
+			],
+			"help": "Numbering style for H2 headings",
+			"group": "headingStyles",
+			"position": 72,
+			"subgroup": "H2"
+		},
+		"h2TextDecoration": {
+			"type": "string",
+			"default": "none",
+			"themeable": true,
+			"label": "H2 Text Decoration",
+			"control": "TextDecorationControl",
+			"cssProperty": "text-decoration",
+			"group": "headingStyles",
+			"position": 77,
+			"subgroup": "H2"
+		},
+		"h2TextTransform": {
+			"type": "string",
+			"default": "none",
+			"themeable": true,
+			"label": "H2 Text Transform",
+			"control": "TextTransformControl",
+			"cssProperty": "text-transform",
+			"group": "headingStyles",
+			"position": 76,
+			"subgroup": "H2"
+		},
+		"h3-color-text": {
+			"type": "string",
+			"default": "inherit",
+			"themeable": true,
+			"label": "Text",
+			"control": "ColorControl",
+			"controlId": "h3Color",
+			"cssProperty": "color",
+			"showWhen": {
+				"unifiedLinkColors": [
+					false
+				]
+			},
+			"group": "colors",
+			"position": 17,
+			"subgroup": "Links H3",
+			"controlLabel": "Text"
+		},
+		"h3-color-text-active": {
+			"type": "string",
+			"default": "inherit",
+			"themeable": true,
+			"label": "Text (Active)",
+			"control": "ColorControl",
+			"controlId": "h3Color-active",
+			"cssProperty": "color",
+			"showWhen": {
+				"unifiedLinkColors": [
+					false
+				]
+			},
+			"state": "active",
+			"group": "colors",
+			"position": 20,
+			"subgroup": "Links H3",
+			"controlLabel": "Being Read"
+		},
+		"h3-color-text-hover": {
+			"type": "string",
+			"default": "inherit",
+			"themeable": true,
+			"label": "Text (Hover)",
+			"control": "ColorControl",
+			"controlId": "h3Color-hover",
+			"cssProperty": "color",
+			"showWhen": {
+				"unifiedLinkColors": [
+					false
+				]
+			},
+			"state": "hover",
+			"group": "colors",
+			"position": 18,
+			"subgroup": "Links H3",
+			"controlLabel": "Mouse Over"
+		},
+		"h3-color-text-visited": {
+			"type": "string",
+			"default": "inherit",
+			"themeable": true,
+			"label": "Text (Visited)",
+			"control": "ColorControl",
+			"controlId": "h3Color-visited",
+			"cssProperty": "color",
+			"showWhen": {
+				"unifiedLinkColors": [
+					false
+				]
+			},
+			"state": "visited",
+			"group": "colors",
+			"position": 19,
+			"subgroup": "Links H3",
+			"controlLabel": "Visited"
+		},
+		"h3FontSize": {
+			"type": [
+				"string",
+				"number",
+				"object"
+			],
+			"default": "1.125rem",
+			"themeable": true,
+			"label": "H3 Font Size",
+			"control": "FontSizeControl",
+			"cssProperty": "font-size",
+			"group": "headingStyles",
+			"position": 79,
+			"subgroup": "H3"
+		},
+		"h3FontStyle": {
+			"type": "string",
+			"default": "normal",
+			"themeable": true,
+			"label": "H3 Font Style",
+			"control": "FontAppearanceControl",
+			"controlId": "h3Appearance",
+			"cssProperty": "font-style",
+			"group": "headingStyles",
+			"position": 81,
+			"subgroup": "H3"
+		},
+		"h3FontWeight": {
+			"type": "string",
+			"default": "500",
+			"themeable": true,
+			"label": "H3 Font Weight",
+			"control": "FontAppearanceControl",
+			"controlId": "h3Appearance",
+			"cssProperty": "font-weight",
+			"group": "headingStyles",
+			"position": 80,
+			"subgroup": "H3"
+		},
+		"h3NumberingStyle": {
+			"type": "string",
+			"default": "decimal",
+			"themeable": true,
+			"label": "H3 Numbering Style",
+			"control": "SelectControl",
+			"options": [
+				{
+					"label": "None",
+					"value": "none"
+				},
+				{
+					"label": "Decimal (1, 2, 3)",
+					"value": "decimal"
+				},
+				{
+					"label": "Decimal Leading Zero (01, 02, 03)",
+					"value": "decimal-leading-zero"
+				},
+				{
+					"label": "Upper Roman (I, II, III)",
+					"value": "upper-roman"
+				},
+				{
+					"label": "Lower Roman (i, ii, iii)",
+					"value": "lower-roman"
+				},
+				{
+					"label": "Upper Alpha (A, B, C)",
+					"value": "upper-alpha"
+				},
+				{
+					"label": "Lower Alpha (a, b, c)",
+					"value": "lower-alpha"
+				}
+			],
+			"help": "Numbering style for H3 headings",
+			"group": "headingStyles",
+			"position": 78,
+			"subgroup": "H3"
+		},
+		"h3TextDecoration": {
+			"type": "string",
+			"default": "none",
+			"themeable": true,
+			"label": "H3 Text Decoration",
+			"control": "TextDecorationControl",
+			"cssProperty": "text-decoration",
+			"group": "headingStyles",
+			"position": 83,
+			"subgroup": "H3"
+		},
+		"h3TextTransform": {
+			"type": "string",
+			"default": "none",
+			"themeable": true,
+			"label": "H3 Text Transform",
+			"control": "TextTransformControl",
+			"cssProperty": "text-transform",
+			"group": "headingStyles",
+			"position": 82,
+			"subgroup": "H3"
+		},
+		"h4-color-text": {
+			"type": "string",
+			"default": "inherit",
+			"themeable": true,
+			"label": "Text",
+			"control": "ColorControl",
+			"controlId": "h4Color",
+			"cssProperty": "color",
+			"showWhen": {
+				"unifiedLinkColors": [
+					false
+				]
+			},
+			"group": "colors",
+			"position": 21,
+			"subgroup": "Links H4",
+			"controlLabel": "Text"
+		},
+		"h4-color-text-active": {
+			"type": "string",
+			"default": "inherit",
+			"themeable": true,
+			"label": "Text (Active)",
+			"control": "ColorControl",
+			"controlId": "h4Color-active",
+			"cssProperty": "color",
+			"showWhen": {
+				"unifiedLinkColors": [
+					false
+				]
+			},
+			"state": "active",
+			"group": "colors",
+			"position": 24,
+			"subgroup": "Links H4",
+			"controlLabel": "Being Read"
+		},
+		"h4-color-text-hover": {
+			"type": "string",
+			"default": "inherit",
+			"themeable": true,
+			"label": "Text (Hover)",
+			"control": "ColorControl",
+			"controlId": "h4Color-hover",
+			"cssProperty": "color",
+			"showWhen": {
+				"unifiedLinkColors": [
+					false
+				]
+			},
+			"state": "hover",
+			"group": "colors",
+			"position": 22,
+			"subgroup": "Links H4",
+			"controlLabel": "Mouse Over"
+		},
+		"h4-color-text-visited": {
+			"type": "string",
+			"default": "inherit",
+			"themeable": true,
+			"label": "Text (Visited)",
+			"control": "ColorControl",
+			"controlId": "h4Color-visited",
+			"cssProperty": "color",
+			"showWhen": {
+				"unifiedLinkColors": [
+					false
+				]
+			},
+			"state": "visited",
+			"group": "colors",
+			"position": 23,
+			"subgroup": "Links H4",
+			"controlLabel": "Visited"
+		},
+		"h4FontSize": {
+			"type": [
+				"string",
+				"number",
+				"object"
+			],
+			"default": "1rem",
+			"themeable": true,
+			"label": "H4 Font Size",
+			"control": "FontSizeControl",
+			"cssProperty": "font-size",
+			"group": "headingStyles",
+			"position": 85,
+			"subgroup": "H4"
+		},
+		"h4FontStyle": {
+			"type": "string",
+			"default": "normal",
+			"themeable": true,
+			"label": "H4 Font Style",
+			"control": "FontAppearanceControl",
+			"controlId": "h4Appearance",
+			"cssProperty": "font-style",
+			"group": "headingStyles",
+			"position": 87,
+			"subgroup": "H4"
+		},
+		"h4FontWeight": {
+			"type": "string",
+			"default": "normal",
+			"themeable": true,
+			"label": "H4 Font Weight",
+			"control": "FontAppearanceControl",
+			"controlId": "h4Appearance",
+			"cssProperty": "font-weight",
+			"group": "headingStyles",
+			"position": 86,
+			"subgroup": "H4"
+		},
+		"h4NumberingStyle": {
+			"type": "string",
+			"default": "decimal",
+			"themeable": true,
+			"label": "H4 Numbering Style",
+			"control": "SelectControl",
+			"options": [
+				{
+					"label": "None",
+					"value": "none"
+				},
+				{
+					"label": "Decimal (1, 2, 3)",
+					"value": "decimal"
+				},
+				{
+					"label": "Decimal Leading Zero (01, 02, 03)",
+					"value": "decimal-leading-zero"
+				},
+				{
+					"label": "Upper Roman (I, II, III)",
+					"value": "upper-roman"
+				},
+				{
+					"label": "Lower Roman (i, ii, iii)",
+					"value": "lower-roman"
+				},
+				{
+					"label": "Upper Alpha (A, B, C)",
+					"value": "upper-alpha"
+				},
+				{
+					"label": "Lower Alpha (a, b, c)",
+					"value": "lower-alpha"
+				}
+			],
+			"help": "Numbering style for H4 headings",
+			"group": "headingStyles",
+			"position": 84,
+			"subgroup": "H4"
+		},
+		"h4TextDecoration": {
+			"type": "string",
+			"default": "none",
+			"themeable": true,
+			"label": "H4 Text Decoration",
+			"control": "TextDecorationControl",
+			"cssProperty": "text-decoration",
+			"group": "headingStyles",
+			"position": 89,
+			"subgroup": "H4"
+		},
+		"h4TextTransform": {
+			"type": "string",
+			"default": "none",
+			"themeable": true,
+			"label": "H4 Text Transform",
+			"control": "TextTransformControl",
+			"cssProperty": "text-transform",
+			"group": "headingStyles",
+			"position": 88,
+			"subgroup": "H4"
+		},
+		"h5-color-text": {
+			"type": "string",
+			"default": "inherit",
+			"themeable": true,
+			"label": "Text",
+			"control": "ColorControl",
+			"controlId": "h5Color",
+			"cssProperty": "color",
+			"showWhen": {
+				"unifiedLinkColors": [
+					false
+				]
+			},
+			"group": "colors",
+			"position": 25,
+			"subgroup": "Links H5",
+			"controlLabel": "Text"
+		},
+		"h5-color-text-active": {
+			"type": "string",
+			"default": "inherit",
+			"themeable": true,
+			"label": "Text (Active)",
+			"control": "ColorControl",
+			"controlId": "h5Color-active",
+			"cssProperty": "color",
+			"showWhen": {
+				"unifiedLinkColors": [
+					false
+				]
+			},
+			"state": "active",
+			"group": "colors",
+			"position": 28,
+			"subgroup": "Links H5",
+			"controlLabel": "Being Read"
+		},
+		"h5-color-text-hover": {
+			"type": "string",
+			"default": "inherit",
+			"themeable": true,
+			"label": "Text (Hover)",
+			"control": "ColorControl",
+			"controlId": "h5Color-hover",
+			"cssProperty": "color",
+			"showWhen": {
+				"unifiedLinkColors": [
+					false
+				]
+			},
+			"state": "hover",
+			"group": "colors",
+			"position": 26,
+			"subgroup": "Links H5",
+			"controlLabel": "Mouse Over"
+		},
+		"h5-color-text-visited": {
+			"type": "string",
+			"default": "inherit",
+			"themeable": true,
+			"label": "Text (Visited)",
+			"control": "ColorControl",
+			"controlId": "h5Color-visited",
+			"cssProperty": "color",
+			"showWhen": {
+				"unifiedLinkColors": [
+					false
+				]
+			},
+			"state": "visited",
+			"group": "colors",
+			"position": 27,
+			"subgroup": "Links H5",
+			"controlLabel": "Visited"
+		},
+		"h5FontSize": {
+			"type": [
+				"string",
+				"number",
+				"object"
+			],
+			"default": "0.9375rem",
+			"themeable": true,
+			"label": "H5 Font Size",
+			"control": "FontSizeControl",
+			"cssProperty": "font-size",
+			"group": "headingStyles",
+			"position": 91,
+			"subgroup": "H5"
+		},
+		"h5FontStyle": {
+			"type": "string",
+			"default": "normal",
+			"themeable": true,
+			"label": "H5 Font Style",
+			"control": "FontAppearanceControl",
+			"controlId": "h5Appearance",
+			"cssProperty": "font-style",
+			"group": "headingStyles",
+			"position": 93,
+			"subgroup": "H5"
+		},
+		"h5FontWeight": {
+			"type": "string",
+			"default": "normal",
+			"themeable": true,
+			"label": "H5 Font Weight",
+			"control": "FontAppearanceControl",
+			"controlId": "h5Appearance",
+			"cssProperty": "font-weight",
+			"group": "headingStyles",
+			"position": 92,
+			"subgroup": "H5"
+		},
+		"h5NumberingStyle": {
+			"type": "string",
+			"default": "decimal",
+			"themeable": true,
+			"label": "H5 Numbering Style",
+			"control": "SelectControl",
+			"options": [
+				{
+					"label": "None",
+					"value": "none"
+				},
+				{
+					"label": "Decimal (1, 2, 3)",
+					"value": "decimal"
+				},
+				{
+					"label": "Decimal Leading Zero (01, 02, 03)",
+					"value": "decimal-leading-zero"
+				},
+				{
+					"label": "Upper Roman (I, II, III)",
+					"value": "upper-roman"
+				},
+				{
+					"label": "Lower Roman (i, ii, iii)",
+					"value": "lower-roman"
+				},
+				{
+					"label": "Upper Alpha (A, B, C)",
+					"value": "upper-alpha"
+				},
+				{
+					"label": "Lower Alpha (a, b, c)",
+					"value": "lower-alpha"
+				}
+			],
+			"help": "Numbering style for H5 headings",
+			"group": "headingStyles",
+			"position": 90,
+			"subgroup": "H5"
+		},
+		"h5TextDecoration": {
+			"type": "string",
+			"default": "none",
+			"themeable": true,
+			"label": "H5 Text Decoration",
+			"control": "TextDecorationControl",
+			"cssProperty": "text-decoration",
+			"group": "headingStyles",
+			"position": 95,
+			"subgroup": "H5"
+		},
+		"h5TextTransform": {
+			"type": "string",
+			"default": "none",
+			"themeable": true,
+			"label": "H5 Text Transform",
+			"control": "TextTransformControl",
+			"cssProperty": "text-transform",
+			"group": "headingStyles",
+			"position": 94,
+			"subgroup": "H5"
+		},
+		"h6-color-text": {
+			"type": "string",
+			"default": "inherit",
+			"themeable": true,
+			"label": "Text",
+			"control": "ColorControl",
+			"controlId": "h6Color",
+			"cssProperty": "color",
+			"showWhen": {
+				"unifiedLinkColors": [
+					false
+				]
+			},
+			"group": "colors",
+			"position": 29,
+			"subgroup": "Links H6",
+			"controlLabel": "Text"
+		},
+		"h6-color-text-active": {
+			"type": "string",
+			"default": "inherit",
+			"themeable": true,
+			"label": "Text (Active)",
+			"control": "ColorControl",
+			"controlId": "h6Color-active",
+			"cssProperty": "color",
+			"showWhen": {
+				"unifiedLinkColors": [
+					false
+				]
+			},
+			"state": "active",
+			"group": "colors",
+			"position": 32,
+			"subgroup": "Links H6",
+			"controlLabel": "Being Read"
+		},
+		"h6-color-text-hover": {
+			"type": "string",
+			"default": "inherit",
+			"themeable": true,
+			"label": "Text (Hover)",
+			"control": "ColorControl",
+			"controlId": "h6Color-hover",
+			"cssProperty": "color",
+			"showWhen": {
+				"unifiedLinkColors": [
+					false
+				]
+			},
+			"state": "hover",
+			"group": "colors",
+			"position": 30,
+			"subgroup": "Links H6",
+			"controlLabel": "Mouse Over"
+		},
+		"h6-color-text-visited": {
+			"type": "string",
+			"default": "inherit",
+			"themeable": true,
+			"label": "Text (Visited)",
+			"control": "ColorControl",
+			"controlId": "h6Color-visited",
+			"cssProperty": "color",
+			"showWhen": {
+				"unifiedLinkColors": [
+					false
+				]
+			},
+			"state": "visited",
+			"group": "colors",
+			"position": 31,
+			"subgroup": "Links H6",
+			"controlLabel": "Visited"
+		},
+		"h6FontSize": {
+			"type": [
+				"string",
+				"number",
+				"object"
+			],
+			"default": "0.875rem",
+			"themeable": true,
+			"label": "H6 Font Size",
+			"control": "FontSizeControl",
+			"cssProperty": "font-size",
+			"group": "headingStyles",
+			"position": 97,
+			"subgroup": "H6"
+		},
+		"h6FontStyle": {
+			"type": "string",
+			"default": "normal",
+			"themeable": true,
+			"label": "H6 Font Style",
+			"control": "FontAppearanceControl",
+			"controlId": "h6Appearance",
+			"cssProperty": "font-style",
+			"group": "headingStyles",
+			"position": 99,
+			"subgroup": "H6"
+		},
+		"h6FontWeight": {
+			"type": "string",
+			"default": "normal",
+			"themeable": true,
+			"label": "H6 Font Weight",
+			"control": "FontAppearanceControl",
+			"controlId": "h6Appearance",
+			"cssProperty": "font-weight",
+			"group": "headingStyles",
+			"position": 98,
+			"subgroup": "H6"
+		},
+		"h6NumberingStyle": {
+			"type": "string",
+			"default": "decimal",
+			"themeable": true,
+			"label": "H6 Numbering Style",
+			"control": "SelectControl",
+			"options": [
+				{
+					"label": "None",
+					"value": "none"
+				},
+				{
+					"label": "Decimal (1, 2, 3)",
+					"value": "decimal"
+				},
+				{
+					"label": "Decimal Leading Zero (01, 02, 03)",
+					"value": "decimal-leading-zero"
+				},
+				{
+					"label": "Upper Roman (I, II, III)",
+					"value": "upper-roman"
+				},
+				{
+					"label": "Lower Roman (i, ii, iii)",
+					"value": "lower-roman"
+				},
+				{
+					"label": "Upper Alpha (A, B, C)",
+					"value": "upper-alpha"
+				},
+				{
+					"label": "Lower Alpha (a, b, c)",
+					"value": "lower-alpha"
+				}
+			],
+			"help": "Numbering style for H6 headings",
+			"group": "headingStyles",
+			"position": 96,
+			"subgroup": "H6"
+		},
+		"h6TextDecoration": {
+			"type": "string",
+			"default": "none",
+			"themeable": true,
+			"label": "H6 Text Decoration",
+			"control": "TextDecorationControl",
+			"cssProperty": "text-decoration",
+			"group": "headingStyles",
+			"position": 101,
+			"subgroup": "H6"
+		},
+		"h6TextTransform": {
+			"type": "string",
+			"default": "none",
+			"themeable": true,
+			"label": "H6 Text Transform",
+			"control": "TextTransformControl",
+			"cssProperty": "text-transform",
+			"group": "headingStyles",
+			"position": 100,
+			"subgroup": "H6"
+		},
+		"includeAccordions": {
+			"type": "boolean",
+			"default": true,
+			"themeable": true
+		},
+		"includeClasses": {
+			"type": "string",
+			"default": "",
+			"themeable": true,
+			"label": "Include Classes",
+			"control": "TextControl",
+			"help": "CSS classes to include in TOC",
+			"group": "filtering",
+			"position": 110
+		},
+		"includeH1": {
+			"type": "boolean",
+			"default": false,
+			"themeable": true,
+			"label": "Include H1",
+			"control": "ToggleControl",
+			"simple": true,
+			"help": "Include H1 headings in TOC",
+			"group": "filtering",
+			"position": 102
+		},
+		"includeH2": {
+			"type": "boolean",
+			"default": true,
+			"themeable": true,
+			"label": "Include H2",
+			"control": "ToggleControl",
+			"simple": true,
+			"group": "filtering",
+			"position": 103
+		},
+		"includeH3": {
+			"type": "boolean",
+			"default": true,
+			"themeable": true,
+			"label": "Include H3",
+			"control": "ToggleControl",
+			"simple": true,
+			"group": "filtering",
+			"position": 104
+		},
+		"includeH4": {
+			"type": "boolean",
+			"default": true,
+			"themeable": true,
+			"label": "Include H4",
+			"control": "ToggleControl",
+			"simple": true,
+			"group": "filtering",
+			"position": 105
+		},
+		"includeH5": {
+			"type": "boolean",
+			"default": true,
+			"themeable": true,
+			"label": "Include H5",
+			"control": "ToggleControl",
+			"simple": true,
+			"group": "filtering",
+			"position": 106
+		},
+		"includeH6": {
+			"type": "boolean",
+			"default": true,
+			"themeable": true,
+			"label": "Include H6",
+			"control": "ToggleControl",
+			"simple": true,
+			"group": "filtering",
+			"position": 107
+		},
+		"includeLevels": {
+			"type": "array",
+			"default": [
+				2,
+				3,
+				4,
+				5,
+				6
+			],
+			"themeable": true
+		},
+		"includeTabs": {
+			"type": "boolean",
+			"default": true,
+			"themeable": true
+		},
+		"initiallyCollapsed": {
+			"type": "boolean",
+			"default": false,
+			"label": "Initially Collapsed",
+			"control": "ToggleControl",
+			"simple": true,
+			"help": "Start with TOC collapsed",
+			"group": "blockOptions",
+			"position": 52
+		},
+		"isCollapsible": {
+			"type": "boolean",
+			"default": true,
+			"label": "Collapsible",
+			"control": "ToggleControl",
+			"simple": true,
+			"help": "Allow the TOC to be collapsed/expanded",
+			"group": "blockOptions",
+			"position": 51
+		},
+		"itemSpacing": {
+			"type": [
+				"string",
+				"number",
+				"object"
+			],
+			"default": "0.5rem",
+			"themeable": true,
+			"label": "Item Spacing",
+			"control": "SizeControl",
+			"cssProperty": "gap",
+			"group": "layout",
+			"position": 123
+		},
+		"levelIndent": {
+			"type": [
+				"string",
+				"number",
+				"object"
+			],
+			"default": "1.25rem",
+			"themeable": true,
+			"label": "Indentation Amount",
+			"control": "SizeControl",
+			"cssProperty": "margin-left",
+			"disabledWhen": {
+				"enableHierarchicalIndent": [
+					false
+				]
+			},
+			"group": "layout",
+			"position": 117
+		},
+		"link-color-text": {
+			"type": "string",
+			"default": "#0073aa",
+			"themeable": true,
+			"label": "Text",
+			"control": "ColorControl",
+			"controlId": "linkColor",
+			"cssProperty": "color",
+			"simple": true,
+			"group": "colors",
+			"position": 4,
+			"subgroup": "Links",
+			"controlLabel": "Text"
+		},
+		"link-color-text-active": {
+			"type": "string",
+			"default": "#005177",
+			"themeable": true,
+			"label": "Text (Active)",
+			"control": "ColorControl",
+			"controlId": "linkColor-active",
+			"cssProperty": "color",
+			"simple": true,
+			"state": "active",
+			"group": "colors",
+			"position": 7,
+			"subgroup": "Links",
+			"controlLabel": "Being Read"
+		},
+		"link-color-text-hover": {
+			"type": "string",
+			"default": "#005177",
+			"themeable": true,
+			"label": "Text (Hover)",
+			"control": "ColorControl",
+			"controlId": "linkColor-hover",
+			"cssProperty": "color",
+			"simple": true,
+			"state": "hover",
+			"group": "colors",
+			"position": 5,
+			"subgroup": "Links",
+			"controlLabel": "Mouse Over"
+		},
+		"link-color-text-visited": {
+			"type": "string",
+			"default": "#0073aa",
+			"themeable": true,
+			"label": "Text (Visited)",
+			"control": "ColorControl",
+			"controlId": "linkColor-visited",
+			"cssProperty": "color",
+			"simple": true,
+			"state": "visited",
+			"group": "colors",
+			"position": 6,
+			"subgroup": "Links",
+			"controlLabel": "Visited"
+		},
+		"listTopSpacing": {
+			"type": [
+				"string",
+				"number",
+				"object"
+			],
+			"default": "0px",
+			"themeable": true,
+			"label": "Space Between Title and List",
+			"control": "SizeControl",
+			"cssProperty": "padding-top",
+			"group": "layout",
+			"position": 122
+		},
+		"minHeadings": {
+			"type": [
+				"string",
+				"number",
+				"object"
+			],
+			"default": 0,
+			"label": "Minimum Number of Headings",
+			"control": "RangeControl",
+			"min": 0,
+			"max": 10,
+			"step": 1,
+			"help": "With fewer headings, visitors do not see the table of contents",
+			"group": "filtering",
+			"position": 108
+		},
+		"positionHorizontalOffset": {
+			"type": [
+				"string",
+				"number",
+				"object"
+			],
+			"default": "1.25rem",
+			"themeable": true,
+			"label": "Horizontal Offset",
+			"control": "SizeControl",
+			"units": [
+				"rem",
+				"px",
+				"%"
+			],
+			"showWhen": {
+				"positionType": [
+					"sticky",
+					"fixed"
+				]
+			},
+			"group": "positionScroll",
+			"position": 131
+		},
+		"positionHorizontalSide": {
+			"type": "string",
+			"default": "right",
+			"themeable": true,
+			"label": "Horizontal Side",
+			"control": "ToggleGroupControl",
+			"options": [
+				{
+					"label": "Left",
+					"value": "left"
+				},
+				{
+					"label": "Right",
+					"value": "right"
+				}
+			],
+			"showWhen": {
+				"positionType": [
+					"sticky",
+					"fixed"
+				]
+			},
+			"group": "positionScroll",
+			"position": 130
+		},
+		"positionTop": {
+			"type": [
+				"string",
+				"number",
+				"object"
+			],
+			"default": "6.25rem",
+			"themeable": true,
+			"label": "Position Top",
+			"control": "SizeControl",
+			"cssProperty": "top",
+			"showWhen": {
+				"positionType": [
+					"sticky",
+					"fixed"
+				]
+			},
+			"group": "positionScroll",
+			"position": 129
+		},
+		"positionType": {
+			"type": "string",
+			"default": "normal",
+			"themeable": true,
+			"label": "Position Type",
+			"control": "ToggleGroupControl",
+			"options": [
+				"normal",
+				"sticky",
+				"fixed"
+			],
+			"simple": true,
+			"group": "positionScroll",
+			"position": 128
+		},
+		"progressColor": {
+			"type": "string",
+			"default": "#0073aa",
+			"themeable": true,
+			"label": "Progress Color",
+			"control": "ColorControl",
+			"cssProperty": "background-color",
+			"simple": true,
+			"showWhen": {
+				"showProgress": [
+					true
+				]
+			},
+			"group": "colors",
+			"position": 34,
+			"subgroup": "Block",
+			"controlLabel": "Reading Progress"
+		},
+		"scrollOffset": {
+			"type": [
+				"string",
+				"number",
+				"object"
+			],
+			"default": 0,
+			"themeable": true,
+			"label": "Scroll Offset",
+			"control": "RangeControl",
+			"min": 0,
+			"max": 500,
+			"step": 10,
+			"help": "Offset in pixels when scrolling to heading",
+			"group": "positionScroll",
+			"position": 134
+		},
+		"showProgress": {
+			"type": "boolean",
+			"default": false,
+			"themeable": true,
+			"label": "Reading Progress",
+			"control": "ToggleControl",
+			"simple": true,
+			"help": "A line that fills up while reading. Shows in the bar on phones, and in a sticky or fixed table of contents",
+			"group": "blockOptions",
+			"position": 55
+		},
+		"showReadingTime": {
+			"type": "boolean",
+			"default": false,
+			"themeable": true,
+			"label": "Reading Time",
+			"control": "ToggleControl",
+			"help": "Shows how many minutes it takes to read the article, under the title",
+			"group": "blockOptions",
+			"position": 54
+		},
+		"showTitle": {
+			"type": "boolean",
+			"default": true,
+			"label": "Show Title",
+			"control": "ToggleControl",
+			"simple": true,
+			"showWhen": {
+				"isCollapsible": [
+					false
+				]
+			},
+			"help": "The title is always visible while the table can be collapsed",
+			"group": "blockOptions",
+			"position": 49
+		},
+		"smoothScroll": {
+			"type": "boolean",
+			"default": true,
+			"themeable": true,
+			"label": "Smooth Scroll",
+			"control": "ToggleControl",
+			"help": "Enable smooth scrolling to headings",
+			"group": "positionScroll",
+			"position": 133
+		},
+		"textBlur": {
+			"type": [
+				"string",
+				"number",
+				"object"
+			],
+			"default": 5,
+			"themeable": true,
+			"label": "Blur the Text",
+			"control": "RangeControl",
+			"min": 1,
+			"max": 16,
+			"unit": "px",
+			"showWhen": {
+				"backdrop": [
+					"photo",
+					"patches"
+				],
+				"textPlace": [
+					"blur"
+				]
+			},
+			"group": "backdrop",
+			"position": 47,
+			"subgroup": "Text"
+		},
+		"textPlace": {
+			"type": "string",
+			"default": "front",
+			"themeable": true,
+			"label": "Text Position",
+			"control": "SelectControl",
+			"options": [
+				{
+					"value": "front",
+					"label": "In front of everything"
+				},
+				{
+					"value": "filter",
+					"label": "Behind the color filter"
+				},
+				{
+					"value": "blur",
+					"label": "Behind the blur"
+				}
+			],
+			"showWhen": {
+				"backdrop": [
+					"photo",
+					"patches"
+				]
+			},
+			"group": "backdrop",
+			"position": 46,
+			"subgroup": "Text"
+		},
+		"textReveal": {
+			"type": "boolean",
+			"default": true,
+			"themeable": true,
+			"label": "Readable on Mouse Over or Touch",
+			"control": "ToggleControl",
+			"showWhen": {
+				"backdrop": [
+					"photo",
+					"patches"
+				],
+				"textPlace": [
+					"blur"
+				]
+			},
+			"help": "Without it nobody can read the text: only for decoration",
+			"group": "backdrop",
+			"position": 48,
+			"subgroup": "Text"
+		},
+		"title-color-background": {
+			"type": "string",
+			"default": "transparent",
+			"themeable": true,
+			"label": "Background",
+			"control": "ColorControl",
+			"controlId": "titleColor",
+			"cssProperty": "background",
+			"group": "colors",
+			"position": 1,
+			"subgroup": "Title",
+			"controlLabel": "Background"
+		},
+		"title-color-background-hover": {
+			"type": "string",
+			"default": "transparent",
+			"themeable": true,
+			"label": "Background (Hover)",
+			"control": "ColorControl",
+			"controlId": "titleColor-hover",
+			"cssProperty": "background",
+			"state": "hover",
+			"group": "colors",
+			"position": 3,
+			"subgroup": "Mouse Over the Title",
+			"controlLabel": "Background"
+		},
+		"title-color-text": {
+			"type": "string",
+			"default": "#333333",
+			"themeable": true,
+			"label": "Text",
+			"control": "ColorControl",
+			"controlId": "titleColor",
+			"cssProperty": "color",
+			"simple": true,
+			"group": "colors",
+			"position": 0,
+			"subgroup": "Title",
+			"controlLabel": "Text"
+		},
+		"title-color-text-hover": {
+			"type": "string",
+			"default": "#000000",
+			"themeable": true,
+			"label": "Text (Hover)",
+			"control": "ColorControl",
+			"controlId": "titleColor-hover",
+			"cssProperty": "color",
+			"simple": true,
+			"state": "hover",
+			"group": "colors",
+			"position": 2,
+			"subgroup": "Mouse Over the Title",
+			"controlLabel": "Text"
+		},
+		"titleAlignment": {
+			"type": "string",
+			"default": "left",
+			"themeable": true,
+			"label": "Header Alignment",
+			"control": "ToggleGroupControl",
+			"cssProperty": "text-align",
+			"options": [
+				"left",
+				"center",
+				"right"
+			],
+			"group": "headerTypography",
+			"position": 65,
+			"controlLabel": "Alignment"
+		},
+		"titleFontFamily": {
+			"type": "string",
+			"default": "inherit",
+			"themeable": true,
+			"label": "Font Family",
+			"control": "FontFamilyControl",
+			"cssProperty": "font-family",
+			"group": "headerTypography",
+			"position": 59
+		},
+		"titleFontSize": {
+			"type": [
+				"string",
+				"number",
+				"object"
+			],
+			"default": "1.25rem",
+			"themeable": true,
+			"label": "Header Font Size",
+			"control": "FontSizeControl",
+			"cssProperty": "font-size",
+			"group": "headerTypography",
+			"position": 60,
+			"controlLabel": "Font Size"
+		},
+		"titleFontStyle": {
+			"type": "string",
+			"default": "normal",
+			"themeable": true,
+			"label": "Header Font Style",
+			"control": "FontAppearanceControl",
+			"controlId": "titleAppearance",
+			"cssProperty": "font-style",
+			"group": "headerTypography",
+			"position": 62
+		},
+		"titleFontWeight": {
+			"type": "string",
+			"default": "700",
+			"themeable": true,
+			"label": "Header Font Weight",
+			"control": "FontAppearanceControl",
+			"controlId": "titleAppearance",
+			"cssProperty": "font-weight",
+			"group": "headerTypography",
+			"position": 61
+		},
+		"titlePadding": {
+			"type": [
+				"string",
+				"number",
+				"object"
+			],
+			"default": "8px",
+			"themeable": true,
+			"label": "Title Padding",
+			"control": "SizeControl",
+			"cssProperty": "padding",
+			"group": "layout",
+			"position": 121
+		},
+		"titleText": {
+			"type": "string",
+			"default": "Table of Contents",
+			"label": "Title Text",
+			"control": "TextControl",
+			"simple": true,
+			"help": "The title displayed above the table of contents",
+			"group": "blockOptions",
+			"position": 50
+		},
+		"titleTextDecoration": {
+			"type": "string",
+			"default": "none",
+			"themeable": true,
+			"label": "Header Text Decoration",
+			"control": "TextDecorationControl",
+			"cssProperty": "text-decoration",
+			"group": "headerTypography",
+			"position": 64
+		},
+		"titleTextTransform": {
+			"type": "string",
+			"default": "none",
+			"themeable": true,
+			"label": "Header Text Transform",
+			"control": "TextTransformControl",
+			"cssProperty": "text-transform",
+			"group": "headerTypography",
+			"position": 63
+		},
+		"toc-icon-animation-rotation": {
+			"type": [
+				"string",
+				"number",
+				"object"
+			],
+			"default": "180deg",
+			"themeable": true,
+			"iconKey": "iconRotation",
+			"label": "Animation Rotation",
+			"control": "SizeControl",
+			"min": -180,
+			"max": 180,
+			"step": 1,
+			"unit": "deg",
+			"showWhen": {
+				"toc-icon-show": [
+					true
+				]
+			},
+			"group": "icon",
+			"position": 144
+		},
+		"toc-icon-color": {
+			"type": "string",
+			"default": "#333333",
+			"themeable": true,
+			"iconKey": "iconInactiveColor",
+			"label": "Color",
+			"control": "ColorControl",
+			"cssProperty": "color",
+			"showWhen": {
+				"toc-icon-show": [
+					true
+				],
+				"toc-icon-source.kind": [
+					"char",
+					"library"
+				]
+			},
+			"group": "colors",
+			"position": 35,
+			"subgroup": "Icon",
+			"controlLabel": "Icon"
+		},
+		"toc-icon-color-is-open": {
+			"type": "string",
+			"default": "#333333",
+			"themeable": true,
+			"iconKey": "iconActiveColor",
+			"label": "Color (Open)",
+			"control": "ColorControl",
+			"cssProperty": "color",
+			"showWhen": {
+				"toc-icon-show": [
+					true
+				],
+				"toc-icon-use-different-icons": [
+					true
+				],
+				"toc-icon-source-is-open.kind": [
+					"char",
+					"library"
+				]
+			},
+			"state": "is-open",
+			"group": "colors",
+			"position": 36,
+			"subgroup": "Icon",
+			"controlLabel": "Icon When Open"
+		},
+		"toc-icon-initial-rotation": {
+			"type": [
+				"string",
+				"number",
+				"object"
+			],
+			"default": "0deg",
+			"themeable": true,
+			"iconKey": "iconInactiveRotation",
+			"label": "Initial Rotation",
+			"control": "AngleControl",
+			"min": -180,
+			"max": 180,
+			"step": 1,
+			"unit": "deg",
+			"showWhen": {
+				"toc-icon-show": [
+					true
+				]
+			},
+			"group": "icon",
+			"position": 145
+		},
+		"toc-icon-initial-rotation-is-open": {
+			"type": [
+				"string",
+				"number",
+				"object"
+			],
+			"default": "0deg",
+			"themeable": true,
+			"iconKey": "iconActiveRotation",
+			"label": "Initial Rotation (Open)",
+			"control": "AngleControl",
+			"min": -180,
+			"max": 180,
+			"step": 1,
+			"unit": "deg",
+			"showWhen": {
+				"toc-icon-show": [
+					true
+				],
+				"toc-icon-use-different-icons": [
+					true
+				]
+			},
+			"state": "is-open",
+			"group": "icon",
+			"position": 151,
+			"subgroup": "Open icon"
+		},
+		"toc-icon-max-size": {
+			"type": [
+				"string",
+				"number",
+				"object"
+			],
+			"default": "24px",
+			"themeable": true,
+			"iconKey": "iconInactiveMaxSize",
+			"label": "Image Size",
+			"control": "SizeControl",
+			"cssProperty": "max-width",
+			"min": 8,
+			"max": 128,
+			"step": 1,
+			"unit": "px",
+			"responsive": true,
+			"showWhen": {
+				"toc-icon-show": [
+					true
+				],
+				"toc-icon-source.kind": [
+					"image"
+				]
+			},
+			"group": "icon",
+			"position": 142
+		},
+		"toc-icon-max-size-is-open": {
+			"type": [
+				"string",
+				"number",
+				"object"
+			],
+			"default": "24px",
+			"themeable": true,
+			"iconKey": "iconActiveMaxSize",
+			"label": "Image Size (Open)",
+			"control": "SizeControl",
+			"cssProperty": "max-width",
+			"min": 8,
+			"max": 128,
+			"step": 1,
+			"unit": "px",
+			"responsive": true,
+			"showWhen": {
+				"toc-icon-show": [
+					true
+				],
+				"toc-icon-use-different-icons": [
+					true
+				],
+				"toc-icon-source-is-open.kind": [
+					"image"
+				]
+			},
+			"state": "is-open",
+			"group": "icon",
+			"position": 150,
+			"subgroup": "Open icon"
+		},
+		"toc-icon-offset-x": {
+			"type": [
+				"string",
+				"number",
+				"object"
+			],
+			"default": "0px",
+			"themeable": true,
+			"iconKey": "iconInactiveOffsetX",
+			"label": "Offset X",
+			"control": "SizeControl",
+			"min": -100,
+			"max": 100,
+			"step": 1,
+			"unit": "px",
+			"responsive": true,
+			"showWhen": {
+				"toc-icon-show": [
+					true
+				]
+			},
+			"group": "icon",
+			"position": 146
+		},
+		"toc-icon-offset-x-is-open": {
+			"type": [
+				"string",
+				"number",
+				"object"
+			],
+			"default": "0px",
+			"themeable": true,
+			"iconKey": "iconActiveOffsetX",
+			"label": "Offset X (Open)",
+			"control": "SizeControl",
+			"min": -100,
+			"max": 100,
+			"step": 1,
+			"unit": "px",
+			"responsive": true,
+			"showWhen": {
+				"toc-icon-show": [
+					true
+				],
+				"toc-icon-use-different-icons": [
+					true
+				]
+			},
+			"state": "is-open",
+			"group": "icon",
+			"position": 152,
+			"subgroup": "Open icon"
+		},
+		"toc-icon-offset-y": {
+			"type": [
+				"string",
+				"number",
+				"object"
+			],
+			"default": "0px",
+			"themeable": true,
+			"iconKey": "iconInactiveOffsetY",
+			"label": "Offset Y",
+			"control": "SizeControl",
+			"min": -100,
+			"max": 100,
+			"step": 1,
+			"unit": "px",
+			"responsive": true,
+			"showWhen": {
+				"toc-icon-show": [
+					true
+				]
+			},
+			"group": "icon",
+			"position": 147
+		},
+		"toc-icon-offset-y-is-open": {
+			"type": [
+				"string",
+				"number",
+				"object"
+			],
+			"default": "0px",
+			"themeable": true,
+			"iconKey": "iconActiveOffsetY",
+			"label": "Offset Y (Open)",
+			"control": "SizeControl",
+			"min": -100,
+			"max": 100,
+			"step": 1,
+			"unit": "px",
+			"responsive": true,
+			"showWhen": {
+				"toc-icon-show": [
+					true
+				],
+				"toc-icon-use-different-icons": [
+					true
+				]
+			},
+			"state": "is-open",
+			"group": "icon",
+			"position": 153,
+			"subgroup": "Open icon"
+		},
+		"toc-icon-position": {
+			"type": "string",
+			"default": "right",
+			"themeable": true,
+			"iconKey": "iconPosition",
+			"label": "Icon Position",
+			"control": "ToggleGroupControl",
+			"options": [
+				{
+					"value": "left",
+					"label": "Left"
+				},
+				{
+					"value": "right",
+					"label": "Right"
+				},
+				{
+					"value": "box-left",
+					"label": "Far left"
+				},
+				{
+					"value": "box-right",
+					"label": "Far right"
+				}
+			],
+			"showWhen": {
+				"toc-icon-show": [
+					true
+				]
+			},
+			"group": "icon",
+			"position": 140
+		},
+		"toc-icon-show": {
+			"type": "boolean",
+			"default": true,
+			"themeable": true,
+			"iconKey": "showIcon",
+			"label": "Show Icon",
+			"control": "ToggleControl",
+			"cssProperty": "display",
+			"help": "Display icon in the block",
+			"group": "icon",
+			"position": 138
+		},
+		"toc-icon-size": {
+			"type": [
+				"string",
+				"number",
+				"object"
+			],
+			"default": "16px",
+			"themeable": true,
+			"iconKey": "iconInactiveSize",
+			"label": "Size",
+			"control": "SizeControl",
+			"cssProperty": "font-size",
+			"min": 8,
+			"max": 64,
+			"step": 1,
+			"unit": "px",
+			"responsive": true,
+			"showWhen": {
+				"toc-icon-show": [
+					true
+				],
+				"toc-icon-source.kind": [
+					"char",
+					"library"
+				]
+			},
+			"group": "icon",
+			"position": 141
+		},
+		"toc-icon-size-is-open": {
+			"type": [
+				"string",
+				"number",
+				"object"
+			],
+			"default": "16px",
+			"themeable": true,
+			"iconKey": "iconActiveSize",
+			"label": "Size (Open)",
+			"control": "SizeControl",
+			"cssProperty": "font-size",
+			"min": 8,
+			"max": 64,
+			"step": 1,
+			"unit": "px",
+			"responsive": true,
+			"showWhen": {
+				"toc-icon-show": [
+					true
+				],
+				"toc-icon-use-different-icons": [
+					true
+				],
+				"toc-icon-source-is-open.kind": [
+					"char",
+					"library"
+				]
+			},
+			"state": "is-open",
+			"group": "icon",
+			"position": 149,
+			"subgroup": "Open icon"
+		},
+		"toc-icon-source": {
+			"type": "object",
+			"default": {
+				"kind": "char",
+				"value": "▾"
+			},
+			"themeable": true,
+			"iconKey": "iconInactiveSource",
+			"label": "Icon",
+			"control": "IconPicker",
+			"showWhen": {
+				"toc-icon-show": [
+					true
+				]
+			},
+			"group": "icon",
+			"position": 139
+		},
+		"toc-icon-source-is-open": {
+			"type": "object",
+			"default": {
+				"kind": "char",
+				"value": "▾"
+			},
+			"themeable": true,
+			"iconKey": "iconActiveSource",
+			"label": "Icon (Open)",
+			"control": "IconPicker",
+			"showWhen": {
+				"toc-icon-show": [
+					true
+				],
+				"toc-icon-use-different-icons": [
+					true
+				]
+			},
+			"state": "is-open",
+			"group": "icon",
+			"position": 148,
+			"subgroup": "Open icon"
+		},
+		"toc-icon-transform": {
+			"type": [
+				"string",
+				"number",
+				"object"
+			],
+			"themeable": true
+		},
+		"toc-icon-transform-is-open": {
+			"type": [
+				"string",
+				"number",
+				"object"
+			],
+			"themeable": true
+		},
+		"toc-icon-use-different-icons": {
+			"type": "boolean",
+			"default": false,
+			"themeable": true,
+			"iconKey": "useDifferentIcons",
+			"label": "Different Icons for Open/Close",
+			"control": "ToggleControl",
+			"showWhen": {
+				"toc-icon-show": [
+					true
+				]
+			},
+			"help": "Use different icons for open and closed states",
+			"group": "icon",
+			"position": 143
+		},
+		"tocEdits": {
+			"type": "object",
+			"default": {}
+		},
+		"tocHorizontalAlign": {
+			"type": "string",
+			"default": "center",
+			"label": "Block Horizontal Alignment",
+			"control": "ToggleGroupControl",
+			"options": [
+				"left",
+				"center",
+				"right"
+			],
+			"group": "layout",
+			"position": 119,
+			"controlLabel": "Block Alignment"
+		},
+		"tocId": {
+			"type": "string",
+			"default": ""
+		},
+		"tocWidth": {
+			"type": [
+				"string",
+				"number",
+				"object"
+			],
+			"default": "100%",
+			"label": "Block Width",
+			"control": "SizeControl",
+			"cssProperty": "width",
+			"responsive": true,
+			"group": "layout",
+			"position": 118
+		},
+		"unifiedLinkColors": {
+			"type": "boolean",
+			"default": true,
+			"themeable": true,
+			"label": "Same Colors for All Levels",
+			"control": "ToggleControl",
+			"help": "Use the same link colors for all heading levels",
+			"group": "colors",
+			"position": 8,
+			"subgroup": "Links"
+		},
+		"wrapperBackgroundColor": {
+			"type": "string",
+			"default": "#ffffff",
+			"themeable": true,
+			"label": "Block Background",
+			"control": "ColorControl",
+			"cssProperty": "background-color",
+			"simple": true,
+			"group": "colors",
+			"position": 33,
+			"subgroup": "Block",
+			"controlLabel": "Background"
+		},
+		"wrapperPadding": {
+			"type": [
+				"string",
+				"number",
+				"object"
+			],
+			"default": "1.25rem",
+			"themeable": true,
+			"label": "Wrapper Padding",
+			"control": "SizeControl",
+			"cssProperty": "padding",
+			"group": "layout",
+			"position": 120,
+			"controlLabel": "Space Inside the Block"
+		},
+		"zIndex": {
+			"type": [
+				"string",
+				"number",
+				"object"
+			],
+			"default": 100,
+			"themeable": true,
+			"label": "Z-Index",
+			"control": "RangeControl",
+			"cssProperty": "z-index",
+			"showWhen": {
+				"positionType": [
+					"sticky",
+					"fixed"
+				]
+			},
+			"help": "Stack order for positioned TOC",
+			"group": "positionScroll",
+			"position": 132
+		}
+	}
+}

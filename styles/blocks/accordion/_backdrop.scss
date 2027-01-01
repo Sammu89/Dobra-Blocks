@@ -1,0 +1,129 @@
+/**
+ * Background, colour filter and blur of the accordion, and of a group of them
+ *
+ * A group whose accordions have the same background gets it whole (server/backdrop.php and
+ * shared/editor/group-backdrop.js), so each accordion does not repeat the same strip of photo.
+ *
+ * @package
+ * @since 1.0.0
+ */
+
+@import '../../shared/backdrop.scss';
+
+$box: --accordion-box;
+$whole: ':not([data-backdrop-place="panels"])';
+
+:is(.dobra-accordion, .dobra-accordion-group)#{$backdrop} {
+	@include backdrop-source($box);
+
+	&#{$whole} {
+		position: relative;
+		// From the top: the photo stays still while a panel opens
+		@include backdrop-surface($box, center top);
+		@include backdrop-under-text;
+
+		&[data-text-place="filter"] {
+			@include backdrop-over-text;
+		}
+	}
+
+	&#{$whole}[data-backdrop="photo"]:not([data-backdrop-ready]) {
+		@include backdrop-live-blur;
+	}
+}
+
+.dobra-accordion-group#{$backdrop} {
+	box-sizing: border-box;
+	padding: 1rem;
+	overflow: clip;
+	border-radius:
+		var(--accordion-item-border-top-left-radius)
+		var(--accordion-item-border-top-right-radius)
+		var(--accordion-item-border-bottom-right-radius)
+		var(--accordion-item-border-bottom-left-radius);
+	color: var(--accordion-title-color);
+
+	// The space around the accordions is the padding alone, as in the accordion of WordPress
+	> .dobra-accordion:first-child {
+		margin-top: 0;
+	}
+
+	> .dobra-accordion:last-child {
+		margin-bottom: 0;
+	}
+
+	> .dobra-accordion#{$backdrop} {
+		background-image: none;
+		isolation: auto;
+
+		&::before {
+			content: none !important;
+		}
+
+		&::after {
+			backdrop-filter: none !important;
+		}
+	}
+}
+
+.dobra-accordion#{$backdrop}[data-backdrop-place="panels"] > .accordion-content {
+	position: relative;
+	@include backdrop-surface($box, center top);
+	@include backdrop-under-text;
+}
+
+.dobra-accordion#{$backdrop}[data-backdrop-place="panels"][data-text-place="filter"] > .accordion-content {
+	@include backdrop-over-text;
+}
+
+.dobra-accordion[data-backdrop="photo"][data-backdrop-place="panels"]:not([data-backdrop-ready]) > .accordion-content {
+	@include backdrop-live-blur;
+}
+
+.dobra-accordion#{$glass} {
+	// Over the page itself a title could not be read: with the photo in the panels, it stays solid
+	&:not(#{$backdrop}[data-backdrop-place="panels"]) > .accordion-title-wrapper .accordion-title {
+		@include glass($box, --accordion-title-background);
+		@include solid-glass;
+
+		&:hover {
+			--dobra-glass: var(--accordion-title-background-hover);
+		}
+	}
+
+	&:not(#{$backdrop}[data-backdrop-place="panels"]) > .accordion-content {
+		@include glass($box, --accordion-content-background);
+		@include solid-glass;
+	}
+}
+
+/* Behind the blur: an open title can be read, and the rest under the mouse, a finger or the
+   keyboard. "is-read" comes from shared/page/read-text.js */
+.dobra-accordion#{$backdrop}[data-text-place="blur"]:not(.is-selected, .has-child-selected) {
+	&:not(.is-open) > .accordion-title-wrapper .accordion-title > *,
+	> .accordion-content:not(.accordion-content-inner) > .accordion-content-inner,
+	> .accordion-content.accordion-content-inner > * {
+		@include blurred-text($box);
+	}
+
+	&:not([data-text-reveal="false"]) {
+		> .accordion-title-wrapper .accordion-title:is(:hover, :focus-visible) > *,
+		> .accordion-content:is(:hover, :focus-within, .is-read) > * {
+			filter: none;
+		}
+	}
+}
+
+@media print {
+	:is(.dobra-accordion, .dobra-accordion-group)#{$backdrop} {
+		@include plain-on-paper;
+	}
+
+	.dobra-accordion:is(#{$backdrop}, #{$glass}) > * {
+		.accordion-title::before,
+		&.accordion-content::before,
+		&.accordion-content::after {
+			content: none !important;
+		}
+	}
+}

@@ -1,0 +1,41 @@
+/**
+ * TOC Block - Editor Styles
+ *
+ * Includes all frontend styles plus editor-specific overrides.
+ * This ensures the editor matches the frontend appearance.
+ *
+ * @package
+ * @since 1.0.0
+ */
+
+/* Import frontend styles */
+@import './frontend.scss';
+
+/* Editor-specific overrides and additions */
+
+/* What the page only shows while scrolling */
+.dobra-toc .toc-bar-current,
+.dobra-toc .toc-progress-track {
+	display: block;
+}
+
+/* For the person writing, never on the page */
+.toc-editor-note {
+	margin: 0;
+	padding: 8px 12px;
+	background: #fcf9e8;
+	color: #1e1e1e;
+	font-size: 13px;
+}
+
+/* Disable icon animations in editor to prevent lag when adjusting settings */
+.toc-icon-wrapper,
+.toc-icon,
+.toc-icon-image {
+	transition: none !important;
+}
+
+/* A sticky or fixed index stays in place while editing, so it never covers the text */
+.dobra-toc[data-position-type] {
+	position: static;
+}

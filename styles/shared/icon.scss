@@ -1,0 +1,132 @@
+/**
+ * Open/close icon shared by the accordion, tabs and TOC blocks.
+ *
+ * All three print the same markup (shared/utils/icon-renderer.js): a wrapper with the
+ * inactive icon and, when "different icons" is on, the active icon on top of it.
+ * CSS alone decides which one shows, so editor and page cannot disagree.
+ *
+ * $icon:   class prefix of the markup, e.g. "tab" for .tab-icon
+ * $prefix: CSS variable prefix, e.g. "tabs" for --tabs-icon-size
+ * $open:   selector of the open/active header the icon is in
+ */
+@mixin block-icon($icon, $prefix, $open) {
+	$var: "--" + $prefix + "-icon";
+	// In step with the panel
+	$motion: var(--#{$prefix}-animation-duration, 0.3s) var(--gp-curve, ease);
+
+	.#{$icon}-icon-wrapper {
+		// Values for the current device; tablet and mobile override them below
+		--gp-icon-size: var(#{$var}-size, 16px);
+		--gp-icon-max-size: var(#{$var}-max-size, 24px);
+		--gp-icon-x: var(#{$var}-offset-x, 0px);
+		--gp-icon-y: var(#{$var}-offset-y, 0px);
+		--gp-icon-open-size: var(#{$var}-size-is-open, var(#{$var}-size, 16px));
+		--gp-icon-open-max-size: var(#{$var}-max-size-is-open, var(#{$var}-max-size, 24px));
+		--gp-icon-open-x: var(#{$var}-offset-x-is-open, var(#{$var}-offset-x, 0px));
+		--gp-icon-open-y: var(#{$var}-offset-y-is-open, var(#{$var}-offset-y, 0px));
+
+		display: var(#{$var}-display, inline-grid) !important;
+		place-items: center;
+		flex-shrink: 0;
+		transform: translate(var(--gp-icon-x), var(--gp-icon-y));
+		transition: transform $motion;
+	}
+
+	[data-dobra-device="tablet"] .#{$icon}-icon-wrapper {
+		--gp-icon-size: var(#{$var}-size-tablet, var(#{$var}-size, 16px));
+		--gp-icon-max-size: var(#{$var}-max-size-tablet, var(#{$var}-max-size, 24px));
+		--gp-icon-x: var(#{$var}-offset-x-tablet, var(#{$var}-offset-x, 0px));
+		--gp-icon-y: var(#{$var}-offset-y-tablet, var(#{$var}-offset-y, 0px));
+		--gp-icon-open-size: var(#{$var}-size-is-open-tablet, var(#{$var}-size-is-open, 16px));
+		--gp-icon-open-max-size: var(#{$var}-max-size-is-open-tablet, var(#{$var}-max-size-is-open, 24px));
+		--gp-icon-open-x: var(#{$var}-offset-x-is-open-tablet, var(#{$var}-offset-x-is-open, 0px));
+		--gp-icon-open-y: var(#{$var}-offset-y-is-open-tablet, var(#{$var}-offset-y-is-open, 0px));
+	}
+
+	[data-dobra-device="mobile"] .#{$icon}-icon-wrapper {
+		--gp-icon-size: var(#{$var}-size-mobile, var(#{$var}-size-tablet, var(#{$var}-size, 16px)));
+		--gp-icon-max-size: var(#{$var}-max-size-mobile, var(#{$var}-max-size-tablet, var(#{$var}-max-size, 24px)));
+		--gp-icon-x: var(#{$var}-offset-x-mobile, var(#{$var}-offset-x-tablet, var(#{$var}-offset-x, 0px)));
+		--gp-icon-y: var(#{$var}-offset-y-mobile, var(#{$var}-offset-y-tablet, var(#{$var}-offset-y, 0px)));
+		--gp-icon-open-size: var(#{$var}-size-is-open-mobile, var(#{$var}-size-is-open-tablet, var(#{$var}-size-is-open, 16px)));
+		--gp-icon-open-max-size: var(#{$var}-max-size-is-open-mobile, var(#{$var}-max-size-is-open-tablet, var(#{$var}-max-size-is-open, 24px)));
+		--gp-icon-open-x: var(#{$var}-offset-x-is-open-mobile, var(#{$var}-offset-x-is-open-tablet, var(#{$var}-offset-x-is-open, 0px)));
+		--gp-icon-open-y: var(#{$var}-offset-y-is-open-mobile, var(#{$var}-offset-y-is-open-tablet, var(#{$var}-offset-y-is-open, 0px)));
+	}
+
+	.#{$icon}-icon {
+		grid-area: 1 / 1; // both icons share one cell
+		display: inline-flex;
+		align-items: center;
+		justify-content: center;
+		box-sizing: border-box;
+		width: var(--gp-icon-size);
+		height: var(--gp-icon-size);
+		font-size: var(--gp-icon-size);
+		color: var(#{$var}-color, #333333);
+		line-height: 1;
+		transform: rotate(var(#{$var}-initial-rotation, 0deg));
+		transition: transform $motion, opacity 0.3s ease, color 0.3s ease, font-size 0.3s ease;
+
+		// The title typography does not apply to the icon
+		font-weight: normal;
+		font-style: normal;
+		letter-spacing: normal;
+		text-decoration: none;
+		text-transform: none;
+		text-shadow: none;
+
+		svg,
+		.dashicons {
+			width: 1em;
+			height: 1em;
+			font-size: inherit;
+			line-height: 1;
+		}
+	}
+
+	.#{$icon}-icon-active {
+		opacity: 0;
+		width: var(--gp-icon-open-size);
+		height: var(--gp-icon-open-size);
+		font-size: var(--gp-icon-open-size);
+		color: var(#{$var}-color-is-open, var(#{$var}-color, #333333));
+		transform: rotate(var(#{$var}-initial-rotation-is-open, 0deg));
+	}
+
+	// scale-down: never larger than the image itself, and SVGs without a size still show
+	.#{$icon}-icon-image {
+		display: block;
+		object-fit: scale-down;
+		width: var(--gp-icon-max-size);
+		height: var(--gp-icon-max-size);
+
+		&.#{$icon}-icon-active {
+			width: var(--gp-icon-open-max-size);
+			height: var(--gp-icon-open-max-size);
+		}
+	}
+
+	#{$open} {
+		.#{$icon}-icon-wrapper:has(.#{$icon}-icon-active) {
+			transform: translate(var(--gp-icon-open-x), var(--gp-icon-open-y));
+		}
+
+		.#{$icon}-icon-inactive {
+			transform: rotate(calc(
+				var(#{$var}-initial-rotation, 0deg) + var(#{$var}-animation-rotation, 180deg)
+			));
+
+			&:has(+ .#{$icon}-icon-active) {
+				opacity: 0;
+			}
+		}
+
+		.#{$icon}-icon-active {
+			opacity: 1;
+			transform: rotate(calc(
+				var(#{$var}-initial-rotation-is-open, 0deg) + var(#{$var}-animation-rotation, 180deg)
+			));
+		}
+	}
+}

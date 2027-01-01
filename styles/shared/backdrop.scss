@@ -1,0 +1,153 @@
+/**
+ * What is behind a block: a photo or patches of colour, a colour filter over them, and titles and
+ * panels that let them through like frosted glass. Options: schemas/parsers/expansors/backdrop.js
+ *
+ * Layers of the surface, from the back: photo, blur (::after), filter (::before), text. Behind the
+ * filter, the text goes under ::before. A blur is never inside another one: the inner one would
+ * not see the photo.
+ *
+ * @package
+ * @since 1.0.0
+ */
+
+$backdrop: ':is([data-backdrop="photo"], [data-backdrop="patches"])';
+$glass: '[data-glass]:not([data-glass="100"])';
+
+/* The background itself: once per block, where the variables of the block are */
+@mixin backdrop-source($prefix) {
+	--dobra-backdrop: var(#{$prefix}-image);
+
+	&[data-backdrop="patches"] {
+		--dobra-backdrop:
+			radial-gradient(45% 60% at 12% 12%, var(#{$prefix}-patch-1), transparent),
+			radial-gradient(50% 65% at 86% 88%, var(#{$prefix}-patch-1), transparent),
+			radial-gradient(28% 42% at 64% 20%, #e8c98a, transparent),
+			radial-gradient(30% 42% at 34% 92%, #e8c98a, transparent),
+			linear-gradient(var(#{$prefix}-patch-2), var(#{$prefix}-patch-2));
+	}
+}
+
+/* An element that shows it */
+@mixin backdrop-surface($prefix, $position: center) {
+	background-image: var(--dobra-backdrop);
+	background-position: $position;
+	background-size: cover;
+	background-repeat: no-repeat;
+	isolation: isolate;
+
+	&::before,
+	&::after {
+		content: "";
+		display: block;
+		position: absolute;
+		inset: 0;
+		z-index: -1;
+		margin: 0;
+		border: 0;
+		border-radius: 0;
+		pointer-events: none;
+	}
+
+	&::before {
+		z-index: 0;
+		background: var(#{$prefix}-filter);
+		opacity: var(#{$prefix}-filter-strength);
+	}
+
+	/* The server sends a small photo already blurred, which costs the phone nothing. This is for the
+	   editor, and for photos of other sites */
+	&::after {
+		content: none;
+		backdrop-filter: blur(var(#{$prefix}-blur));
+	}
+}
+
+/* Text over the filter: the filter is the first thing painted over the photo */
+@mixin backdrop-under-text {
+	&::before {
+		z-index: -1;
+	}
+}
+
+@mixin backdrop-over-text {
+	&::before {
+		z-index: 1;
+	}
+}
+
+@mixin backdrop-live-blur {
+	&::after {
+		content: "";
+		// In the editor this is also the outline of a selected block, which WordPress puts in front
+		z-index: -1 !important;
+	}
+}
+
+/* Colour of a title or of a panel, on a layer of its own: only it is see-through, never the text */
+@mixin glass($prefix, $color) {
+	--dobra-glass: var(#{$color});
+	position: relative;
+	isolation: isolate;
+	background: none;
+	backdrop-filter: blur(var(#{$prefix}-glass-blur));
+
+	&::before {
+		content: "";
+		display: block;
+		position: absolute;
+		inset: 0;
+		z-index: -1;
+		width: auto;
+		height: auto;
+		margin: 0;
+		border: 0;
+		border-radius: inherit;
+		background: var(--dobra-glass);
+		opacity: var(#{$prefix}-glass-strength);
+		pointer-events: none;
+	}
+}
+
+/* For who asked the system for less transparency, and on paper */
+@mixin solid-glass {
+	@media (prefers-reduced-transparency: reduce) {
+		backdrop-filter: none;
+
+		&::before {
+			opacity: 1;
+		}
+	}
+}
+
+@mixin blurred-text($prefix) {
+	filter: blur(var(#{$prefix}-text-blur));
+	transition: filter 0.25s;
+
+	@media (prefers-reduced-motion: reduce) {
+		transition: none;
+	}
+
+	@media print, (forced-colors: active) {
+		filter: none;
+	}
+}
+
+/* On paper: black text, without what is behind it. Browsers do not print backgrounds */
+@mixin plain-on-paper {
+	background: none !important;
+
+	&::before,
+	&::after {
+		content: none !important;
+	}
+
+	*,
+	*::before,
+	*::after {
+		color: #000 !important;
+		background: none !important;
+		backdrop-filter: none !important;
+		filter: none !important;
+		text-shadow: none !important;
+	}
+}

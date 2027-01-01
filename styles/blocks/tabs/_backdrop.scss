@@ -1,0 +1,149 @@
+/**
+ * Background, colour filter and blur of the tabs
+ *
+ * @package
+ * @since 1.0.0
+ */
+
+@import '../../shared/backdrop.scss';
+
+$box: --tabs-box;
+$panels-only: '[data-backdrop-place="panels"]';
+// On the page, in the editor, and one under another on phones. Never the ones of tabs inside a panel
+$panel: '> .tabs-panels > .tab-panel, > .tabs-panels > * > .tab-panel, > .tabs-panels > .block-editor-inner-blocks > * > .tab-panel';
+$title: '> .tabs-list .tab-button, > .tabs-list-wrapper .tab-button, > .tabs-panels > * > .tab-button';
+
+.dobra-tabs {
+	position: relative;
+	isolation: isolate;
+}
+
+.dobra-tabs#{$backdrop} {
+	@include backdrop-source($box);
+
+	&:not(#{$panels-only}) {
+		@include backdrop-surface($box);
+		@include backdrop-under-text;
+
+		&[data-text-place="filter"] {
+			@include backdrop-over-text;
+		}
+
+		&[data-backdrop="photo"]:not([data-backdrop-ready]) {
+			@include backdrop-live-blur;
+		}
+	}
+
+	&#{$panels-only} {
+		#{$panel} {
+			position: relative;
+			@include backdrop-surface($box);
+			@include backdrop-under-text;
+		}
+
+		&[data-text-place="filter"] {
+			#{$panel} {
+				@include backdrop-over-text;
+			}
+		}
+
+		&[data-backdrop="photo"]:not([data-backdrop-ready]) {
+			#{$panel} {
+				@include backdrop-live-blur;
+			}
+		}
+	}
+}
+
+// Over the page itself a title could not be read: with the photo in the panels, it stays solid
+.dobra-tabs#{$glass}:not(#{$backdrop}#{$panels-only}) {
+	// The discreet styles have a frosted background of their own
+	&:not([data-tab-style="sliding"], [data-tab-style="glass"], [data-tab-style="mist"], .dobra-tabs-theme-dobraplain),
+	&.is-stacked {
+		#{$title} {
+			@include glass($box, --tabs-button-background);
+			@include solid-glass;
+
+			&:hover:not(:disabled) {
+				--dobra-glass: var(--tabs-button-background-hover);
+			}
+
+			&:is(.active, [aria-selected="true"]) {
+				--dobra-glass: var(--tabs-button-background-active);
+			}
+		}
+	}
+
+	#{$panel} {
+		@include glass($box, --tabs-panel-bg);
+		@include solid-glass;
+	}
+}
+
+/* Its titles have a line of WordPress where ours have the colour: here only colours, no gradients */
+.dobra-tabs.dobra-tabs-theme-dobraplain#{$glass}:not(.is-stacked, #{$backdrop}#{$panels-only}) {
+	#{$title} {
+		background-color: color-mix(in srgb, var(--tabs-button-background) var(--tabs-box-glass-strength), transparent);
+		backdrop-filter: blur(var(--tabs-box-glass-blur));
+
+		&:is(.active, [aria-selected="true"]) {
+			background-color: color-mix(in srgb, var(--tabs-button-background-active) var(--tabs-box-glass-strength), transparent);
+		}
+	}
+}
+
+/* Behind the blur: the open tab can be read, and the rest under the mouse, a finger or the
+   keyboard. "is-read" comes from shared/page/read-text.js */
+.dobra-tabs#{$backdrop}[data-text-place="blur"]:not(.is-selected, .has-child-selected) {
+	#{$title} {
+		&:not(.active, [aria-selected="true"]) > * {
+			@include blurred-text($box);
+		}
+	}
+
+	#{$panel} {
+		> * {
+			@include blurred-text($box);
+		}
+	}
+
+	&:not([data-text-reveal="false"]) {
+		#{$title} {
+			&:is(:hover, :focus-visible) > * {
+				filter: none;
+			}
+		}
+
+		#{$panel} {
+			&:is(:hover, :focus-visible, :focus-within, .is-read) > * {
+				filter: none;
+			}
+		}
+	}
+}
+
+@media print {
+	.dobra-tabs#{$backdrop} {
+		@include plain-on-paper;
+	}
+
+	// The title of each panel is its ::before
+	.dobra-tabs:is(#{$backdrop}, #{$glass}) {
+		#{$panel} {
+			backdrop-filter: none !important;
+
+			&::before {
+				content: attr(data-tab-title) !important;
+				position: static !important;
+				height: auto !important;
+				margin-bottom: 0.5em !important;
+				background: none !important;
+				opacity: 1 !important;
+			}
+
+			&::after {
+				content: none !important;
+			}
+		}
+	}
+}

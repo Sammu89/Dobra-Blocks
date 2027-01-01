@@ -1,0 +1,173 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "Accordion Group Block Schema",
+  "version": "1.0.0",
+  "description": "Options of the accordion group. It has no themes: its accordions have them.",
+  "blockType": "accordion-group",
+  "blockName": "Accordion group",
+  "sidebar": [
+    {
+      "id": "groupOptions",
+      "title": "Group Options",
+      "openIn": ["simple", "advanced"],
+      "sections": [
+        {
+          "title": "",
+          "controls": [
+            "oneAtATime",
+            "numbering",
+            "showToggleAll",
+            "toggleAllStyle",
+            "toggleAllAlign",
+            "showSearch",
+            "searchPlaceholder"
+          ]
+        }
+      ]
+    }
+  ],
+  "attributes": {
+    "oneAtATime": {
+      "type": "boolean",
+      "default": true,
+      "label": "One open at a time",
+      "description": "Opening an accordion closes the others",
+      "control": "ToggleControl",
+      "themeable": false,
+      "outputsCSS": false,
+      "dataAttr": "one-at-a-time",
+      "alwaysSaved": true,
+      "simple": true
+    },
+    "numbering": {
+      "type": "string",
+      "default": "none",
+      "label": "Numbering Style",
+      "description": "Numbers follow the order of the accordions",
+      "control": "SelectControl",
+      "themeable": false,
+      "outputsCSS": false,
+      "dataAttr": "numbering",
+      "simple": true,
+      "options": [
+        {
+          "label": "None",
+          "value": "none"
+        },
+        {
+          "label": "Decimal (1, 2, 3)",
+          "value": "decimal"
+        },
+        {
+          "label": "Decimal Leading Zero (01, 02, 03)",
+          "value": "decimal-leading-zero"
+        },
+        {
+          "label": "Upper Roman (I, II, III)",
+          "value": "upper-roman"
+        },
+        {
+          "label": "Lower Roman (i, ii, iii)",
+          "value": "lower-roman"
+        },
+        {
+          "label": "Upper Alpha (A, B, C)",
+          "value": "upper-alpha"
+        },
+        {
+          "label": "Lower Alpha (a, b, c)",
+          "value": "lower-alpha"
+        }
+      ]
+    },
+    "showToggleAll": {
+      "type": "boolean",
+      "default": false,
+      "label": "“Open all” button",
+      "description": "Opens or closes every accordion of the group. Not available with one open at a time",
+      "control": "ToggleControl",
+      "themeable": false,
+      "outputsCSS": false,
+      "disabledWhen": {
+        "oneAtATime": [
+          true
+        ]
+      },
+      "simple": true
+    },
+    "toggleAllStyle": {
+      "type": "string",
+      "default": "link",
+      "label": "Button style",
+      "description": "Look of the button",
+      "control": "ToggleGroupControl",
+      "themeable": false,
+      "outputsCSS": false,
+      "showWhen": {
+        "showToggleAll": [
+          true
+        ],
+        "oneAtATime": [
+          false
+        ]
+      },
+      "options": [
+        {
+          "label": "Link",
+          "value": "link"
+        },
+        {
+          "label": "Button",
+          "value": "button"
+        }
+      ]
+    },
+    "toggleAllAlign": {
+      "type": "string",
+      "default": "right",
+      "label": "Button position",
+      "description": "Side of the button",
+      "control": "ToggleGroupControl",
+      "themeable": false,
+      "outputsCSS": false,
+      "showWhen": {
+        "showToggleAll": [
+          true
+        ],
+        "oneAtATime": [
+          false
+        ]
+      },
+      "options": [
+        "left",
+        "center",
+        "right"
+      ]
+    },
+    "showSearch": {
+      "type": "boolean",
+      "default": false,
+      "label": "Search box",
+      "description": "Visitors type a word and see only the accordions that have it",
+      "control": "ToggleControl",
+      "themeable": false,
+      "outputsCSS": false,
+      "simple": true
+    },
+    "searchPlaceholder": {
+      "type": "string",
+      "default": "",
+      "label": "Text of the search box",
+      "description": "Leave it empty to use “Search”",
+      "control": "TextControl",
+      "themeable": false,
+      "outputsCSS": false,
+      "showWhen": {
+        "showSearch": [
+          true
+        ]
+      },
+      "simple": true
+    }
+  }
+}

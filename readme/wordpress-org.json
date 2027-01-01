@@ -1,0 +1,113 @@
+{
+	"head": [
+		"=== Dobra Blocks ===",
+		"Contributors: sammu89",
+		"Tags: accordion, tabs, table of contents, faq, blocks",
+		"Requires at least: 6.2",
+		"Tested up to: 7.2",
+		"Requires PHP: 7.4"
+	],
+	"foot": [
+		"",
+		"== External services ==",
+		"",
+		"The plugin contacts one external service, and only if an administrator turns on **Send statistics about how the plugin works** in Settings > Dobra Blocks. It is off by default. Without it, the plugin contacts no other server.",
+		"",
+		"The service is at sammu.freeboxos.fr. It belongs to Samuel Leça, the author of the plugin, who uses the statistics to fix errors and decide what to improve.",
+		"",
+		"**What is sent:** the address of the site; the versions of the plugin, WordPress and PHP; the number of published pages with accordions, with tabs and with a table of contents; the number of themes made in the site; the names of the functions and ready-made themes in use; the errors of the plugin, in the site and in the editor (type, file, line, version and how many times); and a random key, which lets the site delete its own reports.",
+		"",
+		"**What is never sent:** content, the names of the themes made in the site, names of people, emails, passwords, what people do, or the text of the error messages. Nothing is sent from the browsers of visitors.",
+		"",
+		"**When:** about an hour after the option is turned on, then once a week, and about an hour after an error of the plugin.",
+		"",
+		"**How to stop:** turn off the option. The site then asks the server to delete its reports, and tries again once a day, up to 7 times, if the server does not answer. Every report is deleted after 24 months in any case.",
+		"",
+		"Privacy policy: [github.com/Sammu89/dobra-blocks/blob/main/docs/statistics-privacy.md](https://github.com/Sammu89/dobra-blocks/blob/main/docs/statistics-privacy.md). There are no separate terms of service.",
+		"",
+		"== Screenshots ==",
+		"",
+		"1. The Corporate theme in accordions, tabs and a table of contents.",
+		"2. The same content in four ready-made themes.",
+		"3. The editor, with the theme and the options of the block in the sidebar.",
+		"4. Appearance > Dobra themes: rename, export and import your themes.",
+		"5. Tabs over a photo, in the Country estate theme.",
+		"6. On a phone: tabs as an accordion, and the table of contents as a bar at the top.",
+		"",
+		"== Changelog ==",
+		"",
+		"= 1.0.0 =",
+		"* First version.",
+		""
+	],
+	"credits": [
+		"",
+		"= Source code =",
+		"",
+		"The scripts and styles in the `build` folder are compiled. The source, with the instructions to build it, is at [github.com/Sammu89/dobra-blocks](https://github.com/Sammu89/dobra-blocks).",
+		"",
+		"= Credits =",
+		"",
+		"* Icons: [Lucide](https://lucide.dev), ISC license, with parts from Feather, MIT license. The full texts are in the LICENSE file.",
+		"* Photo of the Country estate theme (`images/herdade.webp`): \"Flower meadow in Llano, Texas\", from [rawpixel](https://www.rawpixel.com/image/8800058), public domain (CC0).",
+		""
+	],
+	"translations": {
+		"The Corporate theme in accordions, tabs and a table of contents.": {
+			"es_ES": "El tema Empresa en acordeones, pestañas y una tabla de contenidos.",
+			"fr_FR": "Le thème Entreprise dans des accordéons, des onglets et une table des matières.",
+			"de_DE": "Das Theme Unternehmen in Akkordeons, Tabs und einem Inhaltsverzeichnis.",
+			"nl_NL": "Het thema Zakelijk in accordeons, tabs en een inhoudsopgave.",
+			"pt_BR": "O tema Empresa em sanfonas, abas e um sumário.",
+			"pt_PT": "O tema Empresa em acordeões, separadores e um índice."
+		},
+		"The same content in four ready-made themes.": {
+			"es_ES": "El mismo contenido en cuatro temas ya hechos.",
+			"fr_FR": "Le même contenu dans quatre thèmes tout prêts.",
+			"de_DE": "Derselbe Inhalt in vier fertigen Themes.",
+			"nl_NL": "Dezelfde inhoud in vier kant-en-klare thema's.",
+			"pt_BR": "O mesmo conteúdo em quatro temas prontos.",
+			"pt_PT": "O mesmo conteúdo em quatro temas prontos."
+		},
+		"The editor, with the theme and the options of the block in the sidebar.": {
+			"es_ES": "El editor, con el tema y las opciones del bloque en el panel lateral.",
+			"fr_FR": "L’éditeur, avec le thème et les options du bloc dans le panneau latéral.",
+			"de_DE": "Der Editor mit dem Theme und den Optionen des Blocks in der Seitenleiste.",
+			"nl_NL": "De editor, met het thema en de opties van het blok in het zijpaneel.",
+			"pt_BR": "O editor, com o tema e as opções do bloco no painel lateral.",
+			"pt_PT": "O editor, com o tema e as opções do bloco no painel lateral."
+		},
+		"Appearance > Dobra themes: rename, export and import your themes.": {
+			"es_ES": "Apariencia > Temas de Dobra: cambia el nombre, exporta e importa tus temas.",
+			"fr_FR": "Apparence > Thèmes Dobra : renommez, exportez et importez vos thèmes.",
+			"de_DE": "Design > Dobra-Themes: Themes umbenennen, exportieren und importieren.",
+			"nl_NL": "Weergave > Dobra-thema's: hernoem, exporteer en importeer je thema's.",
+			"pt_BR": "Aparência > Temas Dobra: renomeie, exporte e importe os seus temas.",
+			"pt_PT": "Apresentação > Temas Dobra: mude o nome, exporte e importe os seus temas."
+		},
+		"Tabs over a photo, in the Country estate theme.": {
+			"es_ES": "Pestañas sobre una foto, en el tema Casa de campo.",
+			"fr_FR": "Des onglets sur une photo, avec le thème Domaine.",
+			"de_DE": "Tabs über einem Foto, im Theme Landgut.",
+			"nl_NL": "Tabs over een foto, in het thema Landgoed.",
+			"pt_BR": "Abas sobre uma foto, no tema Casa de campo.",
+			"pt_PT": "Separadores sobre uma fotografia, no tema Herdade."
+		},
+		"On a phone: tabs as an accordion, and the table of contents as a bar at the top.": {
+			"es_ES": "En un móvil: pestañas como acordeón y la tabla de contenidos como una barra arriba.",
+			"fr_FR": "Sur mobile : des onglets en accordéon, et la table des matières en barre en haut.",
+			"de_DE": "Auf dem Smartphone: Tabs als Akkordeon und das Inhaltsverzeichnis als Leiste oben.",
+			"nl_NL": "Op een telefoon: tabs als accordeon en de inhoudsopgave als balk bovenaan.",
+			"pt_BR": "No celular: abas como sanfona e o sumário como uma barra no topo.",
+			"pt_PT": "No telemóvel: separadores como acordeão e o índice como uma barra no topo."
+		},
+		"First version.": {
+			"es_ES": "Primera versión.",
+			"fr_FR": "Première version.",
+			"de_DE": "Erste Version.",
+			"nl_NL": "Eerste versie.",
+			"pt_BR": "Primeira versão.",
+			"pt_PT": "Primeira versão."
+		}
+	}
+}

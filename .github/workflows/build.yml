@@ -1,0 +1,57 @@
+# Makes the zip to install in WordPress after every push to main.
+# The zip is at the bottom of the run, in the Actions tab. For a new version, it also goes in
+# a draft release: open Releases, check it and press Publish. A published release never changes.
+name: Zip to install
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: zip
+  cancel-in-progress: true
+
+jobs:
+  zip:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 22
+          cache: npm
+
+      - name: Build the plugin and the zip
+        run: |
+          npm ci --no-audit --no-fund
+          npm run build
+
+      - name: Check that the generated files are up to date
+        run: test -z "$(git status --porcelain)" || { git status --short; git diff --stat; exit 1; }
+
+      - uses: actions/upload-artifact@v7
+        with:
+          path: dist/dobra-blocks-*.zip
+          archive: false
+          if-no-files-found: error
+
+      - name: Put the zip in the draft release of this version
+        if: github.ref == 'refs/heads/main'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          cd dist
+          zip="$(ls dobra-blocks-*.zip)"
+          version="${zip#dobra-blocks-}"
+          tag="v${version%.zip}"
+          draft="$(gh release view "$tag" --json isDraft --jq .isDraft 2>/dev/null || echo none)"
+          case "$draft" in
+            none) gh release create "$tag" "$zip" --draft --target "$GITHUB_SHA" --title "Dobra Blocks ${tag#v}" --notes-file "../docs/releases/${tag#v}.md" ;;
+            true) gh release edit "$tag" --draft --target "$GITHUB_SHA" && gh release upload "$tag" "$zip" --clobber ;;
+            *) echo "Version ${tag#v} is already published, so its zip stays as it is. Change the version number to release a new one." ;;
+          esac

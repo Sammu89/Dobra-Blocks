@@ -1,0 +1,2457 @@
+{
+	"blockType": "tabs",
+	"groups": [
+		{
+			"id": "colors",
+			"title": "Colors",
+			"openIn": [
+				"simple",
+				"advanced"
+			],
+			"subgroups": [
+				"Closed Tab",
+				"Mouse Over",
+				"Open Tab",
+				"Panel",
+				"Block",
+				"Icon",
+				"Subtitle and Badge"
+			]
+		},
+		{
+			"id": "backdrop",
+			"title": "Background and Blur",
+			"openIn": [
+				"simple"
+			],
+			"subgroups": [
+				"Color Filter",
+				"Blur",
+				"Text"
+			]
+		},
+		{
+			"id": "typography",
+			"title": "Tab Typography",
+			"openIn": [
+				"simple",
+				"advanced"
+			],
+			"subgroups": []
+		},
+		{
+			"id": "titleStyle",
+			"title": "Title Style",
+			"openIn": [],
+			"subgroups": []
+		},
+		{
+			"id": "borders",
+			"title": "Borders and Corners",
+			"openIn": [
+				"advanced"
+			],
+			"subgroups": [
+				"Tabs",
+				"Panel",
+				"Block"
+			]
+		},
+		{
+			"id": "layout",
+			"title": "Layout",
+			"openIn": [
+				"simple"
+			],
+			"subgroups": []
+		},
+		{
+			"id": "row",
+			"title": "Tab Row",
+			"openIn": [],
+			"subgroups": []
+		},
+		{
+			"id": "shadows",
+			"title": "Shadows",
+			"openIn": [],
+			"subgroups": [
+				"Tabs",
+				"Block"
+			]
+		},
+		{
+			"id": "icon",
+			"title": "Icon",
+			"openIn": [
+				"simple"
+			],
+			"subgroups": [
+				"Open icon"
+			]
+		},
+		{
+			"id": "tabExtras",
+			"title": "Tab Icons, Subtitles and Badges",
+			"openIn": [],
+			"subgroups": []
+		},
+		{
+			"id": "animation",
+			"title": "Animation",
+			"openIn": [],
+			"subgroups": []
+		}
+	],
+	"attributes": {
+		"customizations": {
+			"type": "object",
+			"default": {}
+		},
+		"tabsId": {
+			"type": "string",
+			"default": ""
+		},
+		"activationMode": {
+			"type": "string",
+			"default": "click",
+			"label": "Activation Mode",
+			"control": "ToggleGroupControl",
+			"options": [
+				{
+					"label": "Click",
+					"value": "click"
+				},
+				{
+					"label": "Hover",
+					"value": "hover"
+				}
+			],
+			"group": "layout",
+			"position": 66
+		},
+		"animationCurve": {
+			"type": "string",
+			"default": "fast-start",
+			"themeable": true,
+			"label": "Speed curve",
+			"control": "SelectControl",
+			"options": [
+				{
+					"value": "smooth",
+					"label": "Smooth"
+				},
+				{
+					"value": "fast-start",
+					"label": "Fast start"
+				},
+				{
+					"value": "linear",
+					"label": "Constant speed"
+				},
+				{
+					"value": "bounce",
+					"label": "Bounce"
+				}
+			],
+			"showWhen": {
+				"animationType": [
+					"fade",
+					"slide",
+					"slideFade"
+				]
+			},
+			"help": "How the speed changes during the animation",
+			"group": "animation",
+			"position": 106
+		},
+		"animationDuration": {
+			"type": [
+				"string",
+				"number",
+				"object"
+			],
+			"default": "200ms",
+			"themeable": true,
+			"label": "Duration",
+			"control": "SizeControl",
+			"cssProperty": "transition-duration",
+			"min": 0,
+			"max": 2000,
+			"step": 50,
+			"showWhen": {
+				"animationType": [
+					"fade",
+					"slide",
+					"slideFade"
+				]
+			},
+			"group": "animation",
+			"position": 105
+		},
+		"animationType": {
+			"type": "string",
+			"default": "slideFade",
+			"themeable": true,
+			"label": "Animation",
+			"control": "ToggleGroupControl",
+			"options": [
+				{
+					"value": "none",
+					"label": "No animation"
+				},
+				{
+					"value": "fade",
+					"label": "Fade"
+				},
+				{
+					"value": "slide",
+					"label": "Slide"
+				},
+				{
+					"value": "slideFade",
+					"label": "Slide + Fade"
+				}
+			],
+			"group": "animation",
+			"position": 104
+		},
+		"backdrop": {
+			"type": "string",
+			"default": "none",
+			"themeable": true,
+			"bringsAlong": {
+				"when": [
+					"photo",
+					"patches"
+				],
+				"values": {
+					"tab-button-color-text": "#ffffff",
+					"tab-button-color-background": "#4a3c32",
+					"tab-button-color-text-hover": "#ffffff",
+					"tab-button-color-background-hover": "#6b594b",
+					"tab-button-color-text-active": "#ffffff",
+					"tab-button-color-background-active": "#1b1410",
+					"panelTextColor": "#ffffff",
+					"panelBackgroundColor": "#1b1410",
+					"tab-icon-color": "#ffffff",
+					"tab-icon-color-is-open": "#ffffff",
+					"tabStyleDark": true,
+					"tabsPadding": "1rem",
+					"glassStrength": 35,
+					"glassBlur": 16
+				}
+			},
+			"label": "Background",
+			"control": "SelectControl",
+			"options": [
+				{
+					"value": "none",
+					"label": "Colors only"
+				},
+				{
+					"value": "photo",
+					"label": "Photo"
+				},
+				{
+					"value": "patches",
+					"label": "Patches of color"
+				}
+			],
+			"simple": true,
+			"group": "backdrop",
+			"position": 18
+		},
+		"backdropBlur": {
+			"type": [
+				"string",
+				"number",
+				"object"
+			],
+			"default": 22,
+			"themeable": true,
+			"label": "Blur the Photo",
+			"control": "RangeControl",
+			"min": 0,
+			"max": 60,
+			"unit": "px",
+			"simple": true,
+			"showWhen": {
+				"backdrop": [
+					"photo"
+				]
+			},
+			"group": "backdrop",
+			"position": 22
+		},
+		"backdropImage": {
+			"type": "string",
+			"default": "none",
+			"themeable": true,
+			"label": "Photo",
+			"control": "ImageControl",
+			"simple": true,
+			"showWhen": {
+				"backdrop": [
+					"photo"
+				]
+			},
+			"group": "backdrop",
+			"position": 19
+		},
+		"backdropPatch1": {
+			"type": "string",
+			"default": "#b5482f",
+			"themeable": true,
+			"label": "First Color",
+			"control": "ColorControl",
+			"simple": true,
+			"showWhen": {
+				"backdrop": [
+					"patches"
+				]
+			},
+			"group": "backdrop",
+			"position": 20
+		},
+		"backdropPatch2": {
+			"type": "string",
+			"default": "#2f5d62",
+			"themeable": true,
+			"label": "Second Color",
+			"control": "ColorControl",
+			"simple": true,
+			"showWhen": {
+				"backdrop": [
+					"patches"
+				]
+			},
+			"group": "backdrop",
+			"position": 21
+		},
+		"backdropPlace": {
+			"type": "string",
+			"default": "block",
+			"themeable": true,
+			"label": "Where",
+			"control": "ToggleGroupControl",
+			"options": [
+				{
+					"value": "block",
+					"label": "Whole block"
+				},
+				{
+					"value": "panels",
+					"label": "Only the panels"
+				}
+			],
+			"showWhen": {
+				"backdrop": [
+					"photo",
+					"patches"
+				]
+			},
+			"group": "backdrop",
+			"position": 23
+		},
+		"badgeBackgroundColor": {
+			"type": "string",
+			"default": "#b3261e",
+			"themeable": true,
+			"label": "Badge Background",
+			"control": "ColorControl",
+			"controlId": "badge",
+			"cssProperty": "background-color",
+			"simple": true,
+			"simpleWhen": "badge",
+			"group": "colors",
+			"position": 17,
+			"subgroup": "Subtitle and Badge",
+			"controlLabel": "Badge Background"
+		},
+		"badgeFontSize": {
+			"type": [
+				"string",
+				"number",
+				"object"
+			],
+			"default": "0.75em",
+			"themeable": true,
+			"label": "Badge Text Size",
+			"control": "SizeControl",
+			"cssProperty": "font-size",
+			"group": "tabExtras",
+			"position": 102
+		},
+		"badgeRadius": {
+			"type": [
+				"string",
+				"number",
+				"object"
+			],
+			"default": "10px",
+			"themeable": true,
+			"label": "Badge Corner Radius",
+			"control": "SizeControl",
+			"cssProperty": "border-radius",
+			"group": "tabExtras",
+			"position": 103
+		},
+		"badgeTextColor": {
+			"type": "string",
+			"default": "#ffffff",
+			"themeable": true,
+			"label": "Badge Text",
+			"control": "ColorControl",
+			"controlId": "badge",
+			"cssProperty": "color",
+			"simple": true,
+			"simpleWhen": "badge",
+			"group": "colors",
+			"position": 16,
+			"subgroup": "Subtitle and Badge",
+			"controlLabel": "Badge Text"
+		},
+		"blockId": {
+			"type": "string",
+			"default": ""
+		},
+		"borderColor": {
+			"type": [
+				"object",
+				"string",
+				"number"
+			],
+			"default": {
+				"top": "#dddddd",
+				"right": "#dddddd",
+				"bottom": "#dddddd",
+				"left": "#dddddd"
+			},
+			"themeable": true,
+			"label": "Block Border Color",
+			"control": "BorderControl",
+			"controlId": "border",
+			"controlLabel": "Border",
+			"cssProperty": "border-color",
+			"borderPart": "color",
+			"group": "borders",
+			"position": 55,
+			"subgroup": "Block"
+		},
+		"borderRadius": {
+			"type": [
+				"object",
+				"string",
+				"number"
+			],
+			"default": {
+				"topLeft": 0,
+				"topRight": 0,
+				"bottomRight": 0,
+				"bottomLeft": 0
+			},
+			"themeable": true,
+			"label": "Block Border Radius",
+			"control": "RadiusControl",
+			"cssProperty": "border-radius",
+			"unit": "px",
+			"group": "borders",
+			"position": 58,
+			"subgroup": "Block",
+			"controlLabel": "Corners"
+		},
+		"borderStyle": {
+			"type": [
+				"object",
+				"string",
+				"number"
+			],
+			"default": {
+				"top": "solid",
+				"right": "solid",
+				"bottom": "solid",
+				"left": "solid"
+			},
+			"themeable": true,
+			"label": "Block Border Style",
+			"control": "BorderControl",
+			"controlId": "border",
+			"controlLabel": "Border",
+			"cssProperty": "border-style",
+			"options": [
+				{
+					"label": "None",
+					"value": "none"
+				},
+				{
+					"label": "Solid",
+					"value": "solid"
+				},
+				{
+					"label": "Dashed",
+					"value": "dashed"
+				},
+				{
+					"label": "Dotted",
+					"value": "dotted"
+				},
+				{
+					"label": "Double",
+					"value": "double"
+				}
+			],
+			"borderPart": "style",
+			"group": "borders",
+			"position": 57,
+			"subgroup": "Block"
+		},
+		"borderWidth": {
+			"type": [
+				"string",
+				"number",
+				"object"
+			],
+			"default": 0,
+			"themeable": true,
+			"label": "Block Border Width",
+			"control": "BorderControl",
+			"controlId": "border",
+			"controlLabel": "Border",
+			"cssProperty": "border-width",
+			"borderPart": "width",
+			"group": "borders",
+			"position": 56,
+			"subgroup": "Block"
+		},
+		"currentTheme": {
+			"type": "string",
+			"default": ""
+		},
+		"enableFocusBorder": {
+			"type": "boolean",
+			"default": true,
+			"themeable": true,
+			"label": "Enable Button / Content Border",
+			"control": "ToggleControl",
+			"cssProperty": "border",
+			"help": "Border on the edge touching the content, giving it a merged look.",
+			"group": "borders",
+			"position": 47,
+			"subgroup": "Tabs",
+			"controlLabel": "Line Between the Open Tab and Its Panel"
+		},
+		"enableTabsListContentBorder": {
+			"type": "boolean",
+			"default": false,
+			"themeable": true,
+			"label": "Enable Row Divider Border",
+			"control": "ToggleControl",
+			"cssProperty": "border",
+			"help": "Enable or disable border between tab row and content",
+			"group": "row",
+			"position": 75,
+			"controlLabel": "Line Under the Row"
+		},
+		"filterColor": {
+			"type": "string",
+			"default": "#15100c",
+			"themeable": true,
+			"label": "Color",
+			"control": "ColorControl",
+			"simple": true,
+			"showWhen": {
+				"backdrop": [
+					"photo",
+					"patches"
+				]
+			},
+			"gradient": true,
+			"group": "backdrop",
+			"position": 24,
+			"subgroup": "Color Filter"
+		},
+		"filterStrength": {
+			"type": "number",
+			"default": 45,
+			"themeable": true,
+			"label": "Strength",
+			"control": "FilterControl",
+			"min": 0,
+			"max": 100,
+			"unit": "%",
+			"simple": true,
+			"showWhen": {
+				"backdrop": [
+					"photo",
+					"patches"
+				]
+			},
+			"readable": [
+				[
+					"tab-button-color-text",
+					"tab-button-color-background"
+				],
+				[
+					"tab-button-color-text-hover",
+					"tab-button-color-background-hover"
+				],
+				[
+					"tab-button-color-text-active",
+					"tab-button-color-background-active"
+				],
+				[
+					"panelTextColor",
+					"panelBackgroundColor"
+				]
+			],
+			"group": "backdrop",
+			"position": 25,
+			"subgroup": "Color Filter"
+		},
+		"glassBlur": {
+			"type": "number",
+			"default": 0,
+			"themeable": true,
+			"label": "Blur Strength",
+			"control": "GlassControl",
+			"controlId": "glass",
+			"min": 0,
+			"max": 40,
+			"unit": "px",
+			"simple": true,
+			"group": "backdrop",
+			"position": 27,
+			"subgroup": "Blur",
+			"controlLabel": "Titles and Panels"
+		},
+		"glassStrength": {
+			"type": "number",
+			"default": 100,
+			"themeable": true,
+			"label": "Color Strength",
+			"control": "GlassControl",
+			"controlId": "glass",
+			"min": 0,
+			"max": 100,
+			"unit": "%",
+			"simple": true,
+			"group": "backdrop",
+			"position": 26,
+			"subgroup": "Blur",
+			"controlLabel": "Titles and Panels"
+		},
+		"headingLevel": {
+			"type": "string",
+			"default": "none",
+			"label": "Heading Level",
+			"control": "ToggleGroupControl",
+			"options": [
+				"none",
+				"h1",
+				"h2",
+				"h3",
+				"h4",
+				"h5",
+				"h6"
+			],
+			"group": "layout",
+			"position": 64
+		},
+		"mobileLayout": {
+			"type": "string",
+			"default": "scroll",
+			"label": "On Phones",
+			"control": "ToggleGroupControl",
+			"options": [
+				{
+					"label": "Scrolling row",
+					"value": "scroll"
+				},
+				{
+					"label": "Accordion",
+					"value": "accordion"
+				}
+			],
+			"simple": true,
+			"group": "layout",
+			"position": 60
+		},
+		"orientation": {
+			"type": "string",
+			"default": "horizontal",
+			"label": "Tab Orientation",
+			"control": "ToggleGroupControl",
+			"options": [
+				{
+					"label": "Horizontal",
+					"value": "horizontal"
+				},
+				{
+					"label": "Vertical Left",
+					"value": "vertical-left"
+				},
+				{
+					"label": "Vertical Right",
+					"value": "vertical-right"
+				}
+			],
+			"simple": true,
+			"group": "layout",
+			"position": 59,
+			"controlLabel": "Orientation"
+		},
+		"ownIconColor": {
+			"type": "string",
+			"default": "inherit",
+			"themeable": true,
+			"label": "Tab Icon Color",
+			"control": "ColorControl",
+			"cssProperty": "color",
+			"simple": true,
+			"simpleWhen": "icon",
+			"inherits": "tab-button-color-text",
+			"group": "colors",
+			"position": 14,
+			"subgroup": "Icon",
+			"controlLabel": "Tab Icon"
+		},
+		"ownIconPosition": {
+			"type": "string",
+			"default": "beside",
+			"themeable": true,
+			"label": "Tab Icon Position",
+			"control": "ToggleGroupControl",
+			"options": [
+				{
+					"label": "Beside the title",
+					"value": "beside"
+				},
+				{
+					"label": "Above the title",
+					"value": "above"
+				}
+			],
+			"simple": true,
+			"simpleWhen": "icon",
+			"group": "tabExtras",
+			"position": 99
+		},
+		"ownIconSize": {
+			"type": [
+				"string",
+				"number",
+				"object"
+			],
+			"default": "1.25em",
+			"themeable": true,
+			"label": "Tab Icon Size",
+			"control": "SizeControl",
+			"cssProperty": "font-size",
+			"group": "tabExtras",
+			"position": 100
+		},
+		"panelBackgroundColor": {
+			"type": "string",
+			"default": "#ffffff",
+			"themeable": true,
+			"label": "Panel Background",
+			"control": "ColorControl",
+			"cssProperty": "background-color",
+			"simple": true,
+			"group": "colors",
+			"position": 9,
+			"subgroup": "Panel",
+			"controlLabel": "Background"
+		},
+		"panelBorderColor": {
+			"type": [
+				"object",
+				"string",
+				"number"
+			],
+			"default": {
+				"top": "#dddddd",
+				"right": "#dddddd",
+				"bottom": "#dddddd",
+				"left": "#dddddd"
+			},
+			"themeable": true,
+			"label": "Panel Border Color",
+			"control": "BorderControl",
+			"controlId": "panelBorder",
+			"controlLabel": "Border",
+			"cssProperty": "border-color",
+			"simple": true,
+			"borderPart": "color",
+			"group": "borders",
+			"position": 51,
+			"subgroup": "Panel"
+		},
+		"panelBorderRadius": {
+			"type": [
+				"object",
+				"string",
+				"number"
+			],
+			"default": {
+				"topLeft": 4,
+				"topRight": 4,
+				"bottomRight": 4,
+				"bottomLeft": 4
+			},
+			"themeable": true,
+			"label": "Panel Border Radius",
+			"control": "RadiusControl",
+			"cssProperty": "border-radius",
+			"unit": "px",
+			"simple": true,
+			"group": "borders",
+			"position": 54,
+			"subgroup": "Panel",
+			"controlLabel": "Corners"
+		},
+		"panelBorderStyle": {
+			"type": [
+				"object",
+				"string",
+				"number"
+			],
+			"default": {
+				"top": "solid",
+				"right": "solid",
+				"bottom": "solid",
+				"left": "solid"
+			},
+			"themeable": true,
+			"label": "Panel Border Style",
+			"control": "BorderControl",
+			"controlId": "panelBorder",
+			"controlLabel": "Border",
+			"cssProperty": "border-style",
+			"options": [
+				{
+					"label": "None",
+					"value": "none"
+				},
+				{
+					"label": "Solid",
+					"value": "solid"
+				},
+				{
+					"label": "Dashed",
+					"value": "dashed"
+				},
+				{
+					"label": "Dotted",
+					"value": "dotted"
+				},
+				{
+					"label": "Double",
+					"value": "double"
+				}
+			],
+			"borderPart": "style",
+			"group": "borders",
+			"position": 53,
+			"subgroup": "Panel"
+		},
+		"panelBorderWidth": {
+			"type": [
+				"string",
+				"number",
+				"object"
+			],
+			"default": 1,
+			"themeable": true,
+			"label": "Panel Border Width",
+			"control": "BorderControl",
+			"controlId": "panelBorder",
+			"controlLabel": "Border",
+			"cssProperty": "border-width",
+			"borderPart": "width",
+			"group": "borders",
+			"position": 52,
+			"subgroup": "Panel"
+		},
+		"panelTextColor": {
+			"type": "string",
+			"default": "inherit",
+			"themeable": true,
+			"label": "Panel Text",
+			"control": "ColorControl",
+			"cssProperty": "color",
+			"simple": true,
+			"group": "colors",
+			"position": 8,
+			"subgroup": "Panel",
+			"controlLabel": "Text"
+		},
+		"shadow": {
+			"type": [
+				"array",
+				"string"
+			],
+			"default": "none",
+			"themeable": true,
+			"label": "Block Shadow",
+			"control": "ShadowControl",
+			"cssProperty": "box-shadow",
+			"group": "shadows",
+			"position": 81,
+			"subgroup": "Block",
+			"controlLabel": "Shadow"
+		},
+		"shadowHover": {
+			"type": [
+				"array",
+				"string"
+			],
+			"default": "none",
+			"themeable": true,
+			"label": "Block Hover Shadow",
+			"control": "ShadowControl",
+			"cssProperty": "box-shadow",
+			"state": "hover",
+			"group": "shadows",
+			"position": 82,
+			"subgroup": "Block",
+			"controlLabel": "Shadow on Mouse Over"
+		},
+		"stretchButtonsToRow": {
+			"type": "boolean",
+			"default": false,
+			"themeable": true,
+			"label": "Stretch Buttons to Row Width",
+			"control": "ToggleControl",
+			"disabledWhen": {
+				"orientation": [
+					"vertical-left",
+					"vertical-right"
+				]
+			},
+			"help": "Make tab buttons fill the full width of the row (horizontal orientation only)",
+			"group": "row",
+			"position": 67,
+			"controlLabel": "Tabs Fill the Whole Row"
+		},
+		"subtitleColor": {
+			"type": "string",
+			"default": "inherit",
+			"themeable": true,
+			"label": "Subtitle Color",
+			"control": "ColorControl",
+			"cssProperty": "color",
+			"simple": true,
+			"simpleWhen": "subtitle",
+			"inherits": "tab-button-color-text",
+			"group": "colors",
+			"position": 15,
+			"subgroup": "Subtitle and Badge",
+			"controlLabel": "Subtitle"
+		},
+		"subtitleFontSize": {
+			"type": [
+				"string",
+				"number",
+				"object"
+			],
+			"default": "0.8em",
+			"themeable": true,
+			"label": "Subtitle Text Size",
+			"control": "SizeControl",
+			"cssProperty": "font-size",
+			"group": "tabExtras",
+			"position": 101
+		},
+		"tab-button-color-background": {
+			"type": "string",
+			"default": "#f5f5f5",
+			"themeable": true,
+			"label": "Background",
+			"control": "ColorControl",
+			"controlId": "tabButtonColor",
+			"cssProperty": "background",
+			"simple": true,
+			"group": "colors",
+			"position": 1,
+			"subgroup": "Closed Tab",
+			"controlLabel": "Background"
+		},
+		"tab-button-color-background-active": {
+			"type": "string",
+			"default": "#ffffff",
+			"themeable": true,
+			"label": "Background (Active)",
+			"control": "ColorControl",
+			"controlId": "tabButtonColor-active",
+			"cssProperty": "background",
+			"simple": true,
+			"state": "active",
+			"group": "colors",
+			"position": 6,
+			"subgroup": "Open Tab",
+			"controlLabel": "Background"
+		},
+		"tab-button-color-background-hover": {
+			"type": "string",
+			"default": "#e8e8e8",
+			"themeable": true,
+			"label": "Background (Hover)",
+			"control": "ColorControl",
+			"controlId": "tabButtonColor-hover",
+			"cssProperty": "background",
+			"simple": true,
+			"state": "hover",
+			"group": "colors",
+			"position": 4,
+			"subgroup": "Mouse Over",
+			"controlLabel": "Background"
+		},
+		"tab-button-color-text": {
+			"type": "string",
+			"default": "#666666",
+			"themeable": true,
+			"label": "Text",
+			"control": "ColorControl",
+			"controlId": "tabButtonColor",
+			"cssProperty": "color",
+			"simple": true,
+			"group": "colors",
+			"position": 0,
+			"subgroup": "Closed Tab",
+			"controlLabel": "Text"
+		},
+		"tab-button-color-text-active": {
+			"type": "string",
+			"default": "#333333",
+			"themeable": true,
+			"label": "Text (Active)",
+			"control": "ColorControl",
+			"controlId": "tabButtonColor-active",
+			"cssProperty": "color",
+			"simple": true,
+			"state": "active",
+			"group": "colors",
+			"position": 5,
+			"subgroup": "Open Tab",
+			"controlLabel": "Text"
+		},
+		"tab-button-color-text-hover": {
+			"type": "string",
+			"default": "#333333",
+			"themeable": true,
+			"label": "Text (Hover)",
+			"control": "ColorControl",
+			"controlId": "tabButtonColor-hover",
+			"cssProperty": "color",
+			"simple": true,
+			"state": "hover",
+			"group": "colors",
+			"position": 3,
+			"subgroup": "Mouse Over",
+			"controlLabel": "Text"
+		},
+		"tab-icon-animation-rotation": {
+			"type": [
+				"string",
+				"number",
+				"object"
+			],
+			"default": "180deg",
+			"themeable": true,
+			"iconKey": "iconRotation",
+			"label": "Animation Rotation",
+			"control": "SizeControl",
+			"min": -180,
+			"max": 180,
+			"step": 1,
+			"unit": "deg",
+			"showWhen": {
+				"tab-icon-show": [
+					true
+				]
+			},
+			"group": "icon",
+			"position": 89
+		},
+		"tab-icon-color": {
+			"type": "string",
+			"default": "#333333",
+			"themeable": true,
+			"iconKey": "iconInactiveColor",
+			"label": "Color",
+			"control": "ColorControl",
+			"cssProperty": "color",
+			"simple": true,
+			"showWhen": {
+				"tab-icon-show": [
+					true
+				],
+				"tab-icon-source.kind": [
+					"char",
+					"library"
+				]
+			},
+			"group": "colors",
+			"position": 12,
+			"subgroup": "Icon",
+			"controlLabel": "Icon"
+		},
+		"tab-icon-color-is-open": {
+			"type": "string",
+			"default": "#333333",
+			"themeable": true,
+			"iconKey": "iconActiveColor",
+			"label": "Color (Open)",
+			"control": "ColorControl",
+			"cssProperty": "color",
+			"showWhen": {
+				"tab-icon-show": [
+					true
+				],
+				"tab-icon-use-different-icons": [
+					true
+				],
+				"tab-icon-source-is-open.kind": [
+					"char",
+					"library"
+				]
+			},
+			"state": "is-open",
+			"group": "colors",
+			"position": 13,
+			"subgroup": "Icon",
+			"controlLabel": "Icon When Open"
+		},
+		"tab-icon-initial-rotation": {
+			"type": [
+				"string",
+				"number",
+				"object"
+			],
+			"default": "0deg",
+			"themeable": true,
+			"iconKey": "iconInactiveRotation",
+			"label": "Initial Rotation",
+			"control": "AngleControl",
+			"min": -180,
+			"max": 180,
+			"step": 1,
+			"unit": "deg",
+			"showWhen": {
+				"tab-icon-show": [
+					true
+				]
+			},
+			"group": "icon",
+			"position": 90
+		},
+		"tab-icon-initial-rotation-is-open": {
+			"type": [
+				"string",
+				"number",
+				"object"
+			],
+			"default": "0deg",
+			"themeable": true,
+			"iconKey": "iconActiveRotation",
+			"label": "Initial Rotation (Open)",
+			"control": "AngleControl",
+			"min": -180,
+			"max": 180,
+			"step": 1,
+			"unit": "deg",
+			"showWhen": {
+				"tab-icon-show": [
+					true
+				],
+				"tab-icon-use-different-icons": [
+					true
+				]
+			},
+			"state": "is-open",
+			"group": "icon",
+			"position": 96,
+			"subgroup": "Open icon"
+		},
+		"tab-icon-max-size": {
+			"type": [
+				"string",
+				"number",
+				"object"
+			],
+			"default": "24px",
+			"themeable": true,
+			"iconKey": "iconInactiveMaxSize",
+			"label": "Image Size",
+			"control": "SizeControl",
+			"cssProperty": "max-width",
+			"min": 8,
+			"max": 128,
+			"step": 1,
+			"unit": "px",
+			"responsive": true,
+			"showWhen": {
+				"tab-icon-show": [
+					true
+				],
+				"tab-icon-source.kind": [
+					"image"
+				]
+			},
+			"group": "icon",
+			"position": 87
+		},
+		"tab-icon-max-size-is-open": {
+			"type": [
+				"string",
+				"number",
+				"object"
+			],
+			"default": "24px",
+			"themeable": true,
+			"iconKey": "iconActiveMaxSize",
+			"label": "Image Size (Open)",
+			"control": "SizeControl",
+			"cssProperty": "max-width",
+			"min": 8,
+			"max": 128,
+			"step": 1,
+			"unit": "px",
+			"responsive": true,
+			"showWhen": {
+				"tab-icon-show": [
+					true
+				],
+				"tab-icon-use-different-icons": [
+					true
+				],
+				"tab-icon-source-is-open.kind": [
+					"image"
+				]
+			},
+			"state": "is-open",
+			"group": "icon",
+			"position": 95,
+			"subgroup": "Open icon"
+		},
+		"tab-icon-offset-x": {
+			"type": [
+				"string",
+				"number",
+				"object"
+			],
+			"default": "0px",
+			"themeable": true,
+			"iconKey": "iconInactiveOffsetX",
+			"label": "Offset X",
+			"control": "SizeControl",
+			"min": -100,
+			"max": 100,
+			"step": 1,
+			"unit": "px",
+			"responsive": true,
+			"showWhen": {
+				"tab-icon-show": [
+					true
+				]
+			},
+			"group": "icon",
+			"position": 91
+		},
+		"tab-icon-offset-x-is-open": {
+			"type": [
+				"string",
+				"number",
+				"object"
+			],
+			"default": "0px",
+			"themeable": true,
+			"iconKey": "iconActiveOffsetX",
+			"label": "Offset X (Open)",
+			"control": "SizeControl",
+			"min": -100,
+			"max": 100,
+			"step": 1,
+			"unit": "px",
+			"responsive": true,
+			"showWhen": {
+				"tab-icon-show": [
+					true
+				],
+				"tab-icon-use-different-icons": [
+					true
+				]
+			},
+			"state": "is-open",
+			"group": "icon",
+			"position": 97,
+			"subgroup": "Open icon"
+		},
+		"tab-icon-offset-y": {
+			"type": [
+				"string",
+				"number",
+				"object"
+			],
+			"default": "0px",
+			"themeable": true,
+			"iconKey": "iconInactiveOffsetY",
+			"label": "Offset Y",
+			"control": "SizeControl",
+			"min": -100,
+			"max": 100,
+			"step": 1,
+			"unit": "px",
+			"responsive": true,
+			"showWhen": {
+				"tab-icon-show": [
+					true
+				]
+			},
+			"group": "icon",
+			"position": 92
+		},
+		"tab-icon-offset-y-is-open": {
+			"type": [
+				"string",
+				"number",
+				"object"
+			],
+			"default": "0px",
+			"themeable": true,
+			"iconKey": "iconActiveOffsetY",
+			"label": "Offset Y (Open)",
+			"control": "SizeControl",
+			"min": -100,
+			"max": 100,
+			"step": 1,
+			"unit": "px",
+			"responsive": true,
+			"showWhen": {
+				"tab-icon-show": [
+					true
+				],
+				"tab-icon-use-different-icons": [
+					true
+				]
+			},
+			"state": "is-open",
+			"group": "icon",
+			"position": 98,
+			"subgroup": "Open icon"
+		},
+		"tab-icon-position": {
+			"type": "string",
+			"default": "right",
+			"themeable": true,
+			"iconKey": "iconPosition",
+			"label": "Icon Position",
+			"control": "ToggleGroupControl",
+			"options": [
+				{
+					"value": "left",
+					"label": "Left"
+				},
+				{
+					"value": "right",
+					"label": "Right"
+				}
+			],
+			"simple": true,
+			"showWhen": {
+				"tab-icon-show": [
+					true
+				]
+			},
+			"group": "icon",
+			"position": 85
+		},
+		"tab-icon-show": {
+			"type": "boolean",
+			"default": true,
+			"themeable": true,
+			"iconKey": "showIcon",
+			"label": "Show Icon",
+			"control": "ToggleControl",
+			"cssProperty": "display",
+			"simple": true,
+			"help": "Display icon in the block",
+			"group": "icon",
+			"position": 83
+		},
+		"tab-icon-size": {
+			"type": [
+				"string",
+				"number",
+				"object"
+			],
+			"default": "16px",
+			"themeable": true,
+			"iconKey": "iconInactiveSize",
+			"label": "Size",
+			"control": "SizeControl",
+			"cssProperty": "font-size",
+			"min": 8,
+			"max": 64,
+			"step": 1,
+			"unit": "px",
+			"responsive": true,
+			"showWhen": {
+				"tab-icon-show": [
+					true
+				],
+				"tab-icon-source.kind": [
+					"char",
+					"library"
+				]
+			},
+			"group": "icon",
+			"position": 86
+		},
+		"tab-icon-size-is-open": {
+			"type": [
+				"string",
+				"number",
+				"object"
+			],
+			"default": "16px",
+			"themeable": true,
+			"iconKey": "iconActiveSize",
+			"label": "Size (Open)",
+			"control": "SizeControl",
+			"cssProperty": "font-size",
+			"min": 8,
+			"max": 64,
+			"step": 1,
+			"unit": "px",
+			"responsive": true,
+			"showWhen": {
+				"tab-icon-show": [
+					true
+				],
+				"tab-icon-use-different-icons": [
+					true
+				],
+				"tab-icon-source-is-open.kind": [
+					"char",
+					"library"
+				]
+			},
+			"state": "is-open",
+			"group": "icon",
+			"position": 94,
+			"subgroup": "Open icon"
+		},
+		"tab-icon-source": {
+			"type": "object",
+			"default": {
+				"kind": "char",
+				"value": "▾"
+			},
+			"themeable": true,
+			"iconKey": "iconInactiveSource",
+			"label": "Icon",
+			"control": "IconPicker",
+			"simple": true,
+			"showWhen": {
+				"tab-icon-show": [
+					true
+				]
+			},
+			"group": "icon",
+			"position": 84
+		},
+		"tab-icon-source-is-open": {
+			"type": "object",
+			"default": {
+				"kind": "char",
+				"value": "▾"
+			},
+			"themeable": true,
+			"iconKey": "iconActiveSource",
+			"label": "Icon (Open)",
+			"control": "IconPicker",
+			"showWhen": {
+				"tab-icon-show": [
+					true
+				],
+				"tab-icon-use-different-icons": [
+					true
+				]
+			},
+			"state": "is-open",
+			"group": "icon",
+			"position": 93,
+			"subgroup": "Open icon"
+		},
+		"tab-icon-transform": {
+			"type": [
+				"string",
+				"number",
+				"object"
+			],
+			"themeable": true
+		},
+		"tab-icon-transform-is-open": {
+			"type": [
+				"string",
+				"number",
+				"object"
+			],
+			"themeable": true
+		},
+		"tab-icon-use-different-icons": {
+			"type": "boolean",
+			"default": false,
+			"themeable": true,
+			"iconKey": "useDifferentIcons",
+			"label": "Different Icons for Open/Close",
+			"control": "ToggleControl",
+			"showWhen": {
+				"tab-icon-show": [
+					true
+				]
+			},
+			"help": "Use different icons for open and closed states",
+			"group": "icon",
+			"position": 88
+		},
+		"tabButtonActiveBorderColor": {
+			"type": [
+				"object",
+				"string",
+				"number"
+			],
+			"default": {
+				"top": "#dddddd",
+				"right": "#dddddd",
+				"bottom": "#dddddd",
+				"left": "#dddddd"
+			},
+			"themeable": true,
+			"label": "Header Active Border Color",
+			"control": "ColorControl",
+			"cssProperty": "border-color",
+			"simple": true,
+			"state": "active",
+			"follows": {
+				"option": "panelBorderColor",
+				"css": "var(--tabs-panel-border-color)"
+			},
+			"group": "colors",
+			"position": 7,
+			"subgroup": "Open Tab",
+			"controlLabel": "Border"
+		},
+		"tabButtonActiveContentBorderColor": {
+			"type": [
+				"string",
+				"number",
+				"object"
+			],
+			"default": "#ffffff",
+			"themeable": true,
+			"label": "Active Content Edge Border Color",
+			"control": "BorderControl",
+			"controlId": "tabButtonActiveContentBorder",
+			"controlLabel": "Line of the Open Tab",
+			"borderPart": "color",
+			"showWhen": {
+				"enableFocusBorder": [
+					true
+				]
+			},
+			"state": "active",
+			"group": "borders",
+			"position": 48,
+			"subgroup": "Tabs"
+		},
+		"tabButtonActiveContentBorderStyle": {
+			"type": [
+				"string",
+				"number",
+				"object"
+			],
+			"default": "solid",
+			"themeable": true,
+			"label": "Active Content Edge Border Style",
+			"control": "BorderControl",
+			"controlId": "tabButtonActiveContentBorder",
+			"controlLabel": "Line of the Open Tab",
+			"options": [
+				{
+					"label": "None",
+					"value": "none"
+				},
+				{
+					"label": "Solid",
+					"value": "solid"
+				},
+				{
+					"label": "Dashed",
+					"value": "dashed"
+				},
+				{
+					"label": "Dotted",
+					"value": "dotted"
+				},
+				{
+					"label": "Double",
+					"value": "double"
+				}
+			],
+			"borderPart": "style",
+			"showWhen": {
+				"enableFocusBorder": [
+					true
+				]
+			},
+			"state": "active",
+			"group": "borders",
+			"position": 50,
+			"subgroup": "Tabs"
+		},
+		"tabButtonActiveContentBorderWidth": {
+			"type": [
+				"string",
+				"number",
+				"object"
+			],
+			"default": 1,
+			"themeable": true,
+			"label": "Active Content Edge Border Width",
+			"control": "BorderControl",
+			"controlId": "tabButtonActiveContentBorder",
+			"controlLabel": "Line of the Open Tab",
+			"borderPart": "width",
+			"showWhen": {
+				"enableFocusBorder": [
+					true
+				]
+			},
+			"state": "active",
+			"group": "borders",
+			"position": 49,
+			"subgroup": "Tabs"
+		},
+		"tabButtonActiveFontWeight": {
+			"type": "string",
+			"default": "bold",
+			"themeable": true,
+			"label": "Header Active Font Weight",
+			"control": "FontAppearanceControl",
+			"controlId": "tabButtonActiveAppearance",
+			"cssProperty": "font-weight",
+			"state": "active",
+			"follows": {
+				"option": "tabButtonFontWeight",
+				"css": "var(--tabs-button-font-weight)"
+			},
+			"group": "typography",
+			"position": 35,
+			"controlLabel": "Weight of the Open Tab"
+		},
+		"tabButtonBorderColor": {
+			"type": [
+				"object",
+				"string",
+				"number"
+			],
+			"default": {
+				"top": "#dddddd",
+				"right": "#dddddd",
+				"bottom": "#dddddd",
+				"left": "#dddddd"
+			},
+			"themeable": true,
+			"label": "Header Border Color",
+			"control": "BorderControl",
+			"controlId": "tabButtonBorder",
+			"controlLabel": "Border",
+			"cssProperty": "border-color",
+			"simple": true,
+			"borderPart": "color",
+			"follows": {
+				"option": "panelBorderColor",
+				"css": "var(--tabs-panel-border-color)"
+			},
+			"group": "borders",
+			"position": 42,
+			"subgroup": "Tabs"
+		},
+		"tabButtonBorderRadius": {
+			"type": [
+				"object",
+				"string",
+				"number"
+			],
+			"default": {
+				"topLeft": 4,
+				"topRight": 4,
+				"bottomRight": 0,
+				"bottomLeft": 0
+			},
+			"themeable": true,
+			"label": "Header Border Radius",
+			"control": "RadiusControl",
+			"cssProperty": "border-radius",
+			"unit": "px",
+			"simple": true,
+			"group": "borders",
+			"position": 45,
+			"subgroup": "Tabs",
+			"controlLabel": "Corners"
+		},
+		"tabButtonBorderStyle": {
+			"type": [
+				"object",
+				"string",
+				"number"
+			],
+			"default": {
+				"top": "solid",
+				"right": "solid",
+				"bottom": "solid",
+				"left": "solid"
+			},
+			"themeable": true,
+			"label": "Header Border Style",
+			"control": "BorderControl",
+			"controlId": "tabButtonBorder",
+			"controlLabel": "Border",
+			"cssProperty": "border-style",
+			"options": [
+				{
+					"label": "None",
+					"value": "none"
+				},
+				{
+					"label": "Solid",
+					"value": "solid"
+				},
+				{
+					"label": "Dashed",
+					"value": "dashed"
+				},
+				{
+					"label": "Dotted",
+					"value": "dotted"
+				},
+				{
+					"label": "Double",
+					"value": "double"
+				}
+			],
+			"borderPart": "style",
+			"group": "borders",
+			"position": 44,
+			"subgroup": "Tabs"
+		},
+		"tabButtonBorderWidth": {
+			"type": [
+				"string",
+				"number",
+				"object"
+			],
+			"default": 1,
+			"themeable": true,
+			"label": "Header Border Width",
+			"control": "BorderControl",
+			"controlId": "tabButtonBorder",
+			"controlLabel": "Border",
+			"cssProperty": "border-width",
+			"borderPart": "width",
+			"follows": {
+				"option": "panelBorderWidth",
+				"css": "var(--tabs-panel-line)",
+				"min": 1
+			},
+			"group": "borders",
+			"position": 43,
+			"subgroup": "Tabs"
+		},
+		"tabButtonFontFamily": {
+			"type": "string",
+			"default": "inherit",
+			"themeable": true,
+			"label": "Font Family",
+			"control": "FontFamilyControl",
+			"cssProperty": "font-family",
+			"simple": true,
+			"group": "typography",
+			"position": 31
+		},
+		"tabButtonFontSize": {
+			"type": [
+				"string",
+				"number",
+				"object"
+			],
+			"default": "1rem",
+			"themeable": true,
+			"label": "Header Font Size",
+			"control": "FontSizeControl",
+			"cssProperty": "font-size",
+			"simple": true,
+			"group": "typography",
+			"position": 32,
+			"controlLabel": "Font Size"
+		},
+		"tabButtonFontStyle": {
+			"type": "string",
+			"default": "normal",
+			"themeable": true,
+			"label": "Header Font Style",
+			"control": "FontAppearanceControl",
+			"controlId": "tabButtonAppearance",
+			"cssProperty": "font-style",
+			"group": "typography",
+			"position": 34
+		},
+		"tabButtonFontWeight": {
+			"type": "string",
+			"default": "500",
+			"themeable": true,
+			"label": "Header Font Weight",
+			"control": "FontAppearanceControl",
+			"controlId": "tabButtonAppearance",
+			"cssProperty": "font-weight",
+			"group": "typography",
+			"position": 33
+		},
+		"tabButtonPadding": {
+			"type": [
+				"string",
+				"number",
+				"object"
+			],
+			"default": "0.75rem",
+			"themeable": true,
+			"label": "Header Padding",
+			"control": "SizeControl",
+			"cssProperty": "padding",
+			"group": "row",
+			"position": 70,
+			"controlLabel": "Space Inside Each Tab"
+		},
+		"tabButtonShadow": {
+			"type": [
+				"array",
+				"string"
+			],
+			"default": "none",
+			"themeable": true,
+			"label": "Header Shadow",
+			"control": "ShadowControl",
+			"cssProperty": "box-shadow",
+			"group": "shadows",
+			"position": 79,
+			"subgroup": "Tabs",
+			"controlLabel": "Shadow"
+		},
+		"tabButtonShadowHover": {
+			"type": [
+				"array",
+				"string"
+			],
+			"default": "none",
+			"themeable": true,
+			"label": "Header Hover Shadow",
+			"control": "ShadowControl",
+			"cssProperty": "box-shadow",
+			"state": "hover",
+			"group": "shadows",
+			"position": 80,
+			"subgroup": "Tabs",
+			"controlLabel": "Shadow on Mouse Over"
+		},
+		"tabButtonTextAlign": {
+			"type": "string",
+			"default": "center",
+			"themeable": true,
+			"label": "Header Text Alignment",
+			"control": "ToggleGroupControl",
+			"cssProperty": "text-align",
+			"options": [
+				"left",
+				"center",
+				"right"
+			],
+			"group": "typography",
+			"position": 37,
+			"controlLabel": "Text Alignment"
+		},
+		"tabButtonTextDecoration": {
+			"type": "string",
+			"default": "none",
+			"themeable": true,
+			"label": "Header Text Decoration",
+			"control": "TextDecorationControl",
+			"cssProperty": "text-decoration",
+			"group": "typography",
+			"position": 38
+		},
+		"tabButtonTextTransform": {
+			"type": "string",
+			"default": "none",
+			"themeable": true,
+			"label": "Header Text Transform",
+			"control": "TextTransformControl",
+			"cssProperty": "text-transform",
+			"group": "typography",
+			"position": 36
+		},
+		"tabListAlignment": {
+			"type": "string",
+			"default": "flex-start",
+			"themeable": true,
+			"label": "Header Row Alignment",
+			"control": "ToggleGroupControl",
+			"cssProperty": "justify-content",
+			"options": [
+				{
+					"label": "Start",
+					"value": "flex-start"
+				},
+				{
+					"label": "Center",
+					"value": "center"
+				},
+				{
+					"label": "End",
+					"value": "flex-end"
+				}
+			],
+			"disabledWhen": {
+				"stretchButtonsToRow": [
+					true
+				]
+			},
+			"group": "row",
+			"position": 69,
+			"controlLabel": "Alignment"
+		},
+		"tabListBackgroundColor": {
+			"type": "string",
+			"default": "transparent",
+			"themeable": true,
+			"label": "Row Background",
+			"control": "ColorControl",
+			"cssProperty": "background",
+			"group": "colors",
+			"position": 11,
+			"subgroup": "Block",
+			"controlLabel": "Row Background"
+		},
+		"tabPanelLine": {
+			"type": "string",
+			"default": "none",
+			"themeable": true,
+			"label": "Line Between Tabs and Panel",
+			"control": "ToggleGroupControl",
+			"cssProperty": "z-index",
+			"options": [
+				{
+					"label": "None",
+					"value": "none"
+				},
+				{
+					"label": "Inactive tabs",
+					"value": "inactive"
+				},
+				{
+					"label": "All tabs",
+					"value": "all"
+				}
+			],
+			"group": "borders",
+			"position": 46,
+			"subgroup": "Tabs"
+		},
+		"tabs": {
+			"type": "array",
+			"default": [
+				{
+					"id": "",
+					"title": "Tab 1",
+					"content": "",
+					"isDisabled": false
+				},
+				{
+					"id": "",
+					"title": "Tab 2",
+					"content": "",
+					"isDisabled": false
+				}
+			]
+		},
+		"tabsBackground": {
+			"type": "string",
+			"default": "transparent",
+			"themeable": true,
+			"label": "Block Background",
+			"control": "ColorControl",
+			"cssProperty": "background",
+			"simple": true,
+			"group": "colors",
+			"position": 10,
+			"subgroup": "Block",
+			"controlLabel": "Background"
+		},
+		"tabsButtonGap": {
+			"type": [
+				"string",
+				"number",
+				"object"
+			],
+			"default": "0.5rem",
+			"themeable": true,
+			"label": "Button Gap",
+			"control": "SizeControl",
+			"cssProperty": "gap",
+			"simple": true,
+			"group": "layout",
+			"position": 61,
+			"controlLabel": "Space Between Tabs"
+		},
+		"tabsData": {
+			"type": "array",
+			"default": []
+		},
+		"tabsHorizontalAlign": {
+			"type": "string",
+			"default": "center",
+			"label": "Block Horizontal Alignment",
+			"control": "ToggleGroupControl",
+			"options": [
+				"left",
+				"center",
+				"right"
+			],
+			"group": "layout",
+			"position": 63,
+			"controlLabel": "Block Alignment"
+		},
+		"tabsListContentBorderColor": {
+			"type": [
+				"string",
+				"number",
+				"object"
+			],
+			"default": "transparent",
+			"themeable": true,
+			"label": "Row Divider Border Color",
+			"control": "BorderControl",
+			"controlId": "tabsListContentBorder",
+			"controlLabel": "Line of the Row",
+			"borderPart": "color",
+			"showWhen": {
+				"enableTabsListContentBorder": [
+					true
+				]
+			},
+			"group": "row",
+			"position": 76
+		},
+		"tabsListContentBorderStyle": {
+			"type": [
+				"string",
+				"number",
+				"object"
+			],
+			"default": "solid",
+			"themeable": true,
+			"label": "Row Divider Border Style",
+			"control": "BorderControl",
+			"controlId": "tabsListContentBorder",
+			"controlLabel": "Line of the Row",
+			"options": [
+				{
+					"label": "None",
+					"value": "none"
+				},
+				{
+					"label": "Solid",
+					"value": "solid"
+				},
+				{
+					"label": "Dashed",
+					"value": "dashed"
+				},
+				{
+					"label": "Dotted",
+					"value": "dotted"
+				},
+				{
+					"label": "Double",
+					"value": "double"
+				}
+			],
+			"borderPart": "style",
+			"showWhen": {
+				"enableTabsListContentBorder": [
+					true
+				]
+			},
+			"group": "row",
+			"position": 78
+		},
+		"tabsListContentBorderWidth": {
+			"type": [
+				"string",
+				"number",
+				"object"
+			],
+			"default": 1,
+			"themeable": true,
+			"label": "Row Divider Border Width",
+			"control": "BorderControl",
+			"controlId": "tabsListContentBorder",
+			"controlLabel": "Line of the Row",
+			"borderPart": "width",
+			"showWhen": {
+				"enableTabsListContentBorder": [
+					true
+				]
+			},
+			"group": "row",
+			"position": 77
+		},
+		"tabsPadding": {
+			"type": [
+				"string",
+				"number",
+				"object"
+			],
+			"default": "0px",
+			"themeable": true,
+			"label": "Block Inner Space",
+			"control": "SizeControl",
+			"cssProperty": "padding",
+			"group": "layout",
+			"position": 65,
+			"controlLabel": "Space Inside the Block"
+		},
+		"tabsRowBorderColor": {
+			"type": [
+				"object",
+				"string",
+				"number"
+			],
+			"default": {
+				"top": "#dddddd",
+				"right": "#dddddd",
+				"bottom": "#dddddd",
+				"left": "#dddddd"
+			},
+			"themeable": true,
+			"label": "Row Border Color",
+			"control": "BorderControl",
+			"controlId": "tabsRowBorder",
+			"controlLabel": "Row Border",
+			"cssProperty": "border-color",
+			"borderPart": "color",
+			"group": "row",
+			"position": 72
+		},
+		"tabsRowBorderStyle": {
+			"type": [
+				"object",
+				"string",
+				"number"
+			],
+			"default": {
+				"top": "solid",
+				"right": "solid",
+				"bottom": "solid",
+				"left": "solid"
+			},
+			"themeable": true,
+			"label": "Row Border Style",
+			"control": "BorderControl",
+			"controlId": "tabsRowBorder",
+			"controlLabel": "Row Border",
+			"cssProperty": "border-style",
+			"options": [
+				{
+					"label": "None",
+					"value": "none"
+				},
+				{
+					"label": "Solid",
+					"value": "solid"
+				},
+				{
+					"label": "Dashed",
+					"value": "dashed"
+				},
+				{
+					"label": "Dotted",
+					"value": "dotted"
+				},
+				{
+					"label": "Double",
+					"value": "double"
+				}
+			],
+			"borderPart": "style",
+			"group": "row",
+			"position": 74
+		},
+		"tabsRowBorderWidth": {
+			"type": [
+				"string",
+				"number",
+				"object"
+			],
+			"default": 0,
+			"themeable": true,
+			"label": "Row Border Width",
+			"control": "BorderControl",
+			"controlId": "tabsRowBorder",
+			"controlLabel": "Row Border",
+			"cssProperty": "border-width",
+			"borderPart": "width",
+			"group": "row",
+			"position": 73
+		},
+		"tabsRowInset": {
+			"type": [
+				"string",
+				"number",
+				"object"
+			],
+			"default": "0.5rem",
+			"themeable": true,
+			"label": "Distance to Panel Edge",
+			"control": "SizeControl",
+			"cssProperty": "padding-inline",
+			"showWhen": {
+				"orientation": [
+					"horizontal"
+				]
+			},
+			"group": "row",
+			"position": 68
+		},
+		"tabsRowSpacing": {
+			"type": [
+				"string",
+				"number",
+				"object"
+			],
+			"default": "0.5rem",
+			"themeable": true,
+			"label": "Row Spacing",
+			"control": "SizeControl",
+			"group": "row",
+			"position": 71,
+			"controlLabel": "Space Around the Row"
+		},
+		"tabStyle": {
+			"type": "string",
+			"default": "tabs",
+			"themeable": true,
+			"bringsAlong": {
+				"when": [
+					"sliding",
+					"glass",
+					"mist"
+				],
+				"values": {
+					"tab-button-color-text": "color-mix(in srgb, currentColor 74%, transparent)",
+					"tab-button-color-text-hover": "currentColor",
+					"tab-button-color-text-active": "currentColor",
+					"tabListBackgroundColor": "transparent"
+				}
+			},
+			"label": "Title Style",
+			"control": "SelectControl",
+			"options": [
+				{
+					"label": "Tabs",
+					"value": "tabs"
+				},
+				{
+					"label": "Discreet: sliding",
+					"value": "sliding"
+				},
+				{
+					"label": "Discreet: glass",
+					"value": "glass"
+				},
+				{
+					"label": "Discreet: mist",
+					"value": "mist"
+				}
+			],
+			"simple": true,
+			"help": "The discreet ones show plain titles with a faint background, on the open tab and under the mouse",
+			"group": "titleStyle",
+			"position": 39
+		},
+		"tabStyleColor": {
+			"type": "string",
+			"default": "currentColor",
+			"themeable": true,
+			"label": "Discreet Background",
+			"control": "ColorControl",
+			"simple": true,
+			"showWhen": {
+				"tabStyle": [
+					"sliding",
+					"glass",
+					"mist"
+				]
+			},
+			"inherits": "tab-button-color-text",
+			"group": "colors",
+			"position": 2,
+			"subgroup": "Closed Tab",
+			"controlLabel": "Discreet Background"
+		},
+		"tabStyleDark": {
+			"type": "boolean",
+			"default": false,
+			"themeable": true,
+			"label": "Darken Behind the Titles",
+			"control": "ToggleControl",
+			"simple": true,
+			"showWhen": {
+				"tabStyle": [
+					"sliding",
+					"glass",
+					"mist"
+				]
+			},
+			"help": "For titles over a photo",
+			"group": "titleStyle",
+			"position": 41
+		},
+		"tabStyleStrength": {
+			"type": [
+				"string",
+				"number",
+				"object"
+			],
+			"default": 100,
+			"themeable": true,
+			"label": "Background Strength",
+			"control": "RangeControl",
+			"min": 20,
+			"max": 300,
+			"step": 10,
+			"unit": "",
+			"simple": true,
+			"showWhen": {
+				"tabStyle": [
+					"sliding",
+					"glass",
+					"mist"
+				]
+			},
+			"group": "titleStyle",
+			"position": 40
+		},
+		"tabsWidth": {
+			"type": [
+				"string",
+				"number",
+				"object"
+			],
+			"default": "100%",
+			"label": "Block Width",
+			"control": "SizeControl",
+			"cssProperty": "width",
+			"responsive": true,
+			"group": "layout",
+			"position": 62
+		},
+		"textBlur": {
+			"type": [
+				"string",
+				"number",
+				"object"
+			],
+			"default": 5,
+			"themeable": true,
+			"label": "Blur the Text",
+			"control": "RangeControl",
+			"min": 1,
+			"max": 16,
+			"unit": "px",
+			"showWhen": {
+				"backdrop": [
+					"photo",
+					"patches"
+				],
+				"textPlace": [
+					"blur"
+				]
+			},
+			"group": "backdrop",
+			"position": 29,
+			"subgroup": "Text"
+		},
+		"textPlace": {
+			"type": "string",
+			"default": "front",
+			"themeable": true,
+			"label": "Text Position",
+			"control": "SelectControl",
+			"options": [
+				{
+					"value": "front",
+					"label": "In front of everything"
+				},
+				{
+					"value": "filter",
+					"label": "Behind the color filter"
+				},
+				{
+					"value": "blur",
+					"label": "Behind the blur"
+				}
+			],
+			"showWhen": {
+				"backdrop": [
+					"photo",
+					"patches"
+				]
+			},
+			"group": "backdrop",
+			"position": 28,
+			"subgroup": "Text"
+		},
+		"textReveal": {
+			"type": "boolean",
+			"default": true,
+			"themeable": true,
+			"label": "Readable on Mouse Over or Touch",
+			"control": "ToggleControl",
+			"showWhen": {
+				"backdrop": [
+					"photo",
+					"patches"
+				],
+				"textPlace": [
+					"blur"
+				]
+			},
+			"help": "Without it nobody can read the text: only for decoration",
+			"group": "backdrop",
+			"position": 30,
+			"subgroup": "Text"
+		},
+		"title": {
+			"type": "string",
+			"default": "Tabs"
+		},
+		"uniqueId": {
+			"type": "string",
+			"default": ""
+		}
+	}
+}

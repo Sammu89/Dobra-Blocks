@@ -1,0 +1,719 @@
+/**
+ * TOC Block - Frontend Styles
+ *
+ * Provides core styling for table of contents functionality.
+ * Uses CSS custom properties for theming support (3-tier cascade).
+ *
+ * @package
+ * @since 1.0.0
+ */
+
+// Import auto-generated SCSS that applies CSS variables to selectors
+@import '../../shared/reset.scss';
+@include reset-toc;
+@import './generated/styles-generated.scss';
+@import '../../shared/icon.scss';
+@import '../../shared/layout.scss';
+@import '../../shared/motion-generated.scss';
+
+/* Reset all heading margins */
+.dobra-toc {
+	h1, h2, h3, h4, h5, h6 {
+		margin: 0 !important;
+	}
+}
+
+/* Block wrapper */
+.dobra-toc {
+	background-color: var(--toc-wrapper-background-color, #ffffff);
+	overflow: hidden;
+	transition: box-shadow 0.2s ease;
+	// Border, border-radius, and box-shadow styles come from generated/styles-generated.scss
+
+	&.dobra-toc {
+		@include block-margin(toc-wrapper);
+	}
+
+	// Alignment classes
+	&.dobra-align-left {
+		margin-left: 0 !important;
+		margin-right: auto !important;
+	}
+
+	&.dobra-align-center {
+		margin-left: auto !important;
+		margin-right: auto !important;
+	}
+
+	&.dobra-align-right {
+		margin-left: auto !important;
+		margin-right: 0 !important;
+	}
+}
+
+/* Header wrapper - similar to accordion structure */
+
+/* Title/button - accordion-like structure */
+.toc-title {
+	text-align: var(--toc-title-alignment, left);
+	padding: var(--toc-title-padding);
+	border: none;
+	display: flex;
+	align-items: center;
+	justify-content: flex-start;
+	width: 100%;
+	cursor: pointer;
+	transition: background-color 0.2s ease, color 0.2s ease;
+	box-sizing: border-box;
+	gap: 0.5rem;
+
+	&.title-align-center {
+		justify-content: center;
+		text-align: center;
+	}
+
+	&.title-align-right {
+		justify-content: flex-end;
+		text-align: right;
+	}
+
+
+	&:focus {
+		// Inset box-shadow with blur for darker gradient entering from edges (top, left, right only)
+		box-shadow:
+			inset 10px 0 10px -10px rgba(0, 0, 0, 0.05),  /* left shadow */
+			inset -10px 0 10px -10px rgba(0, 0, 0, 0.05), /* right shadow */
+			inset 0 10px 10px -10px rgba(0, 0, 0, 0.05);  /* top shadow */
+		outline: none;
+	}
+
+	// Reached with the keyboard: a ring in the colour of the text, which can be read on any title.
+	// Not an outline, because it has to follow the corners of the block
+	&:focus-visible {
+		position: relative;
+
+		&::after {
+			content: "";
+			position: absolute;
+			inset: 0; // at the edge: round corners would cross the text
+			border: 3px solid currentColor;
+			border-radius: var(--toc-border-radius);
+			pointer-events: none;
+		}
+	}
+
+	// Extreme positions: keep icon anchored to edges while text aligns independently
+	&.icon-box-left,
+	&.icon-box-right {
+		justify-content: space-between;
+		gap: 0.75rem;
+	}
+}
+
+/* Title inline container for inline icon positions */
+.toc-title-inline {
+	display: inline-flex;
+	align-items: center;
+	gap: 0.5rem;
+}
+
+/* Icon slot for extreme positions */
+.toc-icon-slot {
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	flex: 0 0 auto;
+}
+
+/* Title text */
+.toc-title-text {
+	/* Use flex: 1 1 auto to allow text to grow while respecting other flex items */
+	flex: 1 1 auto;
+	/* Ensure min-width allows text to take available space */
+	/* Use !important to override WordPress RichText's inline min-width: 1px */
+	min-width: 0 !important;
+	text-align: inherit;
+	color: var(--toc-title-color, #333333);
+	font-family: var(--toc-title-font-family);
+	font-size: var(--toc-title-font-size, 1.25rem);
+	font-weight: var(--toc-title-font-weight, 700);
+	font-style: var(--toc-title-font-style, normal);
+	text-transform: var(--toc-title-text-transform, none);
+	text-decoration: var(--toc-title-text-decoration, none);
+}
+
+/* Title text wrapper for extreme positions */
+.toc-title-text-wrapper {
+	display: flex;
+	flex: 1 1 auto;
+	align-items: center;
+}
+
+.toc-title.title-align-left .toc-title-text-wrapper {
+	justify-content: flex-start;
+	text-align: left;
+}
+
+.toc-title.title-align-center .toc-title-text-wrapper {
+	justify-content: center;
+	text-align: center;
+}
+
+.toc-title.title-align-right .toc-title-text-wrapper {
+	justify-content: flex-end;
+	text-align: right;
+}
+
+/* Width and alignment */
+@include block-layout('.dobra-toc', --toc-width);
+
+/* Icon */
+@include block-icon('toc', 'toc', '.dobra-toc.is-open');
+
+/* TOC content container */
+.toc-content {
+	padding: var(--toc-wrapper-padding);
+	padding-top: var(--toc-list-top-spacing);
+	overflow: hidden;
+
+	&[hidden] {
+		display: none;
+	}
+}
+
+/* Fewer headings than the minimum */
+.dobra-toc[hidden] {
+	display: none !important;
+}
+
+.toc-reading-time {
+	display: block;
+	font-size: 0.75em;
+	font-weight: 400;
+	line-height: 1.4;
+	opacity: 0.85;
+
+	// Without a title
+	.toc-header-wrapper > & {
+		padding: var(--toc-title-padding);
+		font-size: 0.875em;
+	}
+}
+
+/* TOC list */
+.toc-list {
+	list-style-type: disc;
+	margin: 0;
+	padding: 0;
+	display: flex;
+	flex-direction: column;
+	gap: var(--toc-item-spacing, 0.5rem);
+}
+
+/* TOC list items */
+.toc-item {
+	margin-bottom: 0;
+	line-height: 1.6;
+}
+
+/* Subheadings that fold */
+.toc-item[hidden] {
+	display: none;
+}
+
+// Opening or closing: cut only above and below, the numbers are at the side
+.toc-item.is-moving {
+	clip-path: inset(0 -100vw);
+}
+
+.toc-fold {
+	display: inline-flex;
+	align-items: center;
+	justify-content: center;
+	width: 1.5rem;
+	height: 1.5rem;
+	margin: 0 0 0 0.25rem;
+	padding: 0;
+	border: 0;
+	border-radius: 4px;
+	background: none;
+	color: inherit;
+	vertical-align: middle;
+	cursor: pointer;
+
+	&::before {
+		content: "";
+		width: 0.4rem;
+		height: 0.4rem;
+		margin-top: -0.2rem;
+		border: solid currentColor;
+		border-width: 0 2px 2px 0;
+		transform: rotate(45deg);
+		transition: transform var(--toc-animation-duration, 0.3s) var(--gp-curve, ease);
+	}
+
+	&[aria-expanded="true"]::before {
+		margin-top: 0.2rem;
+		transform: rotate(225deg);
+	}
+
+	&:hover {
+		background-color: rgba(127, 127, 127, 0.2);
+	}
+
+	&:focus-visible {
+		outline: 2px solid currentColor;
+		outline-offset: 1px;
+	}
+}
+
+// Folded from the start, so nothing moves when the script arrives
+@media (scripting: enabled) {
+	@for $level from 1 through 5 {
+		.dobra-toc[data-fold-sublevels="true"]:not(.has-folds)
+			.toc-list[data-ready][data-base-level="#{$level}"]
+			.toc-item:not(.toc-h#{$level}) {
+			display: none;
+		}
+	}
+}
+
+/* Nothing to list */
+.toc-empty {
+	list-style: none;
+}
+
+/* Nested levels within TOC list */
+.toc-list ul {
+	margin: 0 !important;
+    padding: 0 !important;
+	display: flex;
+	flex-direction: column;
+	gap: var(--toc-item-spacing, 0.5rem);
+}
+
+
+/* Hierarchical numbering using CSS counters */
+.toc-list.toc-hierarchical-numbering {
+	counter-reset: toc-h1 toc-h2 toc-h3 toc-h4 toc-h5 toc-h6;
+	list-style-type: none;
+	padding-left: 0;
+
+	/* Reset nested lists to inherit parent's counter state */
+	ul {
+		counter-reset: inherit;
+		list-style-type: none;
+		padding-left: var(--toc-level-indent, 1.25rem);
+	}
+}
+
+/* Counter increment for each heading level. counter-set, because counter-reset would start
+   a new counter for the next entries instead of restarting the one they already count with */
+.toc-list.toc-hierarchical-numbering .toc-item {
+	&.toc-h1 {
+		counter-increment: toc-h1;
+		counter-set: toc-h2 0 toc-h3 0 toc-h4 0 toc-h5 0 toc-h6 0;
+	}
+	&.toc-h2 {
+		counter-increment: toc-h2;
+		counter-set: toc-h3 0 toc-h4 0 toc-h5 0 toc-h6 0;
+	}
+	&.toc-h3 {
+		counter-increment: toc-h3;
+		counter-set: toc-h4 0 toc-h5 0 toc-h6 0;
+	}
+	&.toc-h4 {
+		counter-increment: toc-h4;
+		counter-set: toc-h5 0 toc-h6 0;
+	}
+	&.toc-h5 {
+		counter-increment: toc-h5;
+		counter-set: toc-h6 0;
+	}
+	&.toc-h6 {
+		counter-increment: toc-h6;
+	}
+}
+
+/* A number has the colour of its link: outside the link it would take the colour of the page,
+   which disappears on a dark background */
+@for $level from 1 through 6 {
+	.toc-link-colors-unified .toc-h#{$level}::before {
+		color: var(--toc-link-color);
+	}
+	.toc-link-colors-per-level .toc-h#{$level}::before {
+		color: var(--toc-h#{$level}-color);
+	}
+}
+
+/* Display hierarchical numbering for each level */
+.toc-list.toc-hierarchical-numbering {
+	.toc-h1::before {
+		content: counter(toc-h1, var(--toc-h1-numbering, decimal)) ". ";
+		margin-right: 0.5em;
+	}
+
+	.toc-h2::before {
+		content: counter(toc-h1, var(--toc-h1-numbering, decimal)) "."
+			counter(toc-h2, var(--toc-h2-numbering, decimal)) ". ";
+		margin-right: 0.5em;
+	}
+
+	.toc-h3::before {
+		content: counter(toc-h1, var(--toc-h1-numbering, decimal)) "."
+			counter(toc-h2, var(--toc-h2-numbering, decimal)) "."
+			counter(toc-h3, var(--toc-h3-numbering, decimal)) ". ";
+		margin-right: 0.5em;
+	}
+
+	.toc-h4::before {
+		content: counter(toc-h1, var(--toc-h1-numbering, decimal)) "."
+			counter(toc-h2, var(--toc-h2-numbering, decimal)) "."
+			counter(toc-h3, var(--toc-h3-numbering, decimal)) "."
+			counter(toc-h4, var(--toc-h4-numbering, decimal)) ". ";
+		margin-right: 0.5em;
+	}
+
+	.toc-h5::before {
+		content: counter(toc-h1, var(--toc-h1-numbering, decimal)) "."
+			counter(toc-h2, var(--toc-h2-numbering, decimal)) "."
+			counter(toc-h3, var(--toc-h3-numbering, decimal)) "."
+			counter(toc-h4, var(--toc-h4-numbering, decimal)) "."
+			counter(toc-h5, var(--toc-h5-numbering, decimal)) ". ";
+		margin-right: 0.5em;
+	}
+
+	.toc-h6::before {
+		content: counter(toc-h1, var(--toc-h1-numbering, decimal)) "."
+			counter(toc-h2, var(--toc-h2-numbering, decimal)) "."
+			counter(toc-h3, var(--toc-h3-numbering, decimal)) "."
+			counter(toc-h4, var(--toc-h4-numbering, decimal)) "."
+			counter(toc-h5, var(--toc-h5-numbering, decimal)) "."
+			counter(toc-h6, var(--toc-h6-numbering, decimal)) ". ";
+		margin-right: 0.5em;
+	}
+
+	/* Base level overrides to avoid leading zeroes when higher levels are absent */
+	&[data-base-level="2"] {
+		.toc-h2::before {
+			content: counter(toc-h2, var(--toc-h2-numbering, decimal)) ". ";
+		}
+		.toc-h3::before {
+			content: counter(toc-h2, var(--toc-h2-numbering, decimal)) "."
+				counter(toc-h3, var(--toc-h3-numbering, decimal)) ". ";
+		}
+		.toc-h4::before {
+			content: counter(toc-h2, var(--toc-h2-numbering, decimal)) "."
+				counter(toc-h3, var(--toc-h3-numbering, decimal)) "."
+				counter(toc-h4, var(--toc-h4-numbering, decimal)) ". ";
+		}
+		.toc-h5::before {
+			content: counter(toc-h2, var(--toc-h2-numbering, decimal)) "."
+				counter(toc-h3, var(--toc-h3-numbering, decimal)) "."
+				counter(toc-h4, var(--toc-h4-numbering, decimal)) "."
+				counter(toc-h5, var(--toc-h5-numbering, decimal)) ". ";
+		}
+		.toc-h6::before {
+			content: counter(toc-h2, var(--toc-h2-numbering, decimal)) "."
+				counter(toc-h3, var(--toc-h3-numbering, decimal)) "."
+				counter(toc-h4, var(--toc-h4-numbering, decimal)) "."
+				counter(toc-h5, var(--toc-h5-numbering, decimal)) "."
+				counter(toc-h6, var(--toc-h6-numbering, decimal)) ". ";
+		}
+	}
+
+	&[data-base-level="3"] {
+		.toc-h3::before {
+			content: counter(toc-h3, var(--toc-h3-numbering, decimal)) ". ";
+		}
+		.toc-h4::before {
+			content: counter(toc-h3, var(--toc-h3-numbering, decimal)) "."
+				counter(toc-h4, var(--toc-h4-numbering, decimal)) ". ";
+		}
+		.toc-h5::before {
+			content: counter(toc-h3, var(--toc-h3-numbering, decimal)) "."
+				counter(toc-h4, var(--toc-h4-numbering, decimal)) "."
+				counter(toc-h5, var(--toc-h5-numbering, decimal)) ". ";
+		}
+		.toc-h6::before {
+			content: counter(toc-h3, var(--toc-h3-numbering, decimal)) "."
+				counter(toc-h4, var(--toc-h4-numbering, decimal)) "."
+				counter(toc-h5, var(--toc-h5-numbering, decimal)) "."
+				counter(toc-h6, var(--toc-h6-numbering, decimal)) ". ";
+		}
+	}
+
+	&[data-base-level="4"] {
+		.toc-h4::before {
+			content: counter(toc-h4, var(--toc-h4-numbering, decimal)) ". ";
+		}
+		.toc-h5::before {
+			content: counter(toc-h4, var(--toc-h4-numbering, decimal)) "."
+				counter(toc-h5, var(--toc-h5-numbering, decimal)) ". ";
+		}
+		.toc-h6::before {
+			content: counter(toc-h4, var(--toc-h4-numbering, decimal)) "."
+				counter(toc-h5, var(--toc-h5-numbering, decimal)) "."
+				counter(toc-h6, var(--toc-h6-numbering, decimal)) ". ";
+		}
+	}
+
+	&[data-base-level="5"] {
+		.toc-h5::before {
+			content: counter(toc-h5, var(--toc-h5-numbering, decimal)) ". ";
+		}
+		.toc-h6::before {
+			content: counter(toc-h5, var(--toc-h5-numbering, decimal)) "."
+				counter(toc-h6, var(--toc-h6-numbering, decimal)) ". ";
+		}
+	}
+
+	&[data-base-level="6"] {
+		.toc-h6::before {
+			content: counter(toc-h6, var(--toc-h6-numbering, decimal)) ". ";
+		}
+	}
+
+	/* Hide numbering when set to 'none' - cascade effect */
+	&[data-h1-numbering="none"] .toc-h1::before {
+		content: '';
+		margin-right: 0;
+	}
+
+	&[data-h2-numbering="none"] .toc-h2::before,
+	&[data-h2-numbering="none"] .toc-h3::before,
+	&[data-h2-numbering="none"] .toc-h4::before,
+	&[data-h2-numbering="none"] .toc-h5::before,
+	&[data-h2-numbering="none"] .toc-h6::before {
+		content: '';
+		margin-right: 0;
+	}
+
+	&[data-h3-numbering="none"] .toc-h3::before,
+	&[data-h3-numbering="none"] .toc-h4::before,
+	&[data-h3-numbering="none"] .toc-h5::before,
+	&[data-h3-numbering="none"] .toc-h6::before {
+		content: '';
+		margin-right: 0;
+	}
+
+	&[data-h4-numbering="none"] .toc-h4::before,
+	&[data-h4-numbering="none"] .toc-h5::before,
+	&[data-h4-numbering="none"] .toc-h6::before {
+		content: '';
+		margin-right: 0;
+	}
+
+	&[data-h5-numbering="none"] .toc-h5::before,
+	&[data-h5-numbering="none"] .toc-h6::before {
+		content: '';
+		margin-right: 0;
+	}
+
+	&[data-h6-numbering="none"] .toc-h6::before {
+		content: '';
+		margin-right: 0;
+	}
+}
+
+/* TOC links. Colors and typography per level come from generated/styles-generated.scss */
+.toc-link {
+	text-decoration: none;
+	transition: color 0.2s ease;
+
+	&:hover {
+		text-decoration: underline;
+	}
+
+	&.active {
+		font-weight: bold;
+	}
+}
+
+/* Position types */
+.dobra-toc[data-position-type="normal"] {
+	position: static;
+}
+
+.dobra-toc[data-position-type="sticky"] {
+	position: sticky;
+	top: var(--toc-position-top, 6.25rem);
+	z-index: var(--toc-z-index, 100);
+}
+
+.dobra-toc[data-position-type="fixed"] {
+	position: fixed;
+	top: var(--toc-position-top, 6.25rem);
+	max-width: var(--toc-max-width, 18.75rem);
+	z-index: var(--toc-z-index, 100);
+
+	/* Horizontal positioning - set via inline styles based on positionHorizontalSide */
+	/* Default to right if no inline style is set */
+	&:not([style*="left:"]):not([style*="right:"]) {
+		right: 1.25rem;
+	}
+}
+
+/* Horizontal side selectors for validation/consistency */
+.dobra-toc[data-position-horizontal-side="left"] {
+	left: var(--toc-position-horizontal-offset, auto);
+	right: auto;
+}
+
+.dobra-toc[data-position-horizontal-side="right"] {
+	right: var(--toc-position-horizontal-offset, auto);
+	left: auto;
+}
+
+/* Compact bar on phones, drawn by the page script */
+.toc-bar {
+	display: none;
+}
+
+.dobra-toc.is-compact {
+	position: static;
+
+	> .toc-header-wrapper {
+		display: none;
+	}
+
+	> .toc-bar {
+		display: flex;
+		justify-content: space-between;
+		gap: 0.75rem;
+		min-height: 3rem;
+		padding: 0.5rem 1rem;
+		font-size: 1rem;
+		line-height: 1.3;
+		text-align: left;
+	}
+
+	> .toc-content {
+		padding-top: 0.5rem;
+	}
+}
+
+.toc-bar-text {
+	display: flex;
+	flex-direction: column;
+	min-width: 0;
+}
+
+.toc-bar-title,
+.toc-bar-current {
+	overflow: hidden;
+	text-overflow: ellipsis;
+	white-space: nowrap;
+}
+
+.toc-bar-current {
+	display: none;
+}
+
+.toc-bar-arrow {
+	flex-shrink: 0;
+	width: 0.5rem;
+	height: 0.5rem;
+	margin: -0.25rem 0.25rem 0;
+	border: solid currentColor;
+	border-width: 0 2px 2px 0;
+	transform: rotate(45deg);
+	transition: transform var(--toc-animation-duration, 0.3s) var(--gp-curve, ease);
+
+	.is-compact-open > .toc-bar > & {
+		margin-top: 0.25rem;
+		transform: rotate(225deg);
+	}
+}
+
+/* The bar at the top of the screen. It wins over the width, position and margins of the block */
+.dobra-toc.is-compact.is-docked {
+	position: fixed;
+	inset: var(--toc-compact-top) 0 auto 0 !important;
+	z-index: var(--toc-z-index, 100);
+	box-sizing: border-box;
+	width: 100% !important;
+	max-width: none !important;
+	margin: 0 !important;
+	border-width: 0 0 1px;
+	border-radius: 0;
+	background:
+		linear-gradient(var(--toc-wrapper-background-color), var(--toc-wrapper-background-color))
+		var(--toc-backdrop, #fff);
+	box-shadow: 0 2px 8px rgba(0, 0, 0, 0.15);
+
+	> .toc-content {
+		max-height: 60vh;
+		overflow-y: auto;
+		overscroll-behavior: contain;
+	}
+
+	.toc-bar-current:not(:empty) {
+		display: block;
+	}
+
+	.toc-bar-text:has(.toc-bar-current:not(:empty)) .toc-bar-title {
+		font-size: 0.75em;
+		opacity: 0.8;
+	}
+}
+
+/* Reading progress: only where the table of contents stays in sight */
+.toc-progress-track {
+	display: none;
+	height: 3px;
+	background: rgba(127, 127, 127, 0.25);
+
+	.is-docked > &,
+	.dobra-toc[data-position-type="sticky"]:not(.is-compact) > &,
+	.dobra-toc[data-position-type="fixed"]:not(.is-compact) > & {
+		display: block;
+	}
+}
+
+.toc-progress {
+	height: 100%;
+	transform: scaleX(0);
+	transform-origin: left;
+}
+
+@import './backdrop';
+
+/* On paper the whole list shows, in its place */
+@media print {
+	.dobra-toc.dobra-toc {
+		position: static !important;
+	}
+
+	.toc-content[hidden] {
+		display: block;
+	}
+
+	.dobra-toc .toc-item[hidden] {
+		display: list-item;
+	}
+
+	.toc-bar,
+	.toc-fold,
+	.toc-icon-wrapper,
+	.toc-progress-track {
+		display: none !important;
+	}
+
+	.dobra-toc.is-compact > .toc-header-wrapper {
+		display: block;
+	}
+}
+
+/* Accessibility - Reduced motion */
+@media (prefers-reduced-motion: reduce) {
+
+	.toc-toggle-button,
+	.toc-icon-wrapper,
+	.toc-icon,
+	.toc-bar-arrow,
+	.toc-fold::before,
+	.toc-link {
+		transition: none !important;
+	}
+}

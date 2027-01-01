@@ -1,0 +1,737 @@
+/**
+ * Tabs Block - Frontend Styles
+ *
+ * Provides core styling for tabs functionality on the frontend.
+ * Supports both horizontal and vertical orientations.
+ * Uses CSS custom properties from schema (single source of truth).
+ *
+ * @package
+ * @since 1.0.0
+ */
+
+// Import auto-generated SCSS that applies CSS variables to selectors
+@import '../../shared/reset.scss';
+@include reset-tabs;
+@import './generated/styles-generated.scss';
+@import '../../shared/icon.scss';
+@import '../../shared/layout.scss';
+@import '../../shared/closed-panel.scss';
+@import '../../shared/panel-content.scss';
+@include panel-content(".tab-panel");
+@import '../../shared/motion-generated.scss';
+
+/* Headings around the titles; the ones in the content keep their margins */
+.dobra-tabs {
+	.tab-heading {
+		margin: 0 !important;
+	}
+}
+
+/*
+ * Lengths taken from the borders of the panel and of the tabs. Registered, so that a border with
+ * a different width on each side, which no length can hold, gives 1px or 2px instead of nothing.
+ */
+@property --tabs-panel-line {
+	syntax: "<length>";
+	inherits: true;
+	initial-value: 1px;
+}
+
+@property --tabs-panel-overlap {
+	syntax: "<length>";
+	inherits: false;
+	initial-value: 1px;
+}
+
+@property --tabs-active-edge {
+	syntax: "<length>";
+	inherits: false;
+	initial-value: 2px;
+}
+
+/* Registered, so that 0, 0px and 0rem are the same in the style queries of .tab-panel */
+@property --tabs-row-inset {
+	syntax: "<length-percentage>";
+	inherits: true;
+	initial-value: 8px;
+}
+
+:where(.dobra-tabs) {
+	/* Width of the border of the tabs until someone chooses one. A panel without border leaves it at 1px */
+	--tabs-panel-line: max(1px, var(--tabs-panel-border-width));
+}
+
+/* Block wrapper */
+.dobra-tabs {
+	overflow: clip;
+	transition: box-shadow 0.2s ease;
+	margin-top: 1em;
+	margin-bottom: 1em;
+	// Border, border-radius, and box-shadow styles come from generated/styles-generated.scss
+
+	// Alignment classes
+	&.dobra-align-left {
+		margin-left: 0 !important;
+		margin-right: auto !important;
+	}
+
+	&.dobra-align-center {
+		margin-left: auto !important;
+		margin-right: auto !important;
+	}
+
+	&.dobra-align-right {
+		margin-left: auto !important;
+		margin-right: 0 !important;
+	}
+}
+
+/* Tab list wrapper for horizontal scrolling */
+.tabs-list-wrapper {
+	position: relative;
+	display: flex;
+	align-items: stretch;
+	background: var(--tabs-list-bg);
+	/* Allow vertical overflow so the tabs can overlap the border of the panel */
+	overflow: visible;
+}
+
+/* Scroll navigation buttons */
+.tabs-scroll-button {
+	position: absolute;
+	top: 50%;
+	transform: translateY(-50%);
+	width: 2rem;
+	height: 2rem;
+	border: 1px solid rgba(0, 0, 0, 0.1);
+	border-radius: 2px;
+	background: white;
+	cursor: pointer;
+	z-index: 7; /* Above every tab: the active one goes up to 6 (--tabs-panel-edge-layer * 3) */
+	display: none; /* Hidden by default, shown by JS when needed */
+	align-items: center;
+	justify-content: center;
+	transition: all 0.3s ease;
+	opacity: 0.9;
+	color: #444; /* Not the colour of the tabs, which can be white like this button */
+	pointer-events: auto; /* Ensure buttons are clickable */
+	box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+
+	&:hover:not(:disabled) {
+		opacity: 1;
+		box-shadow: 0 2px 6px rgba(0, 0, 0, 0.15);
+	}
+
+	/* Reached with the keyboard, as on the tabs */
+	&:focus-visible {
+		outline: 3px solid currentColor !important;
+		outline-offset: -4px !important;
+		opacity: 1;
+	}
+
+	&:disabled {
+		opacity: 0; /* Fade out completely when disabled */
+		pointer-events: none; /* Don't capture clicks when invisible */
+		cursor: default;
+	}
+
+	&.scroll-left {
+		left: 0.5rem;
+	}
+
+	&.scroll-right {
+		right: 0.5rem;
+	}
+
+	/* Show when parent has overflow class */
+	.tabs-list-wrapper.has-overflow & {
+		display: flex;
+	}
+}
+
+/* Tab list (navigation) */
+.tabs-list {
+	display: flex;
+	gap: var(--tabs-button-gap);
+	background: var(--tabs-list-bg);
+	/* "safe": a centred row that does not fit starts at the first tab, or nobody could reach it */
+	justify-content: safe var(--tabs-list-align);
+	overflow-x: auto;
+	overflow-y: visible;
+	flex-wrap: nowrap; /* Changed from wrap to nowrap for horizontal scrolling */
+	/* Horizontal orientation padding: top, and left/right, each with its own option */
+	/* Bottom padding removed to allow seamless connection with content panel */
+	padding-left: var(--tabs-row-inset);
+	padding-right: var(--tabs-row-inset);
+	padding-bottom: 0;
+	padding-top: var(--tabs-row-spacing);
+	outline: none !important;
+	/* Divider border - bottom edge on horizontal (controlled by enableDividerBorder toggle) */
+	border-bottom: var(--tabs-list-divider-border-width) var(--tabs-list-divider-border-style) var(--tabs-list-divider-border-color);
+	// Other border styles come from generated/styles-generated.scss
+	/* Hide scrollbar but keep functionality */
+	scrollbar-width: none; /* Firefox */
+	-ms-overflow-style: none; /* IE/Edge */
+	scroll-behavior: smooth;
+	flex: 1; /* Take available space */
+	/* The tabs reach over the border of the panel, exactly; .tab-button says which ones cover it */
+	--tabs-panel-overlap: var(--tabs-panel-border-width);
+	margin-bottom: calc(-1 * var(--tabs-panel-overlap));
+
+	&::-webkit-scrollbar {
+		display: none; /* Chrome/Safari/Opera */
+	}
+
+	/* When stretch buttons is enabled, prevent wrapping */
+	.dobra-tabs[data-orientation="horizontal"][data-stretch-buttons="true"] & {
+		flex-wrap: nowrap;
+	}
+
+	/* Base vertical - shared by both left and right */
+	&[role="tablist"][aria-orientation="vertical"] {
+		flex-direction: column;
+		/* Vertical orientation padding: top/bottom use row spacing var, left/right depend on orientation */
+		padding-top: var(--tabs-row-spacing);
+		padding-bottom: var(--tabs-row-spacing);
+	}
+
+	/* Vertical-left: nav on left, border on right */
+	.dobra-tabs[data-orientation="vertical-left"] &[role="tablist"] {
+		padding-right: 0;
+		/* Let the list size itself to the widest button */
+		width: max-content;
+		flex: 0 0 auto;
+		min-width: 0;
+		padding-left: var(--tabs-row-spacing);
+		border-right: var(--tabs-list-divider-border-width) var(--tabs-list-divider-border-style) var(--tabs-list-divider-border-color);
+		/* Same overlap as in the horizontal row, so the active tab covers the border of the panel.
+		   None with a divider of its own, which the panel would hide */
+		margin-right: min(0px, var(--tabs-list-divider-border-width) * 1000 - var(--tabs-panel-overlap));
+	}
+
+	/* Vertical-right: nav on right, border on left */
+	.dobra-tabs[data-orientation="vertical-right"] &[role="tablist"] {
+		padding-left: 0;
+		/* Let the list size itself to the widest button */
+		width: max-content;
+		flex: 0 0 auto;
+		min-width: 0;
+		padding-right: var(--tabs-row-spacing);
+		border-left: var(--tabs-list-divider-border-width) var(--tabs-list-divider-border-style) var(--tabs-list-divider-border-color);
+		/* Same overlap as in the horizontal row, so the active tab covers the border of the panel.
+		   None with a divider of its own, which the panel would hide */
+		margin-left: min(0px, var(--tabs-list-divider-border-width) * 1000 - var(--tabs-panel-overlap));
+	}
+}
+
+/* Tab heading wrapper (when headingLevel is set) */
+.tab-heading {
+	margin: 0;
+	padding: 0;
+	display: contents; // Makes heading transparent to flexbox layout
+}
+
+/* Buttons are laid out directly by the row, so stretching works */
+.tabs-list > span {
+	display: contents;
+}
+
+/* Tab button */
+.tab-button {
+	padding: var(--tabs-button-padding);
+	font-size: var(--tabs-button-font-size);
+	font-weight: var(--tabs-button-font-weight);
+	font-style: var(--tabs-button-font-style);
+	text-transform: var(--tabs-button-text-transform);
+	text-decoration: var(--tabs-button-text-decoration);
+	text-align: var(--tabs-button-text-align);
+	cursor: pointer;
+	white-space: nowrap;
+	transition: color 0.2s ease, border-color 0.2s ease, background-color 0.2s ease, box-shadow 0.2s ease, transform 0.15s ease;
+	outline: none !important;
+	display: block;
+	width: auto;
+	position: relative;
+	/* "Line between tabs and panel": 2 none, 1 inactive tabs, 0 all tabs. At layer 0 the panel,
+	   which comes later in the page, draws its border over the tab */
+	z-index: max(0, var(--tabs-panel-edge-layer) - 1);
+	// Border, border-radius, and box-shadow styles come from generated/styles-generated.scss
+
+	/* Stretch buttons to full width when toggle is enabled (horizontal only) */
+	.dobra-tabs[data-orientation="horizontal"][data-stretch-buttons="true"] & {
+		width: 100%;
+		flex: 1 1 0; /* Equal width distribution */
+	}
+
+	/* Hide content-facing border for inactive tabs (per orientation) */
+	.dobra-tabs[data-orientation="horizontal"] & {
+		&:not(.active):not([aria-selected="true"]) {
+			border-bottom-style: none !important;
+			border-bottom-width: 0 !important;
+		}
+	}
+
+	.dobra-tabs[data-orientation="vertical-left"] & {
+		&:not(.active):not([aria-selected="true"]) {
+			border-right-style: none !important;
+			border-right-width: 0 !important;
+		}
+	}
+
+	.dobra-tabs[data-orientation="vertical-right"] & {
+		&:not(.active):not([aria-selected="true"]) {
+			border-left-style: none !important;
+			border-left-width: 0 !important;
+		}
+	}
+
+	/* In vertical layouts, always size to content regardless of stretch setting */
+	.dobra-tabs[data-orientation="vertical-left"] &,
+	.dobra-tabs[data-orientation="vertical-right"] & {
+		width: auto;
+	}
+
+	&:hover:not(:disabled) {
+		box-shadow: var(--tabs-button-border-shadow-hover);
+	}
+
+	&:focus {
+		// Use same colors as normal state to prevent theme CSS override
+		background: var(--tabs-button-background);
+		color: var(--tabs-button-color);
+		// Override WordPress global focus outline style
+		outline: none;
+		// Default (horizontal): shadow from top, left, right - NOT bottom (content edge)
+		box-shadow:
+			inset 0 4px 6px -2px rgba(0, 0, 0, 0.08),
+			inset 4px 0 6px -2px rgba(0, 0, 0, 0.06),
+			inset -4px 0 6px -2px rgba(0, 0, 0, 0.06);
+	}
+
+	/* Vertical-left focus: shadow from top, bottom, left - NOT right (content edge) */
+	.dobra-tabs[data-orientation="vertical-left"] .tabs-list &:focus {
+		box-shadow:
+			inset 0 4px 6px -2px rgba(0, 0, 0, 0.08),
+			inset 0 -4px 6px -2px rgba(0, 0, 0, 0.08),
+			inset 4px 0 6px -2px rgba(0, 0, 0, 0.06);
+	}
+
+	/* Vertical-right focus: shadow from top, bottom, right - NOT left (content edge) */
+	.dobra-tabs[data-orientation="vertical-right"] .tabs-list &:focus {
+		box-shadow:
+			inset 0 4px 6px -2px rgba(0, 0, 0, 0.08),
+			inset 0 -4px 6px -2px rgba(0, 0, 0, 0.08),
+			inset -4px 0 6px -2px rgba(0, 0, 0, 0.06);
+	}
+
+	&.active,
+	&[aria-selected="true"] {
+		/* Again after :focus, or the tab keeps the colours of a closed one after a click */
+		background: var(--tabs-button-background-active);
+		color: var(--tabs-button-color-active);
+		font-weight: var(--tabs-button-active-font-weight);
+		border-color: var(--tabs-button-active-border-color);
+		border-bottom-color: var(--tabs-button-active-content-border-color);
+		border-bottom-width: var(--tabs-button-active-content-border-width);
+		border-bottom-style: var(--tabs-button-active-content-border-style);
+		/* The edge towards the panel stays out of sight, up to 2px, so the tops line up */
+		--tabs-active-edge: min(2px, var(--tabs-button-active-content-border-width));
+		margin-bottom: calc(-1 * var(--tabs-active-edge));
+		z-index: calc(var(--tabs-panel-edge-layer) * 3);
+
+		/* The title has a weight of its own, which would hide the one of the open tab */
+		.tab-button-text {
+			font-weight: inherit;
+		}
+	}
+
+	/* Reached with the keyboard: a ring in the colour of the text, which can be read on any tab,
+	   inside the border */
+	&:focus-visible {
+		outline: 3px solid currentColor !important;
+		outline-offset: calc(-6px - var(--tabs-button-border-width)) !important;
+	}
+
+	&:disabled {
+		opacity: 0.5;
+		cursor: not-allowed;
+	}
+
+	/* Vertical-left: focus border on right, active tab connects to panel */
+	.dobra-tabs[data-orientation="vertical-left"] .tabs-list & {
+		&.active,
+		&[aria-selected="true"] {
+			/* Content edge uses dedicated color; others stay on active border color */
+			border-color: var(--tabs-button-active-border-color);
+			border-right-color: var(--tabs-button-active-content-border-color);
+			border-right-width: var(--tabs-button-active-content-border-width);
+			border-right-style: var(--tabs-button-active-content-border-style);
+			border-bottom-width: var(--tabs-button-border-width);
+			border-bottom-style: var(--tabs-button-border-style);
+			margin-bottom: 0;
+			margin-right: calc(-1 * var(--tabs-active-edge));
+		}
+	}
+
+	/* Vertical-right: focus border on left, active tab connects to panel */
+	.dobra-tabs[data-orientation="vertical-right"] .tabs-list & {
+		&.active,
+		&[aria-selected="true"] {
+			/* Content edge uses dedicated color; others stay on active border color */
+			border-color: var(--tabs-button-active-border-color);
+			border-left-color: var(--tabs-button-active-content-border-color);
+			border-left-width: var(--tabs-button-active-content-border-width);
+			border-left-style: var(--tabs-button-active-content-border-style);
+			border-bottom-width: var(--tabs-button-border-width);
+			border-bottom-style: var(--tabs-button-border-style);
+			margin-bottom: 0;
+			margin-left: calc(-1 * var(--tabs-active-edge));
+		}
+	}
+}
+
+/* Active content-edge pseudo elements (keep the edge in one piece) */
+.dobra-tabs[data-orientation="horizontal"] .tab-button.active::after,
+.dobra-tabs[data-orientation="horizontal"] .tab-button[aria-selected="true"]::after {
+	content: '';
+	position: absolute;
+	left: 0;
+	right: 0;
+	bottom: calc(-1 * var(--tabs-button-active-content-border-width));
+	height: 0;
+	border-bottom: var(--tabs-button-active-content-border-width)
+		var(--tabs-button-active-content-border-style)
+		var(--tabs-button-active-content-border-color);
+	pointer-events: none;
+	z-index: 2;
+}
+
+.dobra-tabs[data-orientation="vertical-left"] .tab-button.active::after,
+.dobra-tabs[data-orientation="vertical-left"] .tab-button[aria-selected="true"]::after {
+	content: '';
+	position: absolute;
+	top: 0;
+	bottom: 0;
+	right: calc(-1 * var(--tabs-button-active-content-border-width));
+	width: 0;
+	border-right: var(--tabs-button-active-content-border-width)
+		var(--tabs-button-active-content-border-style)
+		var(--tabs-button-active-content-border-color);
+	pointer-events: none;
+	z-index: 2;
+}
+
+.dobra-tabs[data-orientation="vertical-right"] .tab-button.active::after,
+.dobra-tabs[data-orientation="vertical-right"] .tab-button[aria-selected="true"]::after {
+	content: '';
+	position: absolute;
+	top: 0;
+	bottom: 0;
+	left: calc(-1 * var(--tabs-button-active-content-border-width));
+	width: 0;
+	border-left: var(--tabs-button-active-content-border-width)
+		var(--tabs-button-active-content-border-style)
+		var(--tabs-button-active-content-border-color);
+	pointer-events: none;
+	z-index: 2;
+}
+
+/* Width and alignment */
+@include block-layout('.dobra-tabs', --tabs-width);
+
+/* Icon */
+@include block-icon('tab', 'tabs', '.tab-button.active');
+
+/* Icon margin based on position */
+.dobra-tabs[data-icon-position="left"] .tab-icon-wrapper {
+	margin-right: 0.5rem;
+	margin-left: 0;
+}
+
+.dobra-tabs[data-icon-position="right"] .tab-icon-wrapper {
+	margin-left: 0.5rem;
+	margin-right: 0;
+}
+
+/* Icon of each tab */
+.tab-own-icon {
+	display: inline-flex;
+	align-items: center;
+	justify-content: center;
+	margin-right: 0.4em;
+	line-height: 1;
+	vertical-align: middle;
+
+	// The title typography does not apply to the icon
+	font-weight: normal;
+	font-style: normal;
+	text-decoration: none;
+	text-transform: none;
+
+	svg,
+	.dashicons {
+		width: 1em;
+		height: 1em;
+		font-size: inherit;
+		line-height: 1;
+	}
+}
+
+.tab-own-icon-image {
+	width: 1em;
+	height: 1em;
+	object-fit: contain;
+}
+
+/* A line of its own, so the icon follows the alignment of the title */
+.dobra-tabs[data-own-icon-position="above"] .tab-own-icon-wrapper {
+	display: block;
+	margin-bottom: 0.35em;
+
+	.tab-own-icon {
+		margin: 0;
+	}
+}
+
+/* Badge of each tab */
+.tab-badge {
+	display: inline-block;
+	min-width: 1.6em;
+	margin-left: 0.25em;
+	padding: 0.2em 0.55em;
+	box-sizing: border-box;
+	font-weight: 600;
+	font-style: normal;
+	line-height: 1.2;
+	text-align: center;
+	text-decoration: none;
+	text-transform: none;
+	vertical-align: middle;
+}
+
+/* Title and subtitle, with the icon of the block beside both */
+.tab-body {
+	display: inline-block;
+	vertical-align: middle;
+}
+
+.tab-subtitle {
+	display: block;
+	margin-top: 0.15em;
+	font-weight: 400;
+	font-style: normal;
+	line-height: 1.3;
+	text-decoration: none;
+	text-transform: none;
+}
+
+/* Tabs panels container */
+.tabs-panels {
+	position: relative;
+	outline: none !important;
+}
+
+/* Tab panel */
+.tab-panel {
+	color: var(--tabs-panel-color);
+	background-color: var(--tabs-panel-bg);
+	padding: 1.5rem;
+	height: 100%;
+	box-sizing: border-box;
+	overflow: hidden;
+	outline: none !important;
+	// Border and border-radius styles come from generated/styles-generated.scss
+
+	@include closed-panel;
+
+	/* The keyboard stops here too, after the tab */
+	&:focus-visible {
+		outline: 3px solid currentColor !important;
+		outline-offset: calc(-6px - var(--tabs-panel-border-width)) !important;
+	}
+}
+
+/*
+ * A tab on the very edge of the panel goes straight down into it: a round corner there would leave
+ * a notch. Only the corners with a tab above change. Browsers without style queries keep them round.
+ */
+.tabs-panels {
+	--tabs-row-reach: one-side;
+}
+
+.dobra-tabs[data-stretch-buttons="true"] > .tabs-panels,
+.tabs-list-wrapper.has-overflow + .tabs-panels {
+	--tabs-row-reach: both-sides;
+}
+
+.dobra-tabs[data-orientation="vertical-left"] > .tabs-panels,
+.dobra-tabs[data-orientation="vertical-right"] > .tabs-panels,
+.dobra-tabs.is-stacked > .tabs-panels {
+	--tabs-row-reach: none;
+}
+
+@container style(--tabs-row-inset: 0px) and style(--tabs-row-reach: one-side) and style(--tabs-list-align: flex-start) {
+	.tab-panel {
+		border-top-left-radius: 0;
+	}
+}
+
+@container style(--tabs-row-inset: 0px) and style(--tabs-row-reach: one-side) and style(--tabs-list-align: flex-end) {
+	.tab-panel {
+		border-top-right-radius: 0;
+	}
+}
+
+@container style(--tabs-row-inset: 0px) and style(--tabs-row-reach: both-sides) {
+	.tab-panel {
+		border-top-left-radius: 0;
+		border-top-right-radius: 0;
+	}
+}
+
+/* Layout variations */
+
+/* Vertical-left layout: nav on left, content on right */
+.dobra-tabs[data-orientation="vertical-left"] {
+	display: flex;
+	flex-direction: row;
+	gap: 0;
+	align-items: stretch;
+
+	.tabs-list {
+		flex-shrink: 0;
+		min-width: 12.5rem;
+	}
+
+	.tabs-panels {
+		flex: 1;
+	}
+
+}
+
+/* Vertical-right layout: nav on right, content on left */
+.dobra-tabs[data-orientation="vertical-right"] {
+	display: flex;
+	flex-direction: row-reverse;
+	gap: 0;
+	align-items: stretch;
+
+	.tabs-list {
+		flex-shrink: 0;
+		min-width: 12.5rem;
+	}
+
+	.tabs-panels {
+		flex: 1;
+	}
+
+}
+
+[data-dobra-device="tablet"] .tab-panel,
+[data-dobra-device="mobile"] .tab-panel {
+	padding: 1rem;
+}
+
+/* On phones, one title under another instead of a row */
+// The row is gone, and the titles may only be readable on its background: each brings its piece
+@mixin stacked-title {
+	display: block;
+	background: var(--tabs-list-bg);
+	border-radius: var(--tabs-button-border-radius);
+}
+
+.dobra-tabs.is-stacked {
+	display: block;
+
+	> .tabs-list-wrapper,
+	> .tabs-list {
+		display: none;
+	}
+
+	.tabs-panels > span,
+	.tabs-panels > .tab-heading {
+		@include stacked-title;
+	}
+
+	.tabs-panels > * > .tab-button {
+		display: flex;
+		align-items: center;
+		gap: 0.5rem;
+		width: 100%;
+		border-bottom-style: var(--tabs-button-border-style) !important;
+		border-bottom-width: var(--tabs-button-border-width) !important;
+		text-align: left;
+		white-space: normal;
+		margin: 0;
+
+		// An arrow at the end, in the place of the edge that joins a tab to its panel
+		&::after {
+			content: "";
+			position: static;
+			flex: none;
+			width: 0.45em;
+			height: 0.45em;
+			margin: -0.2em 0.25em 0 auto;
+			border: solid currentColor;
+			border-width: 0 2px 2px 0;
+			transform: rotate(45deg);
+			transition: transform 0.2s ease;
+		}
+
+		&.active::after {
+			margin-top: 0.2em;
+			transform: rotate(225deg);
+		}
+
+		// The icon of the block does the same
+		&:has(.tab-icon-wrapper)::after {
+			display: none;
+		}
+	}
+
+	// The space between the parts of the title is enough, except next to a subtitle
+	.tab-button > .tab-own-icon-wrapper .tab-own-icon {
+		margin-right: 0;
+	}
+
+	&[data-icon-position="right"] .tab-icon-wrapper {
+		margin-left: auto;
+	}
+
+	.tab-panel {
+		height: auto;
+	}
+}
+
+/* On paper every panel shows, each under its title */
+@media print {
+	.dobra-tabs {
+		display: block !important;
+
+		.tabs-list-wrapper,
+		.tabs-list,
+		.tabs-panels > * > .tab-button {
+			display: none !important;
+		}
+
+		.tab-panel::before {
+			content: attr(data-tab-title);
+			display: block;
+			margin-bottom: 0.5em;
+			font-weight: 700;
+		}
+	}
+}
+
+@import './backdrop';
+@import './discreet';
+
+/* Accessibility - Reduced motion */
+@media (prefers-reduced-motion: reduce) {
+
+	.tab-button,
+	.tab-icon-wrapper,
+	.tab-icon {
+		transition: none !important;
+	}
+}

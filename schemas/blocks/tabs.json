@@ -1,0 +1,1795 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "Tabs Block Theme Configuration",
+  "version": "1.0.0",
+  "description": "Complete theme and appearance configuration for Tabs blocks",
+  "blockType": "tabs",
+  "blockName": "Tabs",
+  "sidebar": [
+    {
+      "id": "colors",
+      "title": "Colors",
+      "openIn": ["simple", "advanced"],
+      "sections": [
+        {
+          "title": "Closed Tab",
+          "controls": {
+            "tab-button-color-text": "Text",
+            "tab-button-color-background": "Background",
+            "tabStyleColor": "Discreet Background"
+          }
+        },
+        {
+          "title": "Mouse Over",
+          "controls": {
+            "tab-button-color-text-hover": "Text",
+            "tab-button-color-background-hover": "Background"
+          }
+        },
+        {
+          "title": "Open Tab",
+          "controls": {
+            "tab-button-color-text-active": "Text",
+            "tab-button-color-background-active": "Background",
+            "tabButtonActiveBorderColor": "Border"
+          }
+        },
+        {
+          "title": "Panel",
+          "controls": {
+            "panelTextColor": "Text",
+            "panelBackgroundColor": "Background"
+          }
+        },
+        {
+          "title": "Block",
+          "controls": {
+            "tabsBackground": "Background",
+            "tabListBackgroundColor": "Row Background"
+          }
+        },
+        {
+          "title": "Icon",
+          "controls": {
+            "tab-icon-color": "Icon",
+            "tab-icon-color-is-open": "Icon When Open",
+            "ownIconColor": "Tab Icon"
+          }
+        },
+        {
+          "title": "Subtitle and Badge",
+          "controls": {
+            "subtitleColor": "Subtitle",
+            "badgeTextColor": "Badge Text",
+            "badgeBackgroundColor": "Badge Background"
+          }
+        }
+      ]
+    },
+    {
+      "id": "backdrop",
+      "title": "Background and Blur",
+      "openIn": ["simple"],
+      "sections": [
+        {
+          "title": "",
+          "controls": [
+            "backdrop",
+            "backdropImage",
+            "backdropPatch1",
+            "backdropPatch2",
+            "backdropBlur",
+            "backdropPlace"
+          ]
+        },
+        {
+          "title": "Color Filter",
+          "controls": [
+            "filterColor",
+            "filterStrength"
+          ]
+        },
+        {
+          "title": "Blur",
+          "controls": {
+            "glass": "Titles and Panels"
+          }
+        },
+        {
+          "title": "Text",
+          "controls": [
+            "textPlace",
+            "textBlur",
+            "textReveal"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "typography",
+      "title": "Tab Typography",
+      "openIn": ["simple", "advanced"],
+      "sections": [
+        {
+          "title": "",
+          "controls": {
+            "tabButtonFontFamily": "",
+            "tabButtonFontSize": "Font Size",
+            "tabButtonAppearance": "",
+            "tabButtonActiveAppearance": "Weight of the Open Tab",
+            "tabButtonTextTransform": "",
+            "tabButtonTextAlign": "Text Alignment",
+            "tabButtonTextDecoration": ""
+          }
+        }
+      ]
+    },
+    {
+      "id": "titleStyle",
+      "title": "Title Style",
+      "openIn": [],
+      "sections": [
+        {
+          "title": "",
+          "controls": [
+            "tabStyle",
+            "tabStyleStrength",
+            "tabStyleDark"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "borders",
+      "title": "Borders and Corners",
+      "openIn": ["advanced"],
+      "sections": [
+        {
+          "title": "Tabs",
+          "controls": {
+            "tabButtonBorder": "Border",
+            "tabButtonBorderRadius": "Corners",
+            "tabPanelLine": "",
+            "enableFocusBorder": "Line Between the Open Tab and Its Panel",
+            "tabButtonActiveContentBorder": "Line of the Open Tab"
+          }
+        },
+        {
+          "title": "Panel",
+          "controls": {
+            "panelBorder": "Border",
+            "panelBorderRadius": "Corners"
+          }
+        },
+        {
+          "title": "Block",
+          "controls": {
+            "border": "Border",
+            "borderRadius": "Corners"
+          }
+        }
+      ]
+    },
+    {
+      "id": "layout",
+      "title": "Layout",
+      "openIn": ["simple"],
+      "sections": [
+        {
+          "title": "",
+          "controls": {
+            "orientation": "Orientation",
+            "mobileLayout": "",
+            "tabsButtonGap": "Space Between Tabs",
+            "tabsWidth": "",
+            "tabsHorizontalAlign": "Block Alignment",
+            "headingLevel": "",
+            "tabsPadding": "Space Inside the Block",
+            "activationMode": ""
+          }
+        }
+      ]
+    },
+    {
+      "id": "row",
+      "title": "Tab Row",
+      "openIn": [],
+      "sections": [
+        {
+          "title": "",
+          "controls": {
+            "stretchButtonsToRow": "Tabs Fill the Whole Row",
+            "tabsRowInset": "",
+            "tabListAlignment": "Alignment",
+            "tabButtonPadding": "Space Inside Each Tab",
+            "tabsRowSpacing": "Space Around the Row",
+            "tabsRowBorder": "",
+            "enableTabsListContentBorder": "Line Under the Row",
+            "tabsListContentBorder": "Line of the Row"
+          }
+        }
+      ]
+    },
+    {
+      "id": "shadows",
+      "title": "Shadows",
+      "openIn": [],
+      "sections": [
+        {
+          "title": "Tabs",
+          "controls": {
+            "tabButtonShadow": "Shadow",
+            "tabButtonShadowHover": "Shadow on Mouse Over"
+          }
+        },
+        {
+          "title": "Block",
+          "controls": {
+            "shadow": "Shadow",
+            "shadowHover": "Shadow on Mouse Over"
+          }
+        }
+      ]
+    },
+    {
+      "id": "icon",
+      "title": "Icon",
+      "openIn": ["simple"],
+      "sections": [
+        {
+          "title": "",
+          "controls": [
+            "tab-icon-show",
+            "tab-icon-source",
+            "tab-icon-position",
+            "tab-icon-size",
+            "tab-icon-max-size",
+            "tab-icon-use-different-icons",
+            "tab-icon-animation-rotation",
+            "tab-icon-initial-rotation",
+            "tab-icon-offset-x",
+            "tab-icon-offset-y"
+          ]
+        },
+        {
+          "title": "Open icon",
+          "controls": [
+            "tab-icon-source-is-open",
+            "tab-icon-size-is-open",
+            "tab-icon-max-size-is-open",
+            "tab-icon-initial-rotation-is-open",
+            "tab-icon-offset-x-is-open",
+            "tab-icon-offset-y-is-open"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "tabExtras",
+      "title": "Tab Icons, Subtitles and Badges",
+      "openIn": [],
+      "sections": [
+        {
+          "title": "",
+          "controls": [
+            "ownIconPosition",
+            "ownIconSize",
+            "subtitleFontSize",
+            "badgeFontSize",
+            "badgeRadius"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "animation",
+      "title": "Animation",
+      "openIn": [],
+      "sections": [
+        {
+          "title": "",
+          "controls": [
+            "animationType",
+            "animationDuration",
+            "animationCurve"
+          ]
+        }
+      ]
+    }
+  ],
+  "attributes": {
+    "tabsWidth": {
+      "type": "string",
+      "default": "100%",
+      "label": "Block Width",
+      "description": "Tabs container width",
+      "control": "SizeControl",
+      "appliesTo": "wrapper",
+      "cssVar": "tabs-width",
+      "cssProperty": "width",
+      "responsive": true,
+      "themeable": false,
+      "alwaysSaved": true
+    },
+    "headingLevel": {
+      "type": "string",
+      "default": "none",
+      "label": "Heading Level",
+      "description": "Semantic HTML heading level (none, h1-h6)",
+      "control": "ToggleGroupControl",
+      "options": [
+        "none",
+        "h1",
+        "h2",
+        "h3",
+        "h4",
+        "h5",
+        "h6"
+      ],
+      "themeable": false,
+      "outputsCSS": false,
+      "dataAttr": "heading-level",
+      "alwaysSaved": true
+    },
+    "tabsHorizontalAlign": {
+      "type": "string",
+      "default": "center",
+      "label": "Block Horizontal Alignment",
+      "description": "Horizontal alignment of the tabs block",
+      "control": "ToggleGroupControl",
+      "options": [
+        "left",
+        "center",
+        "right"
+      ],
+      "themeable": false
+    },
+    "orientation": {
+      "type": "string",
+      "default": "horizontal",
+      "label": "Tab Orientation",
+      "description": "Tab layout orientation",
+      "control": "ToggleGroupControl",
+      "options": [
+        {
+          "label": "Horizontal",
+          "value": "horizontal"
+        },
+        {
+          "label": "Vertical Left",
+          "value": "vertical-left"
+        },
+        {
+          "label": "Vertical Right",
+          "value": "vertical-right"
+        }
+      ],
+      "themeable": false,
+      "outputsCSS": false,
+      "dataAttr": "orientation",
+      "alwaysSaved": true,
+      "simple": true
+    },
+    "activationMode": {
+      "type": "string",
+      "default": "click",
+      "label": "Activation Mode",
+      "description": "How tabs are activated (click or hover)",
+      "control": "ToggleGroupControl",
+      "options": [
+        {
+          "label": "Click",
+          "value": "click"
+        },
+        {
+          "label": "Hover",
+          "value": "hover"
+        }
+      ],
+      "themeable": false,
+      "reason": "generalal",
+      "dataAttr": "activation-mode",
+      "alwaysSaved": true
+    },
+    "title": {
+      "type": "string",
+      "default": "Tabs",
+      "label": "Title",
+      "description": "Block title (for accessibility)",
+      "themeable": false,
+      "outputsCSS": false
+    },
+    "tabs": {
+      "type": "array",
+      "default": [
+        {
+          "id": "",
+          "title": "Tab 1",
+          "content": "",
+          "isDisabled": false
+        },
+        {
+          "id": "",
+          "title": "Tab 2",
+          "content": "",
+          "isDisabled": false
+        }
+      ],
+      "label": "Tabs",
+      "description": "Array of tab items with title, content, and state",
+      "themeable": false,
+      "outputsCSS": false
+    },
+    "tabsData": {
+      "type": "array",
+      "default": [],
+      "label": "Tabs Data",
+      "description": "Synchronized tab button data for server-side rendering",
+      "themeable": false,
+      "outputsCSS": false
+    },
+    "currentTheme": {
+      "type": "string",
+      "default": "",
+      "label": "Theme",
+      "description": "Currently active theme name (empty = Default)",
+      "themeable": false,
+      "outputsCSS": false
+    },
+    "uniqueId": {
+      "type": "string",
+      "default": "",
+      "label": "Unique ID",
+      "description": "Auto-generated unique block identifier",
+      "themeable": false,
+      "outputsCSS": false
+    },
+    "blockId": {
+      "type": "string",
+      "default": "",
+      "label": "Block ID",
+      "description": "Block-specific identification",
+      "themeable": false,
+      "outputsCSS": false
+    },
+    "borderColor": {
+      "type": "object",
+      "default": {
+        "top": "#dddddd",
+        "right": "#dddddd",
+        "bottom": "#dddddd",
+        "left": "#dddddd"
+      },
+      "label": "Block Border Color",
+      "description": "Border color for main tabs wrapper",
+      "control": "BorderControl",
+      "appliesTo": "wrapper",
+      "cssVar": "tabs-border-color",
+      "cssProperty": "border-color",
+      "themeable": true,
+      "controlId": "border",
+      "controlLabel": "Block Border",
+      "borderPart": "color"
+    },
+    "borderWidth": {
+      "type": "number",
+      "default": 0,
+      "label": "Block Border Width",
+      "description": "Border width for main wrapper",
+      "control": "BorderControl",
+      "appliesTo": "wrapper",
+      "cssVar": "tabs-border-width",
+      "cssProperty": "border-width",
+      "themeable": true,
+      "controlId": "border",
+      "controlLabel": "Block Border",
+      "borderPart": "width"
+    },
+    "borderStyle": {
+      "type": "object",
+      "default": {
+        "top": "solid",
+        "right": "solid",
+        "bottom": "solid",
+        "left": "solid"
+      },
+      "label": "Block Border Style",
+      "description": "Border style for wrapper",
+      "control": "BorderControl",
+      "options": [
+        {
+          "label": "None",
+          "value": "none"
+        },
+        {
+          "label": "Solid",
+          "value": "solid"
+        },
+        {
+          "label": "Dashed",
+          "value": "dashed"
+        },
+        {
+          "label": "Dotted",
+          "value": "dotted"
+        },
+        {
+          "label": "Double",
+          "value": "double"
+        }
+      ],
+      "appliesTo": "wrapper",
+      "cssVar": "tabs-border-style",
+      "cssProperty": "border-style",
+      "themeable": true,
+      "controlId": "border",
+      "controlLabel": "Block Border",
+      "borderPart": "style"
+    },
+    "borderRadius": {
+      "type": "object",
+      "default": {
+        "topLeft": 0,
+        "topRight": 0,
+        "bottomRight": 0,
+        "bottomLeft": 0
+      },
+      "label": "Block Border Radius",
+      "description": "Corner radius for main wrapper",
+      "control": "RadiusControl",
+      "appliesTo": "wrapper",
+      "cssVar": "tabs-border-radius",
+      "cssProperty": "border-radius",
+      "themeable": true,
+      "unit": "px"
+    },
+    "shadow": {
+      "type": "string",
+      "default": "none",
+      "label": "Block Shadow",
+      "description": "Box shadow for main wrapper",
+      "control": "ShadowControl",
+      "appliesTo": "wrapper",
+      "cssVar": "tabs-border-shadow",
+      "cssProperty": "box-shadow",
+      "themeable": true
+    },
+    "shadowHover": {
+      "type": "string",
+      "default": "none",
+      "label": "Block Hover Shadow",
+      "description": "Box shadow for wrapper on hover",
+      "control": "ShadowControl",
+      "state": "hover",
+      "appliesTo": "wrapper",
+      "cssVar": "tabs-border-shadow-hover",
+      "cssProperty": "box-shadow",
+      "themeable": true
+    },
+    "tabButtonColor": {
+      "type": "color-panel",
+      "appliesTo": "tabButton",
+      "states": [
+        "base",
+        "hover",
+        "active"
+      ],
+      "fields": [
+        "text",
+        "background"
+      ],
+      "cssVar": "tabs-button",
+      "needsMapping": true,
+      "default": {
+        "text": "#666666",
+        "background": "#f5f5f5",
+        "hover": {
+          "text": "#333333",
+          "background": "#e8e8e8"
+        },
+        "active": {
+          "text": "#333333",
+          "background": "#ffffff"
+        }
+      },
+      "simple": true
+    },
+    "tabButtonFontFamily": {
+      "type": "string",
+      "default": "inherit",
+      "label": "Font Family",
+      "description": "Font of the tab titles",
+      "control": "FontFamilyControl",
+      "appliesTo": "tabButtonText",
+      "cssVar": "tabs-button-font-family",
+      "cssProperty": "font-family",
+      "themeable": true,
+      "simple": true
+    },
+    "tabButtonFontSize": {
+      "type": "number",
+      "default": "1rem",
+      "label": "Header Font Size",
+      "description": "Font size for tab buttons (rem)",
+      "control": "FontSizeControl",
+      "appliesTo": "tabButtonText",
+      "cssVar": "tabs-button-font-size",
+      "cssProperty": "font-size",
+      "themeable": true,
+      "simple": true
+    },
+    "tabButtonFontWeight": {
+      "type": "string",
+      "default": "500",
+      "label": "Header Font Weight",
+      "description": "Font weight for tab buttons",
+      "control": "FontAppearanceControl",
+      "appliesTo": "tabButtonText",
+      "cssVar": "tabs-button-font-weight",
+      "cssProperty": "font-weight",
+      "themeable": true,
+      "controlId": "tabButtonAppearance"
+    },
+    "tabButtonFontStyle": {
+      "type": "string",
+      "default": "normal",
+      "label": "Header Font Style",
+      "description": "Font style for tab buttons",
+      "control": "FontAppearanceControl",
+      "appliesTo": "tabButtonText",
+      "cssVar": "tabs-button-font-style",
+      "cssProperty": "font-style",
+      "themeable": true,
+      "controlId": "tabButtonAppearance"
+    },
+    "tabButtonTextTransform": {
+      "type": "string",
+      "default": "none",
+      "label": "Header Text Transform",
+      "description": "Text transformation for tab buttons",
+      "control": "TextTransformControl",
+      "appliesTo": "tabButtonText",
+      "cssVar": "tabs-button-text-transform",
+      "cssProperty": "text-transform",
+      "themeable": true
+    },
+    "tabButtonTextDecoration": {
+      "type": "string",
+      "default": "none",
+      "label": "Header Text Decoration",
+      "description": "Text decoration for tab buttons",
+      "control": "TextDecorationControl",
+      "appliesTo": "tabButtonText",
+      "cssVar": "tabs-button-text-decoration",
+      "cssProperty": "text-decoration",
+      "themeable": true
+    },
+    "tabButtonTextAlign": {
+      "type": "string",
+      "default": "center",
+      "label": "Header Text Alignment",
+      "description": "Text alignment for tab buttons",
+      "control": "ToggleGroupControl",
+      "options": [
+        "left",
+        "center",
+        "right"
+      ],
+      "appliesTo": "tabButton",
+      "cssVar": "tabs-button-text-align",
+      "cssProperty": "text-align",
+      "themeable": true
+    },
+    "tabButtonPadding": {
+      "type": "number",
+      "default": "0.75rem",
+      "label": "Header Padding",
+      "description": "Padding for tab buttons in rem (vertical/horizontal will be computed)",
+      "control": "SizeControl",
+      "appliesTo": "tabButton",
+      "cssVar": "tabs-button-padding",
+      "cssProperty": "padding",
+      "themeable": true,
+      "transformValue": "paddingRectangle"
+    },
+    "tabButtonActiveFontWeight": {
+      "type": "string",
+      "default": "bold",
+      "label": "Header Active Font Weight",
+      "description": "Font weight for active/selected tab button",
+      "control": "FontAppearanceControl",
+      "state": "active",
+      "appliesTo": "tabButton",
+      "cssVar": "tabs-button-active-font-weight",
+      "cssProperty": "font-weight",
+      "themeable": true,
+      "needsMapping": true,
+      "controlId": "tabButtonActiveAppearance",
+      "follows": {
+        "option": "tabButtonFontWeight",
+        "css": "var(--tabs-button-font-weight)"
+      }
+    },
+    "tabButtonBorderColor": {
+      "type": "object",
+      "default": {
+        "top": "#dddddd",
+        "right": "#dddddd",
+        "bottom": "#dddddd",
+        "left": "#dddddd"
+      },
+      "label": "Header Border Color",
+      "description": "Border color for inactive tab buttons",
+      "control": "BorderControl",
+      "appliesTo": "tabButton",
+      "cssVar": "tabs-button-border-color",
+      "cssProperty": "border-color",
+      "themeable": true,
+      "controlId": "tabButtonBorder",
+      "controlLabel": "Header Border",
+      "borderPart": "color",
+      "simple": true,
+      "follows": {
+        "option": "panelBorderColor",
+        "css": "var(--tabs-panel-border-color)"
+      }
+    },
+    "tabButtonActiveBorderColor": {
+      "type": "object",
+      "default": {
+        "top": "#dddddd",
+        "right": "#dddddd",
+        "bottom": "#dddddd",
+        "left": "#dddddd"
+      },
+      "label": "Header Active Border Color",
+      "description": "Border color for the active tab",
+      "control": "ColorControl",
+      "state": "active",
+      "appliesTo": "tabButton",
+      "cssVar": "tabs-button-active-border-color",
+      "cssProperty": "border-color",
+      "themeable": true,
+      "simple": true,
+      "follows": {
+        "option": "panelBorderColor",
+        "css": "var(--tabs-panel-border-color)"
+      }
+    },
+    "tabButtonBorderWidth": {
+      "type": "number",
+      "default": 1,
+      "label": "Header Border Width",
+      "description": "Border width for tab buttons",
+      "control": "BorderControl",
+      "appliesTo": "tabButton",
+      "cssVar": "tabs-button-border-width",
+      "cssProperty": "border-width",
+      "themeable": true,
+      "controlId": "tabButtonBorder",
+      "controlLabel": "Header Border",
+      "borderPart": "width",
+      "follows": {
+        "option": "panelBorderWidth",
+        "css": "var(--tabs-panel-line)",
+        "min": 1
+      }
+    },
+    "tabButtonBorderStyle": {
+      "type": "object",
+      "default": {
+        "top": "solid",
+        "right": "solid",
+        "bottom": "solid",
+        "left": "solid"
+      },
+      "label": "Header Border Style",
+      "description": "Border style for tab buttons",
+      "control": "BorderControl",
+      "options": [
+        {
+          "label": "None",
+          "value": "none"
+        },
+        {
+          "label": "Solid",
+          "value": "solid"
+        },
+        {
+          "label": "Dashed",
+          "value": "dashed"
+        },
+        {
+          "label": "Dotted",
+          "value": "dotted"
+        },
+        {
+          "label": "Double",
+          "value": "double"
+        }
+      ],
+      "appliesTo": "tabButton",
+      "cssVar": "tabs-button-border-style",
+      "cssProperty": "border-style",
+      "themeable": true,
+      "controlId": "tabButtonBorder",
+      "controlLabel": "Header Border",
+      "borderPart": "style"
+    },
+    "tabButtonBorderRadius": {
+      "type": "object",
+      "default": {
+        "topLeft": 4,
+        "topRight": 4,
+        "bottomRight": 0,
+        "bottomLeft": 0
+      },
+      "label": "Header Border Radius",
+      "description": "Corner radius for tab buttons",
+      "control": "RadiusControl",
+      "appliesTo": "tabButton",
+      "cssVar": "tabs-button-border-radius",
+      "cssProperty": "border-radius",
+      "themeable": true,
+      "unit": "px",
+      "simple": true
+    },
+    "tabButtonShadow": {
+      "type": "string",
+      "default": "none",
+      "label": "Header Shadow",
+      "description": "Box shadow for tab buttons",
+      "control": "ShadowControl",
+      "appliesTo": "tabButton",
+      "cssVar": "tabs-button-border-shadow",
+      "cssProperty": "box-shadow",
+      "themeable": true
+    },
+    "tabButtonShadowHover": {
+      "type": "string",
+      "default": "none",
+      "label": "Header Hover Shadow",
+      "description": "Box shadow for tab buttons on hover",
+      "control": "ShadowControl",
+      "state": "hover",
+      "appliesTo": "tabButton",
+      "cssVar": "tabs-button-border-shadow-hover",
+      "cssProperty": "box-shadow",
+      "themeable": true
+    },
+    "tabPanelLine": {
+      "type": "string",
+      "default": "none",
+      "label": "Line Between Tabs and Panel",
+      "description": "Whether the border of the panel also runs under the tabs",
+      "control": "ToggleGroupControl",
+      "options": [
+        {
+          "label": "None",
+          "value": "none"
+        },
+        {
+          "label": "Inactive tabs",
+          "value": "inactive"
+        },
+        {
+          "label": "All tabs",
+          "value": "all"
+        }
+      ],
+      "appliesTo": "tabButton",
+      "cssVar": "tabs-panel-edge-layer",
+      "cssProperty": "z-index",
+      "cssValueMap": {
+        "none": "2",
+        "inactive": "1",
+        "all": "0"
+      },
+      "themeable": true
+    },
+    "enableFocusBorder": {
+      "type": "boolean",
+      "default": true,
+      "label": "Enable Button / Content Border",
+      "description": "Border on the edge touching the content, giving it a merged look.",
+      "control": "ToggleControl",
+      "appliesTo": "tabButton",
+      "cssVar": "tabs-enable-focus-border",
+      "cssProperty": "border",
+      "themeable": true,
+      "outputsCSS": false
+    },
+    "tabButtonActiveContentBorderColor": {
+      "type": "string",
+      "default": "#ffffff",
+      "label": "Active Content Edge Border Color",
+      "description": "Color of the border. Keep it the same color as panel background for a merged look.",
+      "control": "BorderControl",
+      "state": "active",
+      "appliesTo": "tabButton",
+      "cssVar": "tabs-button-active-content-border-color",
+      "themeable": true,
+      "dependsOn": "orientation",
+      "variants": {
+        "horizontal": {
+          "cssProperty": "border-bottom-color"
+        },
+        "vertical-left": {
+          "cssProperty": "border-right-color"
+        },
+        "vertical-right": {
+          "cssProperty": "border-left-color"
+        },
+        "_default": {
+          "cssProperty": "border-bottom-color"
+        }
+      },
+      "controlId": "tabButtonActiveContentBorder",
+      "controlLabel": "Active Content Edge Border",
+      "borderPart": "color",
+      "showWhen": {
+        "enableFocusBorder": [
+          true
+        ]
+      }
+    },
+    "tabButtonActiveContentBorderWidth": {
+      "type": "number",
+      "default": 1,
+      "label": "Active Content Edge Border Width",
+      "description": "Width of the active button edge touching content",
+      "control": "BorderControl",
+      "state": "active",
+      "appliesTo": "tabButton",
+      "cssVar": "tabs-button-active-content-border-width",
+      "themeable": true,
+      "dependsOn": "orientation",
+      "variants": {
+        "horizontal": {
+          "cssProperty": "border-bottom-width"
+        },
+        "vertical-left": {
+          "cssProperty": "border-right-width"
+        },
+        "vertical-right": {
+          "cssProperty": "border-left-width"
+        },
+        "_default": {
+          "cssProperty": "border-bottom-width"
+        }
+      },
+      "controlId": "tabButtonActiveContentBorder",
+      "controlLabel": "Active Content Edge Border",
+      "borderPart": "width",
+      "showWhen": {
+        "enableFocusBorder": [
+          true
+        ]
+      }
+    },
+    "tabButtonActiveContentBorderStyle": {
+      "type": "string",
+      "default": "solid",
+      "label": "Active Content Edge Border Style",
+      "description": "Style of the active button edge touching content",
+      "control": "BorderControl",
+      "state": "active",
+      "options": [
+        {
+          "label": "None",
+          "value": "none"
+        },
+        {
+          "label": "Solid",
+          "value": "solid"
+        },
+        {
+          "label": "Dashed",
+          "value": "dashed"
+        },
+        {
+          "label": "Dotted",
+          "value": "dotted"
+        },
+        {
+          "label": "Double",
+          "value": "double"
+        }
+      ],
+      "appliesTo": "tabButton",
+      "cssVar": "tabs-button-active-content-border-style",
+      "themeable": true,
+      "dependsOn": "orientation",
+      "variants": {
+        "horizontal": {
+          "cssProperty": "border-bottom-style"
+        },
+        "vertical-left": {
+          "cssProperty": "border-right-style"
+        },
+        "vertical-right": {
+          "cssProperty": "border-left-style"
+        },
+        "_default": {
+          "cssProperty": "border-bottom-style"
+        }
+      },
+      "controlId": "tabButtonActiveContentBorder",
+      "controlLabel": "Active Content Edge Border",
+      "borderPart": "style",
+      "showWhen": {
+        "enableFocusBorder": [
+          true
+        ]
+      }
+    },
+    "tabListBackgroundColor": {
+      "type": "string",
+      "default": "transparent",
+      "label": "Row Background",
+      "description": "Background color for the tab navigation bar",
+      "control": "ColorControl",
+      "appliesTo": "tabsList",
+      "cssVar": "tabs-list-bg",
+      "cssProperty": "background",
+      "themeable": true
+    },
+    "tabsRowBorderColor": {
+      "type": "object",
+      "default": {
+        "top": "#dddddd",
+        "right": "#dddddd",
+        "bottom": "#dddddd",
+        "left": "#dddddd"
+      },
+      "label": "Row Border Color",
+      "description": "Border color for the tab row",
+      "control": "BorderControl",
+      "appliesTo": "tabsList",
+      "cssVar": "tabs-row-border-color",
+      "cssProperty": "border-color",
+      "themeable": true,
+      "controlId": "tabsRowBorder",
+      "controlLabel": "Row Border",
+      "borderPart": "color"
+    },
+    "tabsRowBorderWidth": {
+      "type": "number",
+      "default": 0,
+      "label": "Row Border Width",
+      "description": "Border width for the tab row",
+      "control": "BorderControl",
+      "appliesTo": "tabsList",
+      "cssVar": "tabs-row-border-width",
+      "cssProperty": "border-width",
+      "themeable": true,
+      "controlId": "tabsRowBorder",
+      "controlLabel": "Row Border",
+      "borderPart": "width"
+    },
+    "tabsRowBorderStyle": {
+      "type": "object",
+      "default": {
+        "top": "solid",
+        "right": "solid",
+        "bottom": "solid",
+        "left": "solid"
+      },
+      "label": "Row Border Style",
+      "description": "Border style for the tab row",
+      "control": "BorderControl",
+      "options": [
+        {
+          "label": "None",
+          "value": "none"
+        },
+        {
+          "label": "Solid",
+          "value": "solid"
+        },
+        {
+          "label": "Dashed",
+          "value": "dashed"
+        },
+        {
+          "label": "Dotted",
+          "value": "dotted"
+        },
+        {
+          "label": "Double",
+          "value": "double"
+        }
+      ],
+      "appliesTo": "tabsList",
+      "cssVar": "tabs-row-border-style",
+      "cssProperty": "border-style",
+      "themeable": true,
+      "controlId": "tabsRowBorder",
+      "controlLabel": "Row Border",
+      "borderPart": "style"
+    },
+    "tabsRowSpacing": {
+      "type": "number",
+      "default": "0.5rem",
+      "label": "Row Spacing",
+      "description": "Padding/spacing for the tab row (rem)",
+      "control": "SizeControl",
+      "appliesTo": "tabsList",
+      "cssVar": "tabs-row-spacing",
+      "themeable": true,
+      "dependsOn": "orientation",
+      "variants": {
+        "horizontal": {
+          "cssProperty": "padding-top"
+        },
+        "vertical-left": {
+          "cssProperty": "padding-left"
+        },
+        "vertical-right": {
+          "cssProperty": "padding-right"
+        },
+        "_default": {
+          "cssProperty": "padding-top"
+        }
+      }
+    },
+    "tabsRowInset": {
+      "type": "number",
+      "default": "0.5rem",
+      "label": "Distance to Panel Edge",
+      "description": "Space between the first or last tab and the edge of the panel (horizontal orientation only). At 0 the tab sits on the edge",
+      "control": "SizeControl",
+      "appliesTo": "tabsList",
+      "cssVar": "tabs-row-inset",
+      "cssProperty": "padding-inline",
+      "themeable": true,
+      "showWhen": {
+        "orientation": [
+          "horizontal"
+        ]
+      }
+    },
+    "tabsButtonGap": {
+      "type": "number",
+      "default": "0.5rem",
+      "label": "Button Gap",
+      "description": "Spacing between individual tab buttons (rem)",
+      "control": "SizeControl",
+      "appliesTo": "tabsList",
+      "cssVar": "tabs-button-gap",
+      "cssProperty": "gap",
+      "themeable": true,
+      "simple": true
+    },
+    "stretchButtonsToRow": {
+      "type": "boolean",
+      "default": false,
+      "label": "Stretch Buttons to Row Width",
+      "description": "Make tab buttons fill the full width of the row (horizontal orientation only)",
+      "control": "ToggleControl",
+      "themeable": true,
+      "outputsCSS": false,
+      "disabledWhen": {
+        "orientation": [
+          "vertical-left",
+          "vertical-right"
+        ]
+      },
+      "dataAttr": "stretch-buttons",
+      "alwaysSaved": true
+    },
+    "tabListAlignment": {
+      "type": "string",
+      "default": "flex-start",
+      "label": "Header Row Alignment",
+      "description": "Alignment of tabs along the main axis",
+      "control": "ToggleGroupControl",
+      "options": [
+        {
+          "label": "Start",
+          "value": "flex-start"
+        },
+        {
+          "label": "Center",
+          "value": "center"
+        },
+        {
+          "label": "End",
+          "value": "flex-end"
+        }
+      ],
+      "appliesTo": "tabsList",
+      "cssVar": "tabs-list-align",
+      "cssProperty": "justify-content",
+      "themeable": true,
+      "disabledWhen": {
+        "stretchButtonsToRow": [
+          true
+        ]
+      }
+    },
+    "enableTabsListContentBorder": {
+      "type": "boolean",
+      "default": false,
+      "label": "Enable Row Divider Border",
+      "description": "Enable or disable border between tab row and content",
+      "control": "ToggleControl",
+      "appliesTo": "tabsList",
+      "cssVar": "tabs-enable-list-divider-border",
+      "cssProperty": "border",
+      "themeable": true,
+      "outputsCSS": false
+    },
+    "tabsListContentBorderColor": {
+      "type": "string",
+      "default": "transparent",
+      "label": "Row Divider Border Color",
+      "description": "Color of the tab row edge that touches the content",
+      "control": "BorderControl",
+      "appliesTo": "tabsList",
+      "cssVar": "tabs-list-divider-border-color",
+      "themeable": true,
+      "dependsOn": "orientation",
+      "variants": {
+        "horizontal": {
+          "cssProperty": "border-bottom-color"
+        },
+        "vertical-left": {
+          "cssProperty": "border-right-color"
+        },
+        "vertical-right": {
+          "cssProperty": "border-left-color"
+        },
+        "_default": {
+          "cssProperty": "border-bottom-color"
+        }
+      },
+      "controlId": "tabsListContentBorder",
+      "controlLabel": "Row Divider Border",
+      "borderPart": "color",
+      "showWhen": {
+        "enableTabsListContentBorder": [
+          true
+        ]
+      }
+    },
+    "tabsListContentBorderWidth": {
+      "type": "number",
+      "default": 1,
+      "label": "Row Divider Border Width",
+      "description": "Width of the tab row edge that touches the content",
+      "control": "BorderControl",
+      "appliesTo": "tabsList",
+      "cssVar": "tabs-list-divider-border-width",
+      "themeable": true,
+      "dependsOn": "orientation",
+      "variants": {
+        "horizontal": {
+          "cssProperty": "border-bottom-width"
+        },
+        "vertical-left": {
+          "cssProperty": "border-right-width"
+        },
+        "vertical-right": {
+          "cssProperty": "border-left-width"
+        },
+        "_default": {
+          "cssProperty": "border-bottom-width"
+        }
+      },
+      "controlId": "tabsListContentBorder",
+      "controlLabel": "Row Divider Border",
+      "borderPart": "width",
+      "showWhen": {
+        "enableTabsListContentBorder": [
+          true
+        ]
+      }
+    },
+    "tabsListContentBorderStyle": {
+      "type": "string",
+      "default": "solid",
+      "label": "Row Divider Border Style",
+      "description": "Style of the tab row edge that touches the content",
+      "control": "BorderControl",
+      "options": [
+        {
+          "label": "None",
+          "value": "none"
+        },
+        {
+          "label": "Solid",
+          "value": "solid"
+        },
+        {
+          "label": "Dashed",
+          "value": "dashed"
+        },
+        {
+          "label": "Dotted",
+          "value": "dotted"
+        },
+        {
+          "label": "Double",
+          "value": "double"
+        }
+      ],
+      "appliesTo": "tabsList",
+      "cssVar": "tabs-list-divider-border-style",
+      "themeable": true,
+      "dependsOn": "orientation",
+      "variants": {
+        "horizontal": {
+          "cssProperty": "border-bottom-style"
+        },
+        "vertical-left": {
+          "cssProperty": "border-right-style"
+        },
+        "vertical-right": {
+          "cssProperty": "border-left-style"
+        },
+        "_default": {
+          "cssProperty": "border-bottom-style"
+        }
+      },
+      "controlId": "tabsListContentBorder",
+      "controlLabel": "Row Divider Border",
+      "borderPart": "style",
+      "showWhen": {
+        "enableTabsListContentBorder": [
+          true
+        ]
+      }
+    },
+    "panelBackgroundColor": {
+      "type": "string",
+      "default": "#ffffff",
+      "label": "Panel Background",
+      "description": "Background color for tab panels",
+      "control": "ColorControl",
+      "appliesTo": "tabPanel",
+      "cssVar": "tabs-panel-bg",
+      "cssProperty": "background-color",
+      "themeable": true,
+      "simple": true
+    },
+    "panelTextColor": {
+      "type": "string",
+      "default": "inherit",
+      "label": "Panel Text",
+      "description": "Text color for tab panels",
+      "control": "ColorControl",
+      "appliesTo": "tabPanel",
+      "cssVar": "tabs-panel-color",
+      "cssProperty": "color",
+      "themeable": true,
+      "simple": true
+    },
+    "panelBorderColor": {
+      "type": "object",
+      "default": {
+        "top": "#dddddd",
+        "right": "#dddddd",
+        "bottom": "#dddddd",
+        "left": "#dddddd"
+      },
+      "label": "Panel Border Color",
+      "description": "Border color for tab content panel",
+      "control": "BorderControl",
+      "appliesTo": "tabPanel",
+      "cssVar": "tabs-panel-border-color",
+      "cssProperty": "border-color",
+      "themeable": true,
+      "controlId": "panelBorder",
+      "controlLabel": "Panel Border",
+      "borderPart": "color",
+      "simple": true
+    },
+    "panelBorderWidth": {
+      "type": "number",
+      "default": 1,
+      "label": "Panel Border Width",
+      "description": "Border width for tab content panel (0-10px)",
+      "control": "BorderControl",
+      "appliesTo": "tabPanel",
+      "cssVar": "tabs-panel-border-width",
+      "cssProperty": "border-width",
+      "themeable": true,
+      "controlId": "panelBorder",
+      "controlLabel": "Panel Border",
+      "borderPart": "width"
+    },
+    "panelBorderStyle": {
+      "type": "object",
+      "default": {
+        "top": "solid",
+        "right": "solid",
+        "bottom": "solid",
+        "left": "solid"
+      },
+      "label": "Panel Border Style",
+      "description": "Border style for tab content panel",
+      "control": "BorderControl",
+      "options": [
+        {
+          "label": "None",
+          "value": "none"
+        },
+        {
+          "label": "Solid",
+          "value": "solid"
+        },
+        {
+          "label": "Dashed",
+          "value": "dashed"
+        },
+        {
+          "label": "Dotted",
+          "value": "dotted"
+        },
+        {
+          "label": "Double",
+          "value": "double"
+        }
+      ],
+      "appliesTo": "tabPanel",
+      "cssVar": "tabs-panel-border-style",
+      "cssProperty": "border-style",
+      "themeable": true,
+      "controlId": "panelBorder",
+      "controlLabel": "Panel Border",
+      "borderPart": "style"
+    },
+    "panelBorderRadius": {
+      "type": "object",
+      "default": {
+        "topLeft": 4,
+        "topRight": 4,
+        "bottomRight": 4,
+        "bottomLeft": 4
+      },
+      "label": "Panel Border Radius",
+      "description": "Corner radius for tab content panel",
+      "control": "RadiusControl",
+      "appliesTo": "tabPanel",
+      "cssVar": "tabs-panel-border-radius",
+      "cssProperty": "border-radius",
+      "themeable": true,
+      "unit": "px",
+      "simple": true
+    },
+    "tabIcon": {
+      "type": "icon-panel",
+      "cssVar": "tabs-icon",
+      "appliesToElement": "tabIcon",
+      "default": {
+        "position": "right",
+        "rotation": "180deg",
+        "inactive": {
+          "source": {
+            "icon-type": "char",
+            "value": "▾"
+          },
+          "color": "#333333",
+          "size": "16px",
+          "maxSize": "24px",
+          "offsetX": "0px",
+          "offsetY": "0px"
+        }
+      },
+      "simple": true
+    },
+    "animation": {
+      "type": "animation-panel",
+      "appliesTo": "wrapper",
+      "description": "How the text of a tab appears",
+      "default": {
+        "type": "slideFade",
+        "duration": "200ms",
+        "curve": "fast-start"
+      }
+    },
+    "ownIconPosition": {
+      "type": "string",
+      "default": "beside",
+      "label": "Tab Icon Position",
+      "description": "Where the icon of each tab goes",
+      "control": "ToggleGroupControl",
+      "options": [
+        {
+          "label": "Beside the title",
+          "value": "beside"
+        },
+        {
+          "label": "Above the title",
+          "value": "above"
+        }
+      ],
+      "themeable": true,
+      "outputsCSS": false,
+      "dataAttr": "own-icon-position",
+      "simple": true,
+      "simpleWhen": "icon"
+    },
+    "ownIconSize": {
+      "type": "string",
+      "default": "1.25em",
+      "label": "Tab Icon Size",
+      "description": "Size of the icon of each tab",
+      "control": "SizeControl",
+      "appliesTo": "ownIcon",
+      "cssVar": "tabs-own-icon-size",
+      "cssProperty": "font-size",
+      "themeable": true
+    },
+    "ownIconColor": {
+      "inherits": "tab-button-color-text",
+      "type": "string",
+      "default": "inherit",
+      "label": "Tab Icon Color",
+      "description": "Color of the icon of each tab",
+      "control": "ColorControl",
+      "appliesTo": "ownIcon",
+      "cssVar": "tabs-own-icon-color",
+      "cssProperty": "color",
+      "themeable": true,
+      "simple": true,
+      "simpleWhen": "icon"
+    },
+    "badgeTextColor": {
+      "type": "string",
+      "default": "#ffffff",
+      "label": "Badge Text",
+      "description": "Text color of the badges",
+      "control": "ColorControl",
+      "controlId": "badge",
+      "appliesTo": "badge",
+      "cssVar": "tabs-badge-color",
+      "cssProperty": "color",
+      "themeable": true,
+      "simple": true,
+      "simpleWhen": "badge"
+    },
+    "badgeBackgroundColor": {
+      "type": "string",
+      "default": "#b3261e",
+      "label": "Badge Background",
+      "description": "Background color of the badges",
+      "control": "ColorControl",
+      "controlId": "badge",
+      "appliesTo": "badge",
+      "cssVar": "tabs-badge-background",
+      "cssProperty": "background-color",
+      "themeable": true,
+      "simple": true,
+      "simpleWhen": "badge"
+    },
+    "badgeFontSize": {
+      "type": "string",
+      "default": "0.75em",
+      "label": "Badge Text Size",
+      "description": "Text size of the badges",
+      "control": "SizeControl",
+      "appliesTo": "badge",
+      "cssVar": "tabs-badge-font-size",
+      "cssProperty": "font-size",
+      "themeable": true
+    },
+    "badgeRadius": {
+      "type": "string",
+      "default": "10px",
+      "label": "Badge Corner Radius",
+      "description": "Roundness of the badges",
+      "control": "SizeControl",
+      "appliesTo": "badge",
+      "cssVar": "tabs-badge-radius",
+      "cssProperty": "border-radius",
+      "themeable": true
+    },
+    "mobileLayout": {
+      "type": "string",
+      "default": "scroll",
+      "label": "On Phones",
+      "description": "A row of tabs to scroll sideways, or one title under another, each opening its text below",
+      "control": "ToggleGroupControl",
+      "options": [
+        {
+          "label": "Scrolling row",
+          "value": "scroll"
+        },
+        {
+          "label": "Accordion",
+          "value": "accordion"
+        }
+      ],
+      "themeable": false,
+      "outputsCSS": false,
+      "dataAttr": "mobile-layout",
+      "simple": true
+    },
+    "tabStyle": {
+      "type": "string",
+      "default": "tabs",
+      "label": "Title Style",
+      "description": "The discreet ones show plain titles with a faint background, on the open tab and under the mouse",
+      "control": "SelectControl",
+      "options": [
+        {
+          "label": "Tabs",
+          "value": "tabs"
+        },
+        {
+          "label": "Discreet: sliding",
+          "value": "sliding"
+        },
+        {
+          "label": "Discreet: glass",
+          "value": "glass"
+        },
+        {
+          "label": "Discreet: mist",
+          "value": "mist"
+        }
+      ],
+      "themeable": true,
+      "outputsCSS": false,
+      "dataAttr": "tab-style",
+      "simple": true,
+      "bringsAlong": {
+        "when": [
+          "sliding",
+          "glass",
+          "mist"
+        ],
+        "values": {
+          "tab-button-color-text": "color-mix(in srgb, currentColor 74%, transparent)",
+          "tab-button-color-text-hover": "currentColor",
+          "tab-button-color-text-active": "currentColor",
+          "tabListBackgroundColor": "transparent"
+        }
+      }
+    },
+    "tabStyleStrength": {
+      "type": "number",
+      "default": 100,
+      "label": "Background Strength",
+      "control": "RangeControl",
+      "min": 20,
+      "max": 300,
+      "step": 10,
+      "appliesTo": "wrapper",
+      "cssVar": "tabs-style-strength",
+      "themeable": true,
+      "simple": true,
+      "showWhen": {
+        "tabStyle": [
+          "sliding",
+          "glass",
+          "mist"
+        ]
+      },
+      "unit": ""
+    },
+    "tabStyleDark": {
+      "type": "boolean",
+      "default": false,
+      "label": "Darken Behind the Titles",
+      "description": "For titles over a photo",
+      "control": "ToggleControl",
+      "themeable": true,
+      "outputsCSS": false,
+      "dataAttr": "tab-style-dark",
+      "simple": true,
+      "showWhen": {
+        "tabStyle": [
+          "sliding",
+          "glass",
+          "mist"
+        ]
+      }
+    },
+    "tabStyleColor": {
+      "inherits": "tab-button-color-text",
+      "type": "string",
+      "default": "currentColor",
+      "label": "Discreet Background",
+      "control": "ColorControl",
+      "appliesTo": "wrapper",
+      "cssVar": "tabs-style-color",
+      "themeable": true,
+      "simple": true,
+      "showWhen": {
+        "tabStyle": [
+          "sliding",
+          "glass",
+          "mist"
+        ]
+      }
+    },
+    "tabsBackground": {
+      "type": "string",
+      "default": "transparent",
+      "label": "Block Background",
+      "control": "ColorControl",
+      "appliesTo": "wrapper",
+      "cssVar": "tabs-box-background",
+      "cssProperty": "background",
+      "themeable": true,
+      "simple": true
+    },
+    "backdrop": {
+      "type": "backdrop-panel",
+      "appliesTo": "wrapper",
+      "panel": "Only the panels",
+      "companions": {
+        "tab-button-color-text": "#ffffff",
+        "tab-button-color-background": "#4a3c32",
+        "tab-button-color-text-hover": "#ffffff",
+        "tab-button-color-background-hover": "#6b594b",
+        "tab-button-color-text-active": "#ffffff",
+        "tab-button-color-background-active": "#1b1410",
+        "panelTextColor": "#ffffff",
+        "panelBackgroundColor": "#1b1410",
+        "tab-icon-color": "#ffffff",
+        "tab-icon-color-is-open": "#ffffff",
+        "tabStyleDark": true,
+        "tabsPadding": "1rem",
+        "glassStrength": 35,
+        "glassBlur": 16
+      },
+      "readable": [
+        [
+          "tab-button-color-text",
+          "tab-button-color-background"
+        ],
+        [
+          "tab-button-color-text-hover",
+          "tab-button-color-background-hover"
+        ],
+        [
+          "tab-button-color-text-active",
+          "tab-button-color-background-active"
+        ],
+        [
+          "panelTextColor",
+          "panelBackgroundColor"
+        ]
+      ]
+    },
+    "tabsPadding": {
+      "type": "string",
+      "default": "0px",
+      "label": "Block Inner Space",
+      "control": "SizeControl",
+      "appliesTo": "wrapper",
+      "cssVar": "tabs-box-padding",
+      "cssProperty": "padding",
+      "themeable": true
+    },
+    "subtitleColor": {
+      "inherits": "tab-button-color-text",
+      "type": "string",
+      "default": "inherit",
+      "label": "Subtitle Color",
+      "description": "Color of the line under the title of each tab",
+      "control": "ColorControl",
+      "appliesTo": "subtitle",
+      "cssVar": "tabs-subtitle-color",
+      "cssProperty": "color",
+      "themeable": true,
+      "simple": true,
+      "simpleWhen": "subtitle"
+    },
+    "subtitleFontSize": {
+      "type": "string",
+      "default": "0.8em",
+      "label": "Subtitle Text Size",
+      "description": "Text size of the line under the title of each tab",
+      "control": "SizeControl",
+      "appliesTo": "subtitle",
+      "cssVar": "tabs-subtitle-font-size",
+      "cssProperty": "font-size",
+      "themeable": true
+    }
+  }
+}

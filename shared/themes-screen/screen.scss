@@ -1,0 +1,122 @@
+/* Appearance > Dobra themes */
+
+.dobra-themes {
+	max-width: 1200px;
+
+	ul {
+		margin: 0;
+		padding: 0;
+		list-style: none;
+	}
+
+	.components-notice {
+		margin: 0 0 12px;
+	}
+
+	.components-tab-panel__tabs {
+		margin-bottom: 16px;
+		border-bottom: 1px solid #c3c4c7;
+	}
+
+	h2 {
+		margin: 24px 0 4px;
+	}
+}
+
+.dobra-themes__header {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 12px;
+	align-items: center;
+	margin-bottom: 12px;
+}
+
+.dobra-themes .dobra-themes__grid {
+	display: grid;
+	grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+	gap: 16px;
+	align-items: start;
+	margin: 12px 0;
+}
+
+.dobra-themes__card {
+	margin: 0;
+	border: 1px solid #c3c4c7;
+	border-radius: 4px;
+	background: #fff;
+	overflow: hidden;
+}
+
+.dobra-themes__preview {
+	display: block;
+	width: 100%;
+	border: 0;
+	border-bottom: 1px solid #dcdcde;
+	background: #fff;
+}
+
+.dobra-themes__info {
+	display: flex;
+	justify-content: space-between;
+	align-items: center;
+	min-height: 40px;
+	padding: 8px 8px 8px 16px;
+
+	h3 {
+		margin: 0;
+		font-size: 14px;
+		overflow-wrap: anywhere;
+	}
+}
+
+.dobra-themes__all {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 8px;
+}
+
+.dobra-themes__toggle {
+	padding: 0 16px 12px;
+}
+
+.dobra-themes__card.is-hidden {
+
+	.dobra-themes__preview,
+	h3 {
+		opacity: 0.45;
+	}
+}
+
+.dobra-themes__usage {
+	margin: 4px 0 0;
+	color: #50575e;
+}
+
+.dobra-themes__pages {
+	min-width: 200px;
+	max-height: 260px;
+	margin: 0;
+	padding: 4px;
+	list-style: none;
+	overflow-y: auto;
+}
+
+.dobra-themes .dobra-themes__deleted {
+	margin-top: 12px;
+
+	li {
+		display: flex;
+		flex-wrap: wrap;
+		gap: 12px;
+		align-items: center;
+	}
+}
+
+/* Windows open outside the screen */
+.dobra-blocks-modal {
+	max-width: 440px;
+}
+
+.dobra-blocks-modal__text {
+	margin: 0;
+}

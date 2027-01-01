@@ -1,0 +1,5 @@
+/* Items of ours in the panels of WordPress, which have two columns */
+.dobra-blocks-item {
+	grid-column: 1 / -1;
+	min-width: 0;
+}

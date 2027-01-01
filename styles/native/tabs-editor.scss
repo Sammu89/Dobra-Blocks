@@ -1,0 +1,21 @@
+/**
+ * Tabs of WordPress in the editor
+ *
+ * @package
+ * @since 1.0.0
+ */
+
+@import '../blocks/tabs/editor.scss';
+@import './tabs-parts.scss';
+
+/* Each panel draws them */
+.dobra-tabs > .tabs-panels.tabs-panels.tabs-panels {
+	border: 0 !important;
+	background: none !important;
+	box-shadow: none !important;
+}
+
+/* The page says it with "aria-orientation", which the editor of WordPress does not set */
+.dobra-tabs:is([data-orientation="vertical-left"], [data-orientation="vertical-right"]):not(.is-stacked, [data-dobra-device="mobile"]) > .tabs-list {
+	flex-direction: column;
+}

@@ -1,0 +1,377 @@
+{
+	"tocWidth": {
+		"cssVar": "--toc-width",
+		"responsive": true,
+		"own": true
+	},
+	"wrapperBackgroundColor": {
+		"cssVar": "--toc-wrapper-background-color"
+	},
+	"blockBorderColor": {
+		"cssVar": "--toc-border-color"
+	},
+	"title-color-text": {
+		"cssVar": "--toc-title-color"
+	},
+	"title-color-background": {
+		"cssVar": "--toc-title-background"
+	},
+	"title-color-text-hover": {
+		"cssVar": "--toc-title-color-hover"
+	},
+	"title-color-background-hover": {
+		"cssVar": "--toc-title-background-hover"
+	},
+	"link-color-text": {
+		"cssVar": "--toc-link-color"
+	},
+	"link-color-text-hover": {
+		"cssVar": "--toc-link-color-hover"
+	},
+	"link-color-text-visited": {
+		"cssVar": "--toc-link-color-visited"
+	},
+	"link-color-text-active": {
+		"cssVar": "--toc-link-color-active"
+	},
+	"h1-color-text": {
+		"cssVar": "--toc-h1-color"
+	},
+	"h1-color-text-hover": {
+		"cssVar": "--toc-h1-color-hover"
+	},
+	"h1-color-text-visited": {
+		"cssVar": "--toc-h1-color-visited"
+	},
+	"h1-color-text-active": {
+		"cssVar": "--toc-h1-color-active"
+	},
+	"h1FontSize": {
+		"cssVar": "--toc-h1-font-size"
+	},
+	"h1FontWeight": {
+		"cssVar": "--toc-h1-font-weight",
+		"unit": ""
+	},
+	"h1FontStyle": {
+		"cssVar": "--toc-h1-font-style"
+	},
+	"h1TextTransform": {
+		"cssVar": "--toc-h1-text-transform"
+	},
+	"h1TextDecoration": {
+		"cssVar": "--toc-h1-text-decoration"
+	},
+	"h2-color-text": {
+		"cssVar": "--toc-h2-color"
+	},
+	"h2-color-text-hover": {
+		"cssVar": "--toc-h2-color-hover"
+	},
+	"h2-color-text-visited": {
+		"cssVar": "--toc-h2-color-visited"
+	},
+	"h2-color-text-active": {
+		"cssVar": "--toc-h2-color-active"
+	},
+	"h2FontSize": {
+		"cssVar": "--toc-h2-font-size"
+	},
+	"h2FontWeight": {
+		"cssVar": "--toc-h2-font-weight",
+		"unit": ""
+	},
+	"h2FontStyle": {
+		"cssVar": "--toc-h2-font-style"
+	},
+	"h2TextTransform": {
+		"cssVar": "--toc-h2-text-transform"
+	},
+	"h2TextDecoration": {
+		"cssVar": "--toc-h2-text-decoration"
+	},
+	"h3-color-text": {
+		"cssVar": "--toc-h3-color"
+	},
+	"h3-color-text-hover": {
+		"cssVar": "--toc-h3-color-hover"
+	},
+	"h3-color-text-visited": {
+		"cssVar": "--toc-h3-color-visited"
+	},
+	"h3-color-text-active": {
+		"cssVar": "--toc-h3-color-active"
+	},
+	"h3FontSize": {
+		"cssVar": "--toc-h3-font-size"
+	},
+	"h3FontWeight": {
+		"cssVar": "--toc-h3-font-weight",
+		"unit": ""
+	},
+	"h3FontStyle": {
+		"cssVar": "--toc-h3-font-style"
+	},
+	"h3TextTransform": {
+		"cssVar": "--toc-h3-text-transform"
+	},
+	"h3TextDecoration": {
+		"cssVar": "--toc-h3-text-decoration"
+	},
+	"h4-color-text": {
+		"cssVar": "--toc-h4-color"
+	},
+	"h4-color-text-hover": {
+		"cssVar": "--toc-h4-color-hover"
+	},
+	"h4-color-text-visited": {
+		"cssVar": "--toc-h4-color-visited"
+	},
+	"h4-color-text-active": {
+		"cssVar": "--toc-h4-color-active"
+	},
+	"h4FontSize": {
+		"cssVar": "--toc-h4-font-size"
+	},
+	"h4FontWeight": {
+		"cssVar": "--toc-h4-font-weight",
+		"unit": ""
+	},
+	"h4FontStyle": {
+		"cssVar": "--toc-h4-font-style"
+	},
+	"h4TextTransform": {
+		"cssVar": "--toc-h4-text-transform"
+	},
+	"h4TextDecoration": {
+		"cssVar": "--toc-h4-text-decoration"
+	},
+	"h5-color-text": {
+		"cssVar": "--toc-h5-color"
+	},
+	"h5-color-text-hover": {
+		"cssVar": "--toc-h5-color-hover"
+	},
+	"h5-color-text-visited": {
+		"cssVar": "--toc-h5-color-visited"
+	},
+	"h5-color-text-active": {
+		"cssVar": "--toc-h5-color-active"
+	},
+	"h5FontSize": {
+		"cssVar": "--toc-h5-font-size"
+	},
+	"h5FontWeight": {
+		"cssVar": "--toc-h5-font-weight",
+		"unit": ""
+	},
+	"h5FontStyle": {
+		"cssVar": "--toc-h5-font-style"
+	},
+	"h5TextTransform": {
+		"cssVar": "--toc-h5-text-transform"
+	},
+	"h5TextDecoration": {
+		"cssVar": "--toc-h5-text-decoration"
+	},
+	"h6-color-text": {
+		"cssVar": "--toc-h6-color"
+	},
+	"h6-color-text-hover": {
+		"cssVar": "--toc-h6-color-hover"
+	},
+	"h6-color-text-visited": {
+		"cssVar": "--toc-h6-color-visited"
+	},
+	"h6-color-text-active": {
+		"cssVar": "--toc-h6-color-active"
+	},
+	"h6FontSize": {
+		"cssVar": "--toc-h6-font-size"
+	},
+	"h6FontWeight": {
+		"cssVar": "--toc-h6-font-weight",
+		"unit": ""
+	},
+	"h6FontStyle": {
+		"cssVar": "--toc-h6-font-style"
+	},
+	"h6TextTransform": {
+		"cssVar": "--toc-h6-text-transform"
+	},
+	"h6TextDecoration": {
+		"cssVar": "--toc-h6-text-decoration"
+	},
+	"toc-icon-show": {
+		"cssVar": "--toc-icon-display",
+		"valueMap": {
+			"true": "inline-grid",
+			"false": "none"
+		}
+	},
+	"toc-icon-animation-rotation": {
+		"cssVar": "--toc-icon-animation-rotation",
+		"unit": "deg"
+	},
+	"toc-icon-color": {
+		"cssVar": "--toc-icon-color"
+	},
+	"toc-icon-initial-rotation": {
+		"cssVar": "--toc-icon-initial-rotation",
+		"unit": "deg"
+	},
+	"toc-icon-size": {
+		"cssVar": "--toc-icon-size",
+		"responsive": true
+	},
+	"toc-icon-max-size": {
+		"cssVar": "--toc-icon-max-size",
+		"responsive": true
+	},
+	"toc-icon-offset-x": {
+		"cssVar": "--toc-icon-offset-x",
+		"responsive": true
+	},
+	"toc-icon-offset-y": {
+		"cssVar": "--toc-icon-offset-y",
+		"responsive": true
+	},
+	"toc-icon-color-is-open": {
+		"cssVar": "--toc-icon-color-is-open"
+	},
+	"toc-icon-initial-rotation-is-open": {
+		"cssVar": "--toc-icon-initial-rotation-is-open",
+		"unit": "deg"
+	},
+	"toc-icon-size-is-open": {
+		"cssVar": "--toc-icon-size-is-open",
+		"responsive": true
+	},
+	"toc-icon-max-size-is-open": {
+		"cssVar": "--toc-icon-max-size-is-open",
+		"responsive": true
+	},
+	"toc-icon-offset-x-is-open": {
+		"cssVar": "--toc-icon-offset-x-is-open",
+		"responsive": true
+	},
+	"toc-icon-offset-y-is-open": {
+		"cssVar": "--toc-icon-offset-y-is-open",
+		"responsive": true
+	},
+	"titleFontFamily": {
+		"cssVar": "--toc-title-font-family"
+	},
+	"titleFontSize": {
+		"cssVar": "--toc-title-font-size"
+	},
+	"titleFontWeight": {
+		"cssVar": "--toc-title-font-weight",
+		"unit": ""
+	},
+	"titleFontStyle": {
+		"cssVar": "--toc-title-font-style"
+	},
+	"titleTextTransform": {
+		"cssVar": "--toc-title-text-transform"
+	},
+	"titleTextDecoration": {
+		"cssVar": "--toc-title-text-decoration"
+	},
+	"titleAlignment": {
+		"cssVar": "--toc-title-alignment"
+	},
+	"blockBorderWidth": {
+		"cssVar": "--toc-border-width"
+	},
+	"blockBorderStyle": {
+		"cssVar": "--toc-border-style"
+	},
+	"blockBorderRadius": {
+		"cssVar": "--toc-border-radius"
+	},
+	"blockShadow": {
+		"cssVar": "--toc-border-shadow",
+		"shadow": true
+	},
+	"blockShadowHover": {
+		"cssVar": "--toc-border-shadow-hover",
+		"shadow": true
+	},
+	"wrapperPadding": {
+		"cssVar": "--toc-wrapper-padding"
+	},
+	"titlePadding": {
+		"cssVar": "--toc-title-padding"
+	},
+	"listTopSpacing": {
+		"cssVar": "--toc-list-top-spacing"
+	},
+	"itemSpacing": {
+		"cssVar": "--toc-item-spacing"
+	},
+	"levelIndent": {
+		"cssVar": "--toc-level-indent"
+	},
+	"positionTop": {
+		"cssVar": "--toc-position-top"
+	},
+	"zIndex": {
+		"cssVar": "--toc-z-index",
+		"unit": ""
+	},
+	"block-box-margin-top": {
+		"cssVar": "--toc-wrapper-margin-top",
+		"responsive": true
+	},
+	"block-box-margin-right": {
+		"cssVar": "--toc-wrapper-margin-right",
+		"responsive": true
+	},
+	"block-box-margin-bottom": {
+		"cssVar": "--toc-wrapper-margin-bottom",
+		"responsive": true
+	},
+	"block-box-margin-left": {
+		"cssVar": "--toc-wrapper-margin-left",
+		"responsive": true
+	},
+	"animationDuration": {
+		"cssVar": "--toc-animation-duration"
+	},
+	"compactTop": {
+		"cssVar": "--toc-compact-top"
+	},
+	"progressColor": {
+		"cssVar": "--toc-progress-color"
+	},
+	"backdropImage": {
+		"cssVar": "--toc-box-image"
+	},
+	"backdropPatch1": {
+		"cssVar": "--toc-box-patch-1"
+	},
+	"backdropPatch2": {
+		"cssVar": "--toc-box-patch-2"
+	},
+	"backdropBlur": {
+		"cssVar": "--toc-box-blur"
+	},
+	"filterColor": {
+		"cssVar": "--toc-box-filter"
+	},
+	"filterStrength": {
+		"cssVar": "--toc-box-filter-strength",
+		"unit": "%"
+	},
+	"glassStrength": {
+		"cssVar": "--toc-box-glass-strength",
+		"unit": "%"
+	},
+	"glassBlur": {
+		"cssVar": "--toc-box-glass-blur"
+	},
+	"textBlur": {
+		"cssVar": "--toc-box-text-blur"
+	}
+}

@@ -1,0 +1,2179 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "Table of Contents Block Theme Configuration",
+  "version": "1.0.0",
+  "description": "Complete theme and appearance configuration for Table of Contents blocks",
+  "blockType": "toc",
+  "blockName": "Table of Contents",
+  "sidebar": [
+    {
+      "id": "colors",
+      "title": "Colors",
+      "openIn": ["simple", "advanced"],
+      "sections": [
+        {
+          "title": "Title",
+          "controls": {
+            "title-color-text": "Text",
+            "title-color-background": "Background"
+          }
+        },
+        {
+          "title": "Mouse Over the Title",
+          "controls": {
+            "title-color-text-hover": "Text",
+            "title-color-background-hover": "Background"
+          }
+        },
+        {
+          "title": "Links",
+          "controls": {
+            "link-color-text": "Text",
+            "link-color-text-hover": "Mouse Over",
+            "link-color-text-visited": "Visited",
+            "link-color-text-active": "Being Read",
+            "unifiedLinkColors": ""
+          }
+        },
+        {
+          "title": "Links H1",
+          "controls": {
+            "h1-color-text": "Text",
+            "h1-color-text-hover": "Mouse Over",
+            "h1-color-text-visited": "Visited",
+            "h1-color-text-active": "Being Read"
+          }
+        },
+        {
+          "title": "Links H2",
+          "controls": {
+            "h2-color-text": "Text",
+            "h2-color-text-hover": "Mouse Over",
+            "h2-color-text-visited": "Visited",
+            "h2-color-text-active": "Being Read"
+          }
+        },
+        {
+          "title": "Links H3",
+          "controls": {
+            "h3-color-text": "Text",
+            "h3-color-text-hover": "Mouse Over",
+            "h3-color-text-visited": "Visited",
+            "h3-color-text-active": "Being Read"
+          }
+        },
+        {
+          "title": "Links H4",
+          "controls": {
+            "h4-color-text": "Text",
+            "h4-color-text-hover": "Mouse Over",
+            "h4-color-text-visited": "Visited",
+            "h4-color-text-active": "Being Read"
+          }
+        },
+        {
+          "title": "Links H5",
+          "controls": {
+            "h5-color-text": "Text",
+            "h5-color-text-hover": "Mouse Over",
+            "h5-color-text-visited": "Visited",
+            "h5-color-text-active": "Being Read"
+          }
+        },
+        {
+          "title": "Links H6",
+          "controls": {
+            "h6-color-text": "Text",
+            "h6-color-text-hover": "Mouse Over",
+            "h6-color-text-visited": "Visited",
+            "h6-color-text-active": "Being Read"
+          }
+        },
+        {
+          "title": "Block",
+          "controls": {
+            "wrapperBackgroundColor": "Background",
+            "progressColor": "Reading Progress"
+          }
+        },
+        {
+          "title": "Icon",
+          "controls": {
+            "toc-icon-color": "Icon",
+            "toc-icon-color-is-open": "Icon When Open"
+          }
+        }
+      ]
+    },
+    {
+      "id": "backdrop",
+      "title": "Background and Blur",
+      "openIn": ["simple"],
+      "sections": [
+        {
+          "title": "",
+          "controls": [
+            "backdrop",
+            "backdropImage",
+            "backdropPatch1",
+            "backdropPatch2",
+            "backdropBlur"
+          ]
+        },
+        {
+          "title": "Color Filter",
+          "controls": [
+            "filterColor",
+            "filterStrength"
+          ]
+        },
+        {
+          "title": "Blur",
+          "controls": {
+            "glass": "Whole Block"
+          }
+        },
+        {
+          "title": "Text",
+          "controls": [
+            "textPlace",
+            "textBlur",
+            "textReveal"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "blockOptions",
+      "title": "Settings",
+      "openIn": ["simple"],
+      "sections": [
+        {
+          "title": "",
+          "controls": [
+            "showTitle",
+            "titleText",
+            "isCollapsible",
+            "initiallyCollapsed",
+            "foldSublevels",
+            "showReadingTime",
+            "showProgress",
+            "compactOnMobile",
+            "compactTop",
+            "clickBehavior"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "headerTypography",
+      "title": "Title Typography",
+      "openIn": ["advanced"],
+      "sections": [
+        {
+          "title": "",
+          "controls": {
+            "titleFontFamily": "",
+            "titleFontSize": "Font Size",
+            "titleAppearance": "",
+            "titleTextTransform": "",
+            "titleTextDecoration": "",
+            "titleAlignment": "Alignment"
+          }
+        }
+      ]
+    },
+    {
+      "id": "headingStyles",
+      "oneSectionAtATime": true,
+      "title": "Links by Level",
+      "openIn": [],
+      "sections": [
+        {
+          "title": "H1",
+          "controls": [
+            "h1NumberingStyle",
+            "h1FontSize",
+            "h1Appearance",
+            "h1TextTransform",
+            "h1TextDecoration"
+          ]
+        },
+        {
+          "title": "H2",
+          "controls": [
+            "h2NumberingStyle",
+            "h2FontSize",
+            "h2Appearance",
+            "h2TextTransform",
+            "h2TextDecoration"
+          ]
+        },
+        {
+          "title": "H3",
+          "controls": [
+            "h3NumberingStyle",
+            "h3FontSize",
+            "h3Appearance",
+            "h3TextTransform",
+            "h3TextDecoration"
+          ]
+        },
+        {
+          "title": "H4",
+          "controls": [
+            "h4NumberingStyle",
+            "h4FontSize",
+            "h4Appearance",
+            "h4TextTransform",
+            "h4TextDecoration"
+          ]
+        },
+        {
+          "title": "H5",
+          "controls": [
+            "h5NumberingStyle",
+            "h5FontSize",
+            "h5Appearance",
+            "h5TextTransform",
+            "h5TextDecoration"
+          ]
+        },
+        {
+          "title": "H6",
+          "controls": [
+            "h6NumberingStyle",
+            "h6FontSize",
+            "h6Appearance",
+            "h6TextTransform",
+            "h6TextDecoration"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "filtering",
+      "title": "Which Headings",
+      "openIn": [],
+      "sections": [
+        {
+          "title": "",
+          "controls": [
+            "includeH1",
+            "includeH2",
+            "includeH3",
+            "includeH4",
+            "includeH5",
+            "includeH6",
+            "minHeadings",
+            "filterMode",
+            "includeClasses",
+            "excludeClasses"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "borders",
+      "title": "Borders and Corners",
+      "openIn": [],
+      "sections": [
+        {
+          "title": "",
+          "controls": {
+            "blockBorder": "Border",
+            "blockBorderRadius": "Corners"
+          }
+        }
+      ]
+    },
+    {
+      "id": "layout",
+      "title": "Layout",
+      "openIn": [],
+      "sections": [
+        {
+          "title": "",
+          "controls": {
+            "enableHierarchicalIndent": "",
+            "levelIndent": "",
+            "tocWidth": "",
+            "tocHorizontalAlign": "Block Alignment",
+            "wrapperPadding": "Space Inside the Block",
+            "titlePadding": "",
+            "listTopSpacing": "",
+            "itemSpacing": "",
+            "blockBoxMargin": ""
+          }
+        }
+      ]
+    },
+    {
+      "id": "positionScroll",
+      "title": "Position and Scroll",
+      "openIn": [],
+      "sections": [
+        {
+          "title": "",
+          "controls": [
+            "positionType",
+            "positionTop",
+            "positionHorizontalSide",
+            "positionHorizontalOffset",
+            "zIndex",
+            "smoothScroll",
+            "scrollOffset",
+            "autoHighlight"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "shadows",
+      "title": "Shadows",
+      "openIn": [],
+      "sections": [
+        {
+          "title": "",
+          "controls": {
+            "blockShadow": "Shadow",
+            "blockShadowHover": "Shadow on Mouse Over"
+          }
+        }
+      ]
+    },
+    {
+      "id": "icon",
+      "title": "Icon",
+      "openIn": [],
+      "sections": [
+        {
+          "title": "",
+          "controls": [
+            "toc-icon-show",
+            "toc-icon-source",
+            "toc-icon-position",
+            "toc-icon-size",
+            "toc-icon-max-size",
+            "toc-icon-use-different-icons",
+            "toc-icon-animation-rotation",
+            "toc-icon-initial-rotation",
+            "toc-icon-offset-x",
+            "toc-icon-offset-y"
+          ]
+        },
+        {
+          "title": "Open icon",
+          "controls": [
+            "toc-icon-source-is-open",
+            "toc-icon-size-is-open",
+            "toc-icon-max-size-is-open",
+            "toc-icon-initial-rotation-is-open",
+            "toc-icon-offset-x-is-open",
+            "toc-icon-offset-y-is-open"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "animation",
+      "title": "Animation",
+      "openIn": [],
+      "sections": [
+        {
+          "title": "",
+          "controls": [
+            "animationType",
+            "animationDuration",
+            "animationCurve"
+          ]
+        }
+      ]
+    }
+  ],
+  "attributes": {
+    "tocId": {
+      "type": "string",
+      "default": "",
+      "label": "TOC ID",
+      "description": "Unique identifier for the table of contents",
+      "themeable": false,
+      "outputsCSS": false
+    },
+    "showTitle": {
+      "type": "boolean",
+      "default": true,
+      "label": "Show Title",
+      "description": "The title is always visible while the table can be collapsed",
+      "themeable": false,
+      "outputsCSS": false,
+      "control": "ToggleControl",
+      "showWhen": {
+        "isCollapsible": [
+          false
+        ]
+      },
+      "simple": true
+    },
+    "titleText": {
+      "type": "string",
+      "default": "Table of Contents",
+      "label": "Title Text",
+      "description": "The title displayed above the table of contents",
+      "themeable": false,
+      "outputsCSS": false,
+      "control": "TextControl",
+      "simple": true
+    },
+    "currentTheme": {
+      "type": "string",
+      "default": "",
+      "label": "Theme",
+      "description": "Currently active theme name (empty = Default)",
+      "themeable": false,
+      "outputsCSS": false
+    },
+    "filterMode": {
+      "type": "string",
+      "default": "Include all headings",
+      "label": "Class Filter Mode",
+      "description": "Filter headings by CSS class",
+      "themeable": false,
+      "control": "SelectControl",
+      "options": [
+        "Include all headings",
+        "Include by class",
+        "Exclude by class"
+      ],
+      "dataAttr": "filter-mode",
+      "alwaysSaved": true
+    },
+    "includeH1": {
+      "changesMarkup": true,
+      "type": "boolean",
+      "default": false,
+      "label": "Include H1",
+      "description": "Include H1 headings in TOC",
+      "themeable": true,
+      "outputsCSS": false,
+      "control": "ToggleControl",
+      "dataAttr": "include-h1",
+      "alwaysSaved": true,
+      "simple": true
+    },
+    "includeH2": {
+      "changesMarkup": true,
+      "type": "boolean",
+      "default": true,
+      "label": "Include H2",
+      "themeable": true,
+      "outputsCSS": false,
+      "control": "ToggleControl",
+      "dataAttr": "include-h2",
+      "alwaysSaved": true,
+      "simple": true
+    },
+    "includeH3": {
+      "changesMarkup": true,
+      "type": "boolean",
+      "default": true,
+      "label": "Include H3",
+      "themeable": true,
+      "outputsCSS": false,
+      "control": "ToggleControl",
+      "dataAttr": "include-h3",
+      "alwaysSaved": true,
+      "simple": true
+    },
+    "includeH4": {
+      "changesMarkup": true,
+      "type": "boolean",
+      "default": true,
+      "label": "Include H4",
+      "themeable": true,
+      "outputsCSS": false,
+      "control": "ToggleControl",
+      "dataAttr": "include-h4",
+      "alwaysSaved": true,
+      "simple": true
+    },
+    "includeH5": {
+      "changesMarkup": true,
+      "type": "boolean",
+      "default": true,
+      "label": "Include H5",
+      "themeable": true,
+      "outputsCSS": false,
+      "control": "ToggleControl",
+      "dataAttr": "include-h5",
+      "alwaysSaved": true,
+      "simple": true
+    },
+    "includeH6": {
+      "changesMarkup": true,
+      "type": "boolean",
+      "default": true,
+      "label": "Include H6",
+      "themeable": true,
+      "outputsCSS": false,
+      "control": "ToggleControl",
+      "dataAttr": "include-h6",
+      "alwaysSaved": true,
+      "simple": true
+    },
+    "includeLevels": {
+      "type": "array",
+      "default": [
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "label": "Include Heading Levels",
+      "description": "Which heading levels to include (H1-H6) - derived from includeH1-H6 toggles",
+      "themeable": true,
+      "outputsCSS": false,
+      "dataAttr": "include-levels",
+      "alwaysSaved": true
+    },
+    "includeClasses": {
+      "type": "string",
+      "default": "",
+      "label": "Include Classes",
+      "description": "CSS classes to include in TOC",
+      "themeable": true,
+      "outputsCSS": false,
+      "control": "TextControl",
+      "dataAttr": "include-classes",
+      "alwaysSaved": true
+    },
+    "excludeLevels": {
+      "type": "array",
+      "default": [],
+      "label": "Exclude Heading Levels",
+      "description": "Which heading levels to exclude",
+      "themeable": true,
+      "outputsCSS": false,
+      "dataAttr": "exclude-levels",
+      "alwaysSaved": true
+    },
+    "excludeClasses": {
+      "type": "string",
+      "default": "",
+      "label": "Exclude Classes",
+      "description": "CSS classes to exclude from TOC",
+      "themeable": true,
+      "outputsCSS": false,
+      "control": "TextControl",
+      "dataAttr": "exclude-classes",
+      "alwaysSaved": true
+    },
+    "includeAccordions": {
+      "type": "boolean",
+      "default": true,
+      "label": "Include Accordion Headings",
+      "description": "Include headings from accordion blocks when they have a heading level set",
+      "themeable": true,
+      "outputsCSS": false,
+      "dataAttr": "include-accordions",
+      "alwaysSaved": true
+    },
+    "includeTabs": {
+      "type": "boolean",
+      "default": true,
+      "label": "Include Tab Headings",
+      "description": "Include headings from tabs blocks when they have a heading level set",
+      "themeable": true,
+      "outputsCSS": false,
+      "dataAttr": "include-tabs",
+      "alwaysSaved": true
+    },
+    "isCollapsible": {
+      "type": "boolean",
+      "default": true,
+      "label": "Collapsible",
+      "description": "Allow the TOC to be collapsed/expanded",
+      "themeable": false,
+      "control": "ToggleControl",
+      "dataAttr": "collapsible",
+      "alwaysSaved": true,
+      "simple": true
+    },
+    "initiallyCollapsed": {
+      "type": "boolean",
+      "default": false,
+      "label": "Initially Collapsed",
+      "description": "Start with TOC collapsed",
+      "themeable": false,
+      "control": "ToggleControl",
+      "dataAttr": "initially-collapsed",
+      "alwaysSaved": true,
+      "simple": true
+    },
+    "positionType": {
+      "changesMarkup": true,
+      "type": "string",
+      "default": "normal",
+      "label": "Position Type",
+      "description": "CSS positioning type",
+      "themeable": true,
+      "outputsCSS": false,
+      "control": "ToggleGroupControl",
+      "options": [
+        "normal",
+        "sticky",
+        "fixed"
+      ],
+      "dataAttr": "position-type",
+      "alwaysSaved": true,
+      "simple": true
+    },
+    "smoothScroll": {
+      "type": "boolean",
+      "default": true,
+      "label": "Smooth Scroll",
+      "description": "Enable smooth scrolling to headings",
+      "themeable": true,
+      "outputsCSS": false,
+      "control": "ToggleControl",
+      "dataAttr": "smooth-scroll",
+      "alwaysSaved": true
+    },
+    "scrollOffset": {
+      "type": "number",
+      "default": 0,
+      "label": "Scroll Offset",
+      "description": "Offset in pixels when scrolling to heading",
+      "themeable": true,
+      "outputsCSS": false,
+      "control": "RangeControl",
+      "min": 0,
+      "max": 500,
+      "step": 10,
+      "dataAttr": "scroll-offset",
+      "alwaysSaved": true
+    },
+    "autoHighlight": {
+      "type": "boolean",
+      "default": true,
+      "label": "Auto Highlight",
+      "description": "Highlight current section in TOC",
+      "themeable": true,
+      "outputsCSS": false,
+      "control": "ToggleControl",
+      "dataAttr": "auto-highlight",
+      "alwaysSaved": true
+    },
+    "clickBehavior": {
+      "type": "string",
+      "default": "navigate",
+      "label": "Click Behavior",
+      "description": "What happens when clicking a TOC item",
+      "themeable": true,
+      "outputsCSS": false,
+      "control": "SelectControl",
+      "options": [
+        "navigate",
+        "navigate-and-collapse"
+      ],
+      "showWhen": {
+        "isCollapsible": [
+          true
+        ]
+      },
+      "dataAttr": "click-behavior",
+      "alwaysSaved": true
+    },
+    "tocWidth": {
+      "type": "string",
+      "default": "100%",
+      "label": "Block Width",
+      "description": "TOC container width",
+      "themeable": false,
+      "control": "SizeControl",
+      "appliesTo": "wrapper",
+      "cssVar": "toc-width",
+      "cssProperty": "width",
+      "responsive": true,
+      "alwaysSaved": true
+    },
+    "tocHorizontalAlign": {
+      "type": "string",
+      "default": "center",
+      "label": "Block Horizontal Alignment",
+      "description": "Horizontal alignment of the TOC block",
+      "themeable": false,
+      "control": "ToggleGroupControl",
+      "options": [
+        "left",
+        "center",
+        "right"
+      ]
+    },
+    "wrapperBackgroundColor": {
+      "type": "string",
+      "default": "#ffffff",
+      "cssVar": "toc-wrapper-background-color",
+      "label": "Block Background",
+      "description": "Background color of the TOC wrapper",
+      "themeable": true,
+      "control": "ColorControl",
+      "appliesTo": "wrapper",
+      "cssProperty": "background-color",
+      "simple": true
+    },
+    "blockBorderColor": {
+      "type": "object",
+      "default": {
+        "top": "#dddddd",
+        "right": "#dddddd",
+        "bottom": "#dddddd",
+        "left": "#dddddd"
+      },
+      "cssVar": "toc-border-color",
+      "label": "Block Border Color",
+      "description": "Border color of the TOC wrapper",
+      "themeable": true,
+      "control": "BorderControl",
+      "appliesTo": "wrapper",
+      "cssProperty": "border-color",
+      "controlId": "blockBorder",
+      "controlLabel": "Block Border",
+      "borderPart": "color",
+      "simple": true
+    },
+    "titleColor": {
+      "type": "color-panel",
+      "appliesTo": [
+        "titleStatic",
+        "titleButton"
+      ],
+      "states": [
+        "base",
+        "hover"
+      ],
+      "fields": [
+        "text",
+        "background"
+      ],
+      "cssVar": "toc-title",
+      "default": {
+        "text": "#333333",
+        "background": "transparent",
+        "hover": {
+          "text": "#000000",
+          "background": "transparent"
+        }
+      },
+      "simple": [
+        "text"
+      ]
+    },
+    "unifiedLinkColors": {
+      "type": "boolean",
+      "default": true,
+      "label": "Same Colors for All Levels",
+      "description": "Use the same link colors for all heading levels",
+      "themeable": true,
+      "outputsCSS": false,
+      "control": "ToggleControl"
+    },
+    "linkColor": {
+      "type": "color-panel",
+      "appliesTo": "link",
+      "states": [
+        "base",
+        "hover",
+        "visited",
+        "active"
+      ],
+      "fields": [
+        "text"
+      ],
+      "cssVar": "toc-link",
+      "default": {
+        "text": "#0073aa",
+        "hover": {
+          "text": "#005177"
+        },
+        "visited": {
+          "text": "#0073aa"
+        },
+        "active": {
+          "text": "#005177"
+        }
+      },
+      "simple": true
+    },
+    "h1NumberingStyle": {
+      "type": "string",
+      "default": "decimal",
+      "label": "H1 Numbering Style",
+      "description": "Numbering style for H1 headings",
+      "themeable": true,
+      "outputsCSS": false,
+      "control": "SelectControl",
+      "options": [
+        {
+          "label": "None",
+          "value": "none"
+        },
+        {
+          "label": "Decimal (1, 2, 3)",
+          "value": "decimal"
+        },
+        {
+          "label": "Decimal Leading Zero (01, 02, 03)",
+          "value": "decimal-leading-zero"
+        },
+        {
+          "label": "Upper Roman (I, II, III)",
+          "value": "upper-roman"
+        },
+        {
+          "label": "Lower Roman (i, ii, iii)",
+          "value": "lower-roman"
+        },
+        {
+          "label": "Upper Alpha (A, B, C)",
+          "value": "upper-alpha"
+        },
+        {
+          "label": "Lower Alpha (a, b, c)",
+          "value": "lower-alpha"
+        }
+      ],
+      "dataAttr": "h1-numbering",
+      "alwaysSaved": true,
+      "inlineVar": "--toc-h1-numbering"
+    },
+    "h2NumberingStyle": {
+      "type": "string",
+      "default": "decimal",
+      "label": "H2 Numbering Style",
+      "description": "Numbering style for H2 headings",
+      "themeable": true,
+      "outputsCSS": false,
+      "control": "SelectControl",
+      "options": [
+        {
+          "label": "None",
+          "value": "none"
+        },
+        {
+          "label": "Decimal (1, 2, 3)",
+          "value": "decimal"
+        },
+        {
+          "label": "Decimal Leading Zero (01, 02, 03)",
+          "value": "decimal-leading-zero"
+        },
+        {
+          "label": "Upper Roman (I, II, III)",
+          "value": "upper-roman"
+        },
+        {
+          "label": "Lower Roman (i, ii, iii)",
+          "value": "lower-roman"
+        },
+        {
+          "label": "Upper Alpha (A, B, C)",
+          "value": "upper-alpha"
+        },
+        {
+          "label": "Lower Alpha (a, b, c)",
+          "value": "lower-alpha"
+        }
+      ],
+      "dataAttr": "h2-numbering",
+      "alwaysSaved": true,
+      "inlineVar": "--toc-h2-numbering"
+    },
+    "h3NumberingStyle": {
+      "type": "string",
+      "default": "decimal",
+      "label": "H3 Numbering Style",
+      "description": "Numbering style for H3 headings",
+      "themeable": true,
+      "outputsCSS": false,
+      "control": "SelectControl",
+      "options": [
+        {
+          "label": "None",
+          "value": "none"
+        },
+        {
+          "label": "Decimal (1, 2, 3)",
+          "value": "decimal"
+        },
+        {
+          "label": "Decimal Leading Zero (01, 02, 03)",
+          "value": "decimal-leading-zero"
+        },
+        {
+          "label": "Upper Roman (I, II, III)",
+          "value": "upper-roman"
+        },
+        {
+          "label": "Lower Roman (i, ii, iii)",
+          "value": "lower-roman"
+        },
+        {
+          "label": "Upper Alpha (A, B, C)",
+          "value": "upper-alpha"
+        },
+        {
+          "label": "Lower Alpha (a, b, c)",
+          "value": "lower-alpha"
+        }
+      ],
+      "dataAttr": "h3-numbering",
+      "alwaysSaved": true,
+      "inlineVar": "--toc-h3-numbering"
+    },
+    "h4NumberingStyle": {
+      "type": "string",
+      "default": "decimal",
+      "label": "H4 Numbering Style",
+      "description": "Numbering style for H4 headings",
+      "themeable": true,
+      "outputsCSS": false,
+      "control": "SelectControl",
+      "options": [
+        {
+          "label": "None",
+          "value": "none"
+        },
+        {
+          "label": "Decimal (1, 2, 3)",
+          "value": "decimal"
+        },
+        {
+          "label": "Decimal Leading Zero (01, 02, 03)",
+          "value": "decimal-leading-zero"
+        },
+        {
+          "label": "Upper Roman (I, II, III)",
+          "value": "upper-roman"
+        },
+        {
+          "label": "Lower Roman (i, ii, iii)",
+          "value": "lower-roman"
+        },
+        {
+          "label": "Upper Alpha (A, B, C)",
+          "value": "upper-alpha"
+        },
+        {
+          "label": "Lower Alpha (a, b, c)",
+          "value": "lower-alpha"
+        }
+      ],
+      "dataAttr": "h4-numbering",
+      "alwaysSaved": true,
+      "inlineVar": "--toc-h4-numbering"
+    },
+    "h5NumberingStyle": {
+      "type": "string",
+      "default": "decimal",
+      "label": "H5 Numbering Style",
+      "description": "Numbering style for H5 headings",
+      "themeable": true,
+      "outputsCSS": false,
+      "control": "SelectControl",
+      "options": [
+        {
+          "label": "None",
+          "value": "none"
+        },
+        {
+          "label": "Decimal (1, 2, 3)",
+          "value": "decimal"
+        },
+        {
+          "label": "Decimal Leading Zero (01, 02, 03)",
+          "value": "decimal-leading-zero"
+        },
+        {
+          "label": "Upper Roman (I, II, III)",
+          "value": "upper-roman"
+        },
+        {
+          "label": "Lower Roman (i, ii, iii)",
+          "value": "lower-roman"
+        },
+        {
+          "label": "Upper Alpha (A, B, C)",
+          "value": "upper-alpha"
+        },
+        {
+          "label": "Lower Alpha (a, b, c)",
+          "value": "lower-alpha"
+        }
+      ],
+      "dataAttr": "h5-numbering",
+      "alwaysSaved": true,
+      "inlineVar": "--toc-h5-numbering"
+    },
+    "h6NumberingStyle": {
+      "type": "string",
+      "default": "decimal",
+      "label": "H6 Numbering Style",
+      "description": "Numbering style for H6 headings",
+      "themeable": true,
+      "outputsCSS": false,
+      "control": "SelectControl",
+      "options": [
+        {
+          "label": "None",
+          "value": "none"
+        },
+        {
+          "label": "Decimal (1, 2, 3)",
+          "value": "decimal"
+        },
+        {
+          "label": "Decimal Leading Zero (01, 02, 03)",
+          "value": "decimal-leading-zero"
+        },
+        {
+          "label": "Upper Roman (I, II, III)",
+          "value": "upper-roman"
+        },
+        {
+          "label": "Lower Roman (i, ii, iii)",
+          "value": "lower-roman"
+        },
+        {
+          "label": "Upper Alpha (A, B, C)",
+          "value": "upper-alpha"
+        },
+        {
+          "label": "Lower Alpha (a, b, c)",
+          "value": "lower-alpha"
+        }
+      ],
+      "dataAttr": "h6-numbering",
+      "alwaysSaved": true,
+      "inlineVar": "--toc-h6-numbering"
+    },
+    "h1Color": {
+      "type": "color-panel",
+      "appliesTo": "h1Link",
+      "states": [
+        "base",
+        "hover",
+        "visited",
+        "active"
+      ],
+      "fields": [
+        "text"
+      ],
+      "cssVar": "toc-h1",
+      "default": {
+        "text": "inherit",
+        "hover": {
+          "text": "inherit"
+        },
+        "visited": {
+          "text": "inherit"
+        },
+        "active": {
+          "text": "inherit"
+        }
+      },
+      "stateSubgroups": {
+        "hover": "H1",
+        "visited": "H1",
+        "active": "H1"
+      },
+      "showWhen": {
+        "unifiedLinkColors": [
+          false
+        ]
+      }
+    },
+    "h1FontSize": {
+      "type": "string",
+      "default": "1.5rem",
+      "cssVar": "toc-h1-font-size",
+      "label": "H1 Font Size",
+      "description": "Font size for H1 headings in rem",
+      "themeable": true,
+      "control": "FontSizeControl",
+      "appliesTo": "h1Link",
+      "cssProperty": "font-size"
+    },
+    "h1FontWeight": {
+      "type": "string",
+      "default": "700",
+      "cssVar": "toc-h1-font-weight",
+      "label": "H1 Font Weight",
+      "description": "Font weight for H1 headings",
+      "themeable": true,
+      "control": "FontAppearanceControl",
+      "appliesTo": "h1Link",
+      "cssProperty": "font-weight",
+      "controlId": "h1Appearance"
+    },
+    "h1FontStyle": {
+      "type": "string",
+      "default": "normal",
+      "cssVar": "toc-h1-font-style",
+      "label": "H1 Font Style",
+      "description": "Font style for H1 headings",
+      "themeable": true,
+      "control": "FontAppearanceControl",
+      "appliesTo": "h1Link",
+      "cssProperty": "font-style",
+      "controlId": "h1Appearance"
+    },
+    "h1TextTransform": {
+      "type": "string",
+      "default": "none",
+      "cssVar": "toc-h1-text-transform",
+      "label": "H1 Text Transform",
+      "description": "Text transformation for H1 headings",
+      "themeable": true,
+      "control": "TextTransformControl",
+      "appliesTo": "h1Link",
+      "cssProperty": "text-transform"
+    },
+    "h1TextDecoration": {
+      "type": "string",
+      "default": "none",
+      "cssVar": "toc-h1-text-decoration",
+      "label": "H1 Text Decoration",
+      "description": "Text decoration for H1 headings",
+      "themeable": true,
+      "control": "TextDecorationControl",
+      "appliesTo": "h1Link",
+      "cssProperty": "text-decoration"
+    },
+    "h2Color": {
+      "type": "color-panel",
+      "appliesTo": "h2Link",
+      "states": [
+        "base",
+        "hover",
+        "visited",
+        "active"
+      ],
+      "fields": [
+        "text"
+      ],
+      "cssVar": "toc-h2",
+      "default": {
+        "text": "inherit",
+        "hover": {
+          "text": "inherit"
+        },
+        "visited": {
+          "text": "inherit"
+        },
+        "active": {
+          "text": "inherit"
+        }
+      },
+      "stateSubgroups": {
+        "hover": "H2",
+        "visited": "H2",
+        "active": "H2"
+      },
+      "showWhen": {
+        "unifiedLinkColors": [
+          false
+        ]
+      }
+    },
+    "h2FontSize": {
+      "type": "string",
+      "default": "1.25rem",
+      "cssVar": "toc-h2-font-size",
+      "label": "H2 Font Size",
+      "description": "Font size for H2 headings in rem",
+      "themeable": true,
+      "control": "FontSizeControl",
+      "appliesTo": "h2Link",
+      "cssProperty": "font-size"
+    },
+    "h2FontWeight": {
+      "type": "string",
+      "default": "600",
+      "cssVar": "toc-h2-font-weight",
+      "label": "H2 Font Weight",
+      "description": "Font weight for H2 headings",
+      "themeable": true,
+      "control": "FontAppearanceControl",
+      "appliesTo": "h2Link",
+      "cssProperty": "font-weight",
+      "controlId": "h2Appearance"
+    },
+    "h2FontStyle": {
+      "type": "string",
+      "default": "normal",
+      "cssVar": "toc-h2-font-style",
+      "label": "H2 Font Style",
+      "description": "Font style for H2 headings",
+      "themeable": true,
+      "control": "FontAppearanceControl",
+      "appliesTo": "h2Link",
+      "cssProperty": "font-style",
+      "controlId": "h2Appearance"
+    },
+    "h2TextTransform": {
+      "type": "string",
+      "default": "none",
+      "cssVar": "toc-h2-text-transform",
+      "label": "H2 Text Transform",
+      "description": "Text transformation for H2 headings",
+      "themeable": true,
+      "control": "TextTransformControl",
+      "appliesTo": "h2Link",
+      "cssProperty": "text-transform"
+    },
+    "h2TextDecoration": {
+      "type": "string",
+      "default": "none",
+      "cssVar": "toc-h2-text-decoration",
+      "label": "H2 Text Decoration",
+      "description": "Text decoration for H2 headings",
+      "themeable": true,
+      "control": "TextDecorationControl",
+      "appliesTo": "h2Link",
+      "cssProperty": "text-decoration"
+    },
+    "h3Color": {
+      "type": "color-panel",
+      "appliesTo": "h3Link",
+      "states": [
+        "base",
+        "hover",
+        "visited",
+        "active"
+      ],
+      "fields": [
+        "text"
+      ],
+      "cssVar": "toc-h3",
+      "default": {
+        "text": "inherit",
+        "hover": {
+          "text": "inherit"
+        },
+        "visited": {
+          "text": "inherit"
+        },
+        "active": {
+          "text": "inherit"
+        }
+      },
+      "stateSubgroups": {
+        "hover": "H3",
+        "visited": "H3",
+        "active": "H3"
+      },
+      "showWhen": {
+        "unifiedLinkColors": [
+          false
+        ]
+      }
+    },
+    "h3FontSize": {
+      "type": "string",
+      "default": "1.125rem",
+      "cssVar": "toc-h3-font-size",
+      "label": "H3 Font Size",
+      "description": "Font size for H3 headings in rem",
+      "themeable": true,
+      "control": "FontSizeControl",
+      "appliesTo": "h3Link",
+      "cssProperty": "font-size"
+    },
+    "h3FontWeight": {
+      "type": "string",
+      "default": "500",
+      "cssVar": "toc-h3-font-weight",
+      "label": "H3 Font Weight",
+      "description": "Font weight for H3 headings",
+      "themeable": true,
+      "control": "FontAppearanceControl",
+      "appliesTo": "h3Link",
+      "cssProperty": "font-weight",
+      "controlId": "h3Appearance"
+    },
+    "h3FontStyle": {
+      "type": "string",
+      "default": "normal",
+      "cssVar": "toc-h3-font-style",
+      "label": "H3 Font Style",
+      "description": "Font style for H3 headings",
+      "themeable": true,
+      "control": "FontAppearanceControl",
+      "appliesTo": "h3Link",
+      "cssProperty": "font-style",
+      "controlId": "h3Appearance"
+    },
+    "h3TextTransform": {
+      "type": "string",
+      "default": "none",
+      "cssVar": "toc-h3-text-transform",
+      "label": "H3 Text Transform",
+      "description": "Text transformation for H3 headings",
+      "themeable": true,
+      "control": "TextTransformControl",
+      "appliesTo": "h3Link",
+      "cssProperty": "text-transform"
+    },
+    "h3TextDecoration": {
+      "type": "string",
+      "default": "none",
+      "cssVar": "toc-h3-text-decoration",
+      "label": "H3 Text Decoration",
+      "description": "Text decoration for H3 headings",
+      "themeable": true,
+      "control": "TextDecorationControl",
+      "appliesTo": "h3Link",
+      "cssProperty": "text-decoration"
+    },
+    "h4Color": {
+      "type": "color-panel",
+      "appliesTo": "h4Link",
+      "states": [
+        "base",
+        "hover",
+        "visited",
+        "active"
+      ],
+      "fields": [
+        "text"
+      ],
+      "cssVar": "toc-h4",
+      "default": {
+        "text": "inherit",
+        "hover": {
+          "text": "inherit"
+        },
+        "visited": {
+          "text": "inherit"
+        },
+        "active": {
+          "text": "inherit"
+        }
+      },
+      "stateSubgroups": {
+        "hover": "H4",
+        "visited": "H4",
+        "active": "H4"
+      },
+      "showWhen": {
+        "unifiedLinkColors": [
+          false
+        ]
+      }
+    },
+    "h4FontSize": {
+      "type": "string",
+      "default": "1rem",
+      "cssVar": "toc-h4-font-size",
+      "label": "H4 Font Size",
+      "description": "Font size for H4 headings in rem",
+      "themeable": true,
+      "control": "FontSizeControl",
+      "appliesTo": "h4Link",
+      "cssProperty": "font-size"
+    },
+    "h4FontWeight": {
+      "type": "string",
+      "default": "normal",
+      "cssVar": "toc-h4-font-weight",
+      "label": "H4 Font Weight",
+      "description": "Font weight for H4 headings",
+      "themeable": true,
+      "control": "FontAppearanceControl",
+      "appliesTo": "h4Link",
+      "cssProperty": "font-weight",
+      "controlId": "h4Appearance"
+    },
+    "h4FontStyle": {
+      "type": "string",
+      "default": "normal",
+      "cssVar": "toc-h4-font-style",
+      "label": "H4 Font Style",
+      "description": "Font style for H4 headings",
+      "themeable": true,
+      "control": "FontAppearanceControl",
+      "appliesTo": "h4Link",
+      "cssProperty": "font-style",
+      "controlId": "h4Appearance"
+    },
+    "h4TextTransform": {
+      "type": "string",
+      "default": "none",
+      "cssVar": "toc-h4-text-transform",
+      "label": "H4 Text Transform",
+      "description": "Text transformation for H4 headings",
+      "themeable": true,
+      "control": "TextTransformControl",
+      "appliesTo": "h4Link",
+      "cssProperty": "text-transform"
+    },
+    "h4TextDecoration": {
+      "type": "string",
+      "default": "none",
+      "cssVar": "toc-h4-text-decoration",
+      "label": "H4 Text Decoration",
+      "description": "Text decoration for H4 headings",
+      "themeable": true,
+      "control": "TextDecorationControl",
+      "appliesTo": "h4Link",
+      "cssProperty": "text-decoration"
+    },
+    "h5Color": {
+      "type": "color-panel",
+      "appliesTo": "h5Link",
+      "states": [
+        "base",
+        "hover",
+        "visited",
+        "active"
+      ],
+      "fields": [
+        "text"
+      ],
+      "cssVar": "toc-h5",
+      "default": {
+        "text": "inherit",
+        "hover": {
+          "text": "inherit"
+        },
+        "visited": {
+          "text": "inherit"
+        },
+        "active": {
+          "text": "inherit"
+        }
+      },
+      "stateSubgroups": {
+        "hover": "H5",
+        "visited": "H5",
+        "active": "H5"
+      },
+      "showWhen": {
+        "unifiedLinkColors": [
+          false
+        ]
+      }
+    },
+    "h5FontSize": {
+      "type": "string",
+      "default": "0.9375rem",
+      "cssVar": "toc-h5-font-size",
+      "label": "H5 Font Size",
+      "description": "Font size for H5 headings in rem",
+      "themeable": true,
+      "control": "FontSizeControl",
+      "appliesTo": "h5Link",
+      "cssProperty": "font-size"
+    },
+    "h5FontWeight": {
+      "type": "string",
+      "default": "normal",
+      "cssVar": "toc-h5-font-weight",
+      "label": "H5 Font Weight",
+      "description": "Font weight for H5 headings",
+      "themeable": true,
+      "control": "FontAppearanceControl",
+      "appliesTo": "h5Link",
+      "cssProperty": "font-weight",
+      "controlId": "h5Appearance"
+    },
+    "h5FontStyle": {
+      "type": "string",
+      "default": "normal",
+      "cssVar": "toc-h5-font-style",
+      "label": "H5 Font Style",
+      "description": "Font style for H5 headings",
+      "themeable": true,
+      "control": "FontAppearanceControl",
+      "appliesTo": "h5Link",
+      "cssProperty": "font-style",
+      "controlId": "h5Appearance"
+    },
+    "h5TextTransform": {
+      "type": "string",
+      "default": "none",
+      "cssVar": "toc-h5-text-transform",
+      "label": "H5 Text Transform",
+      "description": "Text transformation for H5 headings",
+      "themeable": true,
+      "control": "TextTransformControl",
+      "appliesTo": "h5Link",
+      "cssProperty": "text-transform"
+    },
+    "h5TextDecoration": {
+      "type": "string",
+      "default": "none",
+      "cssVar": "toc-h5-text-decoration",
+      "label": "H5 Text Decoration",
+      "description": "Text decoration for H5 headings",
+      "themeable": true,
+      "control": "TextDecorationControl",
+      "appliesTo": "h5Link",
+      "cssProperty": "text-decoration"
+    },
+    "h6Color": {
+      "type": "color-panel",
+      "appliesTo": "h6Link",
+      "states": [
+        "base",
+        "hover",
+        "visited",
+        "active"
+      ],
+      "fields": [
+        "text"
+      ],
+      "cssVar": "toc-h6",
+      "default": {
+        "text": "inherit",
+        "hover": {
+          "text": "inherit"
+        },
+        "visited": {
+          "text": "inherit"
+        },
+        "active": {
+          "text": "inherit"
+        }
+      },
+      "stateSubgroups": {
+        "hover": "H6",
+        "visited": "H6",
+        "active": "H6"
+      },
+      "showWhen": {
+        "unifiedLinkColors": [
+          false
+        ]
+      }
+    },
+    "h6FontSize": {
+      "type": "string",
+      "default": "0.875rem",
+      "cssVar": "toc-h6-font-size",
+      "label": "H6 Font Size",
+      "description": "Font size for H6 headings in rem",
+      "themeable": true,
+      "control": "FontSizeControl",
+      "appliesTo": "h6Link",
+      "cssProperty": "font-size"
+    },
+    "h6FontWeight": {
+      "type": "string",
+      "default": "normal",
+      "cssVar": "toc-h6-font-weight",
+      "label": "H6 Font Weight",
+      "description": "Font weight for H6 headings",
+      "themeable": true,
+      "control": "FontAppearanceControl",
+      "appliesTo": "h6Link",
+      "cssProperty": "font-weight",
+      "controlId": "h6Appearance"
+    },
+    "h6FontStyle": {
+      "type": "string",
+      "default": "normal",
+      "cssVar": "toc-h6-font-style",
+      "label": "H6 Font Style",
+      "description": "Font style for H6 headings",
+      "themeable": true,
+      "control": "FontAppearanceControl",
+      "appliesTo": "h6Link",
+      "cssProperty": "font-style",
+      "controlId": "h6Appearance"
+    },
+    "h6TextTransform": {
+      "type": "string",
+      "default": "none",
+      "cssVar": "toc-h6-text-transform",
+      "label": "H6 Text Transform",
+      "description": "Text transformation for H6 headings",
+      "themeable": true,
+      "control": "TextTransformControl",
+      "appliesTo": "h6Link",
+      "cssProperty": "text-transform"
+    },
+    "h6TextDecoration": {
+      "type": "string",
+      "default": "none",
+      "cssVar": "toc-h6-text-decoration",
+      "label": "H6 Text Decoration",
+      "description": "Text decoration for H6 headings",
+      "themeable": true,
+      "control": "TextDecorationControl",
+      "appliesTo": "h6Link",
+      "cssProperty": "text-decoration"
+    },
+    "tocIcon": {
+      "type": "icon-panel",
+      "cssVar": "toc-icon",
+      "appliesToElement": "icon",
+      "default": {
+        "position": "right",
+        "rotation": "180deg",
+        "inactive": {
+          "source": {
+            "icon-type": "char",
+            "value": "▾"
+          },
+          "color": "#333333",
+          "size": "16px",
+          "maxSize": "24px",
+          "offsetX": "0px",
+          "offsetY": "0px"
+        }
+      }
+    },
+    "titleFontFamily": {
+      "type": "string",
+      "default": "inherit",
+      "label": "Font Family",
+      "description": "Font of the title",
+      "control": "FontFamilyControl",
+      "appliesTo": [
+        "titleStatic",
+        "titleButton"
+      ],
+      "cssVar": "toc-title-font-family",
+      "cssProperty": "font-family",
+      "themeable": true
+    },
+    "titleFontSize": {
+      "type": "string",
+      "default": "1.25rem",
+      "cssVar": "toc-title-font-size",
+      "label": "Header Font Size",
+      "description": "Font size for the TOC header in rem",
+      "themeable": true,
+      "control": "FontSizeControl",
+      "appliesTo": [
+        "titleStatic",
+        "titleButton"
+      ],
+      "cssProperty": "font-size"
+    },
+    "titleFontWeight": {
+      "type": "string",
+      "default": "700",
+      "cssVar": "toc-title-font-weight",
+      "label": "Header Font Weight",
+      "description": "Font weight for the TOC header",
+      "themeable": true,
+      "control": "FontAppearanceControl",
+      "appliesTo": [
+        "titleStatic",
+        "titleButton"
+      ],
+      "cssProperty": "font-weight",
+      "controlId": "titleAppearance"
+    },
+    "titleFontStyle": {
+      "type": "string",
+      "default": "normal",
+      "cssVar": "toc-title-font-style",
+      "label": "Header Font Style",
+      "themeable": true,
+      "control": "FontAppearanceControl",
+      "appliesTo": [
+        "titleStatic",
+        "titleButton"
+      ],
+      "cssProperty": "font-style",
+      "controlId": "titleAppearance"
+    },
+    "titleTextTransform": {
+      "type": "string",
+      "default": "none",
+      "cssVar": "toc-title-text-transform",
+      "label": "Header Text Transform",
+      "description": "Text transformation for the header",
+      "themeable": true,
+      "control": "TextTransformControl",
+      "appliesTo": [
+        "titleStatic",
+        "titleButton"
+      ],
+      "cssProperty": "text-transform"
+    },
+    "titleTextDecoration": {
+      "type": "string",
+      "default": "none",
+      "cssVar": "toc-title-text-decoration",
+      "label": "Header Text Decoration",
+      "themeable": true,
+      "control": "TextDecorationControl",
+      "appliesTo": [
+        "titleStatic",
+        "titleButton"
+      ],
+      "cssProperty": "text-decoration"
+    },
+    "titleAlignment": {
+      "changesMarkup": true,
+      "type": "string",
+      "default": "left",
+      "cssVar": "toc-title-alignment",
+      "label": "Header Alignment",
+      "description": "Text alignment for the header",
+      "themeable": true,
+      "control": "ToggleGroupControl",
+      "options": [
+        "left",
+        "center",
+        "right"
+      ],
+      "appliesTo": [
+        "titleStatic",
+        "titleButton"
+      ],
+      "cssProperty": "text-align"
+    },
+    "blockBorderWidth": {
+      "type": "string",
+      "default": "1",
+      "cssVar": "toc-border-width",
+      "label": "Block Border Width",
+      "description": "Width of the wrapper border in pixels",
+      "themeable": true,
+      "control": "BorderControl",
+      "appliesTo": "wrapper",
+      "cssProperty": "border-width",
+      "controlId": "blockBorder",
+      "controlLabel": "Block Border",
+      "borderPart": "width"
+    },
+    "blockBorderStyle": {
+      "type": "object",
+      "default": {
+        "top": "solid",
+        "right": "solid",
+        "bottom": "solid",
+        "left": "solid"
+      },
+      "cssVar": "toc-border-style",
+      "label": "Block Border Style",
+      "description": "Style of the wrapper border",
+      "themeable": true,
+      "control": "BorderControl",
+      "options": [
+        {
+          "label": "None",
+          "value": "none"
+        },
+        {
+          "label": "Solid",
+          "value": "solid"
+        },
+        {
+          "label": "Dashed",
+          "value": "dashed"
+        },
+        {
+          "label": "Dotted",
+          "value": "dotted"
+        },
+        {
+          "label": "Double",
+          "value": "double"
+        },
+        {
+          "label": "Groove",
+          "value": "groove"
+        },
+        {
+          "label": "Ridge",
+          "value": "ridge"
+        },
+        {
+          "label": "Inset",
+          "value": "inset"
+        },
+        {
+          "label": "Outset",
+          "value": "outset"
+        }
+      ],
+      "appliesTo": "wrapper",
+      "cssProperty": "border-style",
+      "controlId": "blockBorder",
+      "controlLabel": "Block Border",
+      "borderPart": "style"
+    },
+    "blockBorderRadius": {
+      "type": "object",
+      "default": {
+        "topLeft": 4,
+        "topRight": 4,
+        "bottomRight": 4,
+        "bottomLeft": 4,
+        "unit": "px"
+      },
+      "cssVar": "toc-border-radius",
+      "label": "Block Border Radius",
+      "description": "Corner radius of the wrapper",
+      "themeable": true,
+      "control": "RadiusControl",
+      "appliesTo": "wrapper",
+      "cssProperty": "border-radius",
+      "simple": true
+    },
+    "blockShadow": {
+      "type": "string",
+      "default": "none",
+      "cssVar": "toc-border-shadow",
+      "label": "Block Shadow",
+      "description": "CSS box-shadow for the wrapper",
+      "themeable": true,
+      "control": "ShadowControl",
+      "appliesTo": "wrapper",
+      "cssProperty": "box-shadow"
+    },
+    "blockShadowHover": {
+      "type": "string",
+      "default": "none",
+      "cssVar": "toc-border-shadow-hover",
+      "label": "Block Hover Shadow",
+      "description": "CSS box-shadow for the wrapper on hover",
+      "themeable": true,
+      "control": "ShadowControl",
+      "state": "hover",
+      "appliesTo": "wrapper",
+      "cssProperty": "box-shadow"
+    },
+    "wrapperPadding": {
+      "type": "string",
+      "default": "1.25rem",
+      "cssVar": "toc-wrapper-padding",
+      "label": "Wrapper Padding",
+      "description": "Padding inside the TOC wrapper (rem)",
+      "themeable": true,
+      "control": "SizeControl",
+      "appliesTo": "content",
+      "cssProperty": "padding"
+    },
+    "titlePadding": {
+      "type": "string",
+      "default": "8px",
+      "cssVar": "toc-title-padding",
+      "label": "Title Padding",
+      "description": "Space around the title",
+      "themeable": true,
+      "control": "SizeControl",
+      "appliesTo": "title",
+      "cssProperty": "padding"
+    },
+    "listTopSpacing": {
+      "type": "string",
+      "default": "0px",
+      "cssVar": "toc-list-top-spacing",
+      "label": "Space Between Title and List",
+      "description": "Space above the first entry",
+      "themeable": true,
+      "control": "SizeControl",
+      "appliesTo": "content",
+      "cssProperty": "padding-top"
+    },
+    "itemSpacing": {
+      "type": "string",
+      "default": "0.5rem",
+      "cssVar": "toc-item-spacing",
+      "label": "Item Spacing",
+      "description": "Vertical space between TOC items (rem)",
+      "themeable": true,
+      "control": "SizeControl",
+      "appliesTo": [
+        "list",
+        "nestedList"
+      ],
+      "cssProperty": "gap"
+    },
+    "enableHierarchicalIndent": {
+      "type": "boolean",
+      "default": true,
+      "label": "Enable Hierarchical Indentation",
+      "description": "Indent headings based on document hierarchy (e.g., H3 under H2 indents once)",
+      "themeable": true,
+      "outputsCSS": false,
+      "control": "ToggleControl",
+      "dataAttr": "enable-hierarchical-indent",
+      "alwaysSaved": true,
+      "simple": true
+    },
+    "levelIndent": {
+      "type": "string",
+      "default": "1.25rem",
+      "cssVar": "toc-level-indent",
+      "label": "Indentation Amount",
+      "description": "Amount to indent each nested level",
+      "themeable": true,
+      "control": "SizeControl",
+      "disabledWhen": {
+        "enableHierarchicalIndent": [
+          false
+        ]
+      },
+      "appliesTo": [
+        "list",
+        "nestedList"
+      ],
+      "cssProperty": "margin-left",
+      "dataAttr": "level-indent",
+      "alwaysSaved": true
+    },
+    "positionTop": {
+      "type": "string",
+      "default": "6.25rem",
+      "cssVar": "toc-position-top",
+      "label": "Position Top",
+      "description": "Top offset for sticky/fixed positioning (rem)",
+      "themeable": true,
+      "control": "SizeControl",
+      "showWhen": {
+        "positionType": [
+          "sticky",
+          "fixed"
+        ]
+      },
+      "appliesTo": "wrapper",
+      "cssProperty": "top"
+    },
+    "zIndex": {
+      "type": "number",
+      "default": 100,
+      "cssVar": "toc-z-index",
+      "label": "Z-Index",
+      "description": "Stack order for positioned TOC",
+      "themeable": true,
+      "control": "RangeControl",
+      "showWhen": {
+        "positionType": [
+          "sticky",
+          "fixed"
+        ]
+      },
+      "appliesTo": "wrapper",
+      "cssProperty": "z-index"
+    },
+    "positionHorizontalSide": {
+      "changesMarkup": true,
+      "type": "string",
+      "default": "right",
+      "label": "Horizontal Side",
+      "description": "Which side to anchor the TOC (sticky/fixed positioning)",
+      "themeable": true,
+      "outputsCSS": false,
+      "control": "ToggleGroupControl",
+      "options": [
+        {
+          "label": "Left",
+          "value": "left"
+        },
+        {
+          "label": "Right",
+          "value": "right"
+        }
+      ],
+      "showWhen": {
+        "positionType": [
+          "sticky",
+          "fixed"
+        ]
+      },
+      "dataAttr": "position-horizontal-side",
+      "alwaysSaved": true
+    },
+    "positionHorizontalOffset": {
+      "type": "string",
+      "default": "1.25rem",
+      "label": "Horizontal Offset",
+      "description": "Distance from the selected side",
+      "themeable": true,
+      "outputsCSS": false,
+      "control": "SizeControl",
+      "units": [
+        "rem",
+        "px",
+        "%"
+      ],
+      "showWhen": {
+        "positionType": [
+          "sticky",
+          "fixed"
+        ]
+      }
+    },
+    "blockBox": {
+      "type": "box-panel",
+      "themeable": true,
+      "appliesTo": "wrapper",
+      "layoutGroup": "spacingLayout",
+      "fields": [
+        "margin"
+      ],
+      "default": {
+        "margin": {
+          "top": 1,
+          "right": 0,
+          "bottom": 1,
+          "left": 0,
+          "unit": "em"
+        }
+      },
+      "spacingLabel": "Margin"
+    },
+    "animation": {
+      "type": "animation-panel",
+      "appliesTo": "wrapper",
+      "description": "How the table of contents opens and closes",
+      "showWhen": {
+        "isCollapsible": [
+          true
+        ]
+      },
+      "default": {
+        "type": "slide",
+        "duration": "300ms",
+        "curve": "smooth"
+      }
+    },
+    "tocEdits": {
+      "type": "object",
+      "default": {},
+      "label": "Entry Changes",
+      "description": "Entries hidden, renamed or moved in this table of contents",
+      "themeable": false,
+      "outputsCSS": false
+    },
+    "compactOnMobile": {
+      "type": "boolean",
+      "default": false,
+      "label": "Compact on Phones",
+      "description": "A small bar that stays at the top while reading, shows the current section and opens the list",
+      "themeable": true,
+      "outputsCSS": false,
+      "control": "ToggleControl",
+      "dataAttr": "compact-on-mobile",
+      "simple": true
+    },
+    "compactTop": {
+      "type": "string",
+      "default": "0px",
+      "label": "Space Above the Bar",
+      "description": "For sites whose own header stays at the top",
+      "themeable": true,
+      "control": "SizeControl",
+      "showWhen": {
+        "compactOnMobile": [
+          true
+        ]
+      },
+      "appliesTo": "bar",
+      "cssVar": "toc-compact-top",
+      "cssProperty": "top"
+    },
+    "showProgress": {
+      "type": "boolean",
+      "default": false,
+      "label": "Reading Progress",
+      "description": "A line that fills up while reading. Shows in the bar on phones, and in a sticky or fixed table of contents",
+      "themeable": true,
+      "outputsCSS": false,
+      "control": "ToggleControl",
+      "dataAttr": "show-progress",
+      "simple": true
+    },
+    "progressColor": {
+      "type": "string",
+      "default": "#0073aa",
+      "label": "Progress Color",
+      "description": "Color of the reading progress line",
+      "themeable": true,
+      "control": "ColorControl",
+      "showWhen": {
+        "showProgress": [
+          true
+        ]
+      },
+      "appliesTo": "progress",
+      "cssVar": "toc-progress-color",
+      "cssProperty": "background-color",
+      "simple": true
+    },
+    "showReadingTime": {
+      "type": "boolean",
+      "default": false,
+      "label": "Reading Time",
+      "description": "Shows how many minutes it takes to read the article, under the title",
+      "themeable": true,
+      "outputsCSS": false,
+      "control": "ToggleControl",
+      "dataAttr": "reading-time"
+    },
+    "foldSublevels": {
+      "type": "boolean",
+      "default": false,
+      "label": "Fold Subheadings",
+      "description": "Lists only the main headings, each with a button to open the ones below it. Where the table of contents stays in sight, the current section opens by itself",
+      "themeable": true,
+      "outputsCSS": false,
+      "control": "ToggleControl",
+      "dataAttr": "fold-sublevels"
+    },
+    "minHeadings": {
+      "type": "number",
+      "default": 0,
+      "label": "Minimum Number of Headings",
+      "description": "With fewer headings, visitors do not see the table of contents",
+      "themeable": false,
+      "outputsCSS": false,
+      "control": "RangeControl",
+      "min": 0,
+      "max": 10,
+      "step": 1,
+      "dataAttr": "min-headings"
+    },
+    "backdrop": {
+      "type": "backdrop-panel",
+      "appliesTo": "wrapper",
+      "companions": {
+        "wrapperBackgroundColor": "#1b1410",
+        "title-color-text": "#ffffff",
+        "title-color-text-hover": "#ffffff",
+        "link-color-text": "#ffffff",
+        "link-color-text-hover": "#ffd9a0",
+        "link-color-text-visited": "#ffffff",
+        "link-color-text-active": "#ffd9a0",
+        "toc-icon-color": "#ffffff",
+        "toc-icon-color-is-open": "#ffffff",
+        "progressColor": "#ffd9a0",
+        "filterStrength": 60
+      },
+      "readable": [
+        [
+          "title-color-text"
+        ],
+        [
+          "link-color-text"
+        ],
+        [
+          "link-color-text-hover"
+        ],
+        [
+          "link-color-text-active"
+        ]
+      ]
+    }
+  }
+}

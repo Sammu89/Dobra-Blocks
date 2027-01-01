@@ -1,0 +1,46 @@
+/* WordPress spaces the blocks inside another one; the row of tabs touches its panel */
+.dobra-tabs.dobra-tabs > .tabs-list-wrapper,
+.dobra-tabs.dobra-tabs > .tabs-panels,
+.dobra-tabs.dobra-tabs > .tabs-panels > .tab-panel {
+	margin-top: 0;
+	margin-bottom: 0;
+}
+
+/* The line under the open tab is the look of WordPress */
+.dobra-tabs:not(.dobra-tabs-theme-dobraplain) > * .tab-button::before {
+	content: none;
+}
+
+.dobra-tabs-theme-dobraplain {
+	.tab-button {
+		letter-spacing: inherit;
+		line-height: inherit;
+	}
+
+	.tab-panel {
+		padding: 0;
+	}
+
+	&[data-orientation="horizontal"]:not(.is-stacked) > .tabs-panels {
+		margin-top: var(--wp--style--block-gap, 1.2rem);
+	}
+}
+
+/* Without the page script nobody could change tab */
+@media (scripting: none) {
+	.tab-panel[hidden] {
+		display: block !important;
+		content-visibility: visible !important;
+	}
+}
+
+/* The row layout of WordPress centres tabs of different heights, away from the panel */
+.dobra-tabs:not(.dobra-tabs-theme-dobraplain) > * > .tabs-list,
+.dobra-tabs:not(.dobra-tabs-theme-dobraplain) > .tabs-list {
+	align-items: stretch;
+}
+
+/* The panel without a theme has no space around its text, which a background of its own needs */
+.dobra-tabs-theme-dobraplain:is([data-backdrop="photo"], [data-backdrop="patches"], [data-glass]:not([data-glass="100"])) > .tabs-panels .tab-panel {
+	padding: 1rem;
+}

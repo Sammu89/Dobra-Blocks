@@ -1,0 +1,106 @@
+/**
+ * Width and horizontal alignment shared by the three blocks.
+ *
+ * Block themes put posts in a "constrained" container: as wide as the window, with every
+ * child centred and limited to the text column. There a width of 60% means 60% of the
+ * window (then cut to the column) and left or right alignment is overridden. These rules
+ * measure both against the text column instead.
+ *
+ * $root:  selector of the block
+ * $width: CSS variable of the width option
+ */
+@mixin block-layout($root, $width) {
+
+	#{$root} {
+		box-sizing: border-box;
+	}
+
+	.is-layout-constrained > #{$root} {
+		--gp-column: min(100%, var(--wp--style--global--content-size, 100%));
+
+		@include block-column;
+	}
+
+	/*
+	 * Classic themes. Twenty Twenty and Twenty Twenty-One also have a container as wide as the
+	 * window and limit each child, with rules heavier than a class. In other classic themes the
+	 * container is the column.
+	 */
+	.entry-content:not(.wp-block-post-content, .is-layout-constrained) > #{$root}:not(#gp) {
+		--gp-column: min(100%, var(--responsive--aligndefault-width, 100%));
+
+		&[style*="#{$width}:"] {
+			width: var(#{$width});
+
+			&[data-dobra-device="tablet"] {
+				width: var(#{$width}-tablet, var(#{$width}));
+			}
+
+			&[data-dobra-device="mobile"] {
+				width: var(#{$width}-mobile, var(#{$width}-tablet, var(#{$width})));
+			}
+		}
+
+		@include block-column;
+	}
+
+	.wp-theme-twentytwenty .entry-content:not(.wp-block-post-content) > #{$root}:not(#gp):not(#gp) {
+		--gp-column: min(100% - 4rem, 58rem);
+		max-width: var(--gp-column);
+	}
+}
+
+@mixin block-column {
+	--gp-ratio: var(--dobra-width-ratio);
+
+	&[data-dobra-device="tablet"] {
+		--gp-ratio: var(--dobra-width-ratio-tablet);
+	}
+
+	&[data-dobra-device="mobile"] {
+		--gp-ratio: var(--dobra-width-ratio-mobile);
+	}
+
+	// Set by shared/utils/width-ratio.js for percentages other than 100%
+	&[style*="--dobra-width-ratio"][data-dobra-device] {
+		width: calc(var(--gp-column) * var(--gp-ratio));
+	}
+
+	&.dobra-align-left {
+		margin-left: calc((100% - var(--gp-column)) / 2) !important;
+		margin-right: auto !important;
+	}
+
+	&.dobra-align-right {
+		margin-left: auto !important;
+		margin-right: calc((100% - var(--gp-column)) / 2) !important;
+	}
+}
+
+/*
+ * Margin above and below a block, from its CSS variables
+ *
+ * Include it with the class of the block doubled: WordPress spaces blocks with a rule of
+ * equal weight printed later. The first and last blocks of a page get no outer margin from a
+ * heavier rule, which is right for a margin nobody chose; one chosen in the block wins.
+ */
+@mixin block-margin($name) {
+	@each $side in top, bottom {
+		$variable: --#{$name}-margin-#{$side};
+
+		--gp-margin-#{$side}: var(#{$variable}, 1em);
+		margin-#{$side}: var(--gp-margin-#{$side});
+
+		&[style*="#{$variable}:"] {
+			margin-#{$side}: var(--gp-margin-#{$side});
+		}
+
+		&[data-dobra-device="tablet"] {
+			--gp-margin-#{$side}: var(#{$variable}-tablet, var(#{$variable}, 1em));
+		}
+
+		&[data-dobra-device="mobile"] {
+			--gp-margin-#{$side}: var(#{$variable}-mobile, var(#{$variable}-tablet, var(#{$variable}, 1em)));
+		}
+	}
+}

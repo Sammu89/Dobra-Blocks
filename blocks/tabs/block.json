@@ -1,0 +1,798 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/block.json",
+	"apiVersion": 3,
+	"name": "dobra-blocks/tabs",
+	"version": "1.0.0",
+	"title": "Dobra Tabs",
+	"category": "design",
+	"icon": "table-col-before",
+	"description": "Create a tabbed content interface with horizontal/vertical orientation and customizable themes.",
+	"keywords": [
+		"tabs",
+		"tabbed",
+		"navigation",
+		"panel",
+		"switcher",
+		"sections"
+	],
+	"textdomain": "dobra-blocks",
+	"editorScript": "dobra-blocks-editor",
+	"editorStyle": [
+		"file:../../build/blocks/tabs/index.css"
+	],
+	"viewStyle": [
+		"file:../../build/blocks/tabs/tabs.css"
+	],
+	"viewScript": "file:../../build/blocks/tabs/frontend.js",
+	"supports": {
+		"html": false,
+		"align": false,
+		"anchor": true,
+		"className": false,
+		"customClassName": true
+	},
+	"_comment": "NOTE: These attributes are intentionally overridden in index.js with tabsAttributes (52+ attributes from shared cascade system). This minimal set serves as documentation of core structural attributes.",
+	"attributes": {
+		"customizations": {
+			"type": "object",
+			"default": {}
+		},
+		"tabsId": {
+			"type": "string",
+			"default": ""
+		},
+		"activationMode": {
+			"type": "string",
+			"default": "click"
+		},
+		"animationCurve": {
+			"type": "string",
+			"default": "fast-start"
+		},
+		"animationDuration": {
+			"type": [
+				"string",
+				"number",
+				"object"
+			],
+			"default": "200ms"
+		},
+		"animationType": {
+			"type": "string",
+			"default": "slideFade"
+		},
+		"backdrop": {
+			"type": "string",
+			"default": "none"
+		},
+		"backdropBlur": {
+			"type": [
+				"string",
+				"number",
+				"object"
+			],
+			"default": 22
+		},
+		"backdropImage": {
+			"type": "string",
+			"default": "none"
+		},
+		"backdropPatch1": {
+			"type": "string",
+			"default": "#b5482f"
+		},
+		"backdropPatch2": {
+			"type": "string",
+			"default": "#2f5d62"
+		},
+		"backdropPlace": {
+			"type": "string",
+			"default": "block"
+		},
+		"badgeBackgroundColor": {
+			"type": "string",
+			"default": "#b3261e"
+		},
+		"badgeFontSize": {
+			"type": [
+				"string",
+				"number",
+				"object"
+			],
+			"default": "0.75em"
+		},
+		"badgeRadius": {
+			"type": [
+				"string",
+				"number",
+				"object"
+			],
+			"default": "10px"
+		},
+		"badgeTextColor": {
+			"type": "string",
+			"default": "#ffffff"
+		},
+		"blockId": {
+			"type": "string",
+			"default": ""
+		},
+		"borderColor": {
+			"type": [
+				"object",
+				"string",
+				"number"
+			],
+			"default": {
+				"top": "#dddddd",
+				"right": "#dddddd",
+				"bottom": "#dddddd",
+				"left": "#dddddd"
+			}
+		},
+		"borderRadius": {
+			"type": [
+				"object",
+				"string",
+				"number"
+			],
+			"default": {
+				"topLeft": 0,
+				"topRight": 0,
+				"bottomRight": 0,
+				"bottomLeft": 0
+			}
+		},
+		"borderStyle": {
+			"type": [
+				"object",
+				"string",
+				"number"
+			],
+			"default": {
+				"top": "solid",
+				"right": "solid",
+				"bottom": "solid",
+				"left": "solid"
+			}
+		},
+		"borderWidth": {
+			"type": [
+				"string",
+				"number",
+				"object"
+			],
+			"default": 0
+		},
+		"currentTheme": {
+			"type": "string",
+			"default": ""
+		},
+		"enableFocusBorder": {
+			"type": "boolean",
+			"default": true
+		},
+		"enableTabsListContentBorder": {
+			"type": "boolean",
+			"default": false
+		},
+		"filterColor": {
+			"type": "string",
+			"default": "#15100c"
+		},
+		"filterStrength": {
+			"type": "number",
+			"default": 45
+		},
+		"glassBlur": {
+			"type": "number",
+			"default": 0
+		},
+		"glassStrength": {
+			"type": "number",
+			"default": 100
+		},
+		"headingLevel": {
+			"type": "string",
+			"default": "none"
+		},
+		"mobileLayout": {
+			"type": "string",
+			"default": "scroll"
+		},
+		"orientation": {
+			"type": "string",
+			"default": "horizontal"
+		},
+		"ownIconColor": {
+			"type": "string",
+			"default": "inherit"
+		},
+		"ownIconPosition": {
+			"type": "string",
+			"default": "beside"
+		},
+		"ownIconSize": {
+			"type": [
+				"string",
+				"number",
+				"object"
+			],
+			"default": "1.25em"
+		},
+		"panelBackgroundColor": {
+			"type": "string",
+			"default": "#ffffff"
+		},
+		"panelBorderColor": {
+			"type": [
+				"object",
+				"string",
+				"number"
+			],
+			"default": {
+				"top": "#dddddd",
+				"right": "#dddddd",
+				"bottom": "#dddddd",
+				"left": "#dddddd"
+			}
+		},
+		"panelBorderRadius": {
+			"type": [
+				"object",
+				"string",
+				"number"
+			],
+			"default": {
+				"topLeft": 4,
+				"topRight": 4,
+				"bottomRight": 4,
+				"bottomLeft": 4
+			}
+		},
+		"panelBorderStyle": {
+			"type": [
+				"object",
+				"string",
+				"number"
+			],
+			"default": {
+				"top": "solid",
+				"right": "solid",
+				"bottom": "solid",
+				"left": "solid"
+			}
+		},
+		"panelBorderWidth": {
+			"type": [
+				"string",
+				"number",
+				"object"
+			],
+			"default": 1
+		},
+		"panelTextColor": {
+			"type": "string",
+			"default": "inherit"
+		},
+		"shadow": {
+			"type": [
+				"array",
+				"string"
+			],
+			"default": "none"
+		},
+		"shadowHover": {
+			"type": [
+				"array",
+				"string"
+			],
+			"default": "none"
+		},
+		"stretchButtonsToRow": {
+			"type": "boolean",
+			"default": false
+		},
+		"subtitleColor": {
+			"type": "string",
+			"default": "inherit"
+		},
+		"subtitleFontSize": {
+			"type": [
+				"string",
+				"number",
+				"object"
+			],
+			"default": "0.8em"
+		},
+		"tab-button-color-background": {
+			"type": "string",
+			"default": "#f5f5f5"
+		},
+		"tab-button-color-background-active": {
+			"type": "string",
+			"default": "#ffffff"
+		},
+		"tab-button-color-background-hover": {
+			"type": "string",
+			"default": "#e8e8e8"
+		},
+		"tab-button-color-text": {
+			"type": "string",
+			"default": "#666666"
+		},
+		"tab-button-color-text-active": {
+			"type": "string",
+			"default": "#333333"
+		},
+		"tab-button-color-text-hover": {
+			"type": "string",
+			"default": "#333333"
+		},
+		"tab-icon-animation-rotation": {
+			"type": [
+				"string",
+				"number",
+				"object"
+			],
+			"default": "180deg"
+		},
+		"tab-icon-color": {
+			"type": "string",
+			"default": "#333333"
+		},
+		"tab-icon-color-is-open": {
+			"type": "string",
+			"default": "#333333"
+		},
+		"tab-icon-initial-rotation": {
+			"type": [
+				"string",
+				"number",
+				"object"
+			],
+			"default": "0deg"
+		},
+		"tab-icon-initial-rotation-is-open": {
+			"type": [
+				"string",
+				"number",
+				"object"
+			],
+			"default": "0deg"
+		},
+		"tab-icon-max-size": {
+			"type": [
+				"string",
+				"number",
+				"object"
+			],
+			"default": "24px"
+		},
+		"tab-icon-max-size-is-open": {
+			"type": [
+				"string",
+				"number",
+				"object"
+			],
+			"default": "24px"
+		},
+		"tab-icon-offset-x": {
+			"type": [
+				"string",
+				"number",
+				"object"
+			],
+			"default": "0px"
+		},
+		"tab-icon-offset-x-is-open": {
+			"type": [
+				"string",
+				"number",
+				"object"
+			],
+			"default": "0px"
+		},
+		"tab-icon-offset-y": {
+			"type": [
+				"string",
+				"number",
+				"object"
+			],
+			"default": "0px"
+		},
+		"tab-icon-offset-y-is-open": {
+			"type": [
+				"string",
+				"number",
+				"object"
+			],
+			"default": "0px"
+		},
+		"tab-icon-position": {
+			"type": "string",
+			"default": "right"
+		},
+		"tab-icon-show": {
+			"type": "boolean",
+			"default": true
+		},
+		"tab-icon-size": {
+			"type": [
+				"string",
+				"number",
+				"object"
+			],
+			"default": "16px"
+		},
+		"tab-icon-size-is-open": {
+			"type": [
+				"string",
+				"number",
+				"object"
+			],
+			"default": "16px"
+		},
+		"tab-icon-source": {
+			"type": "object",
+			"default": {
+				"kind": "char",
+				"value": "▾"
+			}
+		},
+		"tab-icon-source-is-open": {
+			"type": "object",
+			"default": {
+				"kind": "char",
+				"value": "▾"
+			}
+		},
+		"tab-icon-transform": {
+			"type": [
+				"string",
+				"number",
+				"object"
+			]
+		},
+		"tab-icon-transform-is-open": {
+			"type": [
+				"string",
+				"number",
+				"object"
+			]
+		},
+		"tab-icon-use-different-icons": {
+			"type": "boolean",
+			"default": false
+		},
+		"tabButtonActiveBorderColor": {
+			"type": [
+				"object",
+				"string",
+				"number"
+			],
+			"default": {
+				"top": "#dddddd",
+				"right": "#dddddd",
+				"bottom": "#dddddd",
+				"left": "#dddddd"
+			}
+		},
+		"tabButtonActiveContentBorderColor": {
+			"type": [
+				"string",
+				"number",
+				"object"
+			],
+			"default": "#ffffff"
+		},
+		"tabButtonActiveContentBorderStyle": {
+			"type": [
+				"string",
+				"number",
+				"object"
+			],
+			"default": "solid"
+		},
+		"tabButtonActiveContentBorderWidth": {
+			"type": [
+				"string",
+				"number",
+				"object"
+			],
+			"default": 1
+		},
+		"tabButtonActiveFontWeight": {
+			"type": "string",
+			"default": "bold"
+		},
+		"tabButtonBorderColor": {
+			"type": [
+				"object",
+				"string",
+				"number"
+			],
+			"default": {
+				"top": "#dddddd",
+				"right": "#dddddd",
+				"bottom": "#dddddd",
+				"left": "#dddddd"
+			}
+		},
+		"tabButtonBorderRadius": {
+			"type": [
+				"object",
+				"string",
+				"number"
+			],
+			"default": {
+				"topLeft": 4,
+				"topRight": 4,
+				"bottomRight": 0,
+				"bottomLeft": 0
+			}
+		},
+		"tabButtonBorderStyle": {
+			"type": [
+				"object",
+				"string",
+				"number"
+			],
+			"default": {
+				"top": "solid",
+				"right": "solid",
+				"bottom": "solid",
+				"left": "solid"
+			}
+		},
+		"tabButtonBorderWidth": {
+			"type": [
+				"string",
+				"number",
+				"object"
+			],
+			"default": 1
+		},
+		"tabButtonFontFamily": {
+			"type": "string",
+			"default": "inherit"
+		},
+		"tabButtonFontSize": {
+			"type": [
+				"string",
+				"number",
+				"object"
+			],
+			"default": "1rem"
+		},
+		"tabButtonFontStyle": {
+			"type": "string",
+			"default": "normal"
+		},
+		"tabButtonFontWeight": {
+			"type": "string",
+			"default": "500"
+		},
+		"tabButtonPadding": {
+			"type": [
+				"string",
+				"number",
+				"object"
+			],
+			"default": "0.75rem"
+		},
+		"tabButtonShadow": {
+			"type": [
+				"array",
+				"string"
+			],
+			"default": "none"
+		},
+		"tabButtonShadowHover": {
+			"type": [
+				"array",
+				"string"
+			],
+			"default": "none"
+		},
+		"tabButtonTextAlign": {
+			"type": "string",
+			"default": "center"
+		},
+		"tabButtonTextDecoration": {
+			"type": "string",
+			"default": "none"
+		},
+		"tabButtonTextTransform": {
+			"type": "string",
+			"default": "none"
+		},
+		"tabListAlignment": {
+			"type": "string",
+			"default": "flex-start"
+		},
+		"tabListBackgroundColor": {
+			"type": "string",
+			"default": "transparent"
+		},
+		"tabPanelLine": {
+			"type": "string",
+			"default": "none"
+		},
+		"tabs": {
+			"type": "array",
+			"default": [
+				{
+					"id": "",
+					"title": "Tab 1",
+					"content": "",
+					"isDisabled": false
+				},
+				{
+					"id": "",
+					"title": "Tab 2",
+					"content": "",
+					"isDisabled": false
+				}
+			]
+		},
+		"tabsBackground": {
+			"type": "string",
+			"default": "transparent"
+		},
+		"tabsButtonGap": {
+			"type": [
+				"string",
+				"number",
+				"object"
+			],
+			"default": "0.5rem"
+		},
+		"tabsData": {
+			"type": "array",
+			"default": []
+		},
+		"tabsHorizontalAlign": {
+			"type": "string",
+			"default": "center"
+		},
+		"tabsListContentBorderColor": {
+			"type": [
+				"string",
+				"number",
+				"object"
+			],
+			"default": "transparent"
+		},
+		"tabsListContentBorderStyle": {
+			"type": [
+				"string",
+				"number",
+				"object"
+			],
+			"default": "solid"
+		},
+		"tabsListContentBorderWidth": {
+			"type": [
+				"string",
+				"number",
+				"object"
+			],
+			"default": 1
+		},
+		"tabsPadding": {
+			"type": [
+				"string",
+				"number",
+				"object"
+			],
+			"default": "0px"
+		},
+		"tabsRowBorderColor": {
+			"type": [
+				"object",
+				"string",
+				"number"
+			],
+			"default": {
+				"top": "#dddddd",
+				"right": "#dddddd",
+				"bottom": "#dddddd",
+				"left": "#dddddd"
+			}
+		},
+		"tabsRowBorderStyle": {
+			"type": [
+				"object",
+				"string",
+				"number"
+			],
+			"default": {
+				"top": "solid",
+				"right": "solid",
+				"bottom": "solid",
+				"left": "solid"
+			}
+		},
+		"tabsRowBorderWidth": {
+			"type": [
+				"string",
+				"number",
+				"object"
+			],
+			"default": 0
+		},
+		"tabsRowInset": {
+			"type": [
+				"string",
+				"number",
+				"object"
+			],
+			"default": "0.5rem"
+		},
+		"tabsRowSpacing": {
+			"type": [
+				"string",
+				"number",
+				"object"
+			],
+			"default": "0.5rem"
+		},
+		"tabStyle": {
+			"type": "string",
+			"default": "tabs"
+		},
+		"tabStyleColor": {
+			"type": "string",
+			"default": "currentColor"
+		},
+		"tabStyleDark": {
+			"type": "boolean",
+			"default": false
+		},
+		"tabStyleStrength": {
+			"type": [
+				"string",
+				"number",
+				"object"
+			],
+			"default": 100
+		},
+		"tabsWidth": {
+			"type": [
+				"string",
+				"number",
+				"object"
+			],
+			"default": "100%"
+		},
+		"textBlur": {
+			"type": [
+				"string",
+				"number",
+				"object"
+			],
+			"default": 5
+		},
+		"textPlace": {
+			"type": "string",
+			"default": "front"
+		},
+		"textReveal": {
+			"type": "boolean",
+			"default": true
+		},
+		"title": {
+			"type": "string",
+			"default": "Tabs"
+		},
+		"uniqueId": {
+			"type": "string",
+			"default": ""
+		}
+	},
+	"providesContext": {
+		"dobra-blocks/tabs/activeTab": "currentTab"
+	},
+	"usesContext": []
+}

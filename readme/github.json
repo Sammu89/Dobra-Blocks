@@ -1,0 +1,429 @@
+{
+	"en": {
+		"download": "[Download the plugin](https://github.com/Sammu89/dobra-blocks/releases/latest)",
+		"features": {
+			"title": "Everything it can do",
+			"rows": [
+				[
+					"Accordion",
+					"One open at a time or several. “Open all” button. Search box for the visitor. Numbers or letters before the titles. An icon, a subtitle and a small label in each title."
+				],
+				[
+					"Tabs",
+					"In a row, or in a column on the left or right. Change on click, or when the mouse passes. Icons, subtitles and small labels. An accordion on phones, if you want."
+				],
+				[
+					"Table of contents",
+					"Made from the headings of the page, including the ones in accordions and tabs. Follows the visitor down the page, marks where they are, and shows the reading time and progress. Can appear by itself in all your articles."
+				],
+				[
+					"Looks",
+					"Ready-made themes, and your own: save, reuse, export and import. Colors, letters, borders, shadows, animations, and a photo or glass effect behind the block."
+				],
+				[
+					"Links",
+					"Each accordion and tab can have its own address, to send someone straight to it."
+				]
+			]
+		},
+		"versions": {
+			"head": [
+				"Your WordPress",
+				"Accordion and tabs",
+				"Table of contents"
+			],
+			"rows": [
+				[
+					"**7.1 or newer**",
+					"The blocks of WordPress, with the looks and options of Dobra Blocks added",
+					"Block of Dobra Blocks"
+				],
+				[
+					"**6.2 to 7.0**",
+					"Blocks of Dobra Blocks: Dobra Accordion and Dobra Tabs, with the same looks and options",
+					"Block of Dobra Blocks"
+				],
+				[
+					"**6.1 or older**",
+					"Does not work. Update WordPress first.",
+					"Does not work"
+				]
+			],
+			"note": "Gutenberg is the name of the block editor that comes with WordPress. You don't need to install the separate Gutenberg plugin: what counts is your version of WordPress. When you update to 7.1 or newer, your older blocks keep working, and you can move them to the blocks of WordPress in **Settings > Dobra Blocks**."
+		},
+		"install": [
+			"Open the [page of the latest version](https://github.com/Sammu89/dobra-blocks/releases/latest) and, under **Assets**, download the file **dobra-blocks-** followed by the version and **.zip**. Do not unzip it.",
+			"Enter the administration area of your site. It is usually the address of your site followed by /wp-admin.",
+			"In the menu on the left, choose **Plugins > Add Plugin**, and click **Upload Plugin** at the top.",
+			"Choose the file you downloaded and click **Install Now**.",
+			"Click **Activate Plugin**."
+		],
+		"help": "You can also [write to us here on GitHub](https://github.com/Sammu89/dobra-blocks/issues)."
+	},
+	"pt_PT": {
+		"download": "[Descarregar o plugin](https://github.com/Sammu89/dobra-blocks/releases/latest)",
+		"features": {
+			"title": "Tudo o que consegue fazer",
+			"rows": [
+				[
+					"Acordeão",
+					"Um aberto de cada vez ou vários. Botão “Abrir todos”. Caixa de pesquisa para o visitante. Números ou letras antes dos títulos. Um ícone, um subtítulo e uma pequena etiqueta em cada título."
+				],
+				[
+					"Separadores",
+					"Em fila, ou em coluna à esquerda ou à direita. Mudam com um clique ou quando o rato passa. Ícones, subtítulos e pequenas etiquetas. Um acordeão no telemóvel, se quiser."
+				],
+				[
+					"Índice",
+					"Feito com os títulos da página, incluindo os que estão em acordeões e separadores. Acompanha o visitante pela página, marca onde ele está e mostra o tempo e o progresso de leitura. Pode aparecer sozinho em todos os artigos."
+				],
+				[
+					"Aspeto",
+					"Temas prontos, e os seus: guarde, reutilize, exporte e importe. Cores, letras, contornos, sombras, animações, e uma fotografia ou um efeito de vidro por trás do bloco."
+				],
+				[
+					"Ligações",
+					"Cada acordeão e cada separador pode ter o seu próprio endereço, para enviar alguém diretamente para lá."
+				]
+			]
+		},
+		"versions": {
+			"head": [
+				"O seu WordPress",
+				"Acordeão e separadores",
+				"Índice"
+			],
+			"rows": [
+				[
+					"**7.1 ou mais recente**",
+					"Os blocos do WordPress, com os aspetos e as opções do Dobra Blocks",
+					"Bloco do Dobra Blocks"
+				],
+				[
+					"**6.2 a 7.0**",
+					"Blocos do Dobra Blocks: Acordeão Dobra e Separadores Dobra, com os mesmos aspetos e opções",
+					"Bloco do Dobra Blocks"
+				],
+				[
+					"**6.1 ou mais antigo**",
+					"Não funciona. Atualize primeiro o WordPress.",
+					"Não funciona"
+				]
+			],
+			"note": "Gutenberg é o nome do editor de blocos que vem com o WordPress. Não precisa de instalar o plugin Gutenberg à parte: o que conta é a versão do seu WordPress. Quando atualizar para a 7.1 ou mais recente, os blocos antigos continuam a funcionar, e pode passá-los para os blocos do WordPress em **Definições > Dobra Blocks**."
+		},
+		"install": [
+			"Abra a [página da versão mais recente](https://github.com/Sammu89/dobra-blocks/releases/latest) e, em **Assets**, descarregue o ficheiro **dobra-blocks-** seguido da versão e de **.zip**. Não o descompacte.",
+			"Entre na administração do seu site. Costuma ser o endereço do site seguido de /wp-admin.",
+			"No menu da esquerda, escolha **Plugins > Adicionar plugin** e clique em **Carregar plugin**, em cima.",
+			"Escolha o ficheiro que descarregou e clique em **Instalar agora**.",
+			"Clique em **Ativar plugin**."
+		],
+		"help": "Também pode [escrever-nos aqui no GitHub](https://github.com/Sammu89/dobra-blocks/issues)."
+	},
+	"pt_BR": {
+		"download": "[Baixar o plugin](https://github.com/Sammu89/dobra-blocks/releases/latest)",
+		"features": {
+			"title": "Tudo o que ele faz",
+			"rows": [
+				[
+					"Sanfona",
+					"Uma aberta de cada vez ou várias. Botão “Abrir todos”. Caixa de pesquisa para o visitante. Números ou letras antes dos títulos. Um ícone, um subtítulo e uma pequena etiqueta em cada título."
+				],
+				[
+					"Abas",
+					"Em linha, ou em coluna à esquerda ou à direita. Mudam com um clique ou quando o mouse passa. Ícones, subtítulos e pequenas etiquetas. Uma sanfona no celular, se você quiser."
+				],
+				[
+					"Sumário",
+					"Feito com os títulos da página, incluindo os que estão em sanfonas e abas. Acompanha o visitante pela página, marca onde ele está e mostra o tempo e o progresso da leitura. Pode aparecer sozinho em todos os artigos."
+				],
+				[
+					"Visual",
+					"Temas prontos, e os seus: salve, reutilize, exporte e importe. Cores, letras, bordas, sombras, animações, e uma foto ou um efeito de vidro atrás do bloco."
+				],
+				[
+					"Links",
+					"Cada sanfona e cada aba pode ter o seu próprio endereço, para enviar alguém direto para lá."
+				]
+			]
+		},
+		"versions": {
+			"head": [
+				"O seu WordPress",
+				"Sanfona e abas",
+				"Sumário"
+			],
+			"rows": [
+				[
+					"**7.1 ou mais recente**",
+					"Os blocos do WordPress, com os visuais e as opções do Dobra Blocks",
+					"Bloco do Dobra Blocks"
+				],
+				[
+					"**6.2 a 7.0**",
+					"Blocos do Dobra Blocks: Acordeão Dobra e Abas Dobra, com os mesmos visuais e opções",
+					"Bloco do Dobra Blocks"
+				],
+				[
+					"**6.1 ou mais antigo**",
+					"Não funciona. Atualize o WordPress primeiro.",
+					"Não funciona"
+				]
+			],
+			"note": "Gutenberg é o nome do editor de blocos que vem com o WordPress. Você não precisa instalar o plugin Gutenberg separado: o que conta é a versão do seu WordPress. Quando você atualizar para a 7.1 ou mais recente, os blocos antigos continuam funcionando, e você pode passá-los para os blocos do WordPress em **Configurações > Dobra Blocks**."
+		},
+		"install": [
+			"Abra a [página da versão mais recente](https://github.com/Sammu89/dobra-blocks/releases/latest) e, em **Assets**, baixe o arquivo **dobra-blocks-** seguido da versão e de **.zip**. Não descompacte o arquivo.",
+			"Entre no painel de administração do seu site. Normalmente é o endereço do site seguido de /wp-admin.",
+			"No menu da esquerda, escolha **Plugins > Adicionar plugin** e clique em **Enviar plugin**, no topo.",
+			"Escolha o arquivo que você baixou e clique em **Instalar agora**.",
+			"Clique em **Ativar plugin**."
+		],
+		"help": "Você também pode [escrever para nós aqui no GitHub](https://github.com/Sammu89/dobra-blocks/issues)."
+	},
+	"es_ES": {
+		"download": "[Descargar el plugin](https://github.com/Sammu89/dobra-blocks/releases/latest)",
+		"features": {
+			"title": "Todo lo que puede hacer",
+			"rows": [
+				[
+					"Acordeón",
+					"Uno abierto cada vez o varios. Botón “Abrir todos”. Caja de búsqueda para el visitante. Números o letras delante de los títulos. Un icono, un subtítulo y una pequeña etiqueta en cada título."
+				],
+				[
+					"Pestañas",
+					"En fila, o en columna a la izquierda o a la derecha. Cambian con un clic o al pasar el ratón. Iconos, subtítulos y pequeñas etiquetas. Un acordeón en el móvil, si quieres."
+				],
+				[
+					"Tabla de contenidos",
+					"Hecha con los títulos de la página, incluidos los que están en acordeones y pestañas. Acompaña al visitante por la página, marca dónde está y muestra el tiempo y el progreso de lectura. Puede aparecer sola en todos tus artículos."
+				],
+				[
+					"Aspecto",
+					"Temas ya hechos, y los tuyos: guarda, reutiliza, exporta e importa. Colores, letras, bordes, sombras, animaciones, y una foto o un efecto de cristal detrás del bloque."
+				],
+				[
+					"Enlaces",
+					"Cada acordeón y cada pestaña puede tener su propia dirección, para enviar a alguien directamente allí."
+				]
+			]
+		},
+		"versions": {
+			"head": [
+				"Tu WordPress",
+				"Acordeón y pestañas",
+				"Tabla de contenidos"
+			],
+			"rows": [
+				[
+					"**7.1 o más reciente**",
+					"Los bloques de WordPress, con los aspectos y las opciones de Dobra Blocks",
+					"Bloque de Dobra Blocks"
+				],
+				[
+					"**6.2 a 7.0**",
+					"Bloques de Dobra Blocks: Acordeón Dobra y Pestañas Dobra, con los mismos aspectos y opciones",
+					"Bloque de Dobra Blocks"
+				],
+				[
+					"**6.1 o más antiguo**",
+					"No funciona. Actualiza primero WordPress.",
+					"No funciona"
+				]
+			],
+			"note": "Gutenberg es el nombre del editor de bloques que viene con WordPress. No necesitas instalar el plugin Gutenberg aparte: lo que cuenta es la versión de tu WordPress. Cuando actualices a la 7.1 o más reciente, tus bloques antiguos siguen funcionando, y puedes pasarlos a los bloques de WordPress en **Ajustes > Dobra Blocks**."
+		},
+		"install": [
+			"Abre la [página de la última versión](https://github.com/Sammu89/dobra-blocks/releases/latest) y, en **Assets**, descarga el archivo **dobra-blocks-** seguido de la versión y de **.zip**. No lo descomprimas.",
+			"Entra en la administración de tu sitio. Suele ser la dirección del sitio seguida de /wp-admin.",
+			"En el menú de la izquierda, elige **Plugins > Añadir plugin** y haz clic en **Subir plugin**, arriba.",
+			"Elige el archivo que descargaste y haz clic en **Instalar ahora**.",
+			"Haz clic en **Activar plugin**."
+		],
+		"help": "También puedes [escribirnos aquí en GitHub](https://github.com/Sammu89/dobra-blocks/issues)."
+	},
+	"fr_FR": {
+		"download": "[Télécharger l’extension](https://github.com/Sammu89/dobra-blocks/releases/latest)",
+		"features": {
+			"title": "Tout ce qu’elle sait faire",
+			"rows": [
+				[
+					"Accordéon",
+					"Un seul ouvert à la fois ou plusieurs. Bouton « Tout ouvrir ». Champ de recherche pour le visiteur. Des numéros ou des lettres devant les titres. Une icône, un sous-titre et une petite étiquette dans chaque titre."
+				],
+				[
+					"Onglets",
+					"En ligne, ou en colonne à gauche ou à droite. Ils changent au clic ou au passage de la souris. Icônes, sous-titres et petites étiquettes. Un accordéon sur mobile, si vous voulez."
+				],
+				[
+					"Table des matières",
+					"Faite avec les titres de la page, y compris ceux des accordéons et des onglets. Elle suit le visiteur dans la page, marque où il en est, et montre le temps et la progression de lecture. Elle peut apparaître toute seule dans tous vos articles."
+				],
+				[
+					"Style",
+					"Des thèmes tout prêts, et les vôtres : enregistrez, réutilisez, exportez et importez. Couleurs, lettres, bordures, ombres, animations, et une photo ou un effet de verre derrière le bloc."
+				],
+				[
+					"Liens",
+					"Chaque accordéon et chaque onglet peut avoir sa propre adresse, pour y envoyer quelqu’un directement."
+				]
+			]
+		},
+		"versions": {
+			"head": [
+				"Votre WordPress",
+				"Accordéon et onglets",
+				"Table des matières"
+			],
+			"rows": [
+				[
+					"**7.1 ou plus récent**",
+					"Les blocs de WordPress, avec les styles et les options de Dobra Blocks",
+					"Bloc de Dobra Blocks"
+				],
+				[
+					"**6.2 à 7.0**",
+					"Blocs de Dobra Blocks : Accordéon Dobra et Onglets Dobra, avec les mêmes styles et options",
+					"Bloc de Dobra Blocks"
+				],
+				[
+					"**6.1 ou plus ancien**",
+					"Ne fonctionne pas. Mettez d’abord WordPress à jour.",
+					"Ne fonctionne pas"
+				]
+			],
+			"note": "Gutenberg est le nom de l’éditeur de blocs fourni avec WordPress. Vous n’avez pas besoin d’installer l’extension Gutenberg à part : ce qui compte, c’est votre version de WordPress. Quand vous passez à la 7.1 ou plus récent, vos anciens blocs continuent de marcher, et vous pouvez les convertir en blocs de WordPress dans **Réglages > Dobra Blocks**."
+		},
+		"install": [
+			"Ouvrez la [page de la dernière version](https://github.com/Sammu89/dobra-blocks/releases/latest) et, sous **Assets**, téléchargez le fichier **dobra-blocks-** suivi de la version et de **.zip**. Ne le décompressez pas.",
+			"Entrez dans l’administration de votre site. C’est en général l’adresse du site suivie de /wp-admin.",
+			"Dans le menu de gauche, choisissez **Extensions > Ajouter une extension**, puis cliquez sur **Téléverser une extension**, en haut.",
+			"Choisissez le fichier téléchargé et cliquez sur **Installer maintenant**.",
+			"Cliquez sur **Activer l’extension**."
+		],
+		"help": "Vous pouvez aussi [nous écrire ici, sur GitHub](https://github.com/Sammu89/dobra-blocks/issues)."
+	},
+	"de_DE": {
+		"download": "[Plugin herunterladen](https://github.com/Sammu89/dobra-blocks/releases/latest)",
+		"features": {
+			"title": "Alles, was es kann",
+			"rows": [
+				[
+					"Akkordeon",
+					"Immer nur eines offen oder mehrere. Schaltfläche „Alle öffnen“. Suchfeld für die Besucher. Zahlen oder Buchstaben vor den Titeln. Ein Icon, ein Untertitel und ein kleines Etikett in jedem Titel."
+				],
+				[
+					"Tabs",
+					"In einer Reihe oder als Spalte links oder rechts. Wechsel per Klick oder wenn die Maus darüberfährt. Icons, Untertitel und kleine Etiketten. Auf dem Smartphone ein Akkordeon, wenn du willst."
+				],
+				[
+					"Inhaltsverzeichnis",
+					"Entsteht aus den Überschriften der Seite, auch aus denen in Akkordeons und Tabs. Begleitet die Besucher beim Scrollen, markiert, wo sie sind, und zeigt Lesezeit und Lesefortschritt. Kann von selbst in allen Artikeln erscheinen."
+				],
+				[
+					"Aussehen",
+					"Fertige Themes und deine eigenen: speichern, wiederverwenden, exportieren und importieren. Farben, Schrift, Rahmen, Schatten, Animationen und ein Foto oder Glaseffekt hinter dem Block."
+				],
+				[
+					"Links",
+					"Jedes Akkordeon und jeder Tab kann eine eigene Adresse haben, damit du jemanden direkt dorthin schicken kannst."
+				]
+			]
+		},
+		"versions": {
+			"head": [
+				"Dein WordPress",
+				"Akkordeon und Tabs",
+				"Inhaltsverzeichnis"
+			],
+			"rows": [
+				[
+					"**7.1 oder neuer**",
+					"Die Blöcke von WordPress, ergänzt um die Designs und Optionen von Dobra Blocks",
+					"Block von Dobra Blocks"
+				],
+				[
+					"**6.2 bis 7.0**",
+					"Blöcke von Dobra Blocks: Dobra Akkordeon und Dobra Tabs, mit denselben Designs und Optionen",
+					"Block von Dobra Blocks"
+				],
+				[
+					"**6.1 oder älter**",
+					"Funktioniert nicht. Aktualisiere zuerst WordPress.",
+					"Funktioniert nicht"
+				]
+			],
+			"note": "Gutenberg ist der Name des Block-Editors, der zu WordPress gehört. Das separate Plugin Gutenberg brauchst du nicht: Es zählt nur deine WordPress-Version. Wenn du auf 7.1 oder neuer aktualisierst, funktionieren deine älteren Blöcke weiter, und du kannst sie unter **Einstellungen > Dobra Blocks** in die Blöcke von WordPress umwandeln."
+		},
+		"install": [
+			"Öffne die [Seite der neuesten Version](https://github.com/Sammu89/dobra-blocks/releases/latest) und lade unter **Assets** die Datei **dobra-blocks-** mit der Versionsnummer und **.zip** herunter. Entpacke sie nicht.",
+			"Öffne den Verwaltungsbereich deiner Website. Meist ist das die Adresse deiner Website, gefolgt von /wp-admin.",
+			"Wähle im Menü links **Plugins > Plugin hinzufügen** und klicke oben auf **Plugin hochladen**.",
+			"Wähle die heruntergeladene Datei und klicke auf **Jetzt installieren**.",
+			"Klicke auf **Plugin aktivieren**."
+		],
+		"help": "Du kannst uns auch [hier auf GitHub schreiben](https://github.com/Sammu89/dobra-blocks/issues)."
+	},
+	"nl_NL": {
+		"download": "[De plugin downloaden](https://github.com/Sammu89/dobra-blocks/releases/latest)",
+		"features": {
+			"title": "Alles wat hij kan",
+			"rows": [
+				[
+					"Accordeon",
+					"Eén tegelijk open of meerdere. Knop ‘Alles openen’. Zoekveld voor de bezoeker. Cijfers of letters voor de titels. Een icoon, een ondertitel en een klein label in elke titel."
+				],
+				[
+					"Tabs",
+					"Op een rij, of in een kolom links of rechts. Ze wisselen met een klik of als de muis eroverheen gaat. Iconen, ondertitels en kleine labels. Een accordeon op de telefoon, als je dat wilt."
+				],
+				[
+					"Inhoudsopgave",
+					"Gemaakt van de koppen op de pagina, ook die in accordeons en tabs. Gaat mee met de bezoeker, laat zien waar die is, en toont de leestijd en de leesvoortgang. Kan vanzelf in al je artikelen verschijnen."
+				],
+				[
+					"Stijl",
+					"Kant-en-klare thema's, en die van jezelf: bewaren, hergebruiken, exporteren en importeren. Kleuren, letters, randen, schaduwen, animaties, en een foto of glaseffect achter het blok."
+				],
+				[
+					"Links",
+					"Elke accordeon en elke tab kan een eigen adres hebben, zodat je iemand er direct naartoe stuurt."
+				]
+			]
+		},
+		"versions": {
+			"head": [
+				"Jouw WordPress",
+				"Accordeon en tabs",
+				"Inhoudsopgave"
+			],
+			"rows": [
+				[
+					"**7.1 of nieuwer**",
+					"De blokken van WordPress, met de stijlen en opties van Dobra Blocks erbij",
+					"Blok van Dobra Blocks"
+				],
+				[
+					"**6.2 tot en met 7.0**",
+					"Blokken van Dobra Blocks: Dobra accordeon en Dobra tabs, met dezelfde stijlen en opties",
+					"Blok van Dobra Blocks"
+				],
+				[
+					"**6.1 of ouder**",
+					"Werkt niet. Werk eerst WordPress bij.",
+					"Werkt niet"
+				]
+			],
+			"note": "Gutenberg is de naam van de blokeditor die bij WordPress hoort. De losse plugin Gutenberg heb je niet nodig: alleen je versie van WordPress telt. Als je bijwerkt naar 7.1 of nieuwer, blijven je oudere blokken werken, en kun je ze omzetten naar de blokken van WordPress in **Instellingen > Dobra Blocks**."
+		},
+		"install": [
+			"Open de [pagina van de nieuwste versie](https://github.com/Sammu89/dobra-blocks/releases/latest) en download onder **Assets** het bestand **dobra-blocks-** met het versienummer en **.zip**. Pak het niet uit.",
+			"Ga naar het beheer van je site. Dat is meestal het adres van je site met /wp-admin erachter.",
+			"Kies in het menu links **Plugins > Plugin toevoegen** en klik bovenaan op **Plugin uploaden**.",
+			"Kies het bestand dat je hebt gedownload en klik op **Nu installeren**.",
+			"Klik op **Plugin activeren**."
+		],
+		"help": "Je kunt ons ook [hier op GitHub schrijven](https://github.com/Sammu89/dobra-blocks/issues)."
+	}
+}
