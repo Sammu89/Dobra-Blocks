@@ -17,14 +17,15 @@ import path from 'node:path';
 import layout from './layout.js';
 
 const { SOURCE, REPO } = layout;
+// In alphabetical order, as the links show them
 const LANGUAGES = {
+	de_DE: 'Deutsch',
 	en: 'English',
 	es_ES: 'Español',
 	fr_FR: 'Français',
-	de_DE: 'Deutsch',
 	nl_NL: 'Nederlands',
+	pt_PT: 'Português',
 	pt_BR: 'Português do Brasil',
-	pt_PT: 'Português de Portugal',
 };
 const read = ( ...file ) => fs.readFileSync( path.join( SOURCE, ...file ), 'utf8' );
 const lines = ( locale ) => read( 'readme', `${ locale }.md` ).split( '\n' );
@@ -93,10 +94,8 @@ function githubBody( locale ) {
 		...pair( [ 'accordion-themes', 'tabs-themes' ], pictures.looks.slice( 0, 2 ) ),
 		...pair( [ 'table-of-contents-themes', 'photo-background' ], pictures.looks.slice( 2 ) ),
 		...texts.slice( why, which + 2 ),
-		...table( versions.head, versions.rows ),
+		...table( versions, texts.slice( which + 2, list( which ) ).map( ( line ) => bare( line ).match( /^(.+?) ?:\*\* (.+)$/ ).slice( 1 ).map( ( cell, i ) => ( i ? cell : `${ cell }**` ) ) ) ),
 		...texts.slice( list( which ), at( '### Languages' ) ),
-		versions.note,
-		'',
 		...texts.slice( at( '### Languages' ), setup + 2 ),
 		...install.map( ( text, i ) => `${ i + 1 }. ${ text }` ),
 		...texts.slice( list( setup ), questions ),

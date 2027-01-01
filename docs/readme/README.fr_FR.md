@@ -1,6 +1,6 @@
 # Dobra Blocks
 
-[English](../../README.md) · [Español](README.es_ES.md) · **Français** · [Deutsch](README.de_DE.md) · [Nederlands](README.nl_NL.md) · [Português do Brasil](README.pt_BR.md) · [Português de Portugal](README.pt_PT.md)
+[Deutsch](README.de_DE.md) · [English](../../README.md) · [Español](README.es_ES.md) · **Français** · [Nederlands](README.nl_NL.md) · [Português](README.pt_PT.md) · [Português do Brasil](README.pt_BR.md)
 
 ![Dobra Blocks : accordéon, onglets et table des matières](../images/banner.png)
 
@@ -51,26 +51,24 @@ Dobra Blocks vous aide à ranger les textes longs, pour que les visiteurs trouve
 
 ### Avec quelles versions de WordPress cela fonctionne
 
-| Votre WordPress | Accordéon et onglets | Table des matières |
-| --- | --- | --- |
-| **7.1 ou plus récent** | Les blocs de WordPress, avec les styles et les options de Dobra Blocks | Bloc de Dobra Blocks |
-| **6.2 à 7.0** | Blocs de Dobra Blocks : Accordéon Dobra et Onglets Dobra, avec les mêmes styles et options | Bloc de Dobra Blocks |
-| **6.1 ou plus ancien** | Ne fonctionne pas. Mettez d’abord WordPress à jour. | Ne fonctionne pas |
+| WordPress | Est-ce que ça marche ? |
+| --- | --- |
+| **7.1 ou plus récent** | Oui. Elle améliore l’accordéon et les onglets de WordPress, et ajoute la table des matières. |
+| **6.2 à 7.0** | Oui. Elle apporte son propre accordéon, ses onglets et sa table des matières. |
+| **Avant la 6.2** | Non. Mettez d’abord WordPress à jour. |
 
-C’est la même extension pour tout le monde. Elle reconnaît toute seule votre version de WordPress.
-
-Gutenberg est le nom de l’éditeur de blocs fourni avec WordPress. Vous n’avez pas besoin d’installer l’extension Gutenberg à part : ce qui compte, c’est votre version de WordPress. Quand vous passez à la 7.1 ou plus récent, vos anciens blocs continuent de marcher, et vous pouvez les convertir en blocs de WordPress dans **Réglages > Dobra Blocks**.
+L’extension choisit toute seule le bon mode, et les blocs que vous avez déjà créés continuent de marcher après une mise à jour de WordPress.
 
 ### Langues
 
-L’extension parle anglais, espagnol, français, allemand, néerlandais, portugais du Brésil et portugais du Portugal. Elle utilise la langue de votre WordPress.
+L’extension est disponible en allemand, anglais, espagnol, français, néerlandais, portugais et portugais du Brésil. Elle utilise la langue de votre WordPress.
 
 ## Installation
 
 ### Installer l’extension
 
 1. Ouvrez la [page de la dernière version](https://github.com/Sammu89/dobra-blocks/releases/latest) et, sous **Assets**, téléchargez le fichier **dobra-blocks-** suivi de la version et de **.zip**. Ne le décompressez pas.
-2. Entrez dans l’administration de votre site. C’est en général l’adresse du site suivie de /wp-admin.
+2. Entrez dans l’administration de votre site.
 3. Dans le menu de gauche, choisissez **Extensions > Ajouter une extension**, puis cliquez sur **Téléverser une extension**, en haut.
 4. Choisissez le fichier téléchargé et cliquez sur **Installer maintenant**.
 5. Cliquez sur **Activer l’extension**.
@@ -102,27 +100,6 @@ L’extension parle anglais, espagnol, français, allemand, néerlandais, portug
 ### Les bases
 
 <details>
-<summary><strong>Qu’est-ce que cette extension, en une phrase ?</strong></summary>
-
-Elle ajoute trois choses à vos pages : des titres qui s’ouvrent et se ferment, des onglets, et une liste de liens vers les titres d’un article.
-
-</details>
-
-<details>
-<summary><strong>Qu’est-ce qu’une extension ?</strong></summary>
-
-C’est un ajout à WordPress qui lui permet de faire quelque chose de nouveau, comme une application sur un téléphone. Vous pouvez l’activer et la désactiver quand vous voulez.
-
-</details>
-
-<details>
-<summary><strong>Qu’est-ce qu’un bloc ?</strong></summary>
-
-C’est un morceau de page. Dans WordPress, chaque paragraphe, image ou titre est un bloc. Un accordéon est un bloc de plus, que vous placez entre les autres.
-
-</details>
-
-<details>
 <summary><strong>Qu’est-ce qu’un thème dans cette extension ?</strong></summary>
 
 C’est un style qui a un nom : couleurs, lettres, bordures et espaces, enregistrés ensemble. Il ne change que nos blocs. Ce n’est pas le thème de votre site, celui de **Apparence > Thèmes**, et il n’y touche pas.
@@ -130,23 +107,9 @@ C’est un style qui a un nom : couleurs, lettres, bordures et espaces, enregist
 </details>
 
 <details>
-<summary><strong>Faut-il savoir programmer ?</strong></summary>
-
-Non. Vous faites tout avec la souris et le clavier, sur l’écran où vous écrivez vos pages.
-
-</details>
-
-<details>
 <summary><strong>Est-ce gratuit ?</strong></summary>
 
 Oui. L’installer et l’utiliser ne coûte rien, et tout ce qu’elle contient fonctionne.
-
-</details>
-
-<details>
-<summary><strong>Que veut dire « Dobra » ?</strong></summary>
-
-C’est le mot portugais pour « pli », parce que les textes se plient et se déplient.
 
 </details>
 
@@ -176,7 +139,7 @@ Oui. Vous pouvez y mettre presque n’importe quel bloc, comme dans le reste de 
 <details>
 <summary><strong>Je me suis trompé. Comment revenir en arrière ?</strong></summary>
 
-Appuyez sur Ctrl et Z en même temps (Cmd et Z sur un Mac) pour annuler la dernière chose que vous avez faite. Pour oublier toutes les modifications du style d’un bloc, cliquez sur **Revenir au thème**, dans le panneau de droite.
+Pour oublier toutes les modifications du style d’un bloc, cliquez sur **Revenir au thème**, dans le panneau de droite.
 
 </details>
 
@@ -248,13 +211,6 @@ Oui. Cliquez sur la table des matières et cherchez **Entrées**, dans le pannea
 </details>
 
 ### Versions de WordPress
-
-<details>
-<summary><strong>Comment savoir quelle version de WordPress j’ai ?</strong></summary>
-
-Dans l’administration, choisissez **Tableau de bord > Mises à jour**. La version est écrite en haut.
-
-</details>
 
 <details>
 <summary><strong>WordPress a déjà un accordéon et des onglets. Pourquoi ai-je besoin de ceci ?</strong></summary>

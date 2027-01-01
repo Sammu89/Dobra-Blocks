@@ -26,34 +26,13 @@
 				]
 			]
 		},
-		"versions": {
-			"head": [
-				"Your WordPress",
-				"Accordion and tabs",
-				"Table of contents"
-			],
-			"rows": [
-				[
-					"**7.1 or newer**",
-					"The blocks of WordPress, with the looks and options of Dobra Blocks added",
-					"Block of Dobra Blocks"
-				],
-				[
-					"**6.2 to 7.0**",
-					"Blocks of Dobra Blocks: Dobra Accordion and Dobra Tabs, with the same looks and options",
-					"Block of Dobra Blocks"
-				],
-				[
-					"**6.1 or older**",
-					"Does not work. Update WordPress first.",
-					"Does not work"
-				]
-			],
-			"note": "Gutenberg is the name of the block editor that comes with WordPress. You don't need to install the separate Gutenberg plugin: what counts is your version of WordPress. When you update to 7.1 or newer, your older blocks keep working, and you can move them to the blocks of WordPress in **Settings > Dobra Blocks**."
-		},
+		"versions": [
+			"WordPress",
+			"Does it work?"
+		],
 		"install": [
 			"Open the [page of the latest version](https://github.com/Sammu89/dobra-blocks/releases/latest) and, under **Assets**, download the file **dobra-blocks-** followed by the version and **.zip**. Do not unzip it.",
-			"Enter the administration area of your site. It is usually the address of your site followed by /wp-admin.",
+			"Enter the administration area of your site.",
 			"In the menu on the left, choose **Plugins > Add Plugin**, and click **Upload Plugin** at the top.",
 			"Choose the file you downloaded and click **Install Now**.",
 			"Click **Activate Plugin**."
@@ -120,34 +99,13 @@
 				]
 			]
 		},
-		"versions": {
-			"head": [
-				"O seu WordPress",
-				"Acordeão e separadores",
-				"Índice"
-			],
-			"rows": [
-				[
-					"**7.1 ou mais recente**",
-					"Os blocos do WordPress, com os aspetos e as opções do Dobra Blocks",
-					"Bloco do Dobra Blocks"
-				],
-				[
-					"**6.2 a 7.0**",
-					"Blocos do Dobra Blocks: Acordeão Dobra e Separadores Dobra, com os mesmos aspetos e opções",
-					"Bloco do Dobra Blocks"
-				],
-				[
-					"**6.1 ou mais antigo**",
-					"Não funciona. Atualize primeiro o WordPress.",
-					"Não funciona"
-				]
-			],
-			"note": "Gutenberg é o nome do editor de blocos que vem com o WordPress. Não precisa de instalar o plugin Gutenberg à parte: o que conta é a versão do seu WordPress. Quando atualizar para a 7.1 ou mais recente, os blocos antigos continuam a funcionar, e pode passá-los para os blocos do WordPress em **Definições > Dobra Blocks**."
-		},
+		"versions": [
+			"WordPress",
+			"Funciona?"
+		],
 		"install": [
 			"Abra a [página da versão mais recente](https://github.com/Sammu89/dobra-blocks/releases/latest) e, em **Assets**, descarregue o ficheiro **dobra-blocks-** seguido da versão e de **.zip**. Não o descompacte.",
-			"Entre na administração do seu site. Costuma ser o endereço do site seguido de /wp-admin.",
+			"Entre na administração do seu site.",
 			"No menu da esquerda, escolha **Plugins > Adicionar plugin** e clique em **Carregar plugin**, em cima.",
 			"Escolha o ficheiro que descarregou e clique em **Instalar agora**.",
 			"Clique em **Ativar plugin**."
@@ -214,34 +172,13 @@
 				]
 			]
 		},
-		"versions": {
-			"head": [
-				"O seu WordPress",
-				"Sanfona e abas",
-				"Sumário"
-			],
-			"rows": [
-				[
-					"**7.1 ou mais recente**",
-					"Os blocos do WordPress, com os visuais e as opções do Dobra Blocks",
-					"Bloco do Dobra Blocks"
-				],
-				[
-					"**6.2 a 7.0**",
-					"Blocos do Dobra Blocks: Acordeão Dobra e Abas Dobra, com os mesmos visuais e opções",
-					"Bloco do Dobra Blocks"
-				],
-				[
-					"**6.1 ou mais antigo**",
-					"Não funciona. Atualize o WordPress primeiro.",
-					"Não funciona"
-				]
-			],
-			"note": "Gutenberg é o nome do editor de blocos que vem com o WordPress. Você não precisa instalar o plugin Gutenberg separado: o que conta é a versão do seu WordPress. Quando você atualizar para a 7.1 ou mais recente, os blocos antigos continuam funcionando, e você pode passá-los para os blocos do WordPress em **Configurações > Dobra Blocks**."
-		},
+		"versions": [
+			"WordPress",
+			"Funciona?"
+		],
 		"install": [
 			"Abra a [página da versão mais recente](https://github.com/Sammu89/dobra-blocks/releases/latest) e, em **Assets**, baixe o arquivo **dobra-blocks-** seguido da versão e de **.zip**. Não descompacte o arquivo.",
-			"Entre no painel de administração do seu site. Normalmente é o endereço do site seguido de /wp-admin.",
+			"Entre no painel de administração do seu site.",
 			"No menu da esquerda, escolha **Plugins > Adicionar plugin** e clique em **Enviar plugin**, no topo.",
 			"Escolha o arquivo que você baixou e clique em **Instalar agora**.",
 			"Clique em **Ativar plugin**."
@@ -308,34 +245,13 @@
 				]
 			]
 		},
-		"versions": {
-			"head": [
-				"Tu WordPress",
-				"Acordeón y pestañas",
-				"Tabla de contenidos"
-			],
-			"rows": [
-				[
-					"**7.1 o más reciente**",
-					"Los bloques de WordPress, con los aspectos y las opciones de Dobra Blocks",
-					"Bloque de Dobra Blocks"
-				],
-				[
-					"**6.2 a 7.0**",
-					"Bloques de Dobra Blocks: Acordeón Dobra y Pestañas Dobra, con los mismos aspectos y opciones",
-					"Bloque de Dobra Blocks"
-				],
-				[
-					"**6.1 o más antiguo**",
-					"No funciona. Actualiza primero WordPress.",
-					"No funciona"
-				]
-			],
-			"note": "Gutenberg es el nombre del editor de bloques que viene con WordPress. No necesitas instalar el plugin Gutenberg aparte: lo que cuenta es la versión de tu WordPress. Cuando actualices a la 7.1 o más reciente, tus bloques antiguos siguen funcionando, y puedes pasarlos a los bloques de WordPress en **Ajustes > Dobra Blocks**."
-		},
+		"versions": [
+			"WordPress",
+			"¿Funciona?"
+		],
 		"install": [
 			"Abre la [página de la última versión](https://github.com/Sammu89/dobra-blocks/releases/latest) y, en **Assets**, descarga el archivo **dobra-blocks-** seguido de la versión y de **.zip**. No lo descomprimas.",
-			"Entra en la administración de tu sitio. Suele ser la dirección del sitio seguida de /wp-admin.",
+			"Entra en la administración de tu sitio.",
 			"En el menú de la izquierda, elige **Plugins > Añadir plugin** y haz clic en **Subir plugin**, arriba.",
 			"Elige el archivo que descargaste y haz clic en **Instalar ahora**.",
 			"Haz clic en **Activar plugin**."
@@ -402,34 +318,13 @@
 				]
 			]
 		},
-		"versions": {
-			"head": [
-				"Votre WordPress",
-				"Accordéon et onglets",
-				"Table des matières"
-			],
-			"rows": [
-				[
-					"**7.1 ou plus récent**",
-					"Les blocs de WordPress, avec les styles et les options de Dobra Blocks",
-					"Bloc de Dobra Blocks"
-				],
-				[
-					"**6.2 à 7.0**",
-					"Blocs de Dobra Blocks : Accordéon Dobra et Onglets Dobra, avec les mêmes styles et options",
-					"Bloc de Dobra Blocks"
-				],
-				[
-					"**6.1 ou plus ancien**",
-					"Ne fonctionne pas. Mettez d’abord WordPress à jour.",
-					"Ne fonctionne pas"
-				]
-			],
-			"note": "Gutenberg est le nom de l’éditeur de blocs fourni avec WordPress. Vous n’avez pas besoin d’installer l’extension Gutenberg à part : ce qui compte, c’est votre version de WordPress. Quand vous passez à la 7.1 ou plus récent, vos anciens blocs continuent de marcher, et vous pouvez les convertir en blocs de WordPress dans **Réglages > Dobra Blocks**."
-		},
+		"versions": [
+			"WordPress",
+			"Est-ce que ça marche ?"
+		],
 		"install": [
 			"Ouvrez la [page de la dernière version](https://github.com/Sammu89/dobra-blocks/releases/latest) et, sous **Assets**, téléchargez le fichier **dobra-blocks-** suivi de la version et de **.zip**. Ne le décompressez pas.",
-			"Entrez dans l’administration de votre site. C’est en général l’adresse du site suivie de /wp-admin.",
+			"Entrez dans l’administration de votre site.",
 			"Dans le menu de gauche, choisissez **Extensions > Ajouter une extension**, puis cliquez sur **Téléverser une extension**, en haut.",
 			"Choisissez le fichier téléchargé et cliquez sur **Installer maintenant**.",
 			"Cliquez sur **Activer l’extension**."
@@ -496,34 +391,13 @@
 				]
 			]
 		},
-		"versions": {
-			"head": [
-				"Dein WordPress",
-				"Akkordeon und Tabs",
-				"Inhaltsverzeichnis"
-			],
-			"rows": [
-				[
-					"**7.1 oder neuer**",
-					"Die Blöcke von WordPress, ergänzt um die Designs und Optionen von Dobra Blocks",
-					"Block von Dobra Blocks"
-				],
-				[
-					"**6.2 bis 7.0**",
-					"Blöcke von Dobra Blocks: Dobra Akkordeon und Dobra Tabs, mit denselben Designs und Optionen",
-					"Block von Dobra Blocks"
-				],
-				[
-					"**6.1 oder älter**",
-					"Funktioniert nicht. Aktualisiere zuerst WordPress.",
-					"Funktioniert nicht"
-				]
-			],
-			"note": "Gutenberg ist der Name des Block-Editors, der zu WordPress gehört. Das separate Plugin Gutenberg brauchst du nicht: Es zählt nur deine WordPress-Version. Wenn du auf 7.1 oder neuer aktualisierst, funktionieren deine älteren Blöcke weiter, und du kannst sie unter **Einstellungen > Dobra Blocks** in die Blöcke von WordPress umwandeln."
-		},
+		"versions": [
+			"WordPress",
+			"Funktioniert es?"
+		],
 		"install": [
 			"Öffne die [Seite der neuesten Version](https://github.com/Sammu89/dobra-blocks/releases/latest) und lade unter **Assets** die Datei **dobra-blocks-** mit der Versionsnummer und **.zip** herunter. Entpacke sie nicht.",
-			"Öffne den Verwaltungsbereich deiner Website. Meist ist das die Adresse deiner Website, gefolgt von /wp-admin.",
+			"Öffne den Verwaltungsbereich deiner Website.",
 			"Wähle im Menü links **Plugins > Plugin hinzufügen** und klicke oben auf **Plugin hochladen**.",
 			"Wähle die heruntergeladene Datei und klicke auf **Jetzt installieren**.",
 			"Klicke auf **Plugin aktivieren**."
@@ -590,34 +464,13 @@
 				]
 			]
 		},
-		"versions": {
-			"head": [
-				"Jouw WordPress",
-				"Accordeon en tabs",
-				"Inhoudsopgave"
-			],
-			"rows": [
-				[
-					"**7.1 of nieuwer**",
-					"De blokken van WordPress, met de stijlen en opties van Dobra Blocks erbij",
-					"Blok van Dobra Blocks"
-				],
-				[
-					"**6.2 tot en met 7.0**",
-					"Blokken van Dobra Blocks: Dobra accordeon en Dobra tabs, met dezelfde stijlen en opties",
-					"Blok van Dobra Blocks"
-				],
-				[
-					"**6.1 of ouder**",
-					"Werkt niet. Werk eerst WordPress bij.",
-					"Werkt niet"
-				]
-			],
-			"note": "Gutenberg is de naam van de blokeditor die bij WordPress hoort. De losse plugin Gutenberg heb je niet nodig: alleen je versie van WordPress telt. Als je bijwerkt naar 7.1 of nieuwer, blijven je oudere blokken werken, en kun je ze omzetten naar de blokken van WordPress in **Instellingen > Dobra Blocks**."
-		},
+		"versions": [
+			"WordPress",
+			"Werkt het?"
+		],
 		"install": [
 			"Open de [pagina van de nieuwste versie](https://github.com/Sammu89/dobra-blocks/releases/latest) en download onder **Assets** het bestand **dobra-blocks-** met het versienummer en **.zip**. Pak het niet uit.",
-			"Ga naar het beheer van je site. Dat is meestal het adres van je site met /wp-admin erachter.",
+			"Ga naar het beheer van je site.",
 			"Kies in het menu links **Plugins > Plugin toevoegen** en klik bovenaan op **Plugin uploaden**.",
 			"Kies het bestand dat je hebt gedownload en klik op **Nu installeren**.",
 			"Klik op **Plugin activeren**."

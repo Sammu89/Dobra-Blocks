@@ -21,21 +21,21 @@ O Dobra Blocks ajuda-o a arrumar textos compridos, para que os visitantes encont
 
 ### Com que versões do WordPress funciona
 
-* **WordPress 7.1 ou mais recente:** o WordPress já tem blocos simples de Acordeão e de Separadores. O Dobra Blocks junta-lhes os seus aspetos e opções, e traz o índice.
-* **WordPress 6.2 a 7.0:** o Dobra Blocks traz os seus três blocos: Acordeão Dobra, Separadores Dobra e Índice. Têm os mesmos aspetos e opções.
-* **WordPress 6.1 ou mais antigo:** não funciona. Atualize primeiro o WordPress.
+* **7.1 ou mais recente:** Sim. Melhora o acordeão e os separadores do próprio WordPress, e junta o índice.
+* **6.2 a 7.0:** Sim. Traz o seu próprio acordeão, separadores e índice.
+* **Anterior à 6.2:** Não. Atualize primeiro o WordPress.
 
-O plugin é o mesmo para toda a gente. Descobre sozinho que WordPress tem.
+O plugin escolhe sozinho o modo certo, e os blocos que já criou continuam a funcionar depois de atualizar o WordPress.
 
 ### Línguas
 
-O plugin fala inglês, espanhol, francês, alemão, neerlandês, português do Brasil e português de Portugal. Usa a língua do seu WordPress.
+O plugin está disponível em alemão, espanhol, francês, inglês, neerlandês, português e português do Brasil. Usa a língua do seu WordPress.
 
 ## Instalação
 
 ### Instalar o plugin
 
-1. Entre na administração do seu site. Costuma ser o endereço do site seguido de /wp-admin.
+1. Entre na administração do seu site.
 2. No menu da esquerda, escolha **Plugins > Adicionar plugin**.
 3. Escreva **Dobra Blocks** na caixa de pesquisa.
 4. Clique em **Instalar agora**, espere um momento e clique em **Ativar**.
@@ -60,33 +60,13 @@ O plugin fala inglês, espanhol, francês, alemão, neerlandês, português do B
 
 ### O mais básico
 
-#### O que é este plugin, numa frase?
-
-Junta três coisas às suas páginas: títulos que abrem e fecham, separadores, e uma lista de ligações para os títulos de um artigo.
-
-#### O que é um plugin?
-
-É um extra que se junta ao WordPress para ele fazer uma coisa nova, como uma aplicação num telemóvel. Pode ligá-lo e desligá-lo quando quiser.
-
-#### O que é um bloco?
-
-É um pedaço de uma página. No WordPress, cada parágrafo, imagem ou título é um bloco. Um acordeão é mais um bloco que se põe entre os outros.
-
 #### O que é um tema neste plugin?
 
 É um aspeto com nome: cores, letras, contornos e espaços, guardados em conjunto. Só muda os nossos blocos. Não é o tema do seu site, o que está em **Apresentação > Temas**, e não lhe mexe.
 
-#### Preciso de saber programar?
-
-Não. Faz tudo com o rato e o teclado, no mesmo ecrã onde escreve as páginas.
-
 #### É grátis?
 
 Sim. Instalar e usar não custa nada, e tudo o que traz funciona.
-
-#### O que quer dizer "Dobra"?
-
-É a palavra portuguesa para uma parte dobrada, porque os textos dobram e desdobram.
 
 ### Primeiros passos
 
@@ -104,7 +84,7 @@ Pode. Cabe lá dentro quase qualquer bloco, tal como no resto da página.
 
 #### Enganei-me. Como volto atrás?
 
-Carregue em Ctrl e Z ao mesmo tempo (Cmd e Z num Mac) para desfazer a última coisa que fez. Para esquecer todas as alterações ao aspeto de um bloco, clique em **Repor o tema**, no painel da direita.
+Para esquecer todas as alterações ao aspeto de um bloco, clique em **Repor o tema**, no painel da direita.
 
 #### Mudei a página, mas o site continua igual. Porquê?
 
@@ -147,10 +127,6 @@ Pode. Abra **Definições > Dobra Blocks** e escolha onde ele deve aparecer, em 
 Pode. Clique no índice e procure **Entradas**, no painel da direita. Pode mudar o nome, a ordem ou esconder cada linha.
 
 ### Versões do WordPress
-
-#### Como sei que versão do WordPress tenho?
-
-Na administração, escolha **Painel > Atualizações**. A versão está escrita em cima.
 
 #### O WordPress já tem acordeão e separadores. Para que preciso disto?
 

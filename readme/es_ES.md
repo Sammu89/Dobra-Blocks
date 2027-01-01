@@ -21,21 +21,21 @@ Dobra Blocks te ayuda a ordenar textos largos, para que los visitantes encuentre
 
 ### Con qué versiones de WordPress funciona
 
-* **WordPress 7.1 o más reciente:** WordPress ya tiene bloques sencillos de Acordeón y de Pestañas. Dobra Blocks les añade sus aspectos y opciones, y trae la tabla de contenidos.
-* **WordPress 6.2 a 7.0:** Dobra Blocks trae sus propios tres bloques: Acordeón Dobra, Pestañas Dobra y Tabla de contenidos. Tienen los mismos aspectos y opciones.
-* **WordPress 6.1 o más antiguo:** no funciona. Actualiza primero WordPress.
+* **7.1 o más reciente:** Sí. Mejora el acordeón y las pestañas del propio WordPress, y añade la tabla de contenidos.
+* **6.2 a 7.0:** Sí. Trae su propio acordeón, pestañas y tabla de contenidos.
+* **Anterior a la 6.2:** No. Actualiza primero WordPress.
 
-El plugin es el mismo para todos. Averigua por sí solo qué WordPress tienes.
+El plugin elige por sí solo el modo correcto, y los bloques que ya creaste siguen funcionando después de actualizar WordPress.
 
 ### Idiomas
 
-El plugin habla inglés, español, francés, alemán, neerlandés, portugués de Brasil y portugués de Portugal. Usa el idioma de tu WordPress.
+El plugin está disponible en alemán, español, francés, inglés, neerlandés, portugués y portugués de Brasil. Usa el idioma de tu WordPress.
 
 ## Instalación
 
 ### Instalar el plugin
 
-1. Entra en la administración de tu sitio. Suele ser la dirección del sitio seguida de /wp-admin.
+1. Entra en la administración de tu sitio.
 2. En el menú de la izquierda, elige **Plugins > Añadir plugin**.
 3. Escribe **Dobra Blocks** en la caja de búsqueda.
 4. Haz clic en **Instalar ahora**, espera un momento y haz clic en **Activar**.
@@ -60,33 +60,13 @@ El plugin habla inglés, español, francés, alemán, neerlandés, portugués de
 
 ### Lo más básico
 
-#### ¿Qué es este plugin, en una frase?
-
-Añade tres cosas a tus páginas: títulos que se abren y se cierran, pestañas, y una lista de enlaces a los títulos de un artículo.
-
-#### ¿Qué es un plugin?
-
-Es un extra que se añade a WordPress para que haga algo nuevo, como una aplicación en un móvil. Puedes activarlo y desactivarlo cuando quieras.
-
-#### ¿Qué es un bloque?
-
-Es una pieza de una página. En WordPress, cada párrafo, imagen o título es un bloque. Un acordeón es un bloque más que pones entre los otros.
-
 #### ¿Qué es un tema en este plugin?
 
 Es un aspecto con nombre: colores, letras, bordes y espacios, guardados juntos. Solo cambia nuestros bloques. No es el tema de tu sitio, el que está en **Apariencia > Temas**, y no lo toca.
 
-#### ¿Necesito saber programar?
-
-No. Lo haces todo con el ratón y el teclado, en la misma pantalla donde escribes tus páginas.
-
 #### ¿Es gratis?
 
 Sí. Instalarlo y usarlo no cuesta nada, y todo lo que trae funciona.
-
-#### ¿Qué significa "Dobra"?
-
-Es la palabra portuguesa para "pliegue", porque los textos se pliegan y se despliegan.
 
 ### Primeros pasos
 
@@ -104,7 +84,7 @@ Sí. Dentro cabe casi cualquier bloque, igual que en el resto de la página.
 
 #### Me he equivocado. ¿Cómo vuelvo atrás?
 
-Pulsa Ctrl y Z a la vez (Cmd y Z en un Mac) para deshacer lo último que has hecho. Para olvidar todos los cambios en el aspecto de un bloque, haz clic en **Volver al tema**, en el panel de la derecha.
+Para olvidar todos los cambios en el aspecto de un bloque, haz clic en **Volver al tema**, en el panel de la derecha.
 
 #### He cambiado la página, pero mi sitio sigue igual. ¿Por qué?
 
@@ -147,10 +127,6 @@ Sí. Abre **Ajustes > Dobra Blocks** y elige dónde debe aparecer, en **Tabla de
 Sí. Haz clic en la tabla de contenidos y busca **Entradas**, en el panel de la derecha. Puedes cambiar el nombre, el orden u ocultar cada línea.
 
 ### Versiones de WordPress
-
-#### ¿Cómo sé qué versión de WordPress tengo?
-
-En la administración, elige **Escritorio > Actualizaciones**. La versión está escrita arriba.
 
 #### WordPress ya tiene acordeón y pestañas. ¿Para qué necesito esto?
 

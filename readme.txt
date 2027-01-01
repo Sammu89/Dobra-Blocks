@@ -31,15 +31,15 @@ Dobra Blocks helps you put long texts in order, so that visitors find what they 
 
 = Which versions of WordPress it works with =
 
-* **WordPress 7.1 or newer:** WordPress already has simple Accordion and Tabs blocks. Dobra Blocks adds its looks and options to them, and brings the table of contents.
-* **WordPress 6.2 to 7.0:** Dobra Blocks brings its own three blocks: Dobra Accordion, Dobra Tabs and Table of Contents. They have the same looks and options.
-* **WordPress 6.1 or older:** it does not work. Update WordPress first.
+* **7.1 or newer:** Yes. It improves WordPress's own accordion and tabs, and adds the table of contents.
+* **6.2 to 7.0:** Yes. It brings its own accordion, tabs and table of contents.
+* **Older than 6.2:** No. Update WordPress first.
 
-It is the same plugin for everyone. It finds out by itself which WordPress you have.
+The plugin chooses the right mode by itself, and the blocks you already made keep working after you update WordPress.
 
 = Languages =
 
-The plugin speaks English, Spanish, French, German, Dutch, Brazilian Portuguese and European Portuguese. It uses the language of your WordPress.
+The plugin is available in Brazilian Portuguese, Dutch, English, French, German, Portuguese and Spanish. It uses the language of your WordPress.
 
 = Source code =
 
@@ -54,7 +54,7 @@ The scripts and styles in the `build` folder are compiled. The source, with the 
 
 = Install the plugin =
 
-1. Enter the administration area of your site. It is usually the address of your site followed by /wp-admin.
+1. Enter the administration area of your site.
 2. In the menu on the left, choose **Plugins > Add Plugin**.
 3. Type **Dobra Blocks** in the search box.
 4. Click **Install Now**, wait a moment, and click **Activate**.
@@ -77,33 +77,13 @@ The scripts and styles in the `build` folder are compiled. The source, with the 
 
 == Frequently Asked Questions ==
 
-= What is this plugin, in one sentence? =
-
-It adds three things to your pages: titles that open and close, tabs, and a list of links to the headings of an article.
-
-= What is a plugin? =
-
-It is an extra that you add to WordPress to make it do something new, like an app on a phone. You can turn it on and off whenever you want.
-
-= What is a block? =
-
-It is one piece of a page. In WordPress, each paragraph, image or title is a block. An accordion is one more block that you put between the others.
-
 = What is a theme in this plugin? =
 
 It is a look with a name: colors, letters, borders and spacing, saved together. It only changes our blocks. It is not the theme of your site, the one in **Appearance > Themes**, and it does not touch it.
 
-= Do I need to know how to code? =
-
-No. You do everything with the mouse and the keyboard, on the same screen where you write your pages.
-
 = Is it free? =
 
 Yes. Installing and using it costs nothing, and everything in it works.
-
-= What does "Dobra" mean? =
-
-It is the Portuguese word for "fold", because the texts fold and unfold.
 
 = I installed it and nothing changed. Is it working? =
 
@@ -119,7 +99,7 @@ Yes. You can put almost any block inside, just as you do in the rest of the page
 
 = I made a mistake. How do I go back? =
 
-Press Ctrl and Z together (Cmd and Z on a Mac) to undo the last thing you did. To forget all the changes you made to the look of a block, click **Back to the theme** in the panel on the right.
+To forget all the changes you made to the look of a block, click **Back to the theme** in the panel on the right.
 
 = I changed the page, but my site still looks the same. Why? =
 
@@ -156,10 +136,6 @@ Yes. Open **Settings > Dobra Blocks** and choose where it should appear, under *
 = Can I change a name in the list without changing the heading? =
 
 Yes. Click the table of contents and look for **Entries** in the panel on the right. You can rename, reorder or hide each line.
-
-= How do I know which version of WordPress I have? =
-
-In the administration area, choose **Dashboard > Updates**. The version is written at the top.
 
 = WordPress already has an accordion and tabs. Why do I need this? =
 

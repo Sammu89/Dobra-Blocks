@@ -1,6 +1,6 @@
 # Dobra Blocks
 
-[English](../../README.md) · [Español](README.es_ES.md) · [Français](README.fr_FR.md) · **Deutsch** · [Nederlands](README.nl_NL.md) · [Português do Brasil](README.pt_BR.md) · [Português de Portugal](README.pt_PT.md)
+**Deutsch** · [English](../../README.md) · [Español](README.es_ES.md) · [Français](README.fr_FR.md) · [Nederlands](README.nl_NL.md) · [Português](README.pt_PT.md) · [Português do Brasil](README.pt_BR.md)
 
 ![Dobra Blocks: Akkordeon, Tabs und Inhaltsverzeichnis](../images/banner.png)
 
@@ -51,26 +51,24 @@ Dobra Blocks hilft dir, lange Texte zu ordnen, damit Besucher finden, was sie su
 
 ### Mit welchen WordPress-Versionen es funktioniert
 
-| Dein WordPress | Akkordeon und Tabs | Inhaltsverzeichnis |
-| --- | --- | --- |
-| **7.1 oder neuer** | Die Blöcke von WordPress, ergänzt um die Designs und Optionen von Dobra Blocks | Block von Dobra Blocks |
-| **6.2 bis 7.0** | Blöcke von Dobra Blocks: Dobra Akkordeon und Dobra Tabs, mit denselben Designs und Optionen | Block von Dobra Blocks |
-| **6.1 oder älter** | Funktioniert nicht. Aktualisiere zuerst WordPress. | Funktioniert nicht |
+| WordPress | Funktioniert es? |
+| --- | --- |
+| **7.1 oder neuer** | Ja. Es verbessert das Akkordeon und die Tabs von WordPress und ergänzt das Inhaltsverzeichnis. |
+| **6.2 bis 7.0** | Ja. Es bringt ein eigenes Akkordeon, eigene Tabs und ein Inhaltsverzeichnis mit. |
+| **Älter als 6.2** | Nein. Aktualisiere zuerst WordPress. |
 
-Es ist für alle dasselbe Plugin. Es erkennt selbst, welches WordPress du hast.
-
-Gutenberg ist der Name des Block-Editors, der zu WordPress gehört. Das separate Plugin Gutenberg brauchst du nicht: Es zählt nur deine WordPress-Version. Wenn du auf 7.1 oder neuer aktualisierst, funktionieren deine älteren Blöcke weiter, und du kannst sie unter **Einstellungen > Dobra Blocks** in die Blöcke von WordPress umwandeln.
+Das Plugin wählt selbst den richtigen Modus, und deine vorhandenen Blöcke funktionieren nach einem WordPress-Update weiter.
 
 ### Sprachen
 
-Das Plugin spricht Englisch, Spanisch, Französisch, Deutsch, Niederländisch, brasilianisches Portugiesisch und europäisches Portugiesisch. Es verwendet die Sprache deines WordPress.
+Das Plugin gibt es auf brasilianischem Portugiesisch, Deutsch, Englisch, Französisch, Niederländisch, Portugiesisch und Spanisch. Es verwendet die Sprache deines WordPress.
 
 ## Installation
 
 ### Das Plugin installieren
 
 1. Öffne die [Seite der neuesten Version](https://github.com/Sammu89/dobra-blocks/releases/latest) und lade unter **Assets** die Datei **dobra-blocks-** mit der Versionsnummer und **.zip** herunter. Entpacke sie nicht.
-2. Öffne den Verwaltungsbereich deiner Website. Meist ist das die Adresse deiner Website, gefolgt von /wp-admin.
+2. Öffne den Verwaltungsbereich deiner Website.
 3. Wähle im Menü links **Plugins > Plugin hinzufügen** und klicke oben auf **Plugin hochladen**.
 4. Wähle die heruntergeladene Datei und klicke auf **Jetzt installieren**.
 5. Klicke auf **Plugin aktivieren**.
@@ -102,27 +100,6 @@ Das Plugin spricht Englisch, Spanisch, Französisch, Deutsch, Niederländisch, b
 ### Die Grundlagen
 
 <details>
-<summary><strong>Was ist dieses Plugin, in einem Satz?</strong></summary>
-
-Es bringt drei Dinge auf deine Seiten: Titel, die sich öffnen und schließen, Tabs und eine Liste mit Links zu den Überschriften eines Artikels.
-
-</details>
-
-<details>
-<summary><strong>Was ist ein Plugin?</strong></summary>
-
-Das ist eine Erweiterung für WordPress, damit es etwas Neues kann, wie eine App auf einem Smartphone. Du kannst sie jederzeit ein- und ausschalten.
-
-</details>
-
-<details>
-<summary><strong>Was ist ein Block?</strong></summary>
-
-Das ist ein Stück einer Seite. In WordPress ist jeder Absatz, jedes Bild und jede Überschrift ein Block. Ein Akkordeon ist ein weiterer Block, den du zwischen die anderen setzt.
-
-</details>
-
-<details>
 <summary><strong>Was ist ein Theme in diesem Plugin?</strong></summary>
 
 Das ist ein Aussehen mit einem Namen: Farben, Schrift, Rahmen und Abstände, zusammen gespeichert. Es ändert nur unsere Blöcke. Es ist nicht das Theme deiner Website, das unter **Design > Themes** steht, und es verändert dieses auch nicht.
@@ -130,23 +107,9 @@ Das ist ein Aussehen mit einem Namen: Farben, Schrift, Rahmen und Abstände, zus
 </details>
 
 <details>
-<summary><strong>Muss ich programmieren können?</strong></summary>
-
-Nein. Du machst alles mit Maus und Tastatur, dort, wo du auch deine Seiten schreibst.
-
-</details>
-
-<details>
 <summary><strong>Ist es kostenlos?</strong></summary>
 
 Ja. Installieren und Benutzen kosten nichts, und alles darin funktioniert.
-
-</details>
-
-<details>
-<summary><strong>Was bedeutet „Dobra“?</strong></summary>
-
-Das ist das portugiesische Wort für „Falte“, weil sich die Texte ein- und ausklappen lassen.
 
 </details>
 
@@ -176,7 +139,7 @@ Ja. Du kannst fast jeden Block hineinsetzen, genau wie im Rest der Seite.
 <details>
 <summary><strong>Ich habe einen Fehler gemacht. Wie komme ich zurück?</strong></summary>
 
-Drücke Strg und Z gleichzeitig (Cmd und Z auf einem Mac), um den letzten Schritt rückgängig zu machen. Um alle Änderungen am Aussehen eines Blocks zu verwerfen, klicke in der Leiste rechts auf **Zurück zum Theme**.
+Um alle Änderungen am Aussehen eines Blocks zu verwerfen, klicke in der Leiste rechts auf **Zurück zum Theme**.
 
 </details>
 
@@ -248,13 +211,6 @@ Ja. Klicke auf das Inhaltsverzeichnis und suche in der Leiste rechts nach **Eint
 </details>
 
 ### WordPress-Versionen
-
-<details>
-<summary><strong>Woher weiß ich, welche WordPress-Version ich habe?</strong></summary>
-
-Wähle im Verwaltungsbereich **Dashboard > Aktualisierungen**. Die Version steht oben.
-
-</details>
 
 <details>
 <summary><strong>WordPress hat schon ein Akkordeon und Tabs. Wozu brauche ich das hier?</strong></summary>

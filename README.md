@@ -1,6 +1,6 @@
 # Dobra Blocks
 
-**English** · [Español](docs/readme/README.es_ES.md) · [Français](docs/readme/README.fr_FR.md) · [Deutsch](docs/readme/README.de_DE.md) · [Nederlands](docs/readme/README.nl_NL.md) · [Português do Brasil](docs/readme/README.pt_BR.md) · [Português de Portugal](docs/readme/README.pt_PT.md)
+[Deutsch](docs/readme/README.de_DE.md) · **English** · [Español](docs/readme/README.es_ES.md) · [Français](docs/readme/README.fr_FR.md) · [Nederlands](docs/readme/README.nl_NL.md) · [Português](docs/readme/README.pt_PT.md) · [Português do Brasil](docs/readme/README.pt_BR.md)
 
 ![Dobra Blocks: accordion, tabs and table of contents](docs/images/banner.png)
 
@@ -51,26 +51,24 @@ Dobra Blocks helps you put long texts in order, so that visitors find what they 
 
 ### Which versions of WordPress it works with
 
-| Your WordPress | Accordion and tabs | Table of contents |
-| --- | --- | --- |
-| **7.1 or newer** | The blocks of WordPress, with the looks and options of Dobra Blocks added | Block of Dobra Blocks |
-| **6.2 to 7.0** | Blocks of Dobra Blocks: Dobra Accordion and Dobra Tabs, with the same looks and options | Block of Dobra Blocks |
-| **6.1 or older** | Does not work. Update WordPress first. | Does not work |
+| WordPress | Does it work? |
+| --- | --- |
+| **7.1 or newer** | Yes. It improves WordPress's own accordion and tabs, and adds the table of contents. |
+| **6.2 to 7.0** | Yes. It brings its own accordion, tabs and table of contents. |
+| **Older than 6.2** | No. Update WordPress first. |
 
-It is the same plugin for everyone. It finds out by itself which WordPress you have.
-
-Gutenberg is the name of the block editor that comes with WordPress. You don't need to install the separate Gutenberg plugin: what counts is your version of WordPress. When you update to 7.1 or newer, your older blocks keep working, and you can move them to the blocks of WordPress in **Settings > Dobra Blocks**.
+The plugin chooses the right mode by itself, and the blocks you already made keep working after you update WordPress.
 
 ### Languages
 
-The plugin speaks English, Spanish, French, German, Dutch, Brazilian Portuguese and European Portuguese. It uses the language of your WordPress.
+The plugin is available in Brazilian Portuguese, Dutch, English, French, German, Portuguese and Spanish. It uses the language of your WordPress.
 
 ## Installation
 
 ### Install the plugin
 
 1. Open the [page of the latest version](https://github.com/Sammu89/dobra-blocks/releases/latest) and, under **Assets**, download the file **dobra-blocks-** followed by the version and **.zip**. Do not unzip it.
-2. Enter the administration area of your site. It is usually the address of your site followed by /wp-admin.
+2. Enter the administration area of your site.
 3. In the menu on the left, choose **Plugins > Add Plugin**, and click **Upload Plugin** at the top.
 4. Choose the file you downloaded and click **Install Now**.
 5. Click **Activate Plugin**.
@@ -102,27 +100,6 @@ The plugin speaks English, Spanish, French, German, Dutch, Brazilian Portuguese 
 ### The basics
 
 <details>
-<summary><strong>What is this plugin, in one sentence?</strong></summary>
-
-It adds three things to your pages: titles that open and close, tabs, and a list of links to the headings of an article.
-
-</details>
-
-<details>
-<summary><strong>What is a plugin?</strong></summary>
-
-It is an extra that you add to WordPress to make it do something new, like an app on a phone. You can turn it on and off whenever you want.
-
-</details>
-
-<details>
-<summary><strong>What is a block?</strong></summary>
-
-It is one piece of a page. In WordPress, each paragraph, image or title is a block. An accordion is one more block that you put between the others.
-
-</details>
-
-<details>
 <summary><strong>What is a theme in this plugin?</strong></summary>
 
 It is a look with a name: colors, letters, borders and spacing, saved together. It only changes our blocks. It is not the theme of your site, the one in **Appearance > Themes**, and it does not touch it.
@@ -130,23 +107,9 @@ It is a look with a name: colors, letters, borders and spacing, saved together. 
 </details>
 
 <details>
-<summary><strong>Do I need to know how to code?</strong></summary>
-
-No. You do everything with the mouse and the keyboard, on the same screen where you write your pages.
-
-</details>
-
-<details>
 <summary><strong>Is it free?</strong></summary>
 
 Yes. Installing and using it costs nothing, and everything in it works.
-
-</details>
-
-<details>
-<summary><strong>What does "Dobra" mean?</strong></summary>
-
-It is the Portuguese word for "fold", because the texts fold and unfold.
 
 </details>
 
@@ -176,7 +139,7 @@ Yes. You can put almost any block inside, just as you do in the rest of the page
 <details>
 <summary><strong>I made a mistake. How do I go back?</strong></summary>
 
-Press Ctrl and Z together (Cmd and Z on a Mac) to undo the last thing you did. To forget all the changes you made to the look of a block, click **Back to the theme** in the panel on the right.
+To forget all the changes you made to the look of a block, click **Back to the theme** in the panel on the right.
 
 </details>
 
@@ -248,13 +211,6 @@ Yes. Click the table of contents and look for **Entries** in the panel on the ri
 </details>
 
 ### WordPress versions
-
-<details>
-<summary><strong>How do I know which version of WordPress I have?</strong></summary>
-
-In the administration area, choose **Dashboard > Updates**. The version is written at the top.
-
-</details>
 
 <details>
 <summary><strong>WordPress already has an accordion and tabs. Why do I need this?</strong></summary>

@@ -21,21 +21,21 @@ Dobra Blocks vous aide à ranger les textes longs, pour que les visiteurs trouve
 
 ### Avec quelles versions de WordPress cela fonctionne
 
-* **WordPress 7.1 ou plus récent :** WordPress a déjà des blocs Accordéon et Onglets simples. Dobra Blocks leur ajoute ses styles et ses options, et apporte la table des matières.
-* **WordPress 6.2 à 7.0 :** Dobra Blocks apporte ses trois propres blocs : Accordéon Dobra, Onglets Dobra et Table des matières. Ils ont les mêmes styles et les mêmes options.
-* **WordPress 6.1 ou plus ancien :** cela ne fonctionne pas. Mettez d’abord WordPress à jour.
+* **7.1 ou plus récent :** Oui. Elle améliore l’accordéon et les onglets de WordPress, et ajoute la table des matières.
+* **6.2 à 7.0 :** Oui. Elle apporte son propre accordéon, ses onglets et sa table des matières.
+* **Avant la 6.2 :** Non. Mettez d’abord WordPress à jour.
 
-C’est la même extension pour tout le monde. Elle reconnaît toute seule votre version de WordPress.
+L’extension choisit toute seule le bon mode, et les blocs que vous avez déjà créés continuent de marcher après une mise à jour de WordPress.
 
 ### Langues
 
-L’extension parle anglais, espagnol, français, allemand, néerlandais, portugais du Brésil et portugais du Portugal. Elle utilise la langue de votre WordPress.
+L’extension est disponible en allemand, anglais, espagnol, français, néerlandais, portugais et portugais du Brésil. Elle utilise la langue de votre WordPress.
 
 ## Installation
 
 ### Installer l’extension
 
-1. Entrez dans l’administration de votre site. C’est en général l’adresse du site suivie de /wp-admin.
+1. Entrez dans l’administration de votre site.
 2. Dans le menu de gauche, choisissez **Extensions > Ajouter une extension**.
 3. Tapez **Dobra Blocks** dans le champ de recherche.
 4. Cliquez sur **Installer maintenant**, attendez un instant, puis cliquez sur **Activer**.
@@ -60,33 +60,13 @@ L’extension parle anglais, espagnol, français, allemand, néerlandais, portug
 
 ### Les bases
 
-#### Qu’est-ce que cette extension, en une phrase ?
-
-Elle ajoute trois choses à vos pages : des titres qui s’ouvrent et se ferment, des onglets, et une liste de liens vers les titres d’un article.
-
-#### Qu’est-ce qu’une extension ?
-
-C’est un ajout à WordPress qui lui permet de faire quelque chose de nouveau, comme une application sur un téléphone. Vous pouvez l’activer et la désactiver quand vous voulez.
-
-#### Qu’est-ce qu’un bloc ?
-
-C’est un morceau de page. Dans WordPress, chaque paragraphe, image ou titre est un bloc. Un accordéon est un bloc de plus, que vous placez entre les autres.
-
 #### Qu’est-ce qu’un thème dans cette extension ?
 
 C’est un style qui a un nom : couleurs, lettres, bordures et espaces, enregistrés ensemble. Il ne change que nos blocs. Ce n’est pas le thème de votre site, celui de **Apparence > Thèmes**, et il n’y touche pas.
 
-#### Faut-il savoir programmer ?
-
-Non. Vous faites tout avec la souris et le clavier, sur l’écran où vous écrivez vos pages.
-
 #### Est-ce gratuit ?
 
 Oui. L’installer et l’utiliser ne coûte rien, et tout ce qu’elle contient fonctionne.
-
-#### Que veut dire « Dobra » ?
-
-C’est le mot portugais pour « pli », parce que les textes se plient et se déplient.
 
 ### Premiers pas
 
@@ -104,7 +84,7 @@ Oui. Vous pouvez y mettre presque n’importe quel bloc, comme dans le reste de 
 
 #### Je me suis trompé. Comment revenir en arrière ?
 
-Appuyez sur Ctrl et Z en même temps (Cmd et Z sur un Mac) pour annuler la dernière chose que vous avez faite. Pour oublier toutes les modifications du style d’un bloc, cliquez sur **Revenir au thème**, dans le panneau de droite.
+Pour oublier toutes les modifications du style d’un bloc, cliquez sur **Revenir au thème**, dans le panneau de droite.
 
 #### J’ai changé la page, mais mon site reste pareil. Pourquoi ?
 
@@ -147,10 +127,6 @@ Oui. Ouvrez **Réglages > Dobra Blocks** et choisissez où elle doit apparaître
 Oui. Cliquez sur la table des matières et cherchez **Entrées**, dans le panneau de droite. Vous pouvez renommer, déplacer ou masquer chaque ligne.
 
 ### Versions de WordPress
-
-#### Comment savoir quelle version de WordPress j’ai ?
-
-Dans l’administration, choisissez **Tableau de bord > Mises à jour**. La version est écrite en haut.
 
 #### WordPress a déjà un accordéon et des onglets. Pourquoi ai-je besoin de ceci ?
 

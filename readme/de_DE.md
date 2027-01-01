@@ -21,21 +21,21 @@ Dobra Blocks hilft dir, lange Texte zu ordnen, damit Besucher finden, was sie su
 
 ### Mit welchen WordPress-Versionen es funktioniert
 
-* **WordPress 7.1 oder neuer:** WordPress hat schon einfache Blöcke für Akkordeon und Tabs. Dobra Blocks ergänzt sie um seine Designs und Optionen und bringt das Inhaltsverzeichnis mit.
-* **WordPress 6.2 bis 7.0:** Dobra Blocks bringt drei eigene Blöcke mit: Dobra Akkordeon, Dobra Tabs und Inhaltsverzeichnis. Sie haben dieselben Designs und Optionen.
-* **WordPress 6.1 oder älter:** Es funktioniert nicht. Aktualisiere zuerst WordPress.
+* **7.1 oder neuer:** Ja. Es verbessert das Akkordeon und die Tabs von WordPress und ergänzt das Inhaltsverzeichnis.
+* **6.2 bis 7.0:** Ja. Es bringt ein eigenes Akkordeon, eigene Tabs und ein Inhaltsverzeichnis mit.
+* **Älter als 6.2:** Nein. Aktualisiere zuerst WordPress.
 
-Es ist für alle dasselbe Plugin. Es erkennt selbst, welches WordPress du hast.
+Das Plugin wählt selbst den richtigen Modus, und deine vorhandenen Blöcke funktionieren nach einem WordPress-Update weiter.
 
 ### Sprachen
 
-Das Plugin spricht Englisch, Spanisch, Französisch, Deutsch, Niederländisch, brasilianisches Portugiesisch und europäisches Portugiesisch. Es verwendet die Sprache deines WordPress.
+Das Plugin gibt es auf brasilianischem Portugiesisch, Deutsch, Englisch, Französisch, Niederländisch, Portugiesisch und Spanisch. Es verwendet die Sprache deines WordPress.
 
 ## Installation
 
 ### Das Plugin installieren
 
-1. Öffne den Verwaltungsbereich deiner Website. Meist ist das die Adresse deiner Website, gefolgt von /wp-admin.
+1. Öffne den Verwaltungsbereich deiner Website.
 2. Wähle im Menü links **Plugins > Plugin hinzufügen**.
 3. Gib **Dobra Blocks** in das Suchfeld ein.
 4. Klicke auf **Jetzt installieren**, warte einen Moment und klicke auf **Aktivieren**.
@@ -60,33 +60,13 @@ Das Plugin spricht Englisch, Spanisch, Französisch, Deutsch, Niederländisch, b
 
 ### Die Grundlagen
 
-#### Was ist dieses Plugin, in einem Satz?
-
-Es bringt drei Dinge auf deine Seiten: Titel, die sich öffnen und schließen, Tabs und eine Liste mit Links zu den Überschriften eines Artikels.
-
-#### Was ist ein Plugin?
-
-Das ist eine Erweiterung für WordPress, damit es etwas Neues kann, wie eine App auf einem Smartphone. Du kannst sie jederzeit ein- und ausschalten.
-
-#### Was ist ein Block?
-
-Das ist ein Stück einer Seite. In WordPress ist jeder Absatz, jedes Bild und jede Überschrift ein Block. Ein Akkordeon ist ein weiterer Block, den du zwischen die anderen setzt.
-
 #### Was ist ein Theme in diesem Plugin?
 
 Das ist ein Aussehen mit einem Namen: Farben, Schrift, Rahmen und Abstände, zusammen gespeichert. Es ändert nur unsere Blöcke. Es ist nicht das Theme deiner Website, das unter **Design > Themes** steht, und es verändert dieses auch nicht.
 
-#### Muss ich programmieren können?
-
-Nein. Du machst alles mit Maus und Tastatur, dort, wo du auch deine Seiten schreibst.
-
 #### Ist es kostenlos?
 
 Ja. Installieren und Benutzen kosten nichts, und alles darin funktioniert.
-
-#### Was bedeutet „Dobra“?
-
-Das ist das portugiesische Wort für „Falte“, weil sich die Texte ein- und ausklappen lassen.
 
 ### Erste Schritte
 
@@ -104,7 +84,7 @@ Ja. Du kannst fast jeden Block hineinsetzen, genau wie im Rest der Seite.
 
 #### Ich habe einen Fehler gemacht. Wie komme ich zurück?
 
-Drücke Strg und Z gleichzeitig (Cmd und Z auf einem Mac), um den letzten Schritt rückgängig zu machen. Um alle Änderungen am Aussehen eines Blocks zu verwerfen, klicke in der Leiste rechts auf **Zurück zum Theme**.
+Um alle Änderungen am Aussehen eines Blocks zu verwerfen, klicke in der Leiste rechts auf **Zurück zum Theme**.
 
 #### Ich habe die Seite geändert, aber meine Website sieht gleich aus. Warum?
 
@@ -147,10 +127,6 @@ Ja. Öffne **Einstellungen > Dobra Blocks** und wähle unter **Automatisches Inh
 Ja. Klicke auf das Inhaltsverzeichnis und suche in der Leiste rechts nach **Einträge**. Du kannst jede Zeile umbenennen, verschieben oder ausblenden.
 
 ### WordPress-Versionen
-
-#### Woher weiß ich, welche WordPress-Version ich habe?
-
-Wähle im Verwaltungsbereich **Dashboard > Aktualisierungen**. Die Version steht oben.
 
 #### WordPress hat schon ein Akkordeon und Tabs. Wozu brauche ich das hier?
 

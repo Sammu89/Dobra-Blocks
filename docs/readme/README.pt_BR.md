@@ -1,6 +1,6 @@
 # Dobra Blocks
 
-[English](../../README.md) · [Español](README.es_ES.md) · [Français](README.fr_FR.md) · [Deutsch](README.de_DE.md) · [Nederlands](README.nl_NL.md) · **Português do Brasil** · [Português de Portugal](README.pt_PT.md)
+[Deutsch](README.de_DE.md) · [English](../../README.md) · [Español](README.es_ES.md) · [Français](README.fr_FR.md) · [Nederlands](README.nl_NL.md) · [Português](README.pt_PT.md) · **Português do Brasil**
 
 ![Dobra Blocks: sanfona, abas e sumário](../images/banner.png)
 
@@ -51,26 +51,24 @@ O Dobra Blocks ajuda você a organizar textos longos, para que os visitantes enc
 
 ### Com quais versões do WordPress funciona
 
-| O seu WordPress | Sanfona e abas | Sumário |
-| --- | --- | --- |
-| **7.1 ou mais recente** | Os blocos do WordPress, com os visuais e as opções do Dobra Blocks | Bloco do Dobra Blocks |
-| **6.2 a 7.0** | Blocos do Dobra Blocks: Acordeão Dobra e Abas Dobra, com os mesmos visuais e opções | Bloco do Dobra Blocks |
-| **6.1 ou mais antigo** | Não funciona. Atualize o WordPress primeiro. | Não funciona |
+| WordPress | Funciona? |
+| --- | --- |
+| **7.1 ou mais recente** | Sim. Melhora a sanfona e as abas do próprio WordPress, e acrescenta o sumário. |
+| **6.2 a 7.0** | Sim. Traz a sua própria sanfona, abas e sumário. |
+| **Anterior à 6.2** | Não. Atualize o WordPress primeiro. |
 
-O plugin é o mesmo para todos. Ele descobre sozinho qual WordPress você tem.
-
-Gutenberg é o nome do editor de blocos que vem com o WordPress. Você não precisa instalar o plugin Gutenberg separado: o que conta é a versão do seu WordPress. Quando você atualizar para a 7.1 ou mais recente, os blocos antigos continuam funcionando, e você pode passá-los para os blocos do WordPress em **Configurações > Dobra Blocks**.
+O plugin escolhe sozinho o modo certo, e os blocos que você já criou continuam funcionando depois de atualizar o WordPress.
 
 ### Idiomas
 
-O plugin fala inglês, espanhol, francês, alemão, holandês, português do Brasil e português de Portugal. Ele usa o idioma do seu WordPress.
+O plugin está disponível em alemão, espanhol, francês, holandês, inglês, português e português do Brasil. Ele usa o idioma do seu WordPress.
 
 ## Instalação
 
 ### Instalar o plugin
 
 1. Abra a [página da versão mais recente](https://github.com/Sammu89/dobra-blocks/releases/latest) e, em **Assets**, baixe o arquivo **dobra-blocks-** seguido da versão e de **.zip**. Não descompacte o arquivo.
-2. Entre no painel de administração do seu site. Normalmente é o endereço do site seguido de /wp-admin.
+2. Entre no painel de administração do seu site.
 3. No menu da esquerda, escolha **Plugins > Adicionar plugin** e clique em **Enviar plugin**, no topo.
 4. Escolha o arquivo que você baixou e clique em **Instalar agora**.
 5. Clique em **Ativar plugin**.
@@ -102,27 +100,6 @@ O plugin fala inglês, espanhol, francês, alemão, holandês, português do Bra
 ### O básico
 
 <details>
-<summary><strong>O que é este plugin, em uma frase?</strong></summary>
-
-Ele acrescenta três coisas às suas páginas: títulos que abrem e fecham, abas, e uma lista de links para os títulos de um artigo.
-
-</details>
-
-<details>
-<summary><strong>O que é um plugin?</strong></summary>
-
-É um extra que você adiciona ao WordPress para ele fazer algo novo, como um aplicativo no celular. Você pode ligar e desligar quando quiser.
-
-</details>
-
-<details>
-<summary><strong>O que é um bloco?</strong></summary>
-
-É um pedaço de uma página. No WordPress, cada parágrafo, imagem ou título é um bloco. Uma sanfona é mais um bloco que você coloca entre os outros.
-
-</details>
-
-<details>
 <summary><strong>O que é um tema neste plugin?</strong></summary>
 
 É um visual com nome: cores, letras, bordas e espaços, salvos juntos. Ele só muda os nossos blocos. Não é o tema do seu site, que fica em **Aparência > Temas**, e não mexe nele.
@@ -130,23 +107,9 @@ Ele acrescenta três coisas às suas páginas: títulos que abrem e fecham, abas
 </details>
 
 <details>
-<summary><strong>Preciso saber programar?</strong></summary>
-
-Não. Você faz tudo com o mouse e o teclado, na mesma tela em que escreve as páginas.
-
-</details>
-
-<details>
 <summary><strong>É grátis?</strong></summary>
 
 Sim. Instalar e usar não custa nada, e tudo o que ele traz funciona.
-
-</details>
-
-<details>
-<summary><strong>O que quer dizer "Dobra"?</strong></summary>
-
-É a parte dobrada de alguma coisa. O nome vem daí: os textos dobram e desdobram.
 
 </details>
 
@@ -176,7 +139,7 @@ Pode. Quase qualquer bloco cabe lá dentro, como no resto da página.
 <details>
 <summary><strong>Errei. Como volto atrás?</strong></summary>
 
-Aperte Ctrl e Z ao mesmo tempo (Cmd e Z em um Mac) para desfazer a última coisa que você fez. Para esquecer todas as alterações no visual de um bloco, clique em **Voltar ao tema**, no painel da direita.
+Para esquecer todas as alterações no visual de um bloco, clique em **Voltar ao tema**, no painel da direita.
 
 </details>
 
@@ -248,13 +211,6 @@ Pode. Clique no sumário e procure **Entradas**, no painel da direita. Você pod
 </details>
 
 ### Versões do WordPress
-
-<details>
-<summary><strong>Como sei qual versão do WordPress eu tenho?</strong></summary>
-
-Na administração, escolha **Painel > Atualizações**. A versão está escrita no alto.
-
-</details>
 
 <details>
 <summary><strong>O WordPress já tem sanfona e abas. Para que preciso disto?</strong></summary>

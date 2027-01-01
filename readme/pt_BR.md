@@ -21,21 +21,21 @@ O Dobra Blocks ajuda você a organizar textos longos, para que os visitantes enc
 
 ### Com quais versões do WordPress funciona
 
-* **WordPress 7.1 ou mais recente:** o WordPress já tem blocos simples de Sanfona e de Abas. O Dobra Blocks acrescenta a eles os seus visuais e opções, e traz o sumário.
-* **WordPress 6.2 a 7.0:** o Dobra Blocks traz os seus próprios três blocos: Acordeão Dobra, Abas Dobra e Sumário. Eles têm os mesmos visuais e opções.
-* **WordPress 6.1 ou mais antigo:** não funciona. Atualize o WordPress primeiro.
+* **7.1 ou mais recente:** Sim. Melhora a sanfona e as abas do próprio WordPress, e acrescenta o sumário.
+* **6.2 a 7.0:** Sim. Traz a sua própria sanfona, abas e sumário.
+* **Anterior à 6.2:** Não. Atualize o WordPress primeiro.
 
-O plugin é o mesmo para todos. Ele descobre sozinho qual WordPress você tem.
+O plugin escolhe sozinho o modo certo, e os blocos que você já criou continuam funcionando depois de atualizar o WordPress.
 
 ### Idiomas
 
-O plugin fala inglês, espanhol, francês, alemão, holandês, português do Brasil e português de Portugal. Ele usa o idioma do seu WordPress.
+O plugin está disponível em alemão, espanhol, francês, holandês, inglês, português e português do Brasil. Ele usa o idioma do seu WordPress.
 
 ## Instalação
 
 ### Instalar o plugin
 
-1. Entre no painel de administração do seu site. Normalmente é o endereço do site seguido de /wp-admin.
+1. Entre no painel de administração do seu site.
 2. No menu da esquerda, escolha **Plugins > Adicionar plugin**.
 3. Digite **Dobra Blocks** na caixa de pesquisa.
 4. Clique em **Instalar agora**, espere um momento e clique em **Ativar**.
@@ -60,33 +60,13 @@ O plugin fala inglês, espanhol, francês, alemão, holandês, português do Bra
 
 ### O básico
 
-#### O que é este plugin, em uma frase?
-
-Ele acrescenta três coisas às suas páginas: títulos que abrem e fecham, abas, e uma lista de links para os títulos de um artigo.
-
-#### O que é um plugin?
-
-É um extra que você adiciona ao WordPress para ele fazer algo novo, como um aplicativo no celular. Você pode ligar e desligar quando quiser.
-
-#### O que é um bloco?
-
-É um pedaço de uma página. No WordPress, cada parágrafo, imagem ou título é um bloco. Uma sanfona é mais um bloco que você coloca entre os outros.
-
 #### O que é um tema neste plugin?
 
 É um visual com nome: cores, letras, bordas e espaços, salvos juntos. Ele só muda os nossos blocos. Não é o tema do seu site, que fica em **Aparência > Temas**, e não mexe nele.
 
-#### Preciso saber programar?
-
-Não. Você faz tudo com o mouse e o teclado, na mesma tela em que escreve as páginas.
-
 #### É grátis?
 
 Sim. Instalar e usar não custa nada, e tudo o que ele traz funciona.
-
-#### O que quer dizer "Dobra"?
-
-É a parte dobrada de alguma coisa. O nome vem daí: os textos dobram e desdobram.
 
 ### Primeiros passos
 
@@ -104,7 +84,7 @@ Pode. Quase qualquer bloco cabe lá dentro, como no resto da página.
 
 #### Errei. Como volto atrás?
 
-Aperte Ctrl e Z ao mesmo tempo (Cmd e Z em um Mac) para desfazer a última coisa que você fez. Para esquecer todas as alterações no visual de um bloco, clique em **Voltar ao tema**, no painel da direita.
+Para esquecer todas as alterações no visual de um bloco, clique em **Voltar ao tema**, no painel da direita.
 
 #### Mudei a página, mas o site continua igual. Por quê?
 
@@ -147,10 +127,6 @@ Pode. Abra **Configurações > Dobra Blocks** e escolha onde ele deve aparecer, 
 Pode. Clique no sumário e procure **Entradas**, no painel da direita. Você pode renomear, reordenar ou esconder cada linha.
 
 ### Versões do WordPress
-
-#### Como sei qual versão do WordPress eu tenho?
-
-Na administração, escolha **Painel > Atualizações**. A versão está escrita no alto.
 
 #### O WordPress já tem sanfona e abas. Para que preciso disto?
 

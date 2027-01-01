@@ -1,6 +1,6 @@
 # Dobra Blocks
 
-[English](../../README.md) · [Español](README.es_ES.md) · [Français](README.fr_FR.md) · [Deutsch](README.de_DE.md) · [Nederlands](README.nl_NL.md) · [Português do Brasil](README.pt_BR.md) · **Português de Portugal**
+[Deutsch](README.de_DE.md) · [English](../../README.md) · [Español](README.es_ES.md) · [Français](README.fr_FR.md) · [Nederlands](README.nl_NL.md) · **Português** · [Português do Brasil](README.pt_BR.md)
 
 ![Dobra Blocks: acordeão, separadores e índice](../images/banner.png)
 
@@ -51,26 +51,24 @@ O Dobra Blocks ajuda-o a arrumar textos compridos, para que os visitantes encont
 
 ### Com que versões do WordPress funciona
 
-| O seu WordPress | Acordeão e separadores | Índice |
-| --- | --- | --- |
-| **7.1 ou mais recente** | Os blocos do WordPress, com os aspetos e as opções do Dobra Blocks | Bloco do Dobra Blocks |
-| **6.2 a 7.0** | Blocos do Dobra Blocks: Acordeão Dobra e Separadores Dobra, com os mesmos aspetos e opções | Bloco do Dobra Blocks |
-| **6.1 ou mais antigo** | Não funciona. Atualize primeiro o WordPress. | Não funciona |
+| WordPress | Funciona? |
+| --- | --- |
+| **7.1 ou mais recente** | Sim. Melhora o acordeão e os separadores do próprio WordPress, e junta o índice. |
+| **6.2 a 7.0** | Sim. Traz o seu próprio acordeão, separadores e índice. |
+| **Anterior à 6.2** | Não. Atualize primeiro o WordPress. |
 
-O plugin é o mesmo para toda a gente. Descobre sozinho que WordPress tem.
-
-Gutenberg é o nome do editor de blocos que vem com o WordPress. Não precisa de instalar o plugin Gutenberg à parte: o que conta é a versão do seu WordPress. Quando atualizar para a 7.1 ou mais recente, os blocos antigos continuam a funcionar, e pode passá-los para os blocos do WordPress em **Definições > Dobra Blocks**.
+O plugin escolhe sozinho o modo certo, e os blocos que já criou continuam a funcionar depois de atualizar o WordPress.
 
 ### Línguas
 
-O plugin fala inglês, espanhol, francês, alemão, neerlandês, português do Brasil e português de Portugal. Usa a língua do seu WordPress.
+O plugin está disponível em alemão, espanhol, francês, inglês, neerlandês, português e português do Brasil. Usa a língua do seu WordPress.
 
 ## Instalação
 
 ### Instalar o plugin
 
 1. Abra a [página da versão mais recente](https://github.com/Sammu89/dobra-blocks/releases/latest) e, em **Assets**, descarregue o ficheiro **dobra-blocks-** seguido da versão e de **.zip**. Não o descompacte.
-2. Entre na administração do seu site. Costuma ser o endereço do site seguido de /wp-admin.
+2. Entre na administração do seu site.
 3. No menu da esquerda, escolha **Plugins > Adicionar plugin** e clique em **Carregar plugin**, em cima.
 4. Escolha o ficheiro que descarregou e clique em **Instalar agora**.
 5. Clique em **Ativar plugin**.
@@ -102,27 +100,6 @@ O plugin fala inglês, espanhol, francês, alemão, neerlandês, português do B
 ### O mais básico
 
 <details>
-<summary><strong>O que é este plugin, numa frase?</strong></summary>
-
-Junta três coisas às suas páginas: títulos que abrem e fecham, separadores, e uma lista de ligações para os títulos de um artigo.
-
-</details>
-
-<details>
-<summary><strong>O que é um plugin?</strong></summary>
-
-É um extra que se junta ao WordPress para ele fazer uma coisa nova, como uma aplicação num telemóvel. Pode ligá-lo e desligá-lo quando quiser.
-
-</details>
-
-<details>
-<summary><strong>O que é um bloco?</strong></summary>
-
-É um pedaço de uma página. No WordPress, cada parágrafo, imagem ou título é um bloco. Um acordeão é mais um bloco que se põe entre os outros.
-
-</details>
-
-<details>
 <summary><strong>O que é um tema neste plugin?</strong></summary>
 
 É um aspeto com nome: cores, letras, contornos e espaços, guardados em conjunto. Só muda os nossos blocos. Não é o tema do seu site, o que está em **Apresentação > Temas**, e não lhe mexe.
@@ -130,23 +107,9 @@ Junta três coisas às suas páginas: títulos que abrem e fecham, separadores, 
 </details>
 
 <details>
-<summary><strong>Preciso de saber programar?</strong></summary>
-
-Não. Faz tudo com o rato e o teclado, no mesmo ecrã onde escreve as páginas.
-
-</details>
-
-<details>
 <summary><strong>É grátis?</strong></summary>
 
 Sim. Instalar e usar não custa nada, e tudo o que traz funciona.
-
-</details>
-
-<details>
-<summary><strong>O que quer dizer "Dobra"?</strong></summary>
-
-É a palavra portuguesa para uma parte dobrada, porque os textos dobram e desdobram.
 
 </details>
 
@@ -176,7 +139,7 @@ Pode. Cabe lá dentro quase qualquer bloco, tal como no resto da página.
 <details>
 <summary><strong>Enganei-me. Como volto atrás?</strong></summary>
 
-Carregue em Ctrl e Z ao mesmo tempo (Cmd e Z num Mac) para desfazer a última coisa que fez. Para esquecer todas as alterações ao aspeto de um bloco, clique em **Repor o tema**, no painel da direita.
+Para esquecer todas as alterações ao aspeto de um bloco, clique em **Repor o tema**, no painel da direita.
 
 </details>
 
@@ -248,13 +211,6 @@ Pode. Clique no índice e procure **Entradas**, no painel da direita. Pode mudar
 </details>
 
 ### Versões do WordPress
-
-<details>
-<summary><strong>Como sei que versão do WordPress tenho?</strong></summary>
-
-Na administração, escolha **Painel > Atualizações**. A versão está escrita em cima.
-
-</details>
 
 <details>
 <summary><strong>O WordPress já tem acordeão e separadores. Para que preciso disto?</strong></summary>

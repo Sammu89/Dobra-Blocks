@@ -1,6 +1,6 @@
 # Dobra Blocks
 
-[English](../../README.md) · [Español](README.es_ES.md) · [Français](README.fr_FR.md) · [Deutsch](README.de_DE.md) · **Nederlands** · [Português do Brasil](README.pt_BR.md) · [Português de Portugal](README.pt_PT.md)
+[Deutsch](README.de_DE.md) · [English](../../README.md) · [Español](README.es_ES.md) · [Français](README.fr_FR.md) · **Nederlands** · [Português](README.pt_PT.md) · [Português do Brasil](README.pt_BR.md)
 
 ![Dobra Blocks: accordeon, tabs en inhoudsopgave](../images/banner.png)
 
@@ -51,26 +51,24 @@ Dobra Blocks helpt je om lange teksten te ordenen, zodat bezoekers vinden wat ze
 
 ### Met welke versies van WordPress het werkt
 
-| Jouw WordPress | Accordeon en tabs | Inhoudsopgave |
-| --- | --- | --- |
-| **7.1 of nieuwer** | De blokken van WordPress, met de stijlen en opties van Dobra Blocks erbij | Blok van Dobra Blocks |
-| **6.2 tot en met 7.0** | Blokken van Dobra Blocks: Dobra accordeon en Dobra tabs, met dezelfde stijlen en opties | Blok van Dobra Blocks |
-| **6.1 of ouder** | Werkt niet. Werk eerst WordPress bij. | Werkt niet |
+| WordPress | Werkt het? |
+| --- | --- |
+| **7.1 of nieuwer** | Ja. Hij verbetert de accordeon en tabs van WordPress zelf en voegt de inhoudsopgave toe. |
+| **6.2 tot en met 7.0** | Ja. Hij brengt een eigen accordeon, tabs en inhoudsopgave mee. |
+| **Ouder dan 6.2** | Nee. Werk eerst WordPress bij. |
 
-Het is voor iedereen dezelfde plugin. Hij ziet zelf welke WordPress je hebt.
-
-Gutenberg is de naam van de blokeditor die bij WordPress hoort. De losse plugin Gutenberg heb je niet nodig: alleen je versie van WordPress telt. Als je bijwerkt naar 7.1 of nieuwer, blijven je oudere blokken werken, en kun je ze omzetten naar de blokken van WordPress in **Instellingen > Dobra Blocks**.
+De plugin kiest zelf de juiste modus, en de blokken die je al hebt gemaakt blijven werken nadat je WordPress bijwerkt.
 
 ### Talen
 
-De plugin spreekt Engels, Spaans, Frans, Duits, Nederlands, Braziliaans-Portugees en Europees Portugees. Hij gebruikt de taal van jouw WordPress.
+De plugin is er in het Braziliaans-Portugees, Duits, Engels, Frans, Nederlands, Portugees en Spaans. Hij gebruikt de taal van jouw WordPress.
 
 ## Installatie
 
 ### De plugin installeren
 
 1. Open de [pagina van de nieuwste versie](https://github.com/Sammu89/dobra-blocks/releases/latest) en download onder **Assets** het bestand **dobra-blocks-** met het versienummer en **.zip**. Pak het niet uit.
-2. Ga naar het beheer van je site. Dat is meestal het adres van je site met /wp-admin erachter.
+2. Ga naar het beheer van je site.
 3. Kies in het menu links **Plugins > Plugin toevoegen** en klik bovenaan op **Plugin uploaden**.
 4. Kies het bestand dat je hebt gedownload en klik op **Nu installeren**.
 5. Klik op **Plugin activeren**.
@@ -102,27 +100,6 @@ De plugin spreekt Engels, Spaans, Frans, Duits, Nederlands, Braziliaans-Portugee
 ### De basis
 
 <details>
-<summary><strong>Wat is deze plugin, in één zin?</strong></summary>
-
-Hij voegt drie dingen toe aan je pagina's: titels die open en dicht gaan, tabs, en een lijst met links naar de koppen van een artikel.
-
-</details>
-
-<details>
-<summary><strong>Wat is een plugin?</strong></summary>
-
-Dat is een extra die je aan WordPress toevoegt zodat het iets nieuws kan, zoals een app op een telefoon. Je kunt hem aan- en uitzetten wanneer je wilt.
-
-</details>
-
-<details>
-<summary><strong>Wat is een blok?</strong></summary>
-
-Dat is een stukje van een pagina. In WordPress is elke alinea, afbeelding of titel een blok. Een accordeon is gewoon nog een blok dat je tussen de andere zet.
-
-</details>
-
-<details>
 <summary><strong>Wat is een thema in deze plugin?</strong></summary>
 
 Dat is een stijl met een naam: kleuren, letters, randen en ruimte, samen opgeslagen. Het verandert alleen onze blokken. Het is niet het thema van je site, dat onder **Weergave > Thema's** staat, en het verandert daar niets aan.
@@ -130,23 +107,9 @@ Dat is een stijl met een naam: kleuren, letters, randen en ruimte, samen opgesla
 </details>
 
 <details>
-<summary><strong>Moet ik kunnen programmeren?</strong></summary>
-
-Nee. Je doet alles met muis en toetsenbord, op hetzelfde scherm waar je je pagina's schrijft.
-
-</details>
-
-<details>
 <summary><strong>Is het gratis?</strong></summary>
 
 Ja. Installeren en gebruiken kost niets, en alles wat erin zit werkt.
-
-</details>
-
-<details>
-<summary><strong>Wat betekent "Dobra"?</strong></summary>
-
-Het is het Portugese woord voor "vouw", omdat de teksten in- en uitvouwen.
 
 </details>
 
@@ -176,7 +139,7 @@ Ja. Je kunt er bijna elk blok in zetten, net als in de rest van de pagina.
 <details>
 <summary><strong>Ik heb een fout gemaakt. Hoe ga ik terug?</strong></summary>
 
-Druk tegelijk op Ctrl en Z (Cmd en Z op een Mac) om het laatste wat je deed ongedaan te maken. Wil je alle wijzigingen aan het uiterlijk van een blok vergeten, klik dan op **Terug naar het thema** in het paneel rechts.
+Wil je alle wijzigingen aan het uiterlijk van een blok vergeten, klik dan op **Terug naar het thema** in het paneel rechts.
 
 </details>
 
@@ -248,13 +211,6 @@ Ja. Klik op de inhoudsopgave en zoek naar **Items** in het paneel rechts. Je kun
 </details>
 
 ### Versies van WordPress
-
-<details>
-<summary><strong>Hoe weet ik welke versie van WordPress ik heb?</strong></summary>
-
-Kies in het beheer **Dashboard > Updates**. De versie staat bovenaan.
-
-</details>
 
 <details>
 <summary><strong>WordPress heeft al een accordeon en tabs. Waarom heb ik dit nodig?</strong></summary>
